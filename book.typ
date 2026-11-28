@@ -40,7 +40,7 @@
     [오류 제보], [#link("https://github.com/neuralfoundry-coder/cryptography-bible/issues")[https://github.com/neuralfoundry-coder/cryptography-bible/issues]],
   )
   #v(3mm)
-  #text(8.5pt, fill: gray.darken(30%))[*지은이 소개* — 낮에는 #link("https://www.yatavai.com/")[YATAV](yatavai.com)에서 CPO로 제품을 만들고, 밤에는 암호를 풀고 다시 짠다. 좋은 제품이 사용자의 신뢰 위에 서듯, 좋은 시스템은 올바른 암호 위에 선다고 믿는다.]
+  #text(8.5pt, fill: gray.darken(30%))[*지은이 소개* — 낮에는 #link("https://www.yatavai.com/")[YATAV (yatavai.com)]에서 CPO로 제품을 만들고, 밤에는 암호를 풀고 다시 짠다. 좋은 제품이 사용자의 신뢰 위에 서듯, 좋은 시스템은 올바른 암호 위에 선다고 믿는다.]
   #v(2mm)
   #text(8.5pt, fill: gray.darken(30%))[이 책의 모든 Rust 예제는 위 저장소의 `code/crates/` 에 있으며 `cargo test` 로 검증되었다. 표지와 본문의 모든 도식은 저자가 직접 제작한 벡터 그래픽이다. 본문 서체: Pretendard (SIL Open Font License).]
   #line(length: 100%, stroke: 0.5pt + gray)
