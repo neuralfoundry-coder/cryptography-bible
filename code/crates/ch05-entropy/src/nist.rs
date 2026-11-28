@@ -80,7 +80,7 @@ mod tests {
             .collect();
         assert!(monobit(&biased) < 1e-10);
         // 0101... 은 빈도는 완벽하나 연속 검정에서 탈락.
-        let alt: Vec<u8> = (0..10_000).map(|i| i % 2).collect();
+        let alt: Vec<u8> = (0..10_000u32).map(|i| (i % 2) as u8).collect();
         assert!(monobit(&alt) > 0.99);
         assert!(runs(&alt) < 1e-10);
     }

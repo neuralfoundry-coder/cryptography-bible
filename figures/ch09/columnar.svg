@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<rect width="760" height="360" fill="#ffffff"/>
+<text x="20" y="28" font-size="17" font-weight="bold" fill="#1f4e79">열 전치: 키 ZEBRAS, 행으로 쓰고 열 번호 순서로 읽는다</text>
+<rect x="40" y="50" width="44" height="30" fill="#1f4e79"/><text x="62" y="71" font-size="16" fill="#fff" text-anchor="middle" font-weight="bold">Z</text>
+<text x="62" y="100" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">6</text>
+<rect x="84" y="50" width="44" height="30" fill="#1f4e79"/><text x="106" y="71" font-size="16" fill="#fff" text-anchor="middle" font-weight="bold">E</text>
+<text x="106" y="100" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">3</text>
+<rect x="128" y="50" width="44" height="30" fill="#1f4e79"/><text x="150" y="71" font-size="16" fill="#fff" text-anchor="middle" font-weight="bold">B</text>
+<text x="150" y="100" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">2</text>
+<rect x="172" y="50" width="44" height="30" fill="#1f4e79"/><text x="194" y="71" font-size="16" fill="#fff" text-anchor="middle" font-weight="bold">R</text>
+<text x="194" y="100" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">4</text>
+<rect x="216" y="50" width="44" height="30" fill="#1f4e79"/><text x="238" y="71" font-size="16" fill="#fff" text-anchor="middle" font-weight="bold">A</text>
+<text x="238" y="100" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">1</text>
+<rect x="260" y="50" width="44" height="30" fill="#1f4e79"/><text x="282" y="71" font-size="16" fill="#fff" text-anchor="middle" font-weight="bold">S</text>
+<text x="282" y="100" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">5</text>
+<rect x="40" y="110" width="44" height="34" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.8"/><text x="62" y="133" font-size="16" text-anchor="middle" fill="#222">W</text>
+<rect x="84" y="110" width="44" height="34" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.8"/><text x="106" y="133" font-size="16" text-anchor="middle" fill="#222">E</text>
+<rect x="128" y="110" width="44" height="34" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.8"/><text x="150" y="133" font-size="16" text-anchor="middle" fill="#222">A</text>
+<rect x="172" y="110" width="44" height="34" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.8"/><text x="194" y="133" font-size="16" text-anchor="middle" fill="#222">R</text>
+<rect x="216" y="110" width="44" height="34" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.8"/><text x="238" y="133" font-size="16" text-anchor="middle" fill="#222">E</text>
+<rect x="260" y="110" width="44" height="34" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.8"/><text x="282" y="133" font-size="16" text-anchor="middle" fill="#222">D</text>
+<rect x="40" y="144" width="44" height="34" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.8"/><text x="62" y="167" font-size="16" text-anchor="middle" fill="#222">I</text>
+<rect x="84" y="144" width="44" height="34" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.8"/><text x="106" y="167" font-size="16" text-anchor="middle" fill="#222">S</text>
+<rect x="128" y="144" width="44" height="34" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.8"/><text x="150" y="167" font-size="16" text-anchor="middle" fill="#222">C</text>
+<rect x="172" y="144" width="44" height="34" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.8"/><text x="194" y="167" font-size="16" text-anchor="middle" fill="#222">O</text>
+<rect x="216" y="144" width="44" height="34" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.8"/><text x="238" y="167" font-size="16" text-anchor="middle" fill="#222">V</text>
+<rect x="260" y="144" width="44" height="34" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.8"/><text x="282" y="167" font-size="16" text-anchor="middle" fill="#222">E</text>
+<rect x="40" y="178" width="44" height="34" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.8"/><text x="62" y="201" font-size="16" text-anchor="middle" fill="#222">R</text>
+<rect x="84" y="178" width="44" height="34" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.8"/><text x="106" y="201" font-size="16" text-anchor="middle" fill="#222">E</text>
+<rect x="128" y="178" width="44" height="34" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.8"/><text x="150" y="201" font-size="16" text-anchor="middle" fill="#222">D</text>
+<rect x="172" y="178" width="44" height="34" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.8"/><text x="194" y="201" font-size="16" text-anchor="middle" fill="#222">F</text>
+<rect x="216" y="178" width="44" height="34" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.8"/><text x="238" y="201" font-size="16" text-anchor="middle" fill="#222">L</text>
+<rect x="260" y="178" width="44" height="34" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.8"/><text x="282" y="201" font-size="16" text-anchor="middle" fill="#222">E</text>
+<rect x="40" y="212" width="44" height="34" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.8"/><text x="62" y="235" font-size="16" text-anchor="middle" fill="#222">E</text>
+<rect x="84" y="212" width="44" height="34" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.8"/><text x="106" y="235" font-size="16" text-anchor="middle" fill="#222">A</text>
+<rect x="128" y="212" width="44" height="34" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.8"/><text x="150" y="235" font-size="16" text-anchor="middle" fill="#222">T</text>
+<rect x="172" y="212" width="44" height="34" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.8"/><text x="194" y="235" font-size="16" text-anchor="middle" fill="#222">O</text>
+<rect x="216" y="212" width="44" height="34" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.8"/><text x="238" y="235" font-size="16" text-anchor="middle" fill="#222">N</text>
+<rect x="260" y="212" width="44" height="34" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.8"/><text x="282" y="235" font-size="16" text-anchor="middle" fill="#222">C</text>
+<rect x="40" y="246" width="44" height="34" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.8"/><text x="62" y="269" font-size="16" text-anchor="middle" fill="#222">E</text>
+<rect x="84" y="246" width="44" height="34" fill="#fdf2e9" stroke="#1f4e79" stroke-width="0.8"/><text x="106" y="269" font-size="16" text-anchor="middle" fill="#222">Q</text>
+<rect x="128" y="246" width="44" height="34" fill="#fdf2e9" stroke="#1f4e79" stroke-width="0.8"/><text x="150" y="269" font-size="16" text-anchor="middle" fill="#222">K</text>
+<rect x="172" y="246" width="44" height="34" fill="#fdf2e9" stroke="#1f4e79" stroke-width="0.8"/><text x="194" y="269" font-size="16" text-anchor="middle" fill="#222">J</text>
+<rect x="216" y="246" width="44" height="34" fill="#fdf2e9" stroke="#1f4e79" stroke-width="0.8"/><text x="238" y="269" font-size="16" text-anchor="middle" fill="#222">E</text>
+<rect x="260" y="246" width="44" height="34" fill="#fdf2e9" stroke="#1f4e79" stroke-width="0.8"/><text x="282" y="269" font-size="16" text-anchor="middle" fill="#222">U</text>
+<text x="40" y="304" font-size="12" fill="#9a7d0a">주황 칸 = 패딩 QKJEU</text>
+<text x="360" y="80" font-size="15" font-weight="bold" fill="#1e8449">읽는 순서</text>
+<text x="360" y="112" font-size="15" fill="#222">1번 열 (A):</text><text x="490" y="112" font-size="16" fill="#6c3483" font-family="Menlo, monospace">EVLNE</text>
+<text x="360" y="144" font-size="15" fill="#222">2번 열 (B):</text><text x="490" y="144" font-size="16" fill="#6c3483" font-family="Menlo, monospace">ACDTK</text>
+<text x="360" y="176" font-size="15" fill="#222">3번 열 (E):</text><text x="490" y="176" font-size="16" fill="#6c3483" font-family="Menlo, monospace">ESEAQ</text>
+<text x="360" y="208" font-size="15" fill="#222">4번 열 (R):</text><text x="490" y="208" font-size="16" fill="#6c3483" font-family="Menlo, monospace">ROFOJ</text>
+<text x="360" y="240" font-size="15" fill="#222">5번 열 (S):</text><text x="490" y="240" font-size="16" fill="#6c3483" font-family="Menlo, monospace">DEECU</text>
+<text x="360" y="272" font-size="15" fill="#222">6번 열 (Z):</text><text x="490" y="272" font-size="16" fill="#6c3483" font-family="Menlo, monospace">WIREE</text>
+<text x="360" y="310" font-size="13" fill="#1f4e79">암호문 = EVLNE ACDTK ESEAQ ROFOJ DEECU WIREE</text>
+</svg>

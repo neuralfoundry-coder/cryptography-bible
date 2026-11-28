@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 270" font-family="Pretendard, sans-serif">
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs>
+<rect width="760" height="270" fill="#fff"/>
+<text x="20" y="28" font-size="17" font-weight="bold" fill="#1f4e79">이중 스테핑: 회전자 I-II-III, 시작 창 ADU</text>
+<rect x="30" y="70" width="32" height="40" rx="4" fill="#eef3f8" stroke="#1f4e79"/><text x="46" y="98" font-size="20" text-anchor="middle" fill="#222" font-family="Menlo, monospace">A</text>
+<rect x="64" y="70" width="32" height="40" rx="4" fill="#eef3f8" stroke="#1f4e79"/><text x="80" y="98" font-size="20" text-anchor="middle" fill="#222" font-family="Menlo, monospace">D</text>
+<rect x="98" y="70" width="32" height="40" rx="4" fill="#eef3f8" stroke="#1f4e79"/><text x="114" y="98" font-size="20" text-anchor="middle" fill="#222" font-family="Menlo, monospace">U</text>
+<text x="80" y="138" font-size="12" text-anchor="middle" fill="#333">시작</text>
+<line x1="134" y1="90" x2="174" y2="90" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+<rect x="178" y="70" width="32" height="40" rx="4" fill="#eef3f8" stroke="#1f4e79"/><text x="194" y="98" font-size="20" text-anchor="middle" fill="#222" font-family="Menlo, monospace">A</text>
+<rect x="212" y="70" width="32" height="40" rx="4" fill="#eef3f8" stroke="#1f4e79"/><text x="228" y="98" font-size="20" text-anchor="middle" fill="#222" font-family="Menlo, monospace">D</text>
+<rect x="246" y="70" width="32" height="40" rx="4" fill="#eef3f8" stroke="#1f4e79"/><text x="262" y="98" font-size="20" text-anchor="middle" fill="#222" font-family="Menlo, monospace">V</text>
+<text x="228" y="138" font-size="12" text-anchor="middle" fill="#333">오른쪽만</text>
+<line x1="282" y1="90" x2="322" y2="90" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+<rect x="326" y="70" width="32" height="40" rx="4" fill="#eef3f8" stroke="#1f4e79"/><text x="342" y="98" font-size="20" text-anchor="middle" fill="#222" font-family="Menlo, monospace">A</text>
+<rect x="360" y="70" width="32" height="40" rx="4" fill="#c0392b" stroke="#1f4e79"/><text x="376" y="98" font-size="20" text-anchor="middle" fill="#fff" font-family="Menlo, monospace">E</text>
+<rect x="394" y="70" width="32" height="40" rx="4" fill="#eef3f8" stroke="#1f4e79"/><text x="410" y="98" font-size="20" text-anchor="middle" fill="#222" font-family="Menlo, monospace">W</text>
+<text x="376" y="138" font-size="12" text-anchor="middle" fill="#333">V 노치 → 가운데 E</text>
+<line x1="430" y1="90" x2="470" y2="90" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+<rect x="474" y="70" width="32" height="40" rx="4" fill="#c0392b" stroke="#1f4e79"/><text x="490" y="98" font-size="20" text-anchor="middle" fill="#fff" font-family="Menlo, monospace">B</text>
+<rect x="508" y="70" width="32" height="40" rx="4" fill="#c0392b" stroke="#1f4e79"/><text x="524" y="98" font-size="20" text-anchor="middle" fill="#fff" font-family="Menlo, monospace">F</text>
+<rect x="542" y="70" width="32" height="40" rx="4" fill="#eef3f8" stroke="#1f4e79"/><text x="558" y="98" font-size="20" text-anchor="middle" fill="#222" font-family="Menlo, monospace">X</text>
+<text x="524" y="138" font-size="12" text-anchor="middle" fill="#333">가운데가 E 노치 → 왼쪽과 함께</text>
+<line x1="578" y1="90" x2="618" y2="90" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+<rect x="622" y="70" width="32" height="40" rx="4" fill="#eef3f8" stroke="#1f4e79"/><text x="638" y="98" font-size="20" text-anchor="middle" fill="#222" font-family="Menlo, monospace">B</text>
+<rect x="656" y="70" width="32" height="40" rx="4" fill="#eef3f8" stroke="#1f4e79"/><text x="672" y="98" font-size="20" text-anchor="middle" fill="#222" font-family="Menlo, monospace">F</text>
+<rect x="690" y="70" width="32" height="40" rx="4" fill="#eef3f8" stroke="#1f4e79"/><text x="706" y="98" font-size="20" text-anchor="middle" fill="#222" font-family="Menlo, monospace">Y</text>
+<text x="672" y="138" font-size="12" text-anchor="middle" fill="#333">오른쪽만</text>
+<text x="30" y="185" font-size="13" fill="#6c3483">가운데 회전자는 연속한 두 번의 키 입력에서 D→E, E→F로 두 번 움직인다(오도미터와 다른 점).</text>
+<text x="30" y="210" font-size="13" fill="#6c3483">그 결과 주기는 26³ = 17,576이 아니라 26 × 25 × 26 = 16,900이다.</text>
+<text x="30" y="240" font-size="12" fill="#555">노치: I=Q, II=E, III=V, IV=J, V=Z — "Royal Flags Wave Kings Above"로 외우던 창 글자의 다음 글자.</text>
+</svg>

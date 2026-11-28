@@ -1,0 +1,14 @@
+[package]
+name = "ch33-dh"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[dependencies]
+num-bigint = "0.4"
+num-traits = "0.2"
+x25519-dalek = { version = "2", features = ["static_secrets"] }
+
+[dev-dependencies]
+hex-literal = "0.4"

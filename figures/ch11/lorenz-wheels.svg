@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" font-family="Pretendard, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e79"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker></defs>
+<rect width="680" height="330" fill="#fff"/>
+<text x="340" y="24" text-anchor="middle" font-size="15" font-weight="700" fill="#1f4e79">로렌츠 SZ40의 12개 바퀴 (블레츨리 파크 표기)</text>
+<text x="20" y="85" font-size="13" font-weight="700" fill="#1f4e79">카이 χ1–χ5</text>
+<circle cx="130" cy="80" r="21" fill="#eef3f8" stroke="#1f4e79" stroke-width="2"/><text x="130" y="85" text-anchor="middle" font-size="13" font-weight="700" fill="#1f4e79">41</text>
+<circle cx="210" cy="80" r="19" fill="#eef3f8" stroke="#1f4e79" stroke-width="2"/><text x="210" y="85" text-anchor="middle" font-size="13" font-weight="700" fill="#1f4e79">31</text>
+<circle cx="290" cy="80" r="19" fill="#eef3f8" stroke="#1f4e79" stroke-width="2"/><text x="290" y="85" text-anchor="middle" font-size="13" font-weight="700" fill="#1f4e79">29</text>
+<circle cx="370" cy="80" r="18" fill="#eef3f8" stroke="#1f4e79" stroke-width="2"/><text x="370" y="85" text-anchor="middle" font-size="13" font-weight="700" fill="#1f4e79">26</text>
+<circle cx="450" cy="80" r="18" fill="#eef3f8" stroke="#1f4e79" stroke-width="2"/><text x="450" y="85" text-anchor="middle" font-size="13" font-weight="700" fill="#1f4e79">23</text>
+<text x="540" y="85" font-size="11" fill="#333">매 글자 1칸씩 회전</text>
+<text x="20" y="175" font-size="13" font-weight="700" fill="#6c3483">프사이 ψ1–ψ5</text>
+<circle cx="130" cy="170" r="21" fill="#eef3f8" stroke="#6c3483" stroke-width="2"/><text x="130" y="175" text-anchor="middle" font-size="13" font-weight="700" fill="#6c3483">43</text>
+<circle cx="210" cy="170" r="22" fill="#eef3f8" stroke="#6c3483" stroke-width="2"/><text x="210" y="175" text-anchor="middle" font-size="13" font-weight="700" fill="#6c3483">47</text>
+<circle cx="290" cy="170" r="22" fill="#eef3f8" stroke="#6c3483" stroke-width="2"/><text x="290" y="175" text-anchor="middle" font-size="13" font-weight="700" fill="#6c3483">51</text>
+<circle cx="370" cy="170" r="23" fill="#eef3f8" stroke="#6c3483" stroke-width="2"/><text x="370" y="175" text-anchor="middle" font-size="13" font-weight="700" fill="#6c3483">53</text>
+<circle cx="450" cy="170" r="24" fill="#eef3f8" stroke="#6c3483" stroke-width="2"/><text x="450" y="175" text-anchor="middle" font-size="13" font-weight="700" fill="#6c3483">59</text>
+<text x="540" y="175" font-size="11" fill="#333">μ37 = 1 일 때만 함께 회전</text>
+<text x="20" y="265" font-size="13" font-weight="700" fill="#9a7d0a">모터 μ</text>
+<circle cx="130" cy="260" r="24" fill="#eef3f8" stroke="#9a7d0a" stroke-width="2"/><text x="130" y="265" text-anchor="middle" font-size="13" font-weight="700" fill="#9a7d0a">61</text>
+<circle cx="210" cy="260" r="20" fill="#eef3f8" stroke="#9a7d0a" stroke-width="2"/><text x="210" y="265" text-anchor="middle" font-size="13" font-weight="700" fill="#9a7d0a">37</text>
+<text x="540" y="265" font-size="11" fill="#333"></text>
+<text x="300" y="255" font-size="11" fill="#333">μ61: 매 글자 회전</text><text x="300" y="272" font-size="11" fill="#333">μ37: μ61 = 1 일 때 회전</text>
+<path d="M210,250 C250,230 250,210 210,195" fill="none" stroke="#9a7d0a" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="480" y="225" width="185" height="80" rx="6" fill="#fdf2f0" stroke="#c0392b"/><text x="572" y="248" text-anchor="middle" font-size="12" font-weight="700" fill="#c0392b">임펄스 i 마다</text><text x="572" y="270" text-anchor="middle" font-size="12">Kᵢ = χᵢ ⊕ ψᵢ</text><text x="572" y="290" text-anchor="middle" font-size="12">Zᵢ = Pᵢ ⊕ χᵢ ⊕ ψᵢ</text>
+<text x="340" y="320" text-anchor="middle" font-size="11" fill="#555">캠 합계 41+31+29+26+23+43+47+51+53+59+61+37 = 501</text>
+</svg>

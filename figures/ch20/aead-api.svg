@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" font-family="Pretendard, sans-serif" font-size="14">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker></defs>
+<rect width="720" height="220" fill="#ffffff"/>
+<text x="360" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">AEAD 인터페이스: 네 입력, 두 출력</text>
+<g text-anchor="middle">
+<rect x="20" y="45" width="110" height="28" fill="#fdf2e9" stroke="#9a7d0a"/><text x="75" y="64">키 K</text>
+<rect x="20" y="80" width="110" height="28" fill="#fdf2e9" stroke="#9a7d0a"/><text x="75" y="99">논스 N</text>
+<rect x="20" y="115" width="110" height="28" fill="#f4ecf7" stroke="#6c3483"/><text x="75" y="134">연관 데이터 A</text>
+<rect x="20" y="150" width="110" height="28" fill="#eef3f8" stroke="#1f4e79"/><text x="75" y="169">평문 P</text>
+<rect x="240" y="60" width="180" height="100" fill="#1f4e79"/><text x="330" y="105" fill="#fff" font-size="16">AEAD.Seal</text><text x="330" y="128" fill="#fff" font-size="12">암호화 + 인증</text>
+<rect x="540" y="60" width="160" height="34" fill="#e9f7ef" stroke="#1e8449"/><text x="620" y="82">암호문 C (|C|=|P|)</text>
+<rect x="540" y="115" width="160" height="34" fill="#fdedec" stroke="#c0392b"/><text x="620" y="137">태그 T (16바이트)</text>
+</g>
+<line x1="130" y1="59" x2="238" y2="80" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="130" y1="94" x2="238" y2="100" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="130" y1="129" x2="238" y2="120" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="130" y1="164" x2="238" y2="140" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="420" y1="85" x2="538" y2="77" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="420" y1="130" x2="538" y2="132" stroke="#1f4e79" marker-end="url(#a)"/>
+<text x="360" y="205" text-anchor="middle" fill="#6c3483" font-size="13">A 는 암호화되지 않지만 태그로 보호된다 (헤더, 레코드 번호, 버전 등)</text>
+</svg>

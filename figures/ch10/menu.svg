@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif">
+<rect width="760" height="330" fill="#fff"/>
+<text x="20" y="28" font-size="17" font-weight="bold" fill="#1f4e79">튜링 봄브의 메뉴: 크립과 암호문의 글자 쌍이 만드는 그래프</text>
+<line x1="120" y1="110" x2="260" y2="80" stroke="#1f4e79" stroke-width="2.5"/><rect x="179.0" y="84.0" width="22" height="20" rx="4" fill="#fff" stroke="#1f4e79"/><text x="190.0" y="99.0" font-size="12" text-anchor="middle" fill="#1f4e79">1</text>
+<line x1="260" y1="80" x2="400" y2="110" stroke="#c0392b" stroke-width="2.5"/><rect x="319.0" y="84.0" width="22" height="20" rx="4" fill="#fff" stroke="#c0392b"/><text x="330.0" y="99.0" font-size="12" text-anchor="middle" fill="#c0392b">2</text>
+<line x1="400" y1="110" x2="400" y2="240" stroke="#c0392b" stroke-width="2.5"/><rect x="389.0" y="164.0" width="22" height="20" rx="4" fill="#fff" stroke="#c0392b"/><text x="400.0" y="179.0" font-size="12" text-anchor="middle" fill="#c0392b">3</text>
+<line x1="400" y1="240" x2="260" y2="270" stroke="#1f4e79" stroke-width="2.5"/><rect x="319.0" y="244.0" width="22" height="20" rx="4" fill="#fff" stroke="#1f4e79"/><text x="330.0" y="259.0" font-size="12" text-anchor="middle" fill="#1f4e79">4</text>
+<line x1="260" y1="270" x2="120" y2="240" stroke="#1f4e79" stroke-width="2.5"/><rect x="179.0" y="244.0" width="22" height="20" rx="4" fill="#fff" stroke="#1f4e79"/><text x="190.0" y="259.0" font-size="12" text-anchor="middle" fill="#1f4e79">5</text>
+<line x1="120" y1="240" x2="120" y2="110" stroke="#1f4e79" stroke-width="2.5"/><rect x="109.0" y="164.0" width="22" height="20" rx="4" fill="#fff" stroke="#1f4e79"/><text x="120.0" y="179.0" font-size="12" text-anchor="middle" fill="#1f4e79">6</text>
+<line x1="400" y1="110" x2="560" y2="170" stroke="#1f4e79" stroke-width="2.5"/><rect x="469.0" y="129.0" width="22" height="20" rx="4" fill="#fff" stroke="#1f4e79"/><text x="480.0" y="144.0" font-size="12" text-anchor="middle" fill="#1f4e79">7</text>
+<line x1="260" y1="80" x2="400" y2="240" stroke="#c0392b" stroke-width="2.5"/><rect x="319.0" y="149.0" width="22" height="20" rx="4" fill="#fff" stroke="#c0392b"/><text x="330.0" y="164.0" font-size="12" text-anchor="middle" fill="#c0392b">8</text>
+<circle cx="120" cy="110" r="20" fill="#eef3f8" stroke="#1f4e79" stroke-width="2"/><text x="120" y="116" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f4e79">W</text>
+<circle cx="260" cy="80" r="20" fill="#eef3f8" stroke="#1f4e79" stroke-width="2"/><text x="260" y="86" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f4e79">E</text>
+<circle cx="400" cy="110" r="20" fill="#eef3f8" stroke="#1f4e79" stroke-width="2"/><text x="400" y="116" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f4e79">T</text>
+<circle cx="400" cy="240" r="20" fill="#eef3f8" stroke="#1f4e79" stroke-width="2"/><text x="400" y="246" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f4e79">R</text>
+<circle cx="260" cy="270" r="20" fill="#eef3f8" stroke="#1f4e79" stroke-width="2"/><text x="260" y="276" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f4e79">A</text>
+<circle cx="120" cy="240" r="20" fill="#eef3f8" stroke="#1f4e79" stroke-width="2"/><text x="120" y="246" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f4e79">Z</text>
+<circle cx="560" cy="170" r="20" fill="#eef3f8" stroke="#1f4e79" stroke-width="2"/><text x="560" y="176" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f4e79">K</text>
+<text x="600" y="70" font-size="13" fill="#333">노드 = 글자</text><text x="600" y="92" font-size="13" fill="#333">간선 번호 = 위치 오프셋</text><text x="600" y="114" font-size="13" fill="#c0392b">빨강 = 닫힌 고리 E-T-R</text>
+<text x="600" y="250" font-size="12" fill="#555">고리가 많을수록</text><text x="600" y="268" font-size="12" fill="#555">거짓 정지가 줄어든다.</text><text x="600" y="286" font-size="12" fill="#555">(예시용 가상 메뉴)</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" font-family="Pretendard, sans-serif" font-size="14">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker></defs>
+<rect width="720" height="250" fill="#ffffff"/>
+<text x="360" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">ChaCha20-Poly1305 (RFC 8439)</text>
+<rect x="20" y="45" width="150" height="30" fill="#fdf2e9" stroke="#9a7d0a"/><text x="95" y="65" text-anchor="middle">K, N, 카운터 0</text>
+<line x1="95" y1="75" x2="95" y2="98" stroke="#1f4e79" marker-end="url(#a)"/>
+<rect x="35" y="100" width="120" height="34" fill="#1f4e79"/><text x="95" y="122" text-anchor="middle" fill="#fff">ChaCha20 블록</text>
+<line x1="95" y1="134" x2="95" y2="178" stroke="#6c3483" marker-end="url(#a)"/>
+<text x="105" y="160" fill="#6c3483" font-size="12">앞 32바이트 = (r, s)</text>
+<rect x="250" y="45" width="190" height="30" fill="#fdf2e9" stroke="#9a7d0a"/><text x="345" y="65" text-anchor="middle">K, N, 카운터 1, 2, ...</text>
+<line x1="345" y1="75" x2="345" y2="98" stroke="#1f4e79" marker-end="url(#a)"/>
+<rect x="285" y="100" width="120" height="34" fill="#1f4e79"/><text x="345" y="122" text-anchor="middle" fill="#fff">ChaCha20 키스트림</text>
+<circle cx="480" cy="117" r="13" fill="#fff" stroke="#c0392b" stroke-width="2"/><text x="480" y="122" text-anchor="middle" fill="#c0392b">+</text>
+<line x1="405" y1="117" x2="465" y2="117" stroke="#1f4e79" marker-end="url(#a)"/>
+<text x="480" y="80" text-anchor="middle">P</text><line x1="480" y1="85" x2="480" y2="102" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="493" y1="117" x2="560" y2="117" stroke="#1f4e79" marker-end="url(#a)"/>
+<rect x="562" y="102" width="60" height="30" fill="#e9f7ef" stroke="#1e8449"/><text x="592" y="122" text-anchor="middle">C</text>
+<rect x="20" y="180" width="560" height="34" fill="#f4ecf7" stroke="#6c3483"/>
+<text x="300" y="202" text-anchor="middle" fill="#6c3483">Poly1305_(r,s)( A || pad || C || pad || len(A) || len(C) )  mod 2^130 - 5</text>
+<line x1="592" y1="132" x2="592" y2="178" stroke="#1e8449" marker-end="url(#a)"/>
+<line x1="580" y1="197" x2="630" y2="197" stroke="#6c3483" marker-end="url(#a)"/>
+<rect x="632" y="182" width="75" height="30" fill="#fdedec" stroke="#c0392b"/><text x="670" y="202" text-anchor="middle">태그 T</text>
+<text x="20" y="240" fill="#1e8449" font-size="12">MAC 키 (r, s) 는 논스마다 새로 유도된다 — GCM 의 고정 H 와의 결정적 차이</text>
+</svg>

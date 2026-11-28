@@ -1,0 +1,11 @@
+[package]
+name = "ch26-blake"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[dependencies]
+blake2 = "0.10"
+blake3 = "1"
+hex = "0.4"

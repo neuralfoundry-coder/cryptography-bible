@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 505" font-family="Pretendard, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e79"/></marker></defs>
+<rect width="640" height="505" fill="#fff"/>
+<text x="100" y="30" font-size="16" fill="#1f4e79" font-weight="700" text-anchor="middle">a</text>
+<text x="240" y="30" font-size="16" fill="#1f4e79" font-weight="700" text-anchor="middle">b</text>
+<text x="380" y="30" font-size="16" fill="#1f4e79" font-weight="700" text-anchor="middle">c</text>
+<text x="520" y="30" font-size="16" fill="#1f4e79" font-weight="700" text-anchor="middle">d</text>
+<line x1="100" y1="40" x2="100" y2="445" stroke="#bbb" stroke-width="1.6"  />
+<line x1="240" y1="40" x2="240" y2="445" stroke="#bbb" stroke-width="1.6"  />
+<line x1="380" y1="40" x2="380" y2="445" stroke="#bbb" stroke-width="1.6"  />
+<line x1="520" y1="40" x2="520" y2="445" stroke="#bbb" stroke-width="1.6"  />
+<line x1="240" y1="95" x2="114" y2="95" stroke="#1f4e79" stroke-width="1.6" marker-end="url(#a)" />
+<circle cx="100" cy="95" r="13" fill="#fff" stroke="#1e8449" stroke-width="2"/><text x="100" y="100" font-size="15" fill="#1e8449" font-weight="700" text-anchor="middle">+</text>
+<line x1="100" y1="145" x2="506" y2="145" stroke="#1f4e79" stroke-width="1.6" marker-end="url(#a)" />
+<circle cx="520" cy="145" r="13" fill="#fff" stroke="#c0392b" stroke-width="2"/><text x="520" y="150" font-size="15" fill="#c0392b" font-weight="700" text-anchor="middle">⊕</text>
+<rect x="538" y="134" width="62" height="22" rx="4" fill="#f3ebf7" stroke="#6c3483" stroke-width="1.5"/>
+<text x="569" y="150" font-size="12" fill="#6c3483" font-weight="700" text-anchor="middle">&lt;&lt;&lt; 16</text>
+<line x1="520" y1="195" x2="394" y2="195" stroke="#1f4e79" stroke-width="1.6" marker-end="url(#a)" />
+<circle cx="380" cy="195" r="13" fill="#fff" stroke="#1e8449" stroke-width="2"/><text x="380" y="200" font-size="15" fill="#1e8449" font-weight="700" text-anchor="middle">+</text>
+<line x1="380" y1="245" x2="254" y2="245" stroke="#1f4e79" stroke-width="1.6" marker-end="url(#a)" />
+<circle cx="240" cy="245" r="13" fill="#fff" stroke="#c0392b" stroke-width="2"/><text x="240" y="250" font-size="15" fill="#c0392b" font-weight="700" text-anchor="middle">⊕</text>
+<rect x="258" y="234" width="62" height="22" rx="4" fill="#f3ebf7" stroke="#6c3483" stroke-width="1.5"/>
+<text x="289" y="250" font-size="12" fill="#6c3483" font-weight="700" text-anchor="middle">&lt;&lt;&lt; 12</text>
+<line x1="240" y1="295" x2="114" y2="295" stroke="#1f4e79" stroke-width="1.6" marker-end="url(#a)" />
+<circle cx="100" cy="295" r="13" fill="#fff" stroke="#1e8449" stroke-width="2"/><text x="100" y="300" font-size="15" fill="#1e8449" font-weight="700" text-anchor="middle">+</text>
+<line x1="100" y1="345" x2="506" y2="345" stroke="#1f4e79" stroke-width="1.6" marker-end="url(#a)" />
+<circle cx="520" cy="345" r="13" fill="#fff" stroke="#c0392b" stroke-width="2"/><text x="520" y="350" font-size="15" fill="#c0392b" font-weight="700" text-anchor="middle">⊕</text>
+<rect x="538" y="334" width="62" height="22" rx="4" fill="#f3ebf7" stroke="#6c3483" stroke-width="1.5"/>
+<text x="569" y="350" font-size="12" fill="#6c3483" font-weight="700" text-anchor="middle">&lt;&lt;&lt; 8</text>
+<line x1="520" y1="395" x2="394" y2="395" stroke="#1f4e79" stroke-width="1.6" marker-end="url(#a)" />
+<circle cx="380" cy="395" r="13" fill="#fff" stroke="#1e8449" stroke-width="2"/><text x="380" y="400" font-size="15" fill="#1e8449" font-weight="700" text-anchor="middle">+</text>
+<line x1="380" y1="445" x2="254" y2="445" stroke="#1f4e79" stroke-width="1.6" marker-end="url(#a)" />
+<circle cx="240" cy="445" r="13" fill="#fff" stroke="#c0392b" stroke-width="2"/><text x="240" y="450" font-size="15" fill="#c0392b" font-weight="700" text-anchor="middle">⊕</text>
+<rect x="258" y="434" width="62" height="22" rx="4" fill="#f3ebf7" stroke="#6c3483" stroke-width="1.5"/>
+<text x="289" y="450" font-size="12" fill="#6c3483" font-weight="700" text-anchor="middle">&lt;&lt;&lt; 7</text>
+<text x="320" y="490" font-size="12" fill="#444" font-weight="400" text-anchor="middle">초록 + : 2^32 덧셈(비선형)   빨강 ⊕ : XOR   보라 &lt;&lt;&lt; : 왼쪽 회전</text>
+</svg>

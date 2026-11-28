@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" font-family="Pretendard, sans-serif" font-size="13">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<rect x="10" y="60" width="150" height="180" rx="8" fill="#eef3f8" stroke="#1f4e79" stroke-width="2"/>
+<text x="85" y="85" text-anchor="middle" font-weight="bold" fill="#1f4e79">PRG 도전자</text>
+<text x="85" y="130" text-anchor="middle">b = 1: w = G(s)</text>
+<text x="85" y="155" text-anchor="middle">b = 0: w ← 균등</text>
+<rect x="230" y="30" width="420" height="250" rx="10" fill="#eaf5ee" stroke="#1e8449" stroke-width="2"/>
+<text x="440" y="55" text-anchor="middle" font-weight="bold" fill="#1e8449">구별자 D (우리가 만든다)</text>
+<rect x="470" y="90" width="160" height="150" rx="8" fill="#fdecea" stroke="#c0392b" stroke-width="2"/>
+<text x="550" y="115" text-anchor="middle" font-weight="bold" fill="#c0392b">적 A</text>
+<text x="550" y="140" text-anchor="middle">스트림 암호를</text>
+<text x="550" y="160" text-anchor="middle">ε 이점으로 깬다</text>
+<text x="550" y="185" text-anchor="middle">(블랙박스)</text>
+<rect x="260" y="110" width="170" height="50" rx="6" fill="#ffffff" stroke="#333"/>
+<text x="345" y="140" text-anchor="middle">c* = m_β ⊕ w,  β ← {0,1}</text>
+<g stroke="#333" stroke-width="1.8" marker-end="url(#a)">
+<line x1="160" y1="135" x2="258" y2="135"/>
+<line x1="430" y1="135" x2="468" y2="135"/>
+<line x1="470" y1="220" x2="345" y2="220"/>
+<line x1="260" y1="220" x2="162" y2="220"/>
+</g>
+<text x="210" y="125" text-anchor="middle">w</text>
+<text x="300" y="225" text-anchor="middle">β′</text>
+<text x="400" y="212" text-anchor="middle">β′ 반환</text>
+<text x="210" y="210" text-anchor="middle">β′=β?</text>
+<text x="440" y="270" text-anchor="middle" fill="#555">D 의 구별 이점 = ε/2,  즉 Adv_SC(A) = 2 · Adv_PRG(D)</text>
+</svg>

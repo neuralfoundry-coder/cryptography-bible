@@ -1,0 +1,18 @@
+[package]
+name = "ch29-pwhash"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[dependencies]
+sha2 = "0.10"
+hmac = "0.12"
+pbkdf2 = { version = "0.12", features = ["simple"] }
+scrypt = "0.11"
+argon2 = "0.5"
+rand_core = { version = "0.6", features = ["getrandom"] }
+subtle = "2"
+
+[dev-dependencies]
+hex-literal = "0.4"

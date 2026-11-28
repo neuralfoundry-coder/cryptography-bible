@@ -1,0 +1,9 @@
+[package]
+name = "ch21-lightweight"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[dependencies]
+ascon-aead = "0.6"

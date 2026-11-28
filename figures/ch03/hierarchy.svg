@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Pretendard, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<rect x="20" y="20" width="600" height="320" rx="10" fill="#eef3f8" stroke="#1f4e79" stroke-width="2"/><text x="34" y="44" font-size="14" font-weight="700" fill="#1f4e79">집합 + 연산</text>
+<rect x="40" y="60" width="560" height="270" rx="10" fill="#fff" stroke="#1f4e79" stroke-width="2"/><text x="54" y="84" font-size="14" font-weight="700" fill="#1f4e79">군 (Group): 결합·항등원·역원  예) Z13*, 타원곡선 점</text>
+<rect x="60" y="100" width="520" height="220" rx="10" fill="#fff" stroke="#1e8449" stroke-width="2"/><text x="74" y="124" font-size="14" font-weight="700" fill="#1e8449">아벨군: 교환법칙 추가</text>
+<rect x="80" y="140" width="480" height="175" rx="10" fill="#fff" stroke="#9a7d0a" stroke-width="2"/><text x="94" y="164" font-size="14" font-weight="700" fill="#9a7d0a">환 (Ring): +는 아벨군, ×는 결합·분배  예) Z, Z_n, Z_q[x]/(x^256+1)</text>
+<rect x="100" y="180" width="440" height="128" rx="10" fill="#fff" stroke="#6c3483" stroke-width="2"/><text x="114" y="204" font-size="14" font-weight="700" fill="#6c3483">정역: 영인자 없음  예) Z, F[x]</text>
+<rect x="120" y="220" width="400" height="80" rx="10" fill="#fff" stroke="#c0392b" stroke-width="2"/><text x="134" y="244" font-size="14" font-weight="700" fill="#c0392b">체 (Field): 0 아닌 원소 모두 역원  예) Q, R, GF(p), GF(2^8)</text>
+<text x="320" y="285" text-anchor="middle" font-size="12" fill="#555">유한 정역은 항상 체다 (웨더번 이전의 쉬운 정리)</text>
+</svg>

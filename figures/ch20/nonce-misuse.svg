@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" font-family="Pretendard, sans-serif" font-size="14">
+<rect width="720" height="260" fill="#ffffff"/>
+<text x="360" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">논스를 재사용하면 무엇을 잃는가</text>
+<rect x="20" y="40" width="330" height="200" fill="#fdedec" stroke="#c0392b"/>
+<text x="185" y="66" text-anchor="middle" font-weight="bold" fill="#c0392b">AES-GCM / ChaCha20-Poly1305</text>
+<text x="35" y="96">C1 xor C2 = P1 xor P2 (기밀성 붕괴)</text>
+<text x="35" y="124">GHASH 키 H 복구 가능 (금지된 공격)</text>
+<text x="35" y="152">Poly1305: 일회용 키 (r, s) 재사용</text>
+<text x="35" y="180">⇒ 임의 메시지 위조 (무결성 붕괴)</text>
+<text x="35" y="216" fill="#c0392b" font-weight="bold">한 번의 실수 = 키 전체의 파국</text>
+<rect x="370" y="40" width="330" height="200" fill="#e9f7ef" stroke="#1e8449"/>
+<text x="535" y="66" text-anchor="middle" font-weight="bold" fill="#1e8449">AES-GCM-SIV / AES-SIV</text>
+<text x="385" y="96">IV = PRF(K, N, A, P) (합성 IV)</text>
+<text x="385" y="124">같은 (N, A, P) ⇒ 같은 암호문</text>
+<text x="385" y="152">다른 P ⇒ 독립적 키스트림</text>
+<text x="385" y="180">누출: "두 메시지가 같다"는 사실뿐</text>
+<text x="385" y="216" fill="#1e8449" font-weight="bold">우아한 성능 저하 (MRAE)</text>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" font-family="Pretendard, sans-serif">
+<rect width="640" height="260" fill="#fff"/>
+<text x="100" y="40" text-anchor="middle" font-size="13" font-weight="700" fill="#1f4e79">입력 상태 (색 = 원래 열)</text>
+<rect x="20" y="50" width="38" height="38" rx="3" fill="#1f4e79" opacity="0.85"/>
+<text x="39" y="74" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">s0,0</text>
+<rect x="60" y="50" width="38" height="38" rx="3" fill="#c0392b" opacity="0.85"/>
+<text x="79" y="74" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">s0,1</text>
+<rect x="100" y="50" width="38" height="38" rx="3" fill="#1e8449" opacity="0.85"/>
+<text x="119" y="74" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">s0,2</text>
+<rect x="140" y="50" width="38" height="38" rx="3" fill="#6c3483" opacity="0.85"/>
+<text x="159" y="74" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">s0,3</text>
+<rect x="20" y="90" width="38" height="38" rx="3" fill="#1f4e79" opacity="0.85"/>
+<text x="39" y="114" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">s1,0</text>
+<rect x="60" y="90" width="38" height="38" rx="3" fill="#c0392b" opacity="0.85"/>
+<text x="79" y="114" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">s1,1</text>
+<rect x="100" y="90" width="38" height="38" rx="3" fill="#1e8449" opacity="0.85"/>
+<text x="119" y="114" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">s1,2</text>
+<rect x="140" y="90" width="38" height="38" rx="3" fill="#6c3483" opacity="0.85"/>
+<text x="159" y="114" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">s1,3</text>
+<rect x="20" y="130" width="38" height="38" rx="3" fill="#1f4e79" opacity="0.85"/>
+<text x="39" y="154" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">s2,0</text>
+<rect x="60" y="130" width="38" height="38" rx="3" fill="#c0392b" opacity="0.85"/>
+<text x="79" y="154" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">s2,1</text>
+<rect x="100" y="130" width="38" height="38" rx="3" fill="#1e8449" opacity="0.85"/>
+<text x="119" y="154" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">s2,2</text>
+<rect x="140" y="130" width="38" height="38" rx="3" fill="#6c3483" opacity="0.85"/>
+<text x="159" y="154" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">s2,3</text>
+<rect x="20" y="170" width="38" height="38" rx="3" fill="#1f4e79" opacity="0.85"/>
+<text x="39" y="194" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">s3,0</text>
+<rect x="60" y="170" width="38" height="38" rx="3" fill="#c0392b" opacity="0.85"/>
+<text x="79" y="194" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">s3,1</text>
+<rect x="100" y="170" width="38" height="38" rx="3" fill="#1e8449" opacity="0.85"/>
+<text x="119" y="194" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">s3,2</text>
+<rect x="140" y="170" width="38" height="38" rx="3" fill="#6c3483" opacity="0.85"/>
+<text x="159" y="194" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">s3,3</text>
+<text x="320" y="40" text-anchor="middle" font-size="13" font-weight="700" fill="#1f4e79">ShiftRows 후</text>
+<rect x="240" y="50" width="38" height="38" rx="3" fill="#1f4e79" opacity="0.85"/>
+<text x="259" y="74" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">s0,0</text>
+<rect x="280" y="50" width="38" height="38" rx="3" fill="#c0392b" opacity="0.85"/>
+<text x="299" y="74" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">s0,1</text>
+<rect x="320" y="50" width="38" height="38" rx="3" fill="#1e8449" opacity="0.85"/>
+<text x="339" y="74" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">s0,2</text>
+<rect x="360" y="50" width="38" height="38" rx="3" fill="#6c3483" opacity="0.85"/>
+<text x="379" y="74" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">s0,3</text>
+<rect x="240" y="90" width="38" height="38" rx="3" fill="#c0392b" opacity="0.85"/>
+<text x="259" y="114" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">s1,1</text>
+<rect x="280" y="90" width="38" height="38" rx="3" fill="#1e8449" opacity="0.85"/>
+<text x="299" y="114" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">s1,2</text>
+<rect x="320" y="90" width="38" height="38" rx="3" fill="#6c3483" opacity="0.85"/>
+<text x="339" y="114" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">s1,3</text>
+<rect x="360" y="90" width="38" height="38" rx="3" fill="#1f4e79" opacity="0.85"/>
+<text x="379" y="114" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">s1,0</text>
+<rect x="240" y="130" width="38" height="38" rx="3" fill="#1e8449" opacity="0.85"/>
+<text x="259" y="154" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">s2,2</text>
+<rect x="280" y="130" width="38" height="38" rx="3" fill="#6c3483" opacity="0.85"/>
+<text x="299" y="154" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">s2,3</text>
+<rect x="320" y="130" width="38" height="38" rx="3" fill="#1f4e79" opacity="0.85"/>
+<text x="339" y="154" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">s2,0</text>
+<rect x="360" y="130" width="38" height="38" rx="3" fill="#c0392b" opacity="0.85"/>
+<text x="379" y="154" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">s2,1</text>
+<rect x="240" y="170" width="38" height="38" rx="3" fill="#6c3483" opacity="0.85"/>
+<text x="259" y="194" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">s3,3</text>
+<rect x="280" y="170" width="38" height="38" rx="3" fill="#1f4e79" opacity="0.85"/>
+<text x="299" y="194" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">s3,0</text>
+<rect x="320" y="170" width="38" height="38" rx="3" fill="#c0392b" opacity="0.85"/>
+<text x="339" y="194" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">s3,1</text>
+<rect x="360" y="170" width="38" height="38" rx="3" fill="#1e8449" opacity="0.85"/>
+<text x="379" y="194" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">s3,2</text>
+<text x="220" y="135" text-anchor="middle" font-size="22" fill="#1f4e79">→</text>
+<text x="440" y="135" text-anchor="middle" font-size="22" fill="#1f4e79">→</text>
+<rect x="460" y="50" width="160" height="158" rx="6" fill="#eef3f8" stroke="#1e8449" stroke-width="2"/>
+<text x="540" y="75" text-anchor="middle" font-size="12" font-family="Menlo, monospace" fill="#1e8449" font-weight="700">MixColumns:</text>
+<text x="540" y="94" text-anchor="middle" font-size="12" font-family="Menlo, monospace" fill="#1e8449" font-weight="700">각 열 = 4색이 섞임</text>
+<text x="540" y="113" text-anchor="middle" font-size="12" font-family="Menlo, monospace" fill="#1e8449" font-weight="700"></text>
+<text x="540" y="132" text-anchor="middle" font-size="12" font-family="Menlo, monospace" fill="#1e8449" font-weight="700">02 03 01 01</text>
+<text x="540" y="151" text-anchor="middle" font-size="12" font-family="Menlo, monospace" fill="#1e8449" font-weight="700">01 02 03 01</text>
+<text x="540" y="170" text-anchor="middle" font-size="12" font-family="Menlo, monospace" fill="#1e8449" font-weight="700">01 01 02 03</text>
+<text x="540" y="189" text-anchor="middle" font-size="12" font-family="Menlo, monospace" fill="#1e8449" font-weight="700">03 01 01 02</text>
+<text x="320" y="240" text-anchor="middle" font-size="12" fill="#c0392b">두 라운드가 지나면 출력 바이트 하나가 입력 16바이트 모두에 의존한다 (완전 확산)</text>
+</svg>

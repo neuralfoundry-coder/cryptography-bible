@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Pretendard, sans-serif" font-size="13">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<rect x="60" y="15" width="160" height="40" rx="6" fill="#eef3f8" stroke="#1f4e79" stroke-width="2"/>
+<rect x="420" y="15" width="160" height="40" rx="6" fill="#fdecea" stroke="#c0392b" stroke-width="2"/>
+<text x="140" y="40" text-anchor="middle" font-weight="bold" fill="#1f4e79">도전자 C</text>
+<text x="500" y="40" text-anchor="middle" font-weight="bold" fill="#c0392b">적 A</text>
+<line x1="140" y1="55" x2="140" y2="390" stroke="#1f4e79" stroke-dasharray="4,4"/>
+<line x1="500" y1="55" x2="500" y2="390" stroke="#c0392b" stroke-dasharray="4,4"/>
+<text x="20" y="85">k ← Gen()</text>
+<g stroke="#333" stroke-width="1.6" marker-end="url(#a)">
+<line x1="498" y1="115" x2="142" y2="115"/>
+<line x1="142" y1="145" x2="498" y2="145"/>
+<line x1="498" y1="200" x2="142" y2="200"/>
+<line x1="142" y1="250" x2="498" y2="250"/>
+<line x1="498" y1="290" x2="142" y2="290" stroke="#6c3483" stroke-dasharray="5,3"/>
+<line x1="142" y1="315" x2="498" y2="315" stroke="#6c3483" stroke-dasharray="5,3"/>
+<line x1="498" y1="355" x2="142" y2="355"/>
+</g>
+<g text-anchor="middle">
+<text x="320" y="108">질의 m (원하는 만큼)</text>
+<text x="320" y="138">Enc(k, m)</text>
+<text x="320" y="193">도전 평문 m₀, m₁ (|m₀| = |m₁|)</text>
+<text x="320" y="243">c* = Enc(k, m_b)</text>
+<text x="320" y="283" fill="#6c3483">추가 암호화 질의 (계속 가능)</text>
+<text x="320" y="308" fill="#6c3483">응답</text>
+<text x="320" y="348">추측 b′</text>
+</g>
+<text x="20" y="225" fill="#c0392b">b ← {0,1}</text>
+<text x="20" y="385" font-weight="bold">b′ = b 이면 A 승리.  Adv = |2·Pr[승] − 1|</text>
+</svg>

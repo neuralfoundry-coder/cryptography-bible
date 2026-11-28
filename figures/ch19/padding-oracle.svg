@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" font-family="Pretendard, sans-serif" font-size="14">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker></defs>
+<rect width="720" height="330" fill="#ffffff"/>
+<text x="360" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#c0392b">패딩 오라클: 위조한 앞 블록 C' 로 중간값 I 를 한 바이트씩 캔다</text>
+<rect x="40" y="50" width="200" height="34" fill="#fdedec" stroke="#c0392b"/><text x="140" y="72" text-anchor="middle">공격자가 고른 C' (추측 g)</text>
+<rect x="300" y="50" width="160" height="34" fill="#e9f7ef" stroke="#1e8449"/><text x="380" y="72" text-anchor="middle">가로챈 블록 C_i</text>
+<line x1="380" y1="84" x2="380" y2="118" stroke="#1f4e79" marker-end="url(#a)"/>
+<rect x="320" y="120" width="120" height="36" fill="#1f4e79"/><text x="380" y="143" text-anchor="middle" fill="#fff">AES D_K</text>
+<line x1="380" y1="156" x2="380" y2="186" stroke="#1f4e79" marker-end="url(#a)"/>
+<text x="392" y="176" fill="#6c3483">I = D_K(C_i)</text>
+<circle cx="380" cy="200" r="13" fill="#fff" stroke="#c0392b" stroke-width="2"/><text x="380" y="205" text-anchor="middle" fill="#c0392b" font-weight="bold">+</text>
+<path d="M140,84 L140,200 L365,200" fill="none" stroke="#c0392b" marker-end="url(#a)"/>
+<line x1="380" y1="213" x2="380" y2="238" stroke="#1f4e79" marker-end="url(#a)"/>
+<rect x="290" y="240" width="180" height="32" fill="#eef3f8" stroke="#1f4e79"/><text x="380" y="261" text-anchor="middle">P' = I xor C'</text>
+<line x1="470" y1="256" x2="520" y2="256" stroke="#1f4e79" marker-end="url(#a)"/>
+<rect x="522" y="230" width="180" height="52" fill="#fef9e7" stroke="#9a7d0a"/>
+<text x="612" y="252" text-anchor="middle">패딩 검사</text><text x="612" y="272" text-anchor="middle" font-size="12">유효 / 무효 (1비트 누출)</text>
+<text x="40" y="310" fill="#1f4e79">끝 바이트 유효 ⇒ I[15] = g xor 0x01 ⇒ P[15] = I[15] xor C_(i-1)[15]. 바이트당 최대 256회 질의.</text>
+</svg>

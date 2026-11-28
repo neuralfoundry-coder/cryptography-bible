@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 557" font-family="Pretendard, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e79"/></marker></defs>
+<rect width="640" height="557" fill="#fff"/>
+<rect x="40" y="20" width="560" height="30" rx="4" fill="#fbe9e7" stroke="#c0392b" stroke-width="1.5"/>
+<text x="320" y="40" font-size="13" fill="#c0392b" font-weight="700" text-anchor="middle">라운드 키 K1 XOR</text>
+<rect x="60" y="60" width="100" height="32" rx="4" fill="#1f4e79" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="110" y="81" font-size="14" fill="#fff" font-weight="700" text-anchor="middle">S</text>
+<rect x="200" y="60" width="100" height="32" rx="4" fill="#1f4e79" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="250" y="81" font-size="14" fill="#fff" font-weight="700" text-anchor="middle">S</text>
+<rect x="340" y="60" width="100" height="32" rx="4" fill="#1f4e79" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="390" y="81" font-size="14" fill="#fff" font-weight="700" text-anchor="middle">S</text>
+<rect x="480" y="60" width="100" height="32" rx="4" fill="#1f4e79" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="530" y="81" font-size="14" fill="#fff" font-weight="700" text-anchor="middle">S</text>
+<line x1="70" y1="102" x2="70" y2="142" stroke="#6c3483" stroke-width="1"/><line x1="97" y1="102" x2="210" y2="142" stroke="#6c3483" stroke-width="1"/><line x1="124" y1="102" x2="350" y2="142" stroke="#6c3483" stroke-width="1"/><line x1="151" y1="102" x2="490" y2="142" stroke="#6c3483" stroke-width="1"/><line x1="210" y1="102" x2="97" y2="142" stroke="#6c3483" stroke-width="1"/><line x1="237" y1="102" x2="237" y2="142" stroke="#6c3483" stroke-width="1"/><line x1="264" y1="102" x2="377" y2="142" stroke="#6c3483" stroke-width="1"/><line x1="291" y1="102" x2="517" y2="142" stroke="#6c3483" stroke-width="1"/><line x1="350" y1="102" x2="124" y2="142" stroke="#6c3483" stroke-width="1"/><line x1="377" y1="102" x2="264" y2="142" stroke="#6c3483" stroke-width="1"/><line x1="404" y1="102" x2="404" y2="142" stroke="#6c3483" stroke-width="1"/><line x1="431" y1="102" x2="544" y2="142" stroke="#6c3483" stroke-width="1"/><line x1="490" y1="102" x2="151" y2="142" stroke="#6c3483" stroke-width="1"/><line x1="517" y1="102" x2="291" y2="142" stroke="#6c3483" stroke-width="1"/><line x1="544" y1="102" x2="431" y2="142" stroke="#6c3483" stroke-width="1"/><line x1="571" y1="102" x2="571" y2="142" stroke="#6c3483" stroke-width="1"/><rect x="40" y="150" width="560" height="30" rx="4" fill="#fbe9e7" stroke="#c0392b" stroke-width="1.5"/>
+<text x="320" y="170" font-size="13" fill="#c0392b" font-weight="700" text-anchor="middle">라운드 키 K2 XOR</text>
+<rect x="60" y="190" width="100" height="32" rx="4" fill="#1f4e79" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="110" y="211" font-size="14" fill="#fff" font-weight="700" text-anchor="middle">S</text>
+<rect x="200" y="190" width="100" height="32" rx="4" fill="#1f4e79" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="250" y="211" font-size="14" fill="#fff" font-weight="700" text-anchor="middle">S</text>
+<rect x="340" y="190" width="100" height="32" rx="4" fill="#1f4e79" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="390" y="211" font-size="14" fill="#fff" font-weight="700" text-anchor="middle">S</text>
+<rect x="480" y="190" width="100" height="32" rx="4" fill="#1f4e79" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="530" y="211" font-size="14" fill="#fff" font-weight="700" text-anchor="middle">S</text>
+<line x1="70" y1="232" x2="70" y2="272" stroke="#6c3483" stroke-width="1"/><line x1="97" y1="232" x2="210" y2="272" stroke="#6c3483" stroke-width="1"/><line x1="124" y1="232" x2="350" y2="272" stroke="#6c3483" stroke-width="1"/><line x1="151" y1="232" x2="490" y2="272" stroke="#6c3483" stroke-width="1"/><line x1="210" y1="232" x2="97" y2="272" stroke="#6c3483" stroke-width="1"/><line x1="237" y1="232" x2="237" y2="272" stroke="#6c3483" stroke-width="1"/><line x1="264" y1="232" x2="377" y2="272" stroke="#6c3483" stroke-width="1"/><line x1="291" y1="232" x2="517" y2="272" stroke="#6c3483" stroke-width="1"/><line x1="350" y1="232" x2="124" y2="272" stroke="#6c3483" stroke-width="1"/><line x1="377" y1="232" x2="264" y2="272" stroke="#6c3483" stroke-width="1"/><line x1="404" y1="232" x2="404" y2="272" stroke="#6c3483" stroke-width="1"/><line x1="431" y1="232" x2="544" y2="272" stroke="#6c3483" stroke-width="1"/><line x1="490" y1="232" x2="151" y2="272" stroke="#6c3483" stroke-width="1"/><line x1="517" y1="232" x2="291" y2="272" stroke="#6c3483" stroke-width="1"/><line x1="544" y1="232" x2="431" y2="272" stroke="#6c3483" stroke-width="1"/><line x1="571" y1="232" x2="571" y2="272" stroke="#6c3483" stroke-width="1"/><rect x="40" y="280" width="560" height="30" rx="4" fill="#fbe9e7" stroke="#c0392b" stroke-width="1.5"/>
+<text x="320" y="300" font-size="13" fill="#c0392b" font-weight="700" text-anchor="middle">라운드 키 K3 XOR</text>
+<rect x="60" y="320" width="100" height="32" rx="4" fill="#1f4e79" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="110" y="341" font-size="14" fill="#fff" font-weight="700" text-anchor="middle">S</text>
+<rect x="200" y="320" width="100" height="32" rx="4" fill="#1f4e79" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="250" y="341" font-size="14" fill="#fff" font-weight="700" text-anchor="middle">S</text>
+<rect x="340" y="320" width="100" height="32" rx="4" fill="#1f4e79" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="390" y="341" font-size="14" fill="#fff" font-weight="700" text-anchor="middle">S</text>
+<rect x="480" y="320" width="100" height="32" rx="4" fill="#1f4e79" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="530" y="341" font-size="14" fill="#fff" font-weight="700" text-anchor="middle">S</text>
+<line x1="70" y1="362" x2="70" y2="402" stroke="#6c3483" stroke-width="1"/><line x1="97" y1="362" x2="210" y2="402" stroke="#6c3483" stroke-width="1"/><line x1="124" y1="362" x2="350" y2="402" stroke="#6c3483" stroke-width="1"/><line x1="151" y1="362" x2="490" y2="402" stroke="#6c3483" stroke-width="1"/><line x1="210" y1="362" x2="97" y2="402" stroke="#6c3483" stroke-width="1"/><line x1="237" y1="362" x2="237" y2="402" stroke="#6c3483" stroke-width="1"/><line x1="264" y1="362" x2="377" y2="402" stroke="#6c3483" stroke-width="1"/><line x1="291" y1="362" x2="517" y2="402" stroke="#6c3483" stroke-width="1"/><line x1="350" y1="362" x2="124" y2="402" stroke="#6c3483" stroke-width="1"/><line x1="377" y1="362" x2="264" y2="402" stroke="#6c3483" stroke-width="1"/><line x1="404" y1="362" x2="404" y2="402" stroke="#6c3483" stroke-width="1"/><line x1="431" y1="362" x2="544" y2="402" stroke="#6c3483" stroke-width="1"/><line x1="490" y1="362" x2="151" y2="402" stroke="#6c3483" stroke-width="1"/><line x1="517" y1="362" x2="291" y2="402" stroke="#6c3483" stroke-width="1"/><line x1="544" y1="362" x2="431" y2="402" stroke="#6c3483" stroke-width="1"/><line x1="571" y1="362" x2="571" y2="402" stroke="#6c3483" stroke-width="1"/><rect x="40" y="410" width="560" height="30" rx="4" fill="#fbe9e7" stroke="#c0392b" stroke-width="1.5"/>
+<text x="320" y="430" font-size="13" fill="#c0392b" font-weight="700" text-anchor="middle">라운드 키 K4 XOR</text>
+<rect x="60" y="450" width="100" height="32" rx="4" fill="#1f4e79" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="110" y="471" font-size="14" fill="#fff" font-weight="700" text-anchor="middle">S</text>
+<rect x="200" y="450" width="100" height="32" rx="4" fill="#1f4e79" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="250" y="471" font-size="14" fill="#fff" font-weight="700" text-anchor="middle">S</text>
+<rect x="340" y="450" width="100" height="32" rx="4" fill="#1f4e79" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="390" y="471" font-size="14" fill="#fff" font-weight="700" text-anchor="middle">S</text>
+<rect x="480" y="450" width="100" height="32" rx="4" fill="#1f4e79" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="530" y="471" font-size="14" fill="#fff" font-weight="700" text-anchor="middle">S</text>
+<rect x="40" y="492" width="560" height="30" rx="4" fill="#fbe9e7" stroke="#c0392b" stroke-width="1.5"/>
+<text x="320" y="512" font-size="13" fill="#c0392b" font-weight="700" text-anchor="middle">라운드 키 K5 XOR (화이트닝)</text>
+<text x="320" y="542" font-size="12" fill="#444" font-weight="400" text-anchor="middle">파랑: 4비트 S-박스(혼돈)   보라 선: 비트 전치(확산)   빨강: 키 혼합</text>
+</svg>

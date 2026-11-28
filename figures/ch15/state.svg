@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 305" font-family="Pretendard, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e79"/></marker></defs>
+<rect width="640" height="305" fill="#fff"/>
+<text x="160" y="30" font-size="15" fill="#1f4e79" font-weight="700" text-anchor="middle">Salsa20 (대각선 상수)</text>
+<rect x="20" y="45" width="64" height="48" rx="4" fill="#fbf5e0" stroke="#9a7d0a" stroke-width="1.5"/>
+<text x="52" y="67" font-size="13" fill="#9a7d0a" font-weight="700" text-anchor="middle">const</text>
+<text x="52" y="84" font-size="10" fill="#666" font-weight="400" text-anchor="middle">0</text>
+<rect x="90" y="45" width="64" height="48" rx="4" fill="#eef3f8" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="122" y="67" font-size="13" fill="#1f4e79" font-weight="700" text-anchor="middle">key</text>
+<text x="122" y="84" font-size="10" fill="#666" font-weight="400" text-anchor="middle">1</text>
+<rect x="160" y="45" width="64" height="48" rx="4" fill="#eef3f8" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="192" y="67" font-size="13" fill="#1f4e79" font-weight="700" text-anchor="middle">key</text>
+<text x="192" y="84" font-size="10" fill="#666" font-weight="400" text-anchor="middle">2</text>
+<rect x="230" y="45" width="64" height="48" rx="4" fill="#eef3f8" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="262" y="67" font-size="13" fill="#1f4e79" font-weight="700" text-anchor="middle">key</text>
+<text x="262" y="84" font-size="10" fill="#666" font-weight="400" text-anchor="middle">3</text>
+<rect x="20" y="100" width="64" height="48" rx="4" fill="#eef3f8" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="52" y="122" font-size="13" fill="#1f4e79" font-weight="700" text-anchor="middle">key</text>
+<text x="52" y="139" font-size="10" fill="#666" font-weight="400" text-anchor="middle">4</text>
+<rect x="90" y="100" width="64" height="48" rx="4" fill="#fbf5e0" stroke="#9a7d0a" stroke-width="1.5"/>
+<text x="122" y="122" font-size="13" fill="#9a7d0a" font-weight="700" text-anchor="middle">const</text>
+<text x="122" y="139" font-size="10" fill="#666" font-weight="400" text-anchor="middle">5</text>
+<rect x="160" y="100" width="64" height="48" rx="4" fill="#e6f4ea" stroke="#1e8449" stroke-width="1.5"/>
+<text x="192" y="122" font-size="13" fill="#1e8449" font-weight="700" text-anchor="middle">nonce</text>
+<text x="192" y="139" font-size="10" fill="#666" font-weight="400" text-anchor="middle">6</text>
+<rect x="230" y="100" width="64" height="48" rx="4" fill="#e6f4ea" stroke="#1e8449" stroke-width="1.5"/>
+<text x="262" y="122" font-size="13" fill="#1e8449" font-weight="700" text-anchor="middle">nonce</text>
+<text x="262" y="139" font-size="10" fill="#666" font-weight="400" text-anchor="middle">7</text>
+<rect x="20" y="155" width="64" height="48" rx="4" fill="#fbe9e7" stroke="#c0392b" stroke-width="1.5"/>
+<text x="52" y="177" font-size="13" fill="#c0392b" font-weight="700" text-anchor="middle">ctr</text>
+<text x="52" y="194" font-size="10" fill="#666" font-weight="400" text-anchor="middle">8</text>
+<rect x="90" y="155" width="64" height="48" rx="4" fill="#fbe9e7" stroke="#c0392b" stroke-width="1.5"/>
+<text x="122" y="177" font-size="13" fill="#c0392b" font-weight="700" text-anchor="middle">ctr</text>
+<text x="122" y="194" font-size="10" fill="#666" font-weight="400" text-anchor="middle">9</text>
+<rect x="160" y="155" width="64" height="48" rx="4" fill="#fbf5e0" stroke="#9a7d0a" stroke-width="1.5"/>
+<text x="192" y="177" font-size="13" fill="#9a7d0a" font-weight="700" text-anchor="middle">const</text>
+<text x="192" y="194" font-size="10" fill="#666" font-weight="400" text-anchor="middle">10</text>
+<rect x="230" y="155" width="64" height="48" rx="4" fill="#eef3f8" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="262" y="177" font-size="13" fill="#1f4e79" font-weight="700" text-anchor="middle">key</text>
+<text x="262" y="194" font-size="10" fill="#666" font-weight="400" text-anchor="middle">11</text>
+<rect x="20" y="210" width="64" height="48" rx="4" fill="#eef3f8" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="52" y="232" font-size="13" fill="#1f4e79" font-weight="700" text-anchor="middle">key</text>
+<text x="52" y="249" font-size="10" fill="#666" font-weight="400" text-anchor="middle">12</text>
+<rect x="90" y="210" width="64" height="48" rx="4" fill="#eef3f8" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="122" y="232" font-size="13" fill="#1f4e79" font-weight="700" text-anchor="middle">key</text>
+<text x="122" y="249" font-size="10" fill="#666" font-weight="400" text-anchor="middle">13</text>
+<rect x="160" y="210" width="64" height="48" rx="4" fill="#eef3f8" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="192" y="232" font-size="13" fill="#1f4e79" font-weight="700" text-anchor="middle">key</text>
+<text x="192" y="249" font-size="10" fill="#666" font-weight="400" text-anchor="middle">14</text>
+<rect x="230" y="210" width="64" height="48" rx="4" fill="#fbf5e0" stroke="#9a7d0a" stroke-width="1.5"/>
+<text x="262" y="232" font-size="13" fill="#9a7d0a" font-weight="700" text-anchor="middle">const</text>
+<text x="262" y="249" font-size="10" fill="#666" font-weight="400" text-anchor="middle">15</text>
+<text x="480" y="30" font-size="15" fill="#1f4e79" font-weight="700" text-anchor="middle">ChaCha20 (RFC 8439)</text>
+<rect x="340" y="45" width="64" height="48" rx="4" fill="#fbf5e0" stroke="#9a7d0a" stroke-width="1.5"/>
+<text x="372" y="67" font-size="13" fill="#9a7d0a" font-weight="700" text-anchor="middle">const</text>
+<text x="372" y="84" font-size="10" fill="#666" font-weight="400" text-anchor="middle">0</text>
+<rect x="410" y="45" width="64" height="48" rx="4" fill="#fbf5e0" stroke="#9a7d0a" stroke-width="1.5"/>
+<text x="442" y="67" font-size="13" fill="#9a7d0a" font-weight="700" text-anchor="middle">const</text>
+<text x="442" y="84" font-size="10" fill="#666" font-weight="400" text-anchor="middle">1</text>
+<rect x="480" y="45" width="64" height="48" rx="4" fill="#fbf5e0" stroke="#9a7d0a" stroke-width="1.5"/>
+<text x="512" y="67" font-size="13" fill="#9a7d0a" font-weight="700" text-anchor="middle">const</text>
+<text x="512" y="84" font-size="10" fill="#666" font-weight="400" text-anchor="middle">2</text>
+<rect x="550" y="45" width="64" height="48" rx="4" fill="#fbf5e0" stroke="#9a7d0a" stroke-width="1.5"/>
+<text x="582" y="67" font-size="13" fill="#9a7d0a" font-weight="700" text-anchor="middle">const</text>
+<text x="582" y="84" font-size="10" fill="#666" font-weight="400" text-anchor="middle">3</text>
+<rect x="340" y="100" width="64" height="48" rx="4" fill="#eef3f8" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="372" y="122" font-size="13" fill="#1f4e79" font-weight="700" text-anchor="middle">key</text>
+<text x="372" y="139" font-size="10" fill="#666" font-weight="400" text-anchor="middle">4</text>
+<rect x="410" y="100" width="64" height="48" rx="4" fill="#eef3f8" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="442" y="122" font-size="13" fill="#1f4e79" font-weight="700" text-anchor="middle">key</text>
+<text x="442" y="139" font-size="10" fill="#666" font-weight="400" text-anchor="middle">5</text>
+<rect x="480" y="100" width="64" height="48" rx="4" fill="#eef3f8" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="512" y="122" font-size="13" fill="#1f4e79" font-weight="700" text-anchor="middle">key</text>
+<text x="512" y="139" font-size="10" fill="#666" font-weight="400" text-anchor="middle">6</text>
+<rect x="550" y="100" width="64" height="48" rx="4" fill="#eef3f8" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="582" y="122" font-size="13" fill="#1f4e79" font-weight="700" text-anchor="middle">key</text>
+<text x="582" y="139" font-size="10" fill="#666" font-weight="400" text-anchor="middle">7</text>
+<rect x="340" y="155" width="64" height="48" rx="4" fill="#eef3f8" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="372" y="177" font-size="13" fill="#1f4e79" font-weight="700" text-anchor="middle">key</text>
+<text x="372" y="194" font-size="10" fill="#666" font-weight="400" text-anchor="middle">8</text>
+<rect x="410" y="155" width="64" height="48" rx="4" fill="#eef3f8" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="442" y="177" font-size="13" fill="#1f4e79" font-weight="700" text-anchor="middle">key</text>
+<text x="442" y="194" font-size="10" fill="#666" font-weight="400" text-anchor="middle">9</text>
+<rect x="480" y="155" width="64" height="48" rx="4" fill="#eef3f8" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="512" y="177" font-size="13" fill="#1f4e79" font-weight="700" text-anchor="middle">key</text>
+<text x="512" y="194" font-size="10" fill="#666" font-weight="400" text-anchor="middle">10</text>
+<rect x="550" y="155" width="64" height="48" rx="4" fill="#eef3f8" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="582" y="177" font-size="13" fill="#1f4e79" font-weight="700" text-anchor="middle">key</text>
+<text x="582" y="194" font-size="10" fill="#666" font-weight="400" text-anchor="middle">11</text>
+<rect x="340" y="210" width="64" height="48" rx="4" fill="#fbe9e7" stroke="#c0392b" stroke-width="1.5"/>
+<text x="372" y="232" font-size="13" fill="#c0392b" font-weight="700" text-anchor="middle">ctr</text>
+<text x="372" y="249" font-size="10" fill="#666" font-weight="400" text-anchor="middle">12</text>
+<rect x="410" y="210" width="64" height="48" rx="4" fill="#e6f4ea" stroke="#1e8449" stroke-width="1.5"/>
+<text x="442" y="232" font-size="13" fill="#1e8449" font-weight="700" text-anchor="middle">nonce</text>
+<text x="442" y="249" font-size="10" fill="#666" font-weight="400" text-anchor="middle">13</text>
+<rect x="480" y="210" width="64" height="48" rx="4" fill="#e6f4ea" stroke="#1e8449" stroke-width="1.5"/>
+<text x="512" y="232" font-size="13" fill="#1e8449" font-weight="700" text-anchor="middle">nonce</text>
+<text x="512" y="249" font-size="10" fill="#666" font-weight="400" text-anchor="middle">14</text>
+<rect x="550" y="210" width="64" height="48" rx="4" fill="#e6f4ea" stroke="#1e8449" stroke-width="1.5"/>
+<text x="582" y="232" font-size="13" fill="#1e8449" font-weight="700" text-anchor="middle">nonce</text>
+<text x="582" y="249" font-size="10" fill="#666" font-weight="400" text-anchor="middle">15</text>
+<text x="320" y="290" font-size="12" fill="#444" font-weight="400" text-anchor="middle">상수 = "expand 32-byte k", 각 칸은 32비트 리틀 엔디언 워드, 숫자는 워드 번호</text>
+</svg>

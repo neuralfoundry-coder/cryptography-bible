@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Pretendard, sans-serif">
+<rect width="760" height="300" fill="#fff"/>
+<text x="20" y="28" font-size="17" font-weight="bold" fill="#1f4e79">플레이페어 정사각형 (키 PLAYFAIR EXAMPLE)과 세 규칙</text>
+<rect x="40" y="50" width="44" height="44" fill="#eef3f8" stroke="#1f4e79"/><text x="62" y="79" font-size="18" text-anchor="middle" fill="#222">P</text>
+<rect x="84" y="50" width="44" height="44" fill="#eef3f8" stroke="#1f4e79"/><text x="106" y="79" font-size="18" text-anchor="middle" fill="#222">L</text>
+<rect x="128" y="50" width="44" height="44" fill="#c0392b" stroke="#1f4e79"/><text x="150" y="79" font-size="18" text-anchor="middle" fill="#fff">A</text>
+<rect x="172" y="50" width="44" height="44" fill="#eef3f8" stroke="#1f4e79"/><text x="194" y="79" font-size="18" text-anchor="middle" fill="#222">Y</text>
+<rect x="216" y="50" width="44" height="44" fill="#c0392b" stroke="#1f4e79"/><text x="238" y="79" font-size="18" text-anchor="middle" fill="#fff">F</text>
+<rect x="40" y="94" width="44" height="44" fill="#1f4e79" stroke="#1f4e79"/><text x="62" y="123" font-size="18" text-anchor="middle" fill="#fff">I</text>
+<rect x="84" y="94" width="44" height="44" fill="#eef3f8" stroke="#1f4e79"/><text x="106" y="123" font-size="18" text-anchor="middle" fill="#222">R</text>
+<rect x="128" y="94" width="44" height="44" fill="#eef3f8" stroke="#1f4e79"/><text x="150" y="123" font-size="18" text-anchor="middle" fill="#222">E</text>
+<rect x="172" y="94" width="44" height="44" fill="#eef3f8" stroke="#1f4e79"/><text x="194" y="123" font-size="18" text-anchor="middle" fill="#222">X</text>
+<rect x="216" y="94" width="44" height="44" fill="#eef3f8" stroke="#1f4e79"/><text x="238" y="123" font-size="18" text-anchor="middle" fill="#222">M</text>
+<rect x="40" y="138" width="44" height="44" fill="#eef3f8" stroke="#1f4e79"/><text x="62" y="167" font-size="18" text-anchor="middle" fill="#222">B</text>
+<rect x="84" y="138" width="44" height="44" fill="#eef3f8" stroke="#1f4e79"/><text x="106" y="167" font-size="18" text-anchor="middle" fill="#222">C</text>
+<rect x="128" y="138" width="44" height="44" fill="#1e8449" stroke="#1f4e79"/><text x="150" y="167" font-size="18" text-anchor="middle" fill="#fff">D</text>
+<rect x="172" y="138" width="44" height="44" fill="#eef3f8" stroke="#1f4e79"/><text x="194" y="167" font-size="18" text-anchor="middle" fill="#222">G</text>
+<rect x="216" y="138" width="44" height="44" fill="#1f4e79" stroke="#1f4e79"/><text x="238" y="167" font-size="18" text-anchor="middle" fill="#fff">H</text>
+<rect x="40" y="182" width="44" height="44" fill="#eef3f8" stroke="#1f4e79"/><text x="62" y="211" font-size="18" text-anchor="middle" fill="#222">K</text>
+<rect x="84" y="182" width="44" height="44" fill="#eef3f8" stroke="#1f4e79"/><text x="106" y="211" font-size="18" text-anchor="middle" fill="#222">N</text>
+<rect x="128" y="182" width="44" height="44" fill="#1e8449" stroke="#1f4e79"/><text x="150" y="211" font-size="18" text-anchor="middle" fill="#fff">O</text>
+<rect x="172" y="182" width="44" height="44" fill="#eef3f8" stroke="#1f4e79"/><text x="194" y="211" font-size="18" text-anchor="middle" fill="#222">Q</text>
+<rect x="216" y="182" width="44" height="44" fill="#eef3f8" stroke="#1f4e79"/><text x="238" y="211" font-size="18" text-anchor="middle" fill="#222">S</text>
+<rect x="40" y="226" width="44" height="44" fill="#eef3f8" stroke="#1f4e79"/><text x="62" y="255" font-size="18" text-anchor="middle" fill="#222">T</text>
+<rect x="84" y="226" width="44" height="44" fill="#eef3f8" stroke="#1f4e79"/><text x="106" y="255" font-size="18" text-anchor="middle" fill="#222">U</text>
+<rect x="128" y="226" width="44" height="44" fill="#eef3f8" stroke="#1f4e79"/><text x="150" y="255" font-size="18" text-anchor="middle" fill="#222">V</text>
+<rect x="172" y="226" width="44" height="44" fill="#eef3f8" stroke="#1f4e79"/><text x="194" y="255" font-size="18" text-anchor="middle" fill="#222">W</text>
+<rect x="216" y="226" width="44" height="44" fill="#eef3f8" stroke="#1f4e79"/><text x="238" y="255" font-size="18" text-anchor="middle" fill="#222">Z</text>
+<rect x="300" y="56" width="14" height="14" fill="#c0392b"/><text x="324" y="68" font-size="14" fill="#222">같은 행: 각자 오른쪽 글자 (끝이면 처음으로)</text><text x="324" y="88" font-size="12" fill="#555">예: YF → FP</text>
+<rect x="300" y="112" width="14" height="14" fill="#1e8449"/><text x="324" y="124" font-size="14" fill="#222">같은 열: 각자 아래 글자</text><text x="324" y="144" font-size="12" fill="#555">예: DO → OV</text>
+<rect x="300" y="168" width="14" height="14" fill="#1f4e79"/><text x="324" y="180" font-size="14" fill="#222">그 밖: 직사각형의 반대쪽 모서리, 같은 행 유지</text><text x="324" y="200" font-size="12" fill="#555">예: HI → BM</text>
+<rect x="300" y="224" width="14" height="14" fill="#9a7d0a"/><text x="324" y="236" font-size="14" fill="#222">전처리: J=I, 같은 글자 쌍 사이·끝에 X</text><text x="324" y="256" font-size="12" fill="#555">예: TREE → TR EX E…</text>
+</svg>

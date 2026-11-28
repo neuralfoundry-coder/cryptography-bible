@@ -25,4 +25,4 @@
 <rect x="90" y="200" width="460" height="80" rx="6" fill="#eef3f8" stroke="#1f4e79"/>
 <text x="110" y="225" font-size="13" font-family="Menlo, monospace">1. i = i + 1</text>
 <text x="110" y="245" font-size="13" font-family="Menlo, monospace">2. j = j + S[i]       3. swap(S[i], S[j])</text>
-<text x="110" y="265" font-size="13" font-family="Menlo, monospace">4. z = S[S[i] + S[j]]  (모두 mod 256)</text></svg>
+<text x="110" y="265" font-size="13" font-family="Menlo, monospace">4. z = S[S[i] + S[j]]</text><text x="420" y="265" font-size="12" fill="#555">(모두 mod 256)</text></svg>

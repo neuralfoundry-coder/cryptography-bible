@@ -1,0 +1,17 @@
+[package]
+name = "ch31-rsa"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[dependencies]
+num-bigint = { version = "0.4", features = ["rand"] }
+num-integer = "0.1"
+num-traits = "0.2"
+rand = "0.8"
+sha2 = "0.10"
+rsa = { version = "0.9", features = ["sha2"] }
+
+[profile.dev.package."*"]
+opt-level = 3

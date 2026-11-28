@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" font-family="Pretendard, sans-serif" font-size="14">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker></defs>
+<rect width="720" height="260" fill="#ffffff"/>
+<text x="360" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">CTR 모드: 카운터를 암호화해 키스트림을 만든다</text>
+<rect x="60" y="40" width="140" height="30" fill="#fdf2e9" stroke="#9a7d0a"/><text x="130" y="60" text-anchor="middle">논스 || ctr+0</text>
+<line x1="130" y1="70" x2="130" y2="93" stroke="#1f4e79" marker-end="url(#a)"/>
+<rect x="85" y="95" width="90" height="36" fill="#1f4e79"/><text x="130" y="118" text-anchor="middle" fill="#fff">AES E_K</text>
+<line x1="130" y1="131" x2="130" y2="166" stroke="#1f4e79" marker-end="url(#a)"/>
+<text x="138" y="152" fill="#6c3483" font-size="12">키스트림 S1</text>
+<rect x="20" y="166" width="55" height="28" fill="#eef3f8" stroke="#1f4e79"/><text x="48" y="185" text-anchor="middle">P1</text>
+<line x1="75" y1="180" x2="115" y2="180" stroke="#1f4e79" marker-end="url(#a)"/>
+<circle cx="130" cy="180" r="13" fill="#fff" stroke="#c0392b" stroke-width="2"/><text x="130" y="185" text-anchor="middle" fill="#c0392b" font-weight="bold">+</text>
+<line x1="130" y1="193" x2="130" y2="213" stroke="#1f4e79" marker-end="url(#a)"/>
+<rect x="95" y="215" width="70" height="28" fill="#e9f7ef" stroke="#1e8449"/><text x="130" y="234" text-anchor="middle">C1</text>
+<rect x="290" y="40" width="140" height="30" fill="#fdf2e9" stroke="#9a7d0a"/><text x="360" y="60" text-anchor="middle">논스 || ctr+1</text>
+<line x1="360" y1="70" x2="360" y2="93" stroke="#1f4e79" marker-end="url(#a)"/>
+<rect x="315" y="95" width="90" height="36" fill="#1f4e79"/><text x="360" y="118" text-anchor="middle" fill="#fff">AES E_K</text>
+<line x1="360" y1="131" x2="360" y2="166" stroke="#1f4e79" marker-end="url(#a)"/>
+<text x="368" y="152" fill="#6c3483" font-size="12">키스트림 S2</text>
+<rect x="250" y="166" width="55" height="28" fill="#eef3f8" stroke="#1f4e79"/><text x="278" y="185" text-anchor="middle">P2</text>
+<line x1="305" y1="180" x2="345" y2="180" stroke="#1f4e79" marker-end="url(#a)"/>
+<circle cx="360" cy="180" r="13" fill="#fff" stroke="#c0392b" stroke-width="2"/><text x="360" y="185" text-anchor="middle" fill="#c0392b" font-weight="bold">+</text>
+<line x1="360" y1="193" x2="360" y2="213" stroke="#1f4e79" marker-end="url(#a)"/>
+<rect x="325" y="215" width="70" height="28" fill="#e9f7ef" stroke="#1e8449"/><text x="360" y="234" text-anchor="middle">C2</text>
+<rect x="520" y="40" width="140" height="30" fill="#fdf2e9" stroke="#9a7d0a"/><text x="590" y="60" text-anchor="middle">논스 || ctr+2</text>
+<line x1="590" y1="70" x2="590" y2="93" stroke="#1f4e79" marker-end="url(#a)"/>
+<rect x="545" y="95" width="90" height="36" fill="#1f4e79"/><text x="590" y="118" text-anchor="middle" fill="#fff">AES E_K</text>
+<line x1="590" y1="131" x2="590" y2="166" stroke="#1f4e79" marker-end="url(#a)"/>
+<text x="598" y="152" fill="#6c3483" font-size="12">키스트림 S3</text>
+<rect x="480" y="166" width="55" height="28" fill="#eef3f8" stroke="#1f4e79"/><text x="508" y="185" text-anchor="middle">P3</text>
+<line x1="535" y1="180" x2="575" y2="180" stroke="#1f4e79" marker-end="url(#a)"/>
+<circle cx="590" cy="180" r="13" fill="#fff" stroke="#c0392b" stroke-width="2"/><text x="590" y="185" text-anchor="middle" fill="#c0392b" font-weight="bold">+</text>
+<line x1="590" y1="193" x2="590" y2="213" stroke="#1f4e79" marker-end="url(#a)"/>
+<rect x="555" y="215" width="70" height="28" fill="#e9f7ef" stroke="#1e8449"/><text x="590" y="234" text-anchor="middle">C3</text>
+</svg>

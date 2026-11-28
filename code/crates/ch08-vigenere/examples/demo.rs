@@ -21,4 +21,5 @@ fn main() {
     }
     let k = recover_key(&c, guess_len(&c, 20));
     println!("복구한 키: {}", to_text(&k));
+    println!("상대 이동: {:?}", relative_shifts(&c, 7));
 }

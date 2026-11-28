@@ -1,0 +1,17 @@
+[package]
+name = "ch27-mac"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[dependencies]
+sha2 = "0.10"
+hmac = "0.12"
+aes = "0.8"
+cmac = "0.7"
+subtle = "2.6"
+aes-gcm = "0.10"
+
+[dev-dependencies]
+hex-literal = "0.4"

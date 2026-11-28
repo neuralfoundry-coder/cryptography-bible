@@ -95,6 +95,33 @@ pub fn recover_key(v: &[u8], l: usize) -> Vec<u8> {
         .collect()
 }
 
+/// 상호 일치지수: 두 글자열에서 각각 뽑은 글자가 같을 확률.
+pub fn mic(x: &[u8], y: &[u8]) -> f64 {
+    let (mut f, mut g) = ([0f64; 26], [0f64; 26]);
+    x.iter().for_each(|&a| f[a as usize] += 1.0);
+    y.iter().for_each(|&b| g[b as usize] += 1.0);
+    let s: f64 = (0..26).map(|i| f[i] * g[i]).sum();
+    s / (x.len() * y.len()) as f64
+}
+
+/// 열 j의 상대 이동 k_j - k_0 을 MIC 최대화로 구한다.
+pub fn relative_shifts(v: &[u8], l: usize) -> Vec<u8> {
+    let c0 = column(v, l, 0);
+    (0..l)
+        .map(|j| {
+            let cj = column(v, l, j);
+            let back = |g: u8| -> Vec<u8> {
+                cj.iter().map(|&x| (x + 26 - g) % 26).collect()
+            };
+            (0..26u8)
+                .max_by(|&a, &b| {
+                    mic(&c0, &back(a)).total_cmp(&mic(&c0, &back(b)))
+                })
+                .unwrap()
+        })
+        .collect()
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -121,5 +148,8 @@ mod tests {
         let l = guess_len(&c, 20);
         assert_eq!(l, 7);
         assert_eq!(to_text(&recover_key(&c, l)), "BELLASO");
+        // B=1 기준 상대 이동: E-B=3, L-B=10, A-B=25, ...
+        let rel = relative_shifts(&c, l);
+        assert_eq!(rel, vec![0, 3, 10, 10, 25, 17, 13]);
     }
 }

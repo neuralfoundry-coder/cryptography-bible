@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" font-family="Pretendard, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e79"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker></defs>
+<rect width="680" height="300" fill="#fff"/>
+<text x="340" y="24" text-anchor="middle" font-size="15" font-weight="700" fill="#1f4e79">섀넌(1949)의 비밀 시스템 도식</text>
+<rect x="20" y="70" width="120" height="56" rx="7" fill="#eef3f8" stroke="#1f4e79" stroke-width="2"/><text x="80.0" y="94.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1f4e79">메시지 원천</text><text x="80.0" y="113.0" text-anchor="middle" font-size="11" fill="#1f4e79">M ~ Pr[M]</text>
+<rect x="190" y="70" width="120" height="56" rx="7" fill="#1f4e79" stroke="#1f4e79" stroke-width="2"/><text x="250.0" y="94.0" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">암호화기</text><text x="250.0" y="113.0" text-anchor="middle" font-size="11" fill="#fff">E = T_K(M)</text>
+<rect x="400" y="70" width="120" height="56" rx="7" fill="#1f4e79" stroke="#1f4e79" stroke-width="2"/><text x="460.0" y="94.0" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">복호화기</text><text x="460.0" y="113.0" text-anchor="middle" font-size="11" fill="#fff">M = T_K⁻¹(E)</text>
+<rect x="560" y="70" width="100" height="56" rx="7" fill="#eef3f8" stroke="#1f4e79" stroke-width="2"/><text x="610.0" y="94.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1f4e79">수신자</text><text x="610.0" y="113.0" text-anchor="middle" font-size="11" fill="#1f4e79">M</text>
+<rect x="250" y="200" width="130" height="56" rx="7" fill="#eef3f8" stroke="#9a7d0a" stroke-width="2"/><text x="315.0" y="224.0" text-anchor="middle" font-size="13" font-weight="700" fill="#9a7d0a">키 원천</text><text x="315.0" y="243.0" text-anchor="middle" font-size="11" fill="#9a7d0a">K ~ Pr[K]</text>
+<rect x="440" y="200" width="170" height="56" rx="7" fill="#fdf2f0" stroke="#c0392b" stroke-width="2"/><text x="525.0" y="224.0" text-anchor="middle" font-size="13" font-weight="700" fill="#c0392b">적의 암호해독가</text><text x="525.0" y="243.0" text-anchor="middle" font-size="11" fill="#c0392b">E 만 본다</text>
+<line x1="140" y1="98" x2="190" y2="98" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<line x1="310" y1="98" x2="400" y2="98" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<line x1="520" y1="98" x2="560" y2="98" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<text x="355" y="90" text-anchor="middle" font-size="11">E (공개 채널)</text>
+<path d="M315,200 L250,130" fill="none" stroke="#9a7d0a" stroke-width="2" marker-end="url(#a)"/><path d="M315,200 L455,130" fill="none" stroke="#9a7d0a" stroke-width="2" marker-end="url(#a)"/>
+<text x="225" y="170" font-size="11" fill="#9a7d0a">비밀 경로</text>
+<path d="M355,98 L520,200" fill="none" stroke="#c0392b" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#r)"/>
+<text x="340" y="285" text-anchor="middle" font-size="11" fill="#555">적은 체계 전체와 Pr[M], Pr[K] 를 안다고 가정한다(커크호프스). 모르는 것은 실제로 고른 K 뿐이다.</text>
+</svg>

@@ -1,0 +1,15 @@
+[package]
+name = "ch36-curves"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[dependencies]
+num-bigint = "0.4"
+x25519-dalek = { version = "2", features = ["static_secrets"] }
+p256 = { version = "0.13", features = ["ecdh", "arithmetic"] }
+rand_core = { version = "0.6", features = ["getrandom"] }
+
+[dev-dependencies]
+hex-literal = "0.4"

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" font-family="Pretendard, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e79"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker></defs>
+<rect width="640" height="260" fill="#fff"/>
+<rect x="20" y="100" width="70" height="44" rx="6" fill="#eef3f8" stroke="#1f4e79" stroke-width="2"/><text x="55" y="128" text-anchor="middle" font-size="15" font-weight="700" fill="#1f4e79">P</text>
+<rect x="130" y="100" width="90" height="44" rx="6" fill="#1f4e79"/><text x="175" y="128" text-anchor="middle" font-size="14" fill="#fff" font-weight="700">E_K1</text>
+<rect x="420" y="100" width="90" height="44" rx="6" fill="#1f4e79"/><text x="465" y="128" text-anchor="middle" font-size="14" fill="#fff" font-weight="700">E_K2</text>
+<rect x="550" y="100" width="70" height="44" rx="6" fill="#eef3f8" stroke="#1f4e79" stroke-width="2"/><text x="585" y="128" text-anchor="middle" font-size="15" font-weight="700" fill="#1f4e79">C</text>
+<line x1="90" y1="122" x2="128" y2="122" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<line x1="510" y1="122" x2="548" y2="122" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<rect x="270" y="95" width="100" height="54" rx="8" fill="#fff" stroke="#c0392b" stroke-width="2.5" stroke-dasharray="6 4"/><text x="320" y="120" text-anchor="middle" font-size="14" font-weight="700" fill="#c0392b">중간값 X</text><text x="320" y="139" text-anchor="middle" font-size="11" fill="#c0392b">여기서 만난다</text>
+<line x1="220" y1="122" x2="268" y2="122" stroke="#1e8449" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="420" y1="122" x2="372" y2="122" stroke="#c0392b" stroke-width="2.5" marker-end="url(#r)"/>
+<text x="175" y="40" text-anchor="middle" font-size="13" font-weight="700" fill="#1e8449">① 앞에서: 모든 K1에 대해</text>
+<text x="175" y="60" text-anchor="middle" font-size="13" fill="#1e8449">X = E_K1(P) 를 표에 저장</text>
+<text x="175" y="80" text-anchor="middle" font-size="12" fill="#1e8449">2^56 연산 + 2^56 메모리</text>
+<text x="465" y="40" text-anchor="middle" font-size="13" font-weight="700" fill="#c0392b">② 뒤에서: 모든 K2에 대해</text>
+<text x="465" y="60" text-anchor="middle" font-size="13" fill="#c0392b">X' = D_K2(C) 를 표에서 조회</text>
+<text x="465" y="80" text-anchor="middle" font-size="12" fill="#c0392b">2^56 연산</text>
+<rect x="110" y="180" width="420" height="60" rx="6" fill="#eef3f8"/>
+<text x="320" y="205" text-anchor="middle" font-size="13" font-weight="700" fill="#1f4e79">총 비용 ≈ 2^57 (기대했던 2^112 가 아니다)</text>
+<text x="320" y="226" text-anchor="middle" font-size="12" fill="#6c3483">일치 후보는 두 번째 (P, C) 쌍으로 걸러 낸다</text>
+</svg>

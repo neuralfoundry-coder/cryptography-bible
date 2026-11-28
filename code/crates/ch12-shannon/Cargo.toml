@@ -1,0 +1,9 @@
+[package]
+name = "ch12-shannon"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[dependencies]
+aes = "0.8"

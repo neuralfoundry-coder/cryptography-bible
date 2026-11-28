@@ -78,6 +78,19 @@ mod tests {
     }
 
     #[test]
+    fn first_round_trace() {
+        // 본문 17.4절의 손 계산 값
+        let ks = key_schedule(0x1334_5779_9BBC_DFF1);
+        assert_eq!(ks[0], 0x1B02_EFFC_7072);
+        let x = permute(0x0123_4567_89AB_CDEF, 64, &IP);
+        assert_eq!(x, 0xCC00_CCFF_F0AA_F0AA);
+        let r0 = x as u32;
+        assert_eq!(permute(r0 as u64, 32, &E), 0x7A15_557A_1555);
+        assert_eq!(feistel(r0, ks[0]), 0x234A_A9BB);
+        assert_eq!(0xCC00_CCFF ^ feistel(r0, ks[0]), 0xEF4A_6544);
+    }
+
+    #[test]
     fn complementation_property() {
         // E(~K, ~P) = ~E(K, P)
         let (k, p) = (0x0E32_9232_EA6D_0D73, 0x8787_8787_8787_8787);

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 340" font-family="Pretendard, sans-serif" font-size="13">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<ellipse cx="310" cy="175" rx="295" ry="160" fill="#f4ecf7" stroke="#6c3483" stroke-width="2"/>
+<ellipse cx="270" cy="190" rx="220" ry="125" fill="#fbf6e6" stroke="#9a7d0a" stroke-width="2"/>
+<ellipse cx="220" cy="200" rx="140" ry="90" fill="#eef3f8" stroke="#1f4e79" stroke-width="2"/>
+<ellipse cx="190" cy="210" rx="80" ry="55" fill="#eaf5ee" stroke="#1e8449" stroke-width="2"/>
+<text x="540" y="70" font-weight="bold" fill="#6c3483">PSPACE</text>
+<text x="420" y="110" font-weight="bold" fill="#9a7d0a">NP</text>
+<text x="300" y="150" font-weight="bold" fill="#1f4e79">NP ∩ coNP</text>
+<text x="190" y="185" text-anchor="middle" font-weight="bold" fill="#1e8449">P</text>
+<text x="190" y="210" text-anchor="middle">곱셈, 모듈러 지수,</text>
+<text x="190" y="228" text-anchor="middle">소수 판정(AKS)</text>
+<text x="220" y="280" text-anchor="middle" font-size="12">소인수분해·이산로그</text>
+<text x="420" y="230" text-anchor="middle" fill="#c0392b">SAT, 3색칠</text><text x="420" y="248" text-anchor="middle" fill="#c0392b">(NP-완전)</text>
+<text x="310" y="330" text-anchor="middle" fill="#555">P ≠ NP 가 증명되어도 일방향함수의 존재는 따로 증명해야 한다</text>
+</svg>
