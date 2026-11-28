@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" font-family="Pretendard, sans-serif" font-size="12">
+<rect width="680" height="300" fill="white"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#333"/></marker></defs>
+<rect x="20" y="10" width="200" height="50" rx="4" fill="#1f4e79"/><text x="120" y="32" fill="white" text-anchor="middle" font-weight="bold">앨리스: 집합 A, 비밀 alpha</text><text x="120" y="50" fill="white" text-anchor="middle" font-size="11">출력: A 와 B 의 교집합</text>
+<rect x="460" y="10" width="200" height="50" rx="4" fill="#1e8449"/><text x="560" y="32" fill="white" text-anchor="middle" font-weight="bold">밥: 집합 B, 비밀 beta</text><text x="560" y="50" fill="white" text-anchor="middle" font-size="11">출력: 없음 (|A| 만 앎)</text>
+<line x1="120" y1="60" x2="120" y2="290" stroke="#999" stroke-dasharray="4 3"/>
+<line x1="560" y1="60" x2="560" y2="290" stroke="#999" stroke-dasharray="4 3"/>
+<line x1="120" y1="100" x2="555" y2="100" stroke="#333" marker-end="url(#a)"/>
+<text x="340" y="93" text-anchor="middle">1. H(a)^alpha  (a in A)</text>
+<line x1="560" y1="150" x2="125" y2="150" stroke="#333" marker-end="url(#a)"/>
+<text x="340" y="143" text-anchor="middle">2. H(a)^(alpha beta)  (같은 순서)</text>
+<line x1="560" y1="190" x2="125" y2="190" stroke="#333" marker-end="url(#a)"/>
+<text x="340" y="183" text-anchor="middle">3. H(b)^beta  (b in B, 섞어서)</text>
+<rect x="30" y="215" width="380" height="60" rx="4" fill="#eef3f8" stroke="#6c3483"/>
+<text x="40" y="238" fill="#6c3483">4. 앨리스: (H(b)^beta)^alpha 를 계산해 2. 와 비교</text>
+<text x="40" y="260" fill="#6c3483">   지수 교환법칙: H(x)^(alpha beta) = H(x)^(beta alpha)</text>
+<text x="430" y="245" fill="#c0392b" font-size="11">안전성 근거: DDH 가정</text>
+<text x="430" y="263" fill="#c0392b" font-size="11">(H 는 랜덤 오라클)</text>
+</svg>

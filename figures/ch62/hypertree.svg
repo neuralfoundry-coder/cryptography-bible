@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 360" font-family="Pretendard, sans-serif" font-size="12">
+<rect width="740" height="360" fill="#fff"/>
+<text x="370" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f4e79">SLH-DSA 하이퍼트리: 상태 없이 무작위 잎을 고르는 FORS + XMSS 층</text>
+<polygon points="370,45 300,105 440,105" fill="#f4eef8" stroke="#6c3483" stroke-width="1.6"/>
+<text x="370" y="92" text-anchor="middle" fill="#6c3483">층 d−1 XMSS</text>
+<text x="460" y="62" fill="#6c3483">루트 = PK.root</text>
+<line x1="395" y1="105" x2="395" y2="130" stroke="#1e8449" stroke-width="2.4"/>
+<text x="405" y="122" fill="#1e8449" font-size="11">WOTS+ 가 아래 루트를 서명</text>
+<polygon points="395,130 325,190 465,190" fill="#eef3f8" stroke="#1f4e79" stroke-width="1.4"/>
+<polygon points="170,130 100,190 240,190" fill="#f7f7f7" stroke="#bbb"/>
+<polygon points="600,130 530,190 670,190" fill="#f7f7f7" stroke="#bbb"/>
+<text x="395" y="178" text-anchor="middle" fill="#1f4e79">층 1 XMSS</text>
+<text x="280" y="165" fill="#888" font-size="18">…</text><text x="500" y="165" fill="#888" font-size="18">…</text>
+<line x1="360" y1="190" x2="360" y2="215" stroke="#1e8449" stroke-width="2.4"/>
+<polygon points="360,215 290,275 430,275" fill="#eef3f8" stroke="#1f4e79" stroke-width="1.4"/>
+<polygon points="150,215 80,275 220,275" fill="#f7f7f7" stroke="#bbb"/>
+<polygon points="590,215 520,275 660,275" fill="#f7f7f7" stroke="#bbb"/>
+<text x="360" y="263" text-anchor="middle" fill="#1f4e79">층 0 XMSS</text>
+<line x1="340" y1="275" x2="340" y2="295" stroke="#1e8449" stroke-width="2.4"/>
+<rect x="250" y="295" width="180" height="34" rx="5" fill="#fbf6e6" stroke="#9a7d0a" stroke-width="1.6"/>
+<text x="340" y="317" text-anchor="middle" fill="#9a7d0a" font-weight="bold">FORS (몇 번 쓴 서명)</text>
+<line x1="470" y1="312" x2="432" y2="312" stroke="#c0392b" stroke-width="1.6"/>
+<text x="478" y="308" fill="#c0392b">메시지 다이제스트 → (트리 번호, 잎 번호) 선택</text>
+<text x="478" y="325" fill="#c0392b">+ FORS 가 다이제스트 나머지를 서명</text>
+<rect x="20" y="40" width="230" height="74" rx="6" fill="#fff" stroke="#999"/>
+<text x="30" y="60" fill="#222">전체 높이 h = d × h′</text>
+<text x="30" y="78" fill="#222">128s: h = 63, d = 7</text>
+<text x="30" y="96" fill="#222">128f: h = 66, d = 22</text>
+<text x="30" y="350" fill="#555" font-size="11">서명 = R ‖ FORS 서명 ‖ (층마다 WOTS+ 서명 + 인증 경로) × d</text>
+</svg>

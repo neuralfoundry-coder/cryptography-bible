@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif" font-size="13">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1f4e79"/></marker></defs>
+<rect width="760" height="330" fill="#fff"/>
+<text x="20" y="24" font-weight="bold" fill="#1f4e79" font-size="15">보증의 스펙트럼: 싸고 넓게 → 비싸고 깊게</text>
+<line x1="40" y1="290" x2="730" y2="290" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<text x="730" y="312" text-anchor="end" font-size="12" fill="#1f4e79">보증 강도 · 비용</text>
+<g font-size="12">
+<rect x="40" y="200" width="120" height="80" rx="6" fill="#eef3f8" stroke="#1f4e79"/><text x="100" y="222" text-anchor="middle" font-weight="bold">KAT 벡터</text><text x="100" y="242" text-anchor="middle">RFC·NIST 예제</text><text x="100" y="260" text-anchor="middle">"맞게 동작하나"</text>
+<rect x="175" y="170" width="120" height="110" rx="6" fill="#eef3f8" stroke="#1f4e79"/><text x="235" y="192" text-anchor="middle" font-weight="bold">Wycheproof</text><text x="235" y="212" text-anchor="middle">알려진 함정</text><text x="235" y="230" text-anchor="middle">invalid 입력</text><text x="235" y="248" text-anchor="middle">"틀리게 받아들이나"</text>
+<rect x="310" y="140" width="120" height="140" rx="6" fill="#eef7f0" stroke="#1e8449"/><text x="370" y="162" text-anchor="middle" font-weight="bold">속성·차분</text><text x="370" y="182" text-anchor="middle">proptest</text><text x="370" y="200" text-anchor="middle">참조 구현 대조</text><text x="370" y="218" text-anchor="middle">대수 법칙</text>
+<rect x="445" y="110" width="120" height="170" rx="6" fill="#eef7f0" stroke="#1e8449"/><text x="505" y="132" text-anchor="middle" font-weight="bold">퍼징</text><text x="505" y="152" text-anchor="middle">cargo-fuzz</text><text x="505" y="170" text-anchor="middle">OSS-Fuzz</text><text x="505" y="188" text-anchor="middle">커버리지 유도</text><text x="505" y="206" text-anchor="middle">파서·디코더</text>
+<rect x="580" y="50" width="150" height="230" rx="6" fill="#f3eef8" stroke="#6c3483"/><text x="655" y="72" text-anchor="middle" font-weight="bold">형식 검증</text><text x="655" y="94" text-anchor="middle">모든 입력에 대해</text><text x="655" y="112" text-anchor="middle">증명</text><text x="655" y="140" text-anchor="middle">fiat-crypto (Rocq)</text><text x="655" y="158" text-anchor="middle">hax → F*/Lean</text><text x="655" y="176" text-anchor="middle">Cryptol / SAW</text><text x="655" y="194" text-anchor="middle">HACL*, Jasmin</text><text x="655" y="222" text-anchor="middle" fill="#c0392b">명세가 틀리면</text><text x="655" y="240" text-anchor="middle" fill="#c0392b">증명도 소용없다</text>
+</g>
+</svg>

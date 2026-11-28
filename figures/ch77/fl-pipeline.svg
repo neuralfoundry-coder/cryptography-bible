@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="Pretendard, sans-serif" font-size="12">
+<rect width="720" height="300" fill="#ffffff"/>
+<text x="360" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f4e79">연합학습 한 라운드와 프라이버시 도구의 위치</text>
+<g font-weight="bold">
+<rect x="15" y="50" width="120" height="60" rx="6" fill="#eef3f8" stroke="#1f4e79"/><text x="75" y="75" text-anchor="middle">① 전역 모델</text><text x="75" y="95" text-anchor="middle" font-weight="normal">배포 w_t</text>
+<rect x="155" y="50" width="120" height="60" rx="6" fill="#eef3f8" stroke="#1f4e79"/><text x="215" y="75" text-anchor="middle">② 기기 학습</text><text x="215" y="95" text-anchor="middle" font-weight="normal">로컬 데이터</text>
+<rect x="295" y="50" width="120" height="60" rx="6" fill="#eef3f8" stroke="#1f4e79"/><text x="355" y="75" text-anchor="middle">③ 클리핑+잡음</text><text x="355" y="95" text-anchor="middle" font-weight="normal">(지역/분산 DP)</text>
+<rect x="435" y="50" width="120" height="60" rx="6" fill="#eef3f8" stroke="#1f4e79"/><text x="495" y="75" text-anchor="middle">④ 마스킹 전송</text><text x="495" y="95" text-anchor="middle" font-weight="normal">보안 집계</text>
+<rect x="575" y="50" width="130" height="60" rx="6" fill="#eef3f8" stroke="#1f4e79"/><text x="640" y="75" text-anchor="middle">⑤ 합만 복원</text><text x="640" y="95" text-anchor="middle" font-weight="normal">w_t+1 = w_t + Σ/n</text>
+</g>
+<g stroke="#1f4e79" stroke-width="2"><line x1="135" y1="80" x2="153" y2="80"/><line x1="275" y1="80" x2="293" y2="80"/><line x1="415" y1="80" x2="433" y2="80"/><line x1="555" y1="80" x2="573" y2="80"/></g>
+<path d="M640 112 L640 140 L75 140 L75 112" fill="none" stroke="#1f4e79" stroke-dasharray="5 3"/>
+<text x="360" y="155" text-anchor="middle" fill="#1f4e79">다음 라운드</text>
+<g font-size="12">
+<rect x="15" y="180" width="335" height="105" rx="6" fill="#ffffff" stroke="#c0392b"/>
+<text x="25" y="200" font-weight="bold" fill="#c0392b">위협</text>
+<text x="25" y="222">· 업데이트에서 학습 데이터 역추정(그래디언트 역전)</text>
+<text x="25" y="242">· 호기심 많은 서버, 담합한 일부 클라이언트</text>
+<text x="25" y="262">· 악성 업데이트로 모델 오염(백도어)</text>
+<text x="25" y="280">· 최종 모델의 멤버십 추론</text>
+<rect x="370" y="180" width="335" height="105" rx="6" fill="#ffffff" stroke="#1e8449"/>
+<text x="380" y="200" font-weight="bold" fill="#1e8449">대응</text>
+<text x="380" y="222">· 보안 집계: 서버는 합만 본다(④⑤)</text>
+<text x="380" y="242">· 차분 프라이버시: 합조차 개인을 덜 드러냄(③)</text>
+<text x="380" y="262">· 강건 집계·영지식 범위 증명: 오염 억제</text>
+<text x="380" y="280">· TEE/동형암호: 집계 자체를 보호</text>
+</g>
+</svg>

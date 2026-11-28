@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Pretendard, sans-serif" font-size="12">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1f4e79"/></marker></defs>
+<rect width="760" height="400" fill="#fff"/>
+<text x="20" y="24" font-weight="bold" fill="#1f4e79" font-size="15">세 가지 형식 검증 흐름</text>
+<g stroke="#1f4e79" stroke-width="1.6" fill="none" marker-end="url(#a)">
+<line x1="160" y1="75" x2="210" y2="75"/><line x1="370" y1="75" x2="420" y2="75"/><line x1="580" y1="75" x2="620" y2="75"/>
+<line x1="160" y1="195" x2="210" y2="195"/><line x1="370" y1="195" x2="420" y2="195"/><line x1="580" y1="195" x2="620" y2="195"/>
+<line x1="160" y1="315" x2="210" y2="315"/><line x1="370" y1="315" x2="420" y2="315"/><line x1="580" y1="315" x2="620" y2="315"/>
+</g>
+<text x="20" y="48" font-weight="bold" fill="#6c3483">(가) 합성: fiat-crypto</text>
+<rect x="20" y="55" width="140" height="40" rx="4" fill="#eef3f8" stroke="#1f4e79"/><text x="90" y="72" text-anchor="middle">소수 p, limb 구성</text><text x="90" y="87" text-anchor="middle">(입력 매개변수)</text>
+<rect x="210" y="55" width="160" height="40" rx="4" fill="#f3eef8" stroke="#6c3483"/><text x="290" y="72" text-anchor="middle">Rocq로 증명된</text><text x="290" y="87" text-anchor="middle">코드 생성기</text>
+<rect x="420" y="55" width="160" height="40" rx="4" fill="#eef7f0" stroke="#1e8449"/><text x="500" y="72" text-anchor="middle">C / Rust / Go 등</text><text x="500" y="87" text-anchor="middle">필드 산술 코드</text>
+<rect x="620" y="55" width="120" height="40" rx="4" fill="#fff" stroke="#999"/><text x="680" y="72" text-anchor="middle">BoringSSL,</text><text x="680" y="87" text-anchor="middle">Go 표준 등</text>
+<text x="20" y="168" font-weight="bold" fill="#6c3483">(나) 추출: hax / libcrux</text>
+<rect x="20" y="175" width="140" height="40" rx="4" fill="#eef3f8" stroke="#1f4e79"/><text x="90" y="192" text-anchor="middle">Rust 구현</text><text x="90" y="207" text-anchor="middle">+ 사전/사후 조건</text>
+<rect x="210" y="175" width="160" height="40" rx="4" fill="#f3eef8" stroke="#6c3483"/><text x="290" y="192" text-anchor="middle">cargo hax into</text><text x="290" y="207" text-anchor="middle">fstar / lean / proverif</text>
+<rect x="420" y="175" width="160" height="40" rx="4" fill="#eef7f0" stroke="#1e8449"/><text x="500" y="192" text-anchor="middle">증명기에서 명세와</text><text x="500" y="207" text-anchor="middle">동치·안전성 증명</text>
+<rect x="620" y="175" width="120" height="40" rx="4" fill="#fff" stroke="#999"/><text x="680" y="192" text-anchor="middle">원본 Rust 를</text><text x="680" y="207" text-anchor="middle">그대로 배포</text>
+<text x="20" y="288" font-weight="bold" fill="#6c3483">(다) 대조: Cryptol / SAW</text>
+<rect x="20" y="295" width="140" height="40" rx="4" fill="#eef3f8" stroke="#1f4e79"/><text x="90" y="312" text-anchor="middle">Cryptol 명세</text><text x="90" y="327" text-anchor="middle">(실행 가능한 수학)</text>
+<rect x="210" y="295" width="160" height="40" rx="4" fill="#f3eef8" stroke="#6c3483"/><text x="290" y="312" text-anchor="middle">SAW: C/LLVM·Java</text><text x="290" y="327" text-anchor="middle">기호 실행</text>
+<rect x="420" y="295" width="160" height="40" rx="4" fill="#eef7f0" stroke="#1e8449"/><text x="500" y="312" text-anchor="middle">SAT/SMT 로 두 식</text><text x="500" y="327" text-anchor="middle">동치 확인</text>
+<rect x="620" y="295" width="120" height="40" rx="4" fill="#fff" stroke="#999"/><text x="680" y="312" text-anchor="middle">AWS-LC,</text><text x="680" y="327" text-anchor="middle">s2n-tls 등</text>
+<text x="20" y="380" fill="#c0392b">공통 신뢰 기반(TCB): 명세 자체, 증명기, 추출기·컴파일러, 그리고 증명이 다루지 않는 부채널.</text>
+</svg>

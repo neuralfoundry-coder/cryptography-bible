@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 270" font-family="Pretendard, sans-serif" font-size="13">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker></defs>
+<rect width="760" height="270" fill="#fff"/>
+<text x="380" y="24" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f4e79">소스의 상수 시간성이 어디서 깨지는가</text>
+<g text-anchor="middle">
+<rect x="20" y="50" width="130" height="56" fill="#eef3f8" stroke="#1f4e79"/><text x="85" y="74">Rust 소스</text><text x="85" y="92" font-size="11">마스크, Choice</text>
+<rect x="175" y="50" width="130" height="56" fill="#eef3f8" stroke="#1f4e79"/><text x="240" y="74">MIR / LLVM IR</text><text x="240" y="92" font-size="11">i1 로 축소</text>
+<rect x="330" y="50" width="130" height="56" fill="#eef3f8" stroke="#1f4e79"/><text x="395" y="74">최적화 패스</text><text x="395" y="92" font-size="11">InstCombine 등</text>
+<rect x="485" y="50" width="120" height="56" fill="#eef3f8" stroke="#1f4e79"/><text x="545" y="74">백엔드</text><text x="545" y="92" font-size="11">명령 선택</text>
+<rect x="630" y="50" width="110" height="56" fill="#eef3f8" stroke="#1f4e79"/><text x="685" y="74">CPU</text><text x="685" y="92" font-size="11">마이크로코드</text>
+<rect x="20" y="140" width="130" height="80" fill="#fdedec" stroke="#c0392b"/><text x="85" y="162" font-size="12">bool 로 변환</text><text x="85" y="180" font-size="12">조기 return</text><text x="85" y="198" font-size="12">비밀 인덱스</text>
+<rect x="175" y="140" width="130" height="80" fill="#fdedec" stroke="#c0392b"/><text x="240" y="162" font-size="12">값 범위 추론</text><text x="240" y="180" font-size="12">(0 또는 1 임을</text><text x="240" y="198" font-size="12">알아챔)</text>
+<rect x="330" y="140" width="130" height="80" fill="#fdedec" stroke="#c0392b"/><text x="395" y="162" font-size="12">select → br</text><text x="395" y="180" font-size="12">루프 조기 탈출</text><text x="395" y="198" font-size="12">벡터화 차이</text>
+<rect x="485" y="140" width="120" height="80" fill="#fdedec" stroke="#c0392b"/><text x="545" y="162" font-size="12">cmov 대신 jcc</text><text x="545" y="180" font-size="12">나눗셈 명령</text><text x="545" y="198" font-size="12">(div, udiv)</text>
+<rect x="630" y="140" width="110" height="80" fill="#fdedec" stroke="#c0392b"/><text x="685" y="162" font-size="12">가변 지연 곱셈</text><text x="685" y="180" font-size="12">데이터 의존</text><text x="685" y="198" font-size="12">프리페처(DMP)</text>
+<text x="380" y="250" fill="#9a7d0a">방어: black_box·asm 장벽 → 어셈블리 검사 → 바이너리 수준 검증 도구 → DIT/DOIT 모드</text>
+</g>
+<line x1="150" y1="78" x2="173" y2="78" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="305" y1="78" x2="328" y2="78" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="460" y1="78" x2="483" y2="78" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="605" y1="78" x2="628" y2="78" stroke="#1f4e79" marker-end="url(#a)"/>
+</svg>

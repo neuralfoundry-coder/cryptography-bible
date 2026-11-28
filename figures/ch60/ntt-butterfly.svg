@@ -18,14 +18,14 @@
 <text x="340" y="80">f[j] + ζ f[j+len]</text>
 <text x="340" y="200">f[j] − ζ f[j+len]</text>
 <text x="40" y="260" fill="#555">쿨리–터키 나비 하나: 곱셈 1회, 덧셈·뺄셈 각 1회 (mod 3329)</text>
-<rect x="500" y="50" width="200" height="200" fill="#eef3f8" stroke="#1f4e79"/>
-<text x="600" y="72" text-anchor="middle" font-weight="bold" fill="#1f4e79">X^256 + 1 의 분해</text>
-<text x="600" y="98" text-anchor="middle">X^256 + 1</text>
-<text x="600" y="120" text-anchor="middle">= (X^128 − ζ^64)(X^128 + ζ^64)</text>
-<text x="600" y="146" text-anchor="middle">→ 2, 4, 8, … , 128 개</text>
-<text x="600" y="172" text-anchor="middle">7층 후 128개의</text>
-<text x="600" y="194" text-anchor="middle" font-weight="bold" fill="#c0392b">X^2 − γ_i</text>
-<text x="600" y="220" text-anchor="middle" font-size="12">(q − 1 = 3328 = 2^8 · 13 이라</text>
-<text x="600" y="238" text-anchor="middle" font-size="12">512차 단위근이 없다)</text>
+<rect x="475" y="50" width="235" height="200" fill="#eef3f8" stroke="#1f4e79"/>
+<text x="592" y="72" text-anchor="middle" font-weight="bold" fill="#1f4e79">X^256 + 1 의 분해</text>
+<text x="592" y="98" text-anchor="middle">X^256 + 1</text>
+<text x="592" y="120" text-anchor="middle">= (X^128 − ζ^64)(X^128 + ζ^64)</text>
+<text x="592" y="146" text-anchor="middle">→ 2, 4, 8, … , 128 개</text>
+<text x="592" y="172" text-anchor="middle">7층 후 128개의</text>
+<text x="592" y="194" text-anchor="middle" font-weight="bold" fill="#c0392b">X^2 − γ_i</text>
+<text x="592" y="220" text-anchor="middle" font-size="12">(q − 1 = 3328 = 2^8 · 13 이라</text>
+<text x="592" y="238" text-anchor="middle" font-size="12">512차 단위근이 없다)</text>
 <text x="40" y="300" fill="#555">len = 128, 64, 32, 16, 8, 4, 2 의 7층 × 층마다 나비 128개 = 896번 곱셈 (교과서 곱셈은 65,536번)</text>
 </svg>

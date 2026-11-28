@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" font-family="Pretendard, sans-serif" font-size="12.5">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e79"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker></defs>
+<rect width="760" height="470" fill="#fff"/>
+<text x="380" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f4e79">ML-DSA 서명 루프 (FIPS 204 알고리즘 7 요약)</text>
+<g stroke="#1f4e79" stroke-width="1.4" fill="#eef3f8">
+<rect x="20" y="45" width="220" height="50" rx="6"/>
+<rect x="270" y="45" width="220" height="50" rx="6"/>
+<rect x="520" y="45" width="220" height="50" rx="6"/>
+<rect x="520" y="130" width="220" height="50" rx="6"/>
+<rect x="270" y="130" width="220" height="50" rx="6"/>
+<rect x="20" y="130" width="220" height="50" rx="6"/>
+</g>
+<g text-anchor="middle" fill="#222">
+<text x="130" y="66">μ = H(tr ‖ M′)</text><text x="130" y="84" fill="#555">공개키 해시와 메시지를 묶음</text>
+<text x="380" y="66">ρ″ = H(K ‖ rnd ‖ μ)</text><text x="380" y="84" fill="#555">rnd: 무작위 또는 0 (결정적)</text>
+<text x="630" y="66">y ← ExpandMask(ρ″, κ)</text><text x="630" y="84" fill="#555">계수 ∈ (−γ1, γ1]</text>
+<text x="630" y="151">w = A·y,  w1 = HighBits(w)</text><text x="630" y="169" fill="#555">NTT 영역에서 곱셈</text>
+<text x="380" y="151">c̃ = H(μ ‖ w1),  c = SampleInBall(c̃)</text><text x="380" y="169" fill="#555">±1 이 τ 개인 희소 다항식</text>
+<text x="130" y="151">z = y + c·s1</text><text x="130" y="169" fill="#555">비밀 s1 이 섞임</text>
+</g>
+<g stroke="#1f4e79" stroke-width="1.5" marker-end="url(#a)" fill="none">
+<line x1="240" y1="70" x2="268" y2="70"/><line x1="490" y1="70" x2="518" y2="70"/>
+<line x1="630" y1="95" x2="630" y2="128"/><line x1="520" y1="155" x2="492" y2="155"/><line x1="270" y1="155" x2="242" y2="155"/>
+<line x1="130" y1="180" x2="130" y2="218"/>
+</g>
+<g stroke="#c0392b" stroke-width="1.6" fill="#fdf1ef">
+<rect x="20" y="220" width="460" height="130" rx="6"/>
+</g>
+<text x="250" y="242" text-anchor="middle" font-weight="bold" fill="#c0392b">거부 검사 — 하나라도 걸리면 κ += ℓ 하고 처음부터</text>
+<g fill="#222">
+<text x="36" y="266">① ‖z‖∞ ≥ γ1 − β  : z 가 s1 정보를 흘림</text>
+<text x="36" y="288">② ‖LowBits(w − c·s2)‖∞ ≥ γ2 − β  : 검증자 쪽 상위 비트가 어긋남</text>
+<text x="36" y="310">③ ‖c·t0‖∞ ≥ γ2  : 힌트로 보정 불가</text>
+<text x="36" y="332">④ 힌트 h 의 1 개수 > ω</text>
+</g>
+<path d="M480,250 C700,250 720,70 742,70" stroke="#c0392b" stroke-width="1.6" fill="none" marker-end="url(#r)" stroke-dasharray="5 3"/>
+<text x="610" y="232" fill="#c0392b">재시도 (평균 4–5회)</text>
+<line x1="250" y1="350" x2="250" y2="388" stroke="#1e8449" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="100" y="390" width="300" height="50" rx="6" fill="#e9f5ee" stroke="#1e8449" stroke-width="1.6"/>
+<text x="250" y="412" text-anchor="middle" fill="#1e8449" font-weight="bold">서명 σ = (c̃, z, h)</text>
+<text x="250" y="430" text-anchor="middle" fill="#555">ML-DSA-65: 3,309 바이트</text>
+<rect x="500" y="300" width="240" height="140" rx="6" fill="#f4eef8" stroke="#6c3483" stroke-width="1.4"/>
+<text x="620" y="322" text-anchor="middle" font-weight="bold" fill="#6c3483">검증</text>
+<g fill="#222"><text x="512" y="346">w1′ = UseHint(h, A·z − c·t1·2^d)</text>
+<text x="512" y="368">‖z‖∞ &lt; γ1 − β 확인</text>
+<text x="512" y="390">c̃ = H(μ ‖ w1′) 인지 비교</text>
+<text x="512" y="414" fill="#555">재시도 없음 · 서명보다 빠름</text></g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" font-family="Pretendard, sans-serif" font-size="12.5">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e79"/></marker></defs>
+<rect width="800" height="470" fill="#fff"/>
+<text x="400" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">크레이트 선택 의사결정 흐름</text>
+<g text-anchor="middle">
+<rect x="280" y="40" width="240" height="36" rx="18" fill="#1f4e79"/><text x="400" y="63" fill="#fff">무엇이 필요한가?</text>
+<rect x="20" y="110" width="200" height="40" rx="5" fill="#eef3f8" stroke="#1f4e79"/><text x="120" y="135">보안 채널(TLS·QUIC)?</text>
+<rect x="300" y="110" width="200" height="40" rx="5" fill="#eef3f8" stroke="#1f4e79"/><text x="400" y="135">프리미티브 직접 사용?</text>
+<rect x="580" y="110" width="200" height="40" rx="5" fill="#eef3f8" stroke="#1f4e79"/><text x="680" y="135">ZK·페어링·연구?</text>
+<rect x="20" y="190" width="200" height="56" rx="5" fill="#1e8449"/><text x="120" y="213" fill="#fff">rustls</text><text x="120" y="232" fill="#fff" font-size="11">+ 공급자 선택(아래)</text>
+<rect x="580" y="190" width="200" height="56" rx="5" fill="#6c3483"/><text x="680" y="213" fill="#fff">arkworks / blst</text><text x="680" y="232" fill="#fff" font-size="11">감사 여부·버전 고정 확인</text>
+<polygon points="400,180 510,215 400,250 290,215" fill="#fdf8e8" stroke="#9a7d0a"/><text x="400" y="212">FIPS 140-3</text><text x="400" y="228">인증 필요?</text>
+<rect x="150" y="290" width="180" height="56" rx="5" fill="#6c3483"/><text x="240" y="313" fill="#fff">aws-lc-rs (fips)</text><text x="240" y="332" fill="#fff" font-size="11">C 툴체인·CMake 필요</text>
+<polygon points="520,280 640,318 520,356 400,318" fill="#fdf8e8" stroke="#9a7d0a"/><text x="520" y="314">no_std·WASM·</text><text x="520" y="330">순수 Rust?</text>
+<rect x="400" y="390" width="180" height="56" rx="5" fill="#1e8449"/><text x="490" y="413" fill="#fff">RustCrypto</text><text x="490" y="432" fill="#fff" font-size="11">감사된 크레이트 우선</text>
+<rect x="610" y="390" width="180" height="56" rx="5" fill="#1f4e79"/><text x="700" y="413" fill="#fff">aws-lc-rs 또는 ring</text><text x="700" y="432" fill="#fff" font-size="11">성능·PQ 지원 비교</text>
+</g>
+<path d="M330,76 L140,108" stroke="#1f4e79" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M400,76 L400,108" stroke="#1f4e79" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M470,76 L660,108" stroke="#1f4e79" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M120,150 L120,188" stroke="#1f4e79" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M680,150 L680,188" stroke="#1f4e79" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M400,150 L400,178" stroke="#1f4e79" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M220,218 L288,216" stroke="#9a7d0a" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#a)"/><text x="228" y="208" font-size="11" fill="#9a7d0a">공급자</text>
+<path d="M340,235 L260,288" stroke="#1f4e79" stroke-width="1.4" marker-end="url(#a)"/><text x="282" y="262" fill="#1e8449">예</text>
+<path d="M455,232 L500,282" stroke="#1f4e79" stroke-width="1.4" marker-end="url(#a)"/><text x="490" y="258" fill="#c0392b">아니오</text>
+<path d="M500,350 L490,388" stroke="#1f4e79" stroke-width="1.4" marker-end="url(#a)"/><text x="475" y="374" fill="#1e8449">예</text>
+<path d="M600,340 L690,388" stroke="#1f4e79" stroke-width="1.4" marker-end="url(#a)"/><text x="655" y="360" fill="#c0392b">아니오</text>
+</svg>

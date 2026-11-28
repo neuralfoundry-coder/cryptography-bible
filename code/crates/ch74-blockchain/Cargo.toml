@@ -1,0 +1,15 @@
+[package]
+name = "ch74-blockchain"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[dependencies]
+sha2 = "0.10"
+sha3 = "0.10"
+k256 = { version = "0.13", features = ["ecdsa", "schnorr", "arithmetic"] }
+rand_core = { version = "0.6", features = ["getrandom"] }
+
+[dev-dependencies]
+hex-literal = "0.4"

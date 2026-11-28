@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" font-family="Pretendard, sans-serif" font-size="12">
+<rect width="720" height="340" fill="#ffffff"/>
+<text x="360" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f4e79">일관성 증명: 크기 3 트리는 크기 7 트리의 접두인가 (RFC 9162 예)</text>
+<g stroke="#888" stroke-width="1.2">
+<line x1="360" y1="62" x2="210" y2="122"/><line x1="360" y1="62" x2="530" y2="122"/>
+<line x1="210" y1="122" x2="130" y2="182"/><line x1="210" y1="122" x2="290" y2="182"/>
+<line x1="530" y1="122" x2="450" y2="182"/><line x1="530" y1="122" x2="640" y2="242"/>
+<line x1="130" y1="182" x2="90" y2="242"/><line x1="130" y1="182" x2="170" y2="242"/>
+<line x1="290" y1="182" x2="250" y2="242"/><line x1="290" y1="182" x2="330" y2="242"/>
+<line x1="450" y1="182" x2="410" y2="242"/><line x1="450" y1="182" x2="490" y2="242"/>
+</g>
+<g>
+<rect x="335" y="48" width="50" height="26" rx="4" fill="#1f4e79"/><text x="360" y="66" text-anchor="middle" fill="#fff">root7</text>
+<rect x="185" y="108" width="50" height="26" rx="4" fill="#eef3f8" stroke="#1f4e79"/><text x="210" y="126" text-anchor="middle">k</text>
+<rect x="505" y="108" width="50" height="26" rx="4" fill="#c0392b"/><text x="530" y="126" text-anchor="middle" fill="#fff">l</text>
+<rect x="105" y="168" width="50" height="26" rx="4" fill="#9a7d0a"/><text x="130" y="186" text-anchor="middle" fill="#fff">g</text>
+<rect x="265" y="168" width="50" height="26" rx="4" fill="#eef3f8" stroke="#1f4e79"/><text x="290" y="186" text-anchor="middle">h</text>
+<rect x="425" y="168" width="50" height="26" rx="4" fill="#eef3f8" stroke="#1f4e79"/><text x="450" y="186" text-anchor="middle">i</text>
+<rect x="65" y="228" width="50" height="26" rx="4" fill="#eef3f8" stroke="#1f4e79"/><text x="90" y="246" text-anchor="middle">a</text>
+<rect x="145" y="228" width="50" height="26" rx="4" fill="#eef3f8" stroke="#1f4e79"/><text x="170" y="246" text-anchor="middle">b</text>
+<rect x="225" y="228" width="50" height="26" rx="4" fill="#1e8449"/><text x="250" y="246" text-anchor="middle" fill="#fff">c</text>
+<rect x="305" y="228" width="50" height="26" rx="4" fill="#c0392b"/><text x="330" y="246" text-anchor="middle" fill="#fff">d</text>
+<rect x="385" y="228" width="50" height="26" rx="4" fill="#eef3f8" stroke="#1f4e79"/><text x="410" y="246" text-anchor="middle">e</text>
+<rect x="465" y="228" width="50" height="26" rx="4" fill="#eef3f8" stroke="#1f4e79"/><text x="490" y="246" text-anchor="middle">f</text>
+<rect x="615" y="228" width="50" height="26" rx="4" fill="#eef3f8" stroke="#1f4e79"/><text x="640" y="246" text-anchor="middle">j</text>
+</g>
+<text x="90" y="272" text-anchor="middle" font-size="10">d0</text><text x="170" y="272" text-anchor="middle" font-size="10">d1</text><text x="250" y="272" text-anchor="middle" font-size="10">d2</text><text x="330" y="272" text-anchor="middle" font-size="10">d3</text><text x="410" y="272" text-anchor="middle" font-size="10">d4</text><text x="490" y="272" text-anchor="middle" font-size="10">d5</text><text x="640" y="272" text-anchor="middle" font-size="10">d6</text>
+<text x="20" y="300">증명 = [ c, d, g, l ].   옛 뿌리: root3 = H(g, c)  ·  새 뿌리: root7 = H(H(g, H(c, d)), l)</text>
+<text x="20" y="322" fill="#555">녹색·황색: 옛 트리를 다시 만드는 재료 / 적색: 새로 붙은 부분을 채우는 재료 — 같은 c, g 가 두 뿌리에 모두 쓰여 과거 변조를 막는다</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" font-family="Pretendard, sans-serif" font-size="12">
+<rect width="720" height="280" fill="#ffffff"/>
+<text x="360" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f4e79">녹색 목록 워터마크: 생성과 탐지</text>
+<rect x="20" y="45" width="150" height="50" rx="6" fill="#eef3f8" stroke="#1f4e79"/>
+<text x="95" y="66" text-anchor="middle">직전 토큰 w(t−1)</text><text x="95" y="84" text-anchor="middle">+ 비밀 키 k</text>
+<line x1="170" y1="70" x2="208" y2="70" stroke="#1f4e79" stroke-width="2"/>
+<rect x="210" y="45" width="120" height="50" rx="6" fill="#eef3f8" stroke="#1f4e79"/>
+<text x="270" y="66" text-anchor="middle">PRF(k, w(t−1))</text><text x="270" y="84" text-anchor="middle">어휘 분할</text>
+<line x1="330" y1="70" x2="368" y2="70" stroke="#1f4e79" stroke-width="2"/>
+<g>
+<rect x="370" y="40" width="80" height="60" fill="#1e8449" opacity="0.85"/><text x="410" y="75" text-anchor="middle" fill="#fff">녹색 γ</text>
+<rect x="450" y="40" width="240" height="60" fill="#c0392b" opacity="0.75"/><text x="570" y="75" text-anchor="middle" fill="#fff">적색 1−γ</text>
+</g>
+<text x="530" y="120" text-anchor="middle">녹색 토큰 로짓에 +δ → 녹색이 더 자주 뽑힘</text>
+<g font-size="13">
+<text x="20" y="160" font-weight="bold">워터마크 문장:</text>
+<rect x="130" y="145" width="50" height="22" fill="#1e8449" opacity="0.8"/><rect x="185" y="145" width="50" height="22" fill="#1e8449" opacity="0.8"/><rect x="240" y="145" width="50" height="22" fill="#c0392b" opacity="0.7"/><rect x="295" y="145" width="50" height="22" fill="#1e8449" opacity="0.8"/><rect x="350" y="145" width="50" height="22" fill="#1e8449" opacity="0.8"/><rect x="405" y="145" width="50" height="22" fill="#1e8449" opacity="0.8"/><rect x="460" y="145" width="50" height="22" fill="#c0392b" opacity="0.7"/><rect x="515" y="145" width="50" height="22" fill="#1e8449" opacity="0.8"/>
+<text x="580" y="161">녹색 6/8</text>
+<text x="20" y="200" font-weight="bold">사람 문장:</text>
+<rect x="130" y="185" width="50" height="22" fill="#c0392b" opacity="0.7"/><rect x="185" y="185" width="50" height="22" fill="#1e8449" opacity="0.8"/><rect x="240" y="185" width="50" height="22" fill="#c0392b" opacity="0.7"/><rect x="295" y="185" width="50" height="22" fill="#c0392b" opacity="0.7"/><rect x="350" y="185" width="50" height="22" fill="#c0392b" opacity="0.7"/><rect x="405" y="185" width="50" height="22" fill="#1e8449" opacity="0.8"/><rect x="460" y="185" width="50" height="22" fill="#c0392b" opacity="0.7"/><rect x="515" y="185" width="50" height="22" fill="#c0392b" opacity="0.7"/>
+<text x="580" y="201">녹색 2/8 ≈ γT</text>
+</g>
+<rect x="20" y="225" width="680" height="40" rx="6" fill="#eef3f8" stroke="#6c3483"/>
+<text x="360" y="250" text-anchor="middle" fill="#6c3483">탐지: z = (|녹색| − γT) / √(Tγ(1−γ)).  키를 가진 자만 계산 가능, 모델 접근 불필요</text>
+</svg>

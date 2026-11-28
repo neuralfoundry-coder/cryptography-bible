@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" font-family="Pretendard, sans-serif">
+<rect width="800" height="360" fill="#fff"/>
+<text x="400" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f4e79">머클 트리와 d2의 포함 증명</text>
+<g font-size="13" text-anchor="middle">
+<rect x="340" y="45" width="120" height="36" rx="5" fill="#1f4e79"/><text x="400" y="68" fill="#fff" font-weight="bold">뿌리 (블록 헤더)</text>
+<rect x="160" y="120" width="120" height="36" rx="5" fill="#fdf2f0" stroke="#c0392b" stroke-width="2"/><text x="220" y="143">H01 (증명)</text>
+<rect x="520" y="120" width="120" height="36" rx="5" fill="#eef3f8" stroke="#1f4e79"/><text x="580" y="143">H23 (계산)</text>
+<rect x="60" y="200" width="110" height="36" rx="5" fill="#eef3f8" stroke="#999"/><text x="115" y="223">H0</text>
+<rect x="250" y="200" width="110" height="36" rx="5" fill="#eef3f8" stroke="#999"/><text x="305" y="223">H1</text>
+<rect x="440" y="200" width="110" height="36" rx="5" fill="#eef7f0" stroke="#1e8449" stroke-width="2"/><text x="495" y="223">H2 (계산)</text>
+<rect x="630" y="200" width="110" height="36" rx="5" fill="#fdf2f0" stroke="#c0392b" stroke-width="2"/><text x="685" y="223">H3 (증명)</text>
+<rect x="60" y="280" width="110" height="32" rx="5" fill="#fff" stroke="#999"/><text x="115" y="301">d0</text>
+<rect x="250" y="280" width="110" height="32" rx="5" fill="#fff" stroke="#999"/><text x="305" y="301">d1</text>
+<rect x="440" y="280" width="110" height="32" rx="5" fill="#1e8449"/><text x="495" y="301" fill="#fff" font-weight="bold">d2 (증명 대상)</text>
+<rect x="630" y="280" width="110" height="32" rx="5" fill="#fff" stroke="#999"/><text x="685" y="301">d3</text>
+</g>
+<g stroke="#888" stroke-width="1.5"><path d="M220 120 L400 81 M580 120 L400 81 M115 200 L220 156 M305 200 L220 156 M495 200 L580 156 M685 200 L580 156 M115 280 V236 M305 280 V236 M495 280 V236 M685 280 V236"/></g>
+<g font-size="12" fill="#333"><text x="20" y="340">잎: H(0x00 || d),  내부: H(0x01 || L || R).  검증자는 d2, H3, H01 만으로 뿌리를 재계산한다 — 증명 크기 log2(n).</text></g>
+</svg>

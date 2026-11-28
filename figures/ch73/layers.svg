@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Pretendard, sans-serif">
+<rect width="800" height="400" fill="#fff"/>
+<text x="200" y="30" text-anchor="middle" font-size="17" font-weight="bold" fill="#c0392b">나쁜 API: 결정을 호출자에게</text>
+<text x="600" y="30" text-anchor="middle" font-size="17" font-weight="bold" fill="#1e8449">좋은 API: 결정을 라이브러리가</text>
+<g font-size="13">
+<rect x="30" y="50" width="340" height="320" rx="6" fill="#fdf2f0" stroke="#c0392b"/>
+<text x="50" y="80" font-weight="bold">encrypt(alg, mode, key, iv, pad, pt)</text>
+<g fill="#333">
+<text x="50" y="112">· 알고리즘 선택: "AES"? "DES"? "RC4"?</text>
+<text x="50" y="140">· 모드 선택: ECB가 기본값</text>
+<text x="50" y="168">· IV/논스: 호출자가 만들고 관리</text>
+<text x="50" y="196">· 키: 바이트 배열, 문자열도 허용</text>
+<text x="50" y="224">· 인증: 별도 MAC을 호출자가 조립</text>
+<text x="50" y="252">· 실패: 반환 코드(-1/0/1) 혼용</text>
+<text x="50" y="280">· 비교: memcmp (시간 누출)</text>
+<text x="50" y="308">· 키 수명: 메모리에 그대로 남음</text>
+</g>
+<text x="200" y="350" text-anchor="middle" fill="#c0392b" font-weight="bold">선택지 8개 × 실수 가능성</text>
+<rect x="430" y="50" width="340" height="320" rx="6" fill="#eef7f0" stroke="#1e8449"/>
+<text x="450" y="80" font-weight="bold">seal(&amp;key, aad, pt) -> SealedBox</text>
+<g fill="#333">
+<text x="450" y="112">· 알고리즘: 고정(XChaCha20-Poly1305)</text>
+<text x="450" y="140">· 모드: 오직 AEAD</text>
+<text x="450" y="168">· 논스: 내부에서 192비트 난수</text>
+<text x="450" y="196">· 키: SecretKey 타입, generate()만</text>
+<text x="450" y="224">· 인증: 항상 포함</text>
+<text x="450" y="252">· 실패: Result&lt;_, OpenError&gt;</text>
+<text x="450" y="280">· 비교: 상수 시간</text>
+<text x="450" y="308">· 키 수명: drop 시 zeroize</text>
+</g>
+<text x="600" y="350" text-anchor="middle" fill="#1e8449" font-weight="bold">선택지 0개 — 컴파일러가 감시</text>
+</g>
+<path d="M375 200 L425 200" stroke="#1f4e79" stroke-width="3"/><path d="M425 200 l-10 -6 v12 z" fill="#1f4e79"/>
+</svg>

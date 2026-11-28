@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 280" font-family="Pretendard, sans-serif" font-size="13">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1f4e79"/></marker></defs>
+<rect width="760" height="280" fill="#fff"/>
+<text x="20" y="24" font-weight="bold" fill="#1f4e79" font-size="15">커버리지 유도 퍼징 (libFuzzer / cargo-fuzz)</text>
+<rect x="30" y="60" width="150" height="56" rx="6" fill="#eef3f8" stroke="#1f4e79"/><text x="105" y="84" text-anchor="middle" font-weight="bold">코퍼스</text><text x="105" y="104" text-anchor="middle" font-size="11">흥미로운 입력 모음</text>
+<rect x="230" y="60" width="150" height="56" rx="6" fill="#eef3f8" stroke="#1f4e79"/><text x="305" y="84" text-anchor="middle" font-weight="bold">변이기</text><text x="305" y="104" text-anchor="middle" font-size="11">비트 뒤집기·접합·사전</text>
+<rect x="430" y="60" width="150" height="56" rx="6" fill="#eef7f0" stroke="#1e8449"/><text x="505" y="84" text-anchor="middle" font-weight="bold">fuzz_target!</text><text x="505" y="104" text-anchor="middle" font-size="11">계측된 대상 코드</text>
+<rect x="430" y="180" width="150" height="56" rx="6" fill="#fbeeee" stroke="#c0392b"/><text x="505" y="204" text-anchor="middle" font-weight="bold" fill="#c0392b">충돌·패닉</text><text x="505" y="224" text-anchor="middle" font-size="11">artifacts/ 에 저장·축소</text>
+<rect x="230" y="180" width="150" height="56" rx="6" fill="#fff8e6" stroke="#9a7d0a"/><text x="305" y="204" text-anchor="middle" font-weight="bold">새 커버리지?</text><text x="305" y="224" text-anchor="middle" font-size="11">SanitizerCoverage</text>
+<g stroke="#1f4e79" stroke-width="1.8" fill="none" marker-end="url(#a)">
+<line x1="180" y1="88" x2="228" y2="88"/><line x1="380" y1="88" x2="428" y2="88"/>
+<line x1="505" y1="116" x2="505" y2="178"/>
+<path d="M430,140 L305,140 L305,178"/>
+<path d="M230,208 L105,208 L105,118"/>
+</g>
+<text x="120" y="200" font-size="11">예 → 코퍼스에 추가</text>
+<text x="600" y="90" font-size="12">초당 수만 회 반복</text>
+<text x="600" y="210" font-size="12">ASan 이 메모리 오류,</text><text x="600" y="228" font-size="12">assert! 가 논리 오류를 잡음</text>
+</svg>

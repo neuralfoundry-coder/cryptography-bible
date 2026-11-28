@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif" font-size="13">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker><marker id="r" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#c0392b"/></marker></defs>
+<rect width="760" height="330" fill="#fff"/>
+<text x="380" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">HMAC-DRBG의 세 연산과 상태 (K, V, 재시드 카운터)</text>
+<g text-anchor="middle">
+<rect x="20" y="50" width="220" height="110" fill="#eef3f8" stroke="#1f4e79"/>
+<text x="130" y="72" font-weight="bold" fill="#1f4e79">Instantiate</text>
+<text x="130" y="94">K = 00…00, V = 01…01</text>
+<text x="130" y="114">Update(엔트로피 ‖ 논스 ‖ 개인화)</text>
+<text x="130" y="134">카운터 = 1</text>
+<rect x="270" y="50" width="220" height="110" fill="#f4ecf7" stroke="#6c3483"/>
+<text x="380" y="72" font-weight="bold" fill="#6c3483">Generate</text>
+<text x="380" y="94">(추가 입력 있으면 Update)</text>
+<text x="380" y="114">V = HMAC(K, V) 반복 → 출력</text>
+<text x="380" y="134">Update(추가 입력), 카운터 += 1</text>
+<rect x="520" y="50" width="220" height="110" fill="#e9f7ef" stroke="#1e8449"/>
+<text x="630" y="72" font-weight="bold" fill="#1e8449">Reseed</text>
+<text x="630" y="94">Update(새 엔트로피 ‖ 추가 입력)</text>
+<text x="630" y="114">카운터 = 1</text>
+<text x="630" y="134">(한도 2^48 전에 반드시)</text>
+<rect x="60" y="190" width="640" height="120" fill="#fdfefe" stroke="#9a7d0a" stroke-dasharray="5,3"/>
+<text x="380" y="210" font-weight="bold" fill="#9a7d0a">Update(data)</text>
+<rect x="90" y="225" width="250" height="30" fill="#fff" stroke="#1f4e79"/><text x="215" y="245">K = HMAC(K, V ‖ 0x00 ‖ data)</text>
+<rect x="400" y="225" width="160" height="30" fill="#fff" stroke="#1f4e79"/><text x="480" y="245">V = HMAC(K, V)</text>
+<rect x="90" y="270" width="250" height="30" fill="#fff" stroke="#1f4e79"/><text x="215" y="290">K = HMAC(K, V ‖ 0x01 ‖ data)</text>
+<rect x="400" y="270" width="160" height="30" fill="#fff" stroke="#1f4e79"/><text x="480" y="290">V = HMAC(K, V)</text>
+<text x="640" y="270" font-size="12" fill="#c0392b">data 가 비면</text>
+<text x="640" y="287" font-size="12" fill="#c0392b">둘째 줄 생략</text>
+</g>
+<g stroke="#1f4e79" marker-end="url(#a)"><line x1="240" y1="105" x2="268" y2="105"/><line x1="340" y1="240" x2="398" y2="240"/><line x1="480" y1="255" x2="215" y2="268"/><line x1="340" y1="285" x2="398" y2="285"/></g>
+<path d="M630,160 C630,180 420,175 400,162" fill="none" stroke="#1e8449" marker-end="url(#a)"/>
+</svg>

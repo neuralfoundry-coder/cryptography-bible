@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Pretendard, sans-serif" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e79"/></marker></defs>
+<rect width="800" height="400" fill="#fff"/>
+<text x="400" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">X-Wing 캡슐화와 결합기</text>
+<rect x="20" y="50" width="200" height="44" rx="6" fill="#eef3f8" stroke="#1f4e79"/><text x="120" y="70" text-anchor="middle">수신자 공개 키 pk</text><text x="120" y="87" text-anchor="middle" font-size="11">pk_M (1184 B) ‖ pk_X (32 B)</text>
+<rect x="290" y="110" width="200" height="50" rx="6" fill="#1f4e79"/><text x="390" y="132" text-anchor="middle" fill="#fff">ML-KEM-768.Encaps(pk_M)</text><text x="390" y="150" text-anchor="middle" fill="#fff" font-size="11">격자: 양자 내성</text>
+<rect x="290" y="200" width="200" height="50" rx="6" fill="#1e8449"/><text x="390" y="222" text-anchor="middle" fill="#fff">X25519(ek_X, pk_X)</text><text x="390" y="240" text-anchor="middle" fill="#fff" font-size="11">타원곡선: 오래 검증됨</text>
+<path d="M120,94 L120,135 L288,135" fill="none" stroke="#1f4e79" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M120,94 L120,225 L288,225" fill="none" stroke="#1f4e79" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="560" y="122" fill="#1f4e79">ct_M (1088 B)</text><text x="560" y="150">ss_M</text>
+<text x="560" y="212" fill="#1e8449">ct_X (32 B)</text><text x="560" y="240">ss_X</text>
+<path d="M490,118 L555,118" stroke="#1f4e79" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M490,146 L555,146" stroke="#1f4e79" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M490,208 L555,208" stroke="#1f4e79" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M490,236 L555,236" stroke="#1f4e79" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="190" y="300" width="420" height="56" rx="6" fill="#fdf2f0" stroke="#c0392b" stroke-width="1.5"/>
+<text x="400" y="322" text-anchor="middle" font-weight="bold" fill="#c0392b">SHA3-256( ss_M ‖ ss_X ‖ ct_X ‖ pk_X ‖ "\./" "/^\" )</text>
+<text x="400" y="343" text-anchor="middle" font-size="11">ct_M 은 넣지 않는다: ML-KEM 자체가 암호문에 결속(FO 변환)</text>
+<path d="M590,150 C700,170 700,290 560,300" fill="none" stroke="#1f4e79" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M590,240 C650,260 650,280 520,300" fill="none" stroke="#1f4e79" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M120,94 L120,290 L250,300" fill="none" stroke="#9a7d0a" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#a)"/>
+<text x="40" y="280" fill="#9a7d0a" font-size="11">pk_X 도 결속</text>
+<rect x="290" y="370" width="220" height="24" rx="4" fill="#eef3f8" stroke="#1f4e79"/><text x="400" y="387" text-anchor="middle">공유 비밀 ss (32 B), ct = ct_M ‖ ct_X</text>
+<path d="M400,356 L400,368" stroke="#1f4e79" stroke-width="1.5" marker-end="url(#a)"/>
+</svg>

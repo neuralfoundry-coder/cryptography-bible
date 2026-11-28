@@ -56,27 +56,31 @@ pub struct Report {
 }
 
 /// 두 클래스(고정/무작위) 입력으로 f 를 n 번 측정한다.
-/// 클래스는 매 측정마다 무작위로 골라 드리프트를 섞는다.
+/// 입력은 측정 전에 모두 만들어 둔다(하네스 잡음 제거).
+/// 클래스는 무작위로 섞어 시간에 따른 드리프트를 상쇄한다.
 pub fn measure<F>(n: usize, seed: u64, mut f: F) -> Report
 where
     F: FnMut(&[u8; 32]) -> bool,
 {
     let mut rng = Rng::new(seed);
-    let fixed = [0u8; 32];
-    let mut data: Vec<(usize, f64)> = Vec::with_capacity(n);
+    let mut inputs: Vec<(usize, [u8; 32])> = Vec::with_capacity(n);
     for _ in 0..n {
         let class = (rng.next() & 1) as usize;
-        let mut input = fixed;
+        let mut input = [0u8; 32];
         if class == 1 {
             for b in input.iter_mut() {
                 *b = rng.next() as u8;
             }
         }
+        inputs.push((class, input));
+    }
+    let mut data: Vec<(usize, f64)> = Vec::with_capacity(n);
+    for (class, input) in &inputs {
         let t0 = Instant::now();
-        let r = f(&input);
+        let r = f(input);
         let dt = t0.elapsed().as_nanos() as f64;
         core::hint::black_box(r);
-        data.push((class, dt));
+        data.push((*class, dt));
     }
     analyze(&data)
 }

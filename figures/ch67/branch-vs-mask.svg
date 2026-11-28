@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Pretendard, sans-serif" font-size="13">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker>
+<marker id="r" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#c0392b"/></marker></defs>
+<rect width="760" height="300" fill="#fff"/>
+<text x="190" y="24" text-anchor="middle" font-size="15" font-weight="bold" fill="#c0392b">분기로 선택: 제어 흐름이 비밀을 따른다</text>
+<text x="570" y="24" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e8449">마스크로 선택: 같은 명령열</text>
+<line x1="380" y1="40" x2="380" y2="290" stroke="#ccc" stroke-dasharray="4 4"/>
+<g text-anchor="middle">
+<rect x="120" y="45" width="140" height="34" rx="4" fill="#fdedec" stroke="#c0392b"/><text x="190" y="67">if secret_bit</text>
+<rect x="30" y="125" width="130" height="40" fill="#eef3f8" stroke="#1f4e79"/><text x="95" y="150">r = a (경로 A)</text>
+<rect x="220" y="125" width="130" height="40" fill="#eef3f8" stroke="#1f4e79"/><text x="285" y="143">r = b; 추가 작업</text><text x="285" y="159" font-size="11">(경로 B)</text>
+<rect x="120" y="215" width="140" height="34" rx="4" fill="#fff" stroke="#1f4e79"/><text x="190" y="237">return r</text>
+<text x="190" y="280" fill="#c0392b" font-size="12">시간·분기 예측기·명령 캐시가 비트를 드러낸다</text>
+<rect x="410" y="45" width="320" height="32" fill="#e9f7ef" stroke="#1e8449"/><text x="570" y="66">m = 0 − bit   (0x00…0 또는 0xFF…F)</text>
+<rect x="410" y="95" width="320" height="32" fill="#e9f7ef" stroke="#1e8449"/><text x="570" y="116">t = a XOR b</text>
+<rect x="410" y="145" width="320" height="32" fill="#e9f7ef" stroke="#1e8449"/><text x="570" y="166">t = t AND m</text>
+<rect x="410" y="195" width="320" height="32" fill="#e9f7ef" stroke="#1e8449"/><text x="570" y="216">r = b XOR t</text>
+<text x="570" y="262" fill="#1e8449" font-size="12">bit 이 무엇이든 같은 네 명령, 같은 메모리 접근</text>
+<text x="570" y="280" fill="#6c3483" font-size="12">단, 컴파일러가 이를 다시 분기로 바꾸지 않아야 한다</text>
+</g>
+<line x1="170" y1="79" x2="100" y2="123" stroke="#c0392b" marker-end="url(#r)"/><text x="115" y="100" fill="#c0392b">1</text>
+<line x1="210" y1="79" x2="280" y2="123" stroke="#c0392b" marker-end="url(#r)"/><text x="262" y="100" fill="#c0392b">0</text>
+<line x1="95" y1="165" x2="170" y2="213" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="285" y1="165" x2="210" y2="213" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="570" y1="77" x2="570" y2="93" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="570" y1="127" x2="570" y2="143" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="570" y1="177" x2="570" y2="193" stroke="#1f4e79" marker-end="url(#a)"/>
+</svg>

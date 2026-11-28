@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Pretendard, sans-serif" font-size="13">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker><marker id="r" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#c0392b"/></marker></defs>
+<rect width="760" height="300" fill="#fff"/>
+<text x="380" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">봉투 암호화와 키 순환(rewrap)</text>
+<g text-anchor="middle">
+<rect x="20" y="50" width="200" height="200" fill="#eef3f8" stroke="#1f4e79" stroke-dasharray="6,3"/><text x="120" y="70" font-weight="bold" fill="#1f4e79">KMS / HSM 경계</text>
+<rect x="40" y="90" width="160" height="34" fill="#fef9e7" stroke="#9a7d0a"/><text x="120" y="112">KEK v1 (비활성화)</text>
+<rect x="40" y="140" width="160" height="34" fill="#e9f7ef" stroke="#1e8449"/><text x="120" y="162">KEK v2 (활성, primary)</text>
+<text x="120" y="200" font-size="11">키 재료는 경계 밖으로</text><text x="120" y="216" font-size="11">나가지 않는다</text>
+<rect x="300" y="60" width="150" height="40" fill="#fdf2e9" stroke="#9a7d0a"/><text x="375" y="85">DEK (레코드마다)</text>
+<rect x="540" y="50" width="200" height="150" fill="#fff" stroke="#555"/><text x="640" y="70" font-weight="bold">저장되는 봉투</text>
+<rect x="555" y="82" width="170" height="28" fill="#f4ecf7" stroke="#6c3483"/><text x="640" y="101">kek_id = orders/v2</text>
+<rect x="555" y="116" width="170" height="28" fill="#fdedec" stroke="#c0392b"/><text x="640" y="135">wrapped DEK (48 B)</text>
+<rect x="555" y="150" width="170" height="40" fill="#e9f7ef" stroke="#1e8449"/><text x="640" y="168">암호문 + 태그</text><text x="640" y="183" font-size="11">(순환 때 바뀌지 않음)</text>
+<text x="375" y="140" font-size="12">AES-GCM(DEK, 데이터, AAD)</text>
+<text x="380" y="230" font-size="12" fill="#c0392b">rewrap: v1 로 풀고 v2 로 다시 감싼다 — 48바이트만 다시 씀</text>
+<text x="380" y="275" font-size="12" fill="#555">데이터가 수 TB 여도 순환 비용은 "레코드 수 × 작은 KMS 호출"이다.</text>
+</g>
+<g stroke="#1f4e79" marker-end="url(#a)"><line x1="450" y1="80" x2="553" y2="128"/><line x1="375" y1="100" x2="553" y2="168"/><line x1="200" y1="157" x2="300" y2="90"/></g>
+<path d="M200,107 C300,240 480,250 553,130" fill="none" stroke="#c0392b" stroke-dasharray="5,3" marker-end="url(#r)"/>
+</svg>

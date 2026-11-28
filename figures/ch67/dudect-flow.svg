@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 230" font-family="Pretendard, sans-serif" font-size="13">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker></defs>
+<rect width="760" height="230" fill="#fff"/>
+<text x="380" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f4e79">dudect 측정 파이프라인 (이 장의 하네스)</text>
+<g text-anchor="middle">
+<rect x="15" y="45" width="135" height="70" fill="#fdf2e9" stroke="#9a7d0a"/><text x="82" y="70">① 입력 미리 생성</text><text x="82" y="90" font-size="11">고정 클래스 0</text><text x="82" y="105" font-size="11">무작위 클래스 1</text>
+<rect x="165" y="45" width="135" height="70" fill="#f4ecf7" stroke="#6c3483"/><text x="232" y="70">② 순서 섞기</text><text x="232" y="90" font-size="11">클래스를 무작위로</text><text x="232" y="105" font-size="11">교차 배치</text>
+<rect x="315" y="45" width="135" height="70" fill="#eef3f8" stroke="#1f4e79"/><text x="382" y="70">③ 측정</text><text x="382" y="90" font-size="11">Instant / 사이클</text><text x="382" y="105" font-size="11">반복으로 해상도 확보</text>
+<rect x="465" y="45" width="135" height="70" fill="#eef3f8" stroke="#1f4e79"/><text x="532" y="70">④ 전처리</text><text x="532" y="90" font-size="11">상위 백분위 자르기</text><text x="532" y="105" font-size="11">(인터럽트 제거)</text>
+<rect x="615" y="45" width="130" height="70" fill="#e9f7ef" stroke="#1e8449"/><text x="680" y="70">⑤ 웰치 t-검정</text><text x="680" y="90" font-size="11">|t| &gt; 4.5 이면</text><text x="680" y="105" font-size="11">누출 의심</text>
+<rect x="60" y="150" width="640" height="60" fill="#fdedec" stroke="#c0392b"/>
+<text x="380" y="173">흔한 실수: ③ 안에서 입력을 만든다 → 클래스 1만 난수 생성 비용이 섞여 거짓 양성</text>
+<text x="380" y="195">해상도보다 짧은 함수를 한 번만 잰다 → 차이가 타이머 눈금에 묻혀 거짓 음성</text>
+</g>
+<line x1="150" y1="80" x2="163" y2="80" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="300" y1="80" x2="313" y2="80" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="450" y1="80" x2="463" y2="80" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="600" y1="80" x2="613" y2="80" stroke="#1f4e79" marker-end="url(#a)"/>
+</svg>

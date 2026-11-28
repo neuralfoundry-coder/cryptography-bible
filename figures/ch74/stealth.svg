@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" font-family="Pretendard, sans-serif">
+<rect width="800" height="380" fill="#fff"/>
+<text x="400" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f4e79">이중 키 스텔스 주소 프로토콜</text>
+<g font-size="13">
+<rect x="20" y="45" width="230" height="300" rx="6" fill="#eef3f8" stroke="#1f4e79"/>
+<text x="135" y="70" text-anchor="middle" font-weight="bold">송신자 앨리스</text>
+<text x="35" y="105">1. 메타 주소 (S, V) 읽기</text>
+<text x="35" y="135">2. 임시 키 r, R = rG</text>
+<text x="35" y="165">3. 공유 비밀 Q = rV</text>
+<text x="35" y="195">4. h = H(Q)</text>
+<text x="35" y="225">5. P = S + hG</text>
+<text x="35" y="255">6. P 로 송금, R 공시</text>
+<rect x="285" y="45" width="230" height="300" rx="6" fill="#fbf6e6" stroke="#9a7d0a"/>
+<text x="400" y="70" text-anchor="middle" font-weight="bold">공개 원장</text>
+<rect x="305" y="150" width="190" height="60" rx="4" fill="#fff" stroke="#9a7d0a"/>
+<text x="400" y="175" text-anchor="middle">거래: → 주소 P</text><text x="400" y="197" text-anchor="middle">공지: R (임시 공개키)</text>
+<text x="400" y="260" text-anchor="middle" font-size="12" fill="#555">관찰자에게 P 는 처음 보는 주소,</text>
+<text x="400" y="278" text-anchor="middle" font-size="12" fill="#555">S·V 와의 연결고리가 없다</text>
+<rect x="550" y="45" width="230" height="300" rx="6" fill="#eef7f0" stroke="#1e8449"/>
+<text x="665" y="70" text-anchor="middle" font-weight="bold">수신자 밥 (s, v)</text>
+<text x="565" y="105">1. 모든 R 스캔</text>
+<text x="565" y="135">2. Q' = vR (= rV)</text>
+<text x="565" y="165">3. S + H(Q')G == P ?</text>
+<text x="565" y="195">4. 일치 → 내 돈</text>
+<text x="565" y="225">5. 개인키 p = s + H(Q')</text>
+<text x="565" y="255" font-size="12" fill="#555">v 만 있으면 스캔 가능</text>
+<text x="565" y="273" font-size="12" fill="#555">(열람 키 위임), 지출엔 s 필요</text>
+</g>
+<g stroke="#1f4e79" stroke-width="2"><path d="M250 180 H300"/><path d="M500 180 H545"/></g>
+<path d="M305 180 l-10 -6 v12z M550 180 l-10 -6 v12z" fill="#1f4e79"/>
+<text x="400" y="368" text-anchor="middle" font-size="12">ECDH 성질 vR = v(rG) = r(vG) = rV 가 핵심이다.</text>
+</svg>

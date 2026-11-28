@@ -1,0 +1,12 @@
+[package]
+name = "ch78-timelock"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[dependencies]
+sha2 = "0.10"
+num-bigint = "0.4"
+num-traits = "0.2"
+num-integer = "0.1"

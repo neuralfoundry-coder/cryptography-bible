@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" font-family="Pretendard, sans-serif" font-size="13">
+<rect width="720" height="360" fill="#ffffff"/>
+<text x="360" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">쌍별 마스킹: 더하면 마스크가 상쇄된다</text>
+<g>
+<rect x="20" y="50" width="200" height="70" rx="6" fill="#eef3f8" stroke="#1f4e79"/>
+<text x="120" y="75" text-anchor="middle" font-weight="bold">클라이언트 1</text>
+<text x="120" y="100" text-anchor="middle">y1 = x1 + m12 + m13</text>
+<rect x="20" y="145" width="200" height="70" rx="6" fill="#eef3f8" stroke="#1f4e79"/>
+<text x="120" y="170" text-anchor="middle" font-weight="bold">클라이언트 2</text>
+<text x="120" y="195" text-anchor="middle">y2 = x2 − m12 + m23</text>
+<rect x="20" y="240" width="200" height="70" rx="6" fill="#eef3f8" stroke="#1f4e79"/>
+<text x="120" y="265" text-anchor="middle" font-weight="bold">클라이언트 3</text>
+<text x="120" y="290" text-anchor="middle">y3 = x3 − m13 − m23</text>
+</g>
+<g stroke="#9a7d0a" stroke-dasharray="4 3" fill="none" stroke-width="1.5">
+<path d="M220 95 Q260 140 220 180"/><path d="M220 105 Q300 190 220 275"/><path d="M220 190 Q260 235 220 280"/>
+</g>
+<text x="262" y="140" fill="#9a7d0a" font-size="11">m12</text>
+<text x="300" y="195" fill="#9a7d0a" font-size="11">m13</text>
+<text x="262" y="240" fill="#9a7d0a" font-size="11">m23</text>
+<text x="250" y="335" fill="#9a7d0a" font-size="11">mij = PRG(DH(ski, pkj)) — 두 사람만 아는 공유 시드</text>
+<g stroke="#1f4e79" stroke-width="2" fill="none">
+<line x1="330" y1="85" x2="460" y2="170"/><line x1="330" y1="180" x2="460" y2="180"/><line x1="330" y1="275" x2="460" y2="190"/>
+<path d="M452 162 L462 171 L449 174" /><path d="M450 175 L462 180 L450 185"/><path d="M449 186 L462 189 L452 198"/>
+</g>
+<rect x="465" y="120" width="235" height="120" rx="8" fill="#ffffff" stroke="#c0392b" stroke-width="2"/>
+<text x="582" y="146" text-anchor="middle" font-weight="bold" fill="#c0392b">서버(집계자)</text>
+<text x="582" y="172" text-anchor="middle">개별 yi 는 균등 난수처럼 보임</text>
+<text x="582" y="198" text-anchor="middle">y1 + y2 + y3</text>
+<text x="582" y="222" text-anchor="middle" font-weight="bold" fill="#1e8449">= x1 + x2 + x3</text>
+</svg>

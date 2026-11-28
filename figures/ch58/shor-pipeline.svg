@@ -14,8 +14,8 @@
 </g>
 <text x="110" y="82" text-anchor="middle">무작위 a &lt; N 선택</text><text x="110" y="100" text-anchor="middle" font-size="11">gcd(a, N) &gt; 1 이면 끝</text>
 <text x="110" y="162" text-anchor="middle">레지스터 크기</text><text x="110" y="180" text-anchor="middle" font-size="11">Q = 2^t ≥ N²</text>
-<text x="370" y="85" text-anchor="middle">① 아다마르: Σ |x⟩ 균등 중첩</text>
-<text x="370" y="140" text-anchor="middle">② 모듈러 거듭제곱 |x⟩|a^x mod N⟩</text>
+<text x="370" y="85" text-anchor="middle">① 아다마르: 모든 x 의 균등 중첩</text>
+<text x="370" y="140" text-anchor="middle">② 모듈러 거듭제곱: x → a^x mod N</text>
 <text x="370" y="195" text-anchor="middle">③ 역 QFT: 주기 r 을 위상으로</text>
 <text x="370" y="250" text-anchor="middle">④ 측정 → y ≈ k·Q / r</text>
 <text x="630" y="82" text-anchor="middle">연분수로 y/Q ≈ k/r</text><text x="630" y="100" text-anchor="middle" font-size="11">→ 주기 r 후보</text>

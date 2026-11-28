@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" font-family="Pretendard, sans-serif" font-size="13">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker>
+<marker id="r" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#c0392b"/></marker></defs>
+<rect width="760" height="250" fill="#fff"/>
+<text x="380" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f4e79">타입 상태로 막는 실수: 키 도출과 논스 소비</text>
+<g text-anchor="middle">
+<rect x="20" y="50" width="170" height="50" rx="6" fill="#fdf2e9" stroke="#9a7d0a"/><text x="105" y="71">KeyMaterial&lt;Fresh&gt;</text><text x="105" y="89" font-size="11">ECDH 공유 비밀</text>
+<rect x="290" y="50" width="180" height="50" rx="6" fill="#e9f7ef" stroke="#1e8449"/><text x="380" y="71">KeyMaterial&lt;Derived&gt;</text><text x="380" y="89" font-size="11">as_aead_key() 허용</text>
+<rect x="570" y="50" width="170" height="50" rx="6" fill="#eef3f8" stroke="#1f4e79"/><text x="655" y="71">SealingKey</text><text x="655" y="89" font-size="11">키 + NonceSequence</text>
+<text x="240" y="68" font-size="12">derive(self)</text>
+<text x="520" y="68" font-size="12">new</text>
+<rect x="20" y="140" width="170" height="40" fill="#fdedec" stroke="#c0392b"/><text x="105" y="165">Fresh 로 암호화 → 컴파일 오류</text>
+<rect x="290" y="140" width="180" height="40" fill="#f4ecf7" stroke="#6c3483"/><text x="380" y="158">advance(&amp;mut self)</text><text x="380" y="174" font-size="11">Nonce 0, 1, 2, … (Clone 없음)</text>
+<rect x="570" y="140" width="170" height="40" fill="#e9f7ef" stroke="#1e8449"/><text x="655" y="158">seal(&amp;mut self, …)</text><text x="655" y="174" font-size="11">Nonce 를 이동으로 소비</text>
+<text x="380" y="225" fill="#9a7d0a">카운터가 u64 끝에 닿으면 advance 는 None → 봉인 거부 (순환 재사용 불가)</text>
+</g>
+<line x1="190" y1="75" x2="288" y2="75" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="470" y1="75" x2="568" y2="75" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="105" y1="100" x2="105" y2="138" stroke="#c0392b" stroke-dasharray="4 3" marker-end="url(#r)"/>
+<line x1="655" y1="100" x2="470" y2="150" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="470" y1="165" x2="568" y2="165" stroke="#1f4e79" marker-end="url(#a)"/>
+</svg>

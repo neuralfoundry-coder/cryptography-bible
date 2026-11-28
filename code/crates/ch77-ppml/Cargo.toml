@@ -1,0 +1,9 @@
+[package]
+name = "ch77-ppml"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[dependencies]
+sha2 = "0.10"

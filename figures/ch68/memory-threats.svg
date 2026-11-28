@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif" font-size="13">
+<defs><marker id="r" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#c0392b"/></marker></defs>
+<rect width="760" height="360" fill="#fff"/>
+<text x="380" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f4e79">비밀 키 한 개가 남기는 사본들과 유출 경로</text>
+<rect x="20" y="40" width="440" height="300" fill="#eef3f8" stroke="#1f4e79"/>
+<text x="240" y="60" text-anchor="middle" font-weight="bold" fill="#1f4e79">프로세스 가상 메모리</text>
+<g text-anchor="middle">
+<rect x="40" y="75" width="190" height="50" fill="#fff" stroke="#1f4e79"/><text x="135" y="96">레지스터 / SIMD</text><text x="135" y="113" font-size="11">문맥 교환 시 커널이 저장</text>
+<rect x="250" y="75" width="190" height="50" fill="#fff" stroke="#1f4e79"/><text x="345" y="96">스택 프레임</text><text x="345" y="113" font-size="11">이동(move)마다 복사본</text>
+<rect x="40" y="140" width="190" height="50" fill="#fff" stroke="#1f4e79"/><text x="135" y="161">힙: 현재 버퍼</text><text x="135" y="178" font-size="11">zeroize 대상</text>
+<rect x="250" y="140" width="190" height="50" fill="#fdedec" stroke="#c0392b"/><text x="345" y="161">힙: 재할당 전 옛 버퍼</text><text x="345" y="178" font-size="11">Vec 성장·String push</text>
+<rect x="40" y="205" width="190" height="50" fill="#fdedec" stroke="#c0392b"/><text x="135" y="226">해제된 청크</text><text x="135" y="243" font-size="11">다음 malloc 이 받아 감</text>
+<rect x="250" y="205" width="190" height="50" fill="#fdedec" stroke="#c0392b"/><text x="345" y="226">로그·포맷 문자열</text><text x="345" y="243" font-size="11">Debug 출력, 오류 메시지</text>
+<rect x="40" y="270" width="400" height="55" fill="#e9f7ef" stroke="#1e8449"/><text x="240" y="292">mlock 된 전용 페이지 (+ MADV_DONTDUMP, 가드 페이지)</text><text x="240" y="311" font-size="11">비밀을 한 곳에만 두고 드롭 시 지운다</text>
+<rect x="540" y="45" width="200" height="46" fill="#fdf2e9" stroke="#9a7d0a"/><text x="640" y="65">스왑 파일/파티션</text><text x="640" y="82" font-size="11">메모리 압박 시 페이지 아웃</text>
+<rect x="540" y="105" width="200" height="46" fill="#fdf2e9" stroke="#9a7d0a"/><text x="640" y="125">최대 절전 이미지</text><text x="640" y="142" font-size="11">RAM 전체를 디스크로</text>
+<rect x="540" y="165" width="200" height="46" fill="#fdf2e9" stroke="#9a7d0a"/><text x="640" y="185">코어 덤프 / 크래시 리포트</text><text x="640" y="202" font-size="11">외부 서버로 업로드되기도</text>
+<rect x="540" y="225" width="200" height="46" fill="#fdf2e9" stroke="#9a7d0a"/><text x="640" y="245">다른 프로세스</text><text x="640" y="262" font-size="11">ptrace, /proc/pid/mem</text>
+<rect x="540" y="285" width="200" height="46" fill="#fdf2e9" stroke="#9a7d0a"/><text x="640" y="305">물리 공격</text><text x="640" y="322" font-size="11">콜드 부트, DMA</text>
+</g>
+<line x1="440" y1="165" x2="538" y2="70" stroke="#c0392b" marker-end="url(#r)"/>
+<line x1="440" y1="170" x2="538" y2="128" stroke="#c0392b" marker-end="url(#r)"/>
+<line x1="440" y1="230" x2="538" y2="188" stroke="#c0392b" marker-end="url(#r)"/>
+<line x1="440" y1="100" x2="538" y2="248" stroke="#c0392b" marker-end="url(#r)"/>
+<line x1="440" y1="300" x2="538" y2="308" stroke="#c0392b" marker-end="url(#r)"/>
+</svg>

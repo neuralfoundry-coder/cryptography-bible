@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Pretendard, sans-serif">
+<rect width="800" height="400" fill="#fff"/>
+<text x="400" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f4e79">롤업 구조: 실행은 L2, 데이터와 정산은 L1</text>
+<g font-size="13" text-anchor="middle">
+<rect x="20" y="50" width="760" height="140" rx="6" fill="#eef3f8" stroke="#1f4e79"/>
+<text x="70" y="75" font-weight="bold">L2</text>
+<rect x="50" y="95" width="120" height="60" rx="4" fill="#fff" stroke="#999"/><text x="110" y="120">사용자 거래</text><text x="110" y="140" font-size="11">tx1 ... txN</text>
+<rect x="220" y="95" width="140" height="60" rx="4" fill="#fff" stroke="#1f4e79"/><text x="290" y="120">시퀀서</text><text x="290" y="140" font-size="11">순서 결정·실행</text>
+<rect x="410" y="95" width="150" height="60" rx="4" fill="#fff" stroke="#1f4e79"/><text x="485" y="115">새 상태 뿌리</text><text x="485" y="135" font-size="11">상태 머클 트리</text><text x="485" y="150" font-size="11">root_old → root_new</text>
+<rect x="610" y="85" width="150" height="40" rx="4" fill="#eef7f0" stroke="#1e8449"/><text x="685" y="110">증명자 (ZK)</text>
+<rect x="610" y="130" width="150" height="40" rx="4" fill="#fbf6e6" stroke="#9a7d0a"/><text x="685" y="155">검증자 (낙관적)</text>
+<rect x="20" y="240" width="760" height="140" rx="6" fill="#fdf2f0" stroke="#c0392b"/>
+<text x="70" y="265" font-weight="bold">L1</text>
+<rect x="50" y="285" width="200" height="70" rx="4" fill="#fff" stroke="#c0392b"/><text x="150" y="312">데이터 가용성</text><text x="150" y="332" font-size="11">calldata / 블롭(EIP-4844)</text><text x="150" y="347" font-size="11">KZG 커밋먼트</text>
+<rect x="290" y="285" width="200" height="70" rx="4" fill="#fff" stroke="#c0392b"/><text x="390" y="312">롤업 컨트랙트</text><text x="390" y="332" font-size="11">상태 뿌리 기록</text>
+<rect x="530" y="285" width="230" height="70" rx="4" fill="#fff" stroke="#c0392b"/><text x="645" y="307">ZK: 유효성 증명 즉시 검증</text><text x="645" y="327">낙관적: 이의 기간(약 7일)</text><text x="645" y="347" font-size="11">사기 증명 → 상태 되돌림</text>
+</g>
+<g stroke="#1f4e79" stroke-width="2" fill="none"><path d="M170 125 H215 M360 125 H405 M560 125 H605 M290 155 V280 M485 155 V280 M685 170 V280"/></g>
+<path d="M215 125 l-10 -6 v12z M405 125 l-10 -6 v12z M605 125 l-10 -6 v12z M290 280 l-6 -10 h12z M485 280 l-6 -10 h12z M685 280 l-6 -10 h12z" fill="#1f4e79"/>
+<g font-size="11" fill="#333"><text x="295" y="220">거래 데이터 게시</text><text x="490" y="220">상태 뿌리 제출</text><text x="690" y="220">증명 / 이의</text></g>
+</svg>

@@ -13,9 +13,10 @@
 <line x1="530" y1="136" x2="568" y2="136" stroke="#1f4e79" marker-end="url(#a)"/><text x="549" y="128" text-anchor="middle">c'</text>
 <polygon points="610,106 650,136 610,166 570,136" fill="#fff" stroke="#c0392b" stroke-width="2"/>
 <text x="610" y="141" text-anchor="middle" font-size="12" fill="#c0392b">c'=c?</text>
-<path d="M55,146 L55,250 L605,250" fill="none" stroke="#9a7d0a" marker-end="url(#a)"/>
+<path d="M55,146 L55,250 L610,250 L610,170" fill="none" stroke="#9a7d0a" marker-end="url(#a)"/>
 <text x="250" y="243" fill="#9a7d0a">c 를 비교에 사용</text>
-<line x1="610" y1="166" x2="610" y2="245" stroke="#9a7d0a"/>
+<line x1="530" y1="77" x2="598" y2="116" stroke="#1e8449" marker-end="url(#a)"/>
+<line x1="530" y1="197" x2="598" y2="156" stroke="#c0392b" marker-end="url(#a)"/>
 <rect x="420" y="60" width="110" height="34" fill="#e9f7ef" stroke="#1e8449"/><text x="475" y="82" text-anchor="middle">K'</text>
 <rect x="420" y="180" width="110" height="34" fill="#fdecea" stroke="#c0392b"/><text x="475" y="202" text-anchor="middle">K̄ = J(z || c)</text>
 <line x1="650" y1="136" x2="690" y2="136" stroke="#1f4e79" marker-end="url(#a)"/>

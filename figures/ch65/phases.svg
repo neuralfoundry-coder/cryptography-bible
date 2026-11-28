@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" font-family="Pretendard, sans-serif" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e79"/></marker></defs>
+<rect width="800" height="220" fill="#fff"/>
+<text x="400" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">조직 마이그레이션의 다섯 단계</text>
+<g text-anchor="middle">
+<rect x="15" y="50" width="140" height="90" rx="8" fill="#1f4e79"/><text x="85" y="80" fill="#fff" font-weight="bold">1. 발견</text><text x="85" y="102" fill="#fff" font-size="11">인벤토리·CBOM</text><text x="85" y="118" fill="#fff" font-size="11">의존성 지도</text>
+<rect x="170" y="50" width="140" height="90" rx="8" fill="#6c3483"/><text x="240" y="80" fill="#fff" font-weight="bold">2. 평가</text><text x="240" y="102" fill="#fff" font-size="11">비밀 수명 x</text><text x="240" y="118" fill="#fff" font-size="11">이행 시간 y</text>
+<rect x="325" y="50" width="140" height="90" rx="8" fill="#9a7d0a"/><text x="395" y="80" fill="#fff" font-weight="bold">3. 우선순위</text><text x="395" y="102" fill="#fff" font-size="11">HNDL 노출 키교환</text><text x="395" y="118" fill="#fff" font-size="11">→ 장수명 서명</text>
+<rect x="480" y="50" width="140" height="90" rx="8" fill="#1e8449"/><text x="550" y="80" fill="#fff" font-weight="bold">4. 하이브리드 배치</text><text x="550" y="102" fill="#fff" font-size="11">X25519MLKEM768</text><text x="550" y="118" fill="#fff" font-size="11">민첩성 확보</text>
+<rect x="635" y="50" width="150" height="90" rx="8" fill="#c0392b"/><text x="710" y="80" fill="#fff" font-weight="bold">5. 고전 제거</text><text x="710" y="102" fill="#fff" font-size="11">순수 PQ 또는</text><text x="710" y="118" fill="#fff" font-size="11">하이브리드 유지 결정</text>
+</g>
+<path d="M155,95 L168,95" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/><path d="M310,95 L323,95" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/><path d="M465,95 L478,95" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/><path d="M620,95 L633,95" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<path d="M710,145 C710,200 85,200 85,145" fill="none" stroke="#999" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<text x="400" y="205" text-anchor="middle" fill="#555" font-size="12">인벤토리는 한 번이 아니라 지속적으로 갱신한다</text>
+</svg>

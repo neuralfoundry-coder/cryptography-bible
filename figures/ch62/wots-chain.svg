@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 290" font-family="Pretendard, sans-serif" font-size="12.5">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e79"/></marker></defs>
+<rect width="740" height="290" fill="#fff"/>
+<text x="370" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f4e79">WOTS+ 해시 체인 (w = 16): 숫자 d 를 서명하려면 d 단계 위치의 값을 공개</text>
+<g font-size="11" text-anchor="middle" fill="#555">
+<text x="60" y="58">0</text><text x="130" y="58">1</text><text x="200" y="58">2</text><text x="270" y="58">3</text><text x="340" y="58">4</text><text x="410" y="58">5</text><text x="520" y="58">…</text><text x="620" y="58">14</text><text x="690" y="58">15</text></g>
+<g>
+<circle cx="60" cy="90" r="18" fill="#eef3f8" stroke="#1f4e79" stroke-width="1.5"/><text x="60" y="95" text-anchor="middle">sk</text>
+<circle cx="130" cy="90" r="18" fill="#eef3f8" stroke="#1f4e79"/>
+<circle cx="200" cy="90" r="18" fill="#eef3f8" stroke="#1f4e79"/>
+<circle cx="270" cy="90" r="18" fill="#e9f5ee" stroke="#1e8449" stroke-width="3"/><text x="270" y="95" text-anchor="middle" fill="#1e8449">σ</text>
+<circle cx="340" cy="90" r="18" fill="#eef3f8" stroke="#1f4e79"/>
+<circle cx="410" cy="90" r="18" fill="#eef3f8" stroke="#1f4e79"/>
+<circle cx="620" cy="90" r="18" fill="#eef3f8" stroke="#1f4e79"/>
+<circle cx="690" cy="90" r="18" fill="#f4eef8" stroke="#6c3483" stroke-width="2"/><text x="690" y="95" text-anchor="middle" fill="#6c3483">pk</text>
+</g>
+<g stroke="#1f4e79" stroke-width="1.4" marker-end="url(#a)">
+<line x1="78" y1="90" x2="110" y2="90"/><line x1="148" y1="90" x2="180" y2="90"/><line x1="218" y1="90" x2="250" y2="90"/><line x1="288" y1="90" x2="320" y2="90"/><line x1="358" y1="90" x2="390" y2="90"/><line x1="428" y1="90" x2="490" y2="90"/><line x1="540" y1="90" x2="600" y2="90"/><line x1="638" y1="90" x2="670" y2="90"/></g>
+<text x="460" y="80" text-anchor="middle" font-size="11" fill="#1f4e79">F(seed, adrs, ·)</text>
+<path d="M60,120 L270,120" stroke="#c0392b" stroke-width="2" fill="none"/>
+<text x="165" y="140" text-anchor="middle" fill="#c0392b">서명자: d = 3 번 해시</text>
+<path d="M270,160 L690,160" stroke="#1e8449" stroke-width="2" fill="none"/>
+<text x="480" y="180" text-anchor="middle" fill="#1e8449">검증자: 15 − d = 12 번 더 해시해 pk 와 비교</text>
+<rect x="30" y="205" width="680" height="70" rx="6" fill="#fdf1ef" stroke="#c0392b"/>
+<text x="46" y="228" fill="#c0392b" font-weight="bold">왜 체크섬이 필요한가</text>
+<text x="46" y="248">공격자는 σ 를 앞으로 해시해 d = 4, 5, … 의 서명을 만들 수 있다 (해시는 한 방향으로는 쉽다).</text>
+<text x="46" y="266">체크섬 Σ(15 − dᵢ) 도 함께 서명하면, 어떤 숫자를 키우는 순간 체크섬 숫자 하나는 반드시 줄어야 하므로 막힌다.</text>
+</svg>

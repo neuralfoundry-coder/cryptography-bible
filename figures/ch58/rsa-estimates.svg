@@ -12,5 +12,5 @@
 <rect x="500" y="216" width="90" height="54" fill="#c0392b"/><text x="545" y="208" text-anchor="middle">10만 미만</text>
 <text x="545" y="290" text-anchor="middle">2026 Pinnacle (qLDPC)</text><text x="545" y="305" text-anchor="middle" fill="#555">약 1개월</text>
 <line x1="90" y1="260" x2="680" y2="260" stroke="#1e8449" stroke-dasharray="5 4" stroke-width="1.5"/>
-<text x="676" y="254" text-anchor="end" fill="#1e8449">현재 칩(수백~천여 큐비트)은 이 선 아래</text>
+<text x="676" y="254" text-anchor="end" fill="#1e8449">현재 칩</text>
 </svg>

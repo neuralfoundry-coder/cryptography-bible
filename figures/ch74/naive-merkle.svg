@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260" font-family="Pretendard, sans-serif">
+<rect width="800" height="260" fill="#fff"/>
+<text x="400" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#c0392b">CVE-2012-2459: 마지막 잎 복제로 같은 뿌리</text>
+<g font-size="13" text-anchor="middle">
+<rect x="130" y="40" width="140" height="32" rx="4" fill="#1f4e79"/><text x="200" y="61" fill="#fff">뿌리 R</text>
+<rect x="40" y="110" width="120" height="30" rx="4" fill="#eef3f8" stroke="#999"/><text x="100" y="130">H(a||b)</text>
+<rect x="240" y="110" width="120" height="30" rx="4" fill="#eef3f8" stroke="#999"/><text x="300" y="130">H(c||c)</text>
+<rect x="20" y="180" width="70" height="30" rx="4" fill="#fff" stroke="#999"/><text x="55" y="200">a</text>
+<rect x="110" y="180" width="70" height="30" rx="4" fill="#fff" stroke="#999"/><text x="145" y="200">b</text>
+<rect x="220" y="180" width="70" height="30" rx="4" fill="#fff" stroke="#999"/><text x="255" y="200">c</text>
+<rect x="310" y="180" width="70" height="30" rx="4" fill="#fff" stroke="#c0392b" stroke-dasharray="4 3"/><text x="345" y="200" fill="#c0392b">c (복제)</text>
+<text x="200" y="240">목록 [a, b, c]</text>
+<rect x="530" y="40" width="140" height="32" rx="4" fill="#1f4e79"/><text x="600" y="61" fill="#fff">뿌리 R (동일)</text>
+<rect x="440" y="110" width="120" height="30" rx="4" fill="#eef3f8" stroke="#999"/><text x="500" y="130">H(a||b)</text>
+<rect x="640" y="110" width="120" height="30" rx="4" fill="#eef3f8" stroke="#999"/><text x="700" y="130">H(c||c)</text>
+<rect x="420" y="180" width="70" height="30" rx="4" fill="#fff" stroke="#999"/><text x="455" y="200">a</text>
+<rect x="510" y="180" width="70" height="30" rx="4" fill="#fff" stroke="#999"/><text x="545" y="200">b</text>
+<rect x="620" y="180" width="70" height="30" rx="4" fill="#fff" stroke="#999"/><text x="655" y="200">c</text>
+<rect x="710" y="180" width="70" height="30" rx="4" fill="#fdf2f0" stroke="#c0392b"/><text x="745" y="200" fill="#c0392b">c (실제)</text>
+<text x="600" y="240">목록 [a, b, c, c]</text>
+</g>
+<g stroke="#888"><path d="M100 110 L200 72 M300 110 L200 72 M55 180 L100 140 M145 180 L100 140 M255 180 L300 140 M345 180 L300 140 M500 110 L600 72 M700 110 L600 72 M455 180 L500 140 M545 180 L500 140 M655 180 L700 140 M745 180 L700 140"/></g>
+</svg>

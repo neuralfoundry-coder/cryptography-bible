@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 200" font-family="Pretendard, sans-serif" font-size="13">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker></defs>
+<rect width="760" height="200" fill="#fff"/>
+<text x="380" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f4e79">비밀의 수명 주기와 각 단계의 도구</text>
+<line x1="30" y1="80" x2="735" y2="80" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<g text-anchor="middle">
+<circle cx="90" cy="80" r="9" fill="#9a7d0a"/><text x="90" y="58">생성/적재</text>
+<circle cx="230" cy="80" r="9" fill="#6c3483"/><text x="230" y="58">보관</text>
+<circle cx="380" cy="80" r="9" fill="#1f4e79"/><text x="380" y="58">사용</text>
+<circle cx="530" cy="80" r="9" fill="#c0392b"/><text x="530" y="58">폐기</text>
+<circle cx="670" cy="80" r="9" fill="#1e8449"/><text x="670" y="58">사후</text>
+<text x="90" y="112" font-size="11">OsRng 로 직접</text><text x="90" y="128" font-size="11">고정 크기 버퍼에</text><text x="90" y="144" font-size="11">파일은 읽고 즉시 지움</text>
+<text x="230" y="112" font-size="11">SecretBox / 잠긴 페이지</text><text x="230" y="128" font-size="11">Debug 가림</text><text x="230" y="144" font-size="11">Clone 금지</text>
+<text x="380" y="112" font-size="11">expose_secret() 한 곳</text><text x="380" y="128" font-size="11">상수 시간 연산(67장)</text><text x="380" y="144" font-size="11">타입 상태로 순서 강제</text>
+<text x="530" y="112" font-size="11">ZeroizeOnDrop</text><text x="530" y="128" font-size="11">volatile + fence</text><text x="530" y="144" font-size="11">munlock 은 지운 뒤</text>
+<text x="670" y="112" font-size="11">코어 덤프 0</text><text x="670" y="128" font-size="11">스왑 암호화</text><text x="670" y="144" font-size="11">키 교체 주기</text>
+<text x="380" y="185" fill="#9a7d0a">원칙: 비밀은 짧게, 한 곳에, 적게 복사하고, 끝나면 반드시 지운다</text>
+</g>
+</svg>

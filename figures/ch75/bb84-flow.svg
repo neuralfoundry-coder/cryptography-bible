@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" font-family="Pretendard, sans-serif" font-size="12">
+<rect width="680" height="400" fill="white"/>
+<rect x="20" y="10" width="110" height="34" rx="4" fill="#1f4e79"/><text x="75" y="32" fill="white" text-anchor="middle" font-weight="bold">앨리스</text>
+<rect x="285" y="10" width="110" height="34" rx="4" fill="#c0392b"/><text x="340" y="32" fill="white" text-anchor="middle" font-weight="bold">이브(선택)</text>
+<rect x="550" y="10" width="110" height="34" rx="4" fill="#1e8449"/><text x="605" y="32" fill="white" text-anchor="middle" font-weight="bold">밥</text>
+<line x1="75" y1="44" x2="75" y2="390" stroke="#999" stroke-dasharray="4 3"/>
+<line x1="340" y1="44" x2="340" y2="390" stroke="#c0392b" stroke-dasharray="4 3"/>
+<line x1="605" y1="44" x2="605" y2="390" stroke="#999" stroke-dasharray="4 3"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#333"/></marker></defs>
+<text x="90" y="75">1. 무작위 비트 a, 기저 x 선택</text>
+<line x1="75" y1="100" x2="600" y2="100" stroke="#6c3483" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="200" y="94" fill="#6c3483">2. 편광 광자 n 개 (양자 채널)</text>
+<text x="350" y="125" fill="#c0392b">가로채기-재전송: 오류 25%</text>
+<text x="440" y="150">3. 무작위 기저 y 로 측정</text>
+<line x1="600" y1="180" x2="80" y2="180" stroke="#333" marker-end="url(#a)"/>
+<text x="150" y="174">4. 밥의 기저 y 공개 (인증된 고전 채널)</text>
+<line x1="75" y1="210" x2="600" y2="210" stroke="#333" marker-end="url(#a)"/>
+<text x="150" y="204">5. 일치 위치 알림 -> 선별 키 (약 n/2)</text>
+<line x1="75" y1="245" x2="600" y2="245" stroke="#333" marker-end="url(#a)"/>
+<line x1="600" y1="262" x2="80" y2="262" stroke="#333" marker-end="url(#a)"/>
+<text x="150" y="240">6. 표본 비트 공개 -> QBER 추정, 11% 초과 시 중단</text>
+<line x1="75" y1="295" x2="600" y2="295" stroke="#333" marker-end="url(#a)"/>
+<line x1="600" y1="312" x2="80" y2="312" stroke="#333" marker-end="url(#a)"/>
+<text x="150" y="290">7. 오류 정정 (Cascade, LDPC)</text>
+<rect x="150" y="335" width="380" height="40" rx="4" fill="#eef3f8" stroke="#1f4e79"/>
+<text x="340" y="360" text-anchor="middle" fill="#1f4e79" font-weight="bold">8. 프라이버시 증폭 (범용 해시) -> 최종 비밀 키</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="Pretendard, sans-serif" font-size="12">
+<rect width="720" height="300" fill="#ffffff"/>
+<text x="360" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f4e79">drand: 임계 BLS 서명으로 만드는 공개 난수 비컨</text>
+<g>
+<rect x="20" y="50" width="110" height="40" rx="6" fill="#eef3f8" stroke="#1f4e79"/><text x="75" y="75" text-anchor="middle">노드 1 (몫 s1)</text>
+<rect x="20" y="100" width="110" height="40" rx="6" fill="#eef3f8" stroke="#1f4e79"/><text x="75" y="125" text-anchor="middle">노드 2 (몫 s2)</text>
+<text x="75" y="160" text-anchor="middle">⋮</text>
+<rect x="20" y="170" width="110" height="40" rx="6" fill="#eef3f8" stroke="#1f4e79"/><text x="75" y="195" text-anchor="middle">노드 n (몫 sn)</text>
+</g>
+<text x="75" y="232" text-anchor="middle" font-size="11">DKG 로 분배, 아무도 전체 키 s 모름</text>
+<g stroke="#1f4e79" stroke-width="1.5"><line x1="130" y1="70" x2="250" y2="125"/><line x1="130" y1="120" x2="250" y2="130"/><line x1="130" y1="190" x2="250" y2="135"/></g>
+<text x="185" y="92" font-size="11" fill="#555">부분 서명</text>
+<rect x="250" y="95" width="160" height="70" rx="8" fill="#ffffff" stroke="#6c3483" stroke-width="2"/>
+<text x="330" y="120" text-anchor="middle" font-weight="bold" fill="#6c3483">t 개 모으면 결합</text>
+<text x="330" y="142" text-anchor="middle">σr = Sign_s(H(r))</text>
+<line x1="410" y1="130" x2="460" y2="130" stroke="#1f4e79" stroke-width="2"/>
+<rect x="460" y="95" width="240" height="70" rx="8" fill="#1f4e79"/>
+<text x="580" y="120" text-anchor="middle" fill="#fff" font-weight="bold">라운드 r 난수</text>
+<text x="580" y="142" text-anchor="middle" fill="#fff">randomness = SHA-256(σr)</text>
+<rect x="250" y="200" width="450" height="85" rx="6" fill="#eef3f8" stroke="#9a7d0a"/>
+<text x="265" y="222" font-weight="bold" fill="#9a7d0a">성질</text>
+<text x="265" y="242">· 결정적 서명 → 결과가 유일, 노드가 "고를" 수 없음 (편향 불가)</text>
+<text x="265" y="261">· 공개키 하나로 누구나 검증 · t 미만 담합은 미리 예측 불가</text>
+<text x="265" y="280">· 언체인드(quicknet): H(r) 만 서명 → 미래 r 로 타임락 암호화 가능</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" font-family="Pretendard, sans-serif" font-size="13">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker><marker id="r" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#c0392b"/></marker></defs>
+<rect width="760" height="320" fill="#fff"/>
+<text x="380" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">키 계층과 보호 경계: 애플리케이션 · KMS · HSM</text>
+<g text-anchor="middle">
+<rect x="20" y="60" width="200" height="220" fill="#fff" stroke="#555"/><text x="120" y="82" font-weight="bold">애플리케이션</text>
+<rect x="40" y="100" width="160" height="34" fill="#fdf2e9" stroke="#9a7d0a"/><text x="120" y="122">DEK (메모리, 단기)</text>
+<rect x="40" y="150" width="160" height="34" fill="#f4ecf7" stroke="#6c3483"/><text x="120" y="172">PKCS#11 / KMS SDK</text>
+<text x="120" y="215" font-size="11">IAM 자격으로 인증</text><text x="120" y="232" font-size="11">핸들·키 ID 만 다룸</text>
+<rect x="280" y="60" width="200" height="220" fill="#eef3f8" stroke="#1f4e79"/><text x="380" y="82" font-weight="bold" fill="#1f4e79">KMS 서비스</text>
+<rect x="300" y="100" width="160" height="34" fill="#fff" stroke="#1f4e79"/><text x="380" y="122">정책·권한 검사</text>
+<rect x="300" y="145" width="160" height="34" fill="#fff" stroke="#1f4e79"/><text x="380" y="167">감사 로그</text>
+<rect x="300" y="190" width="160" height="34" fill="#e9f7ef" stroke="#1e8449"/><text x="380" y="212">KEK (래핑된 형태)</text>
+<rect x="540" y="60" width="200" height="220" fill="#1f4e79"/><text x="640" y="82" font-weight="bold" fill="#fff">HSM (FIPS 140-3)</text>
+<rect x="560" y="110" width="160" height="40" fill="#c0392b"/><text x="640" y="135" fill="#fff">루트 키 / 도메인 키</text>
+<text x="640" y="180" fill="#fff" font-size="12">변조 감지 시 소거</text><text x="640" y="200" fill="#fff" font-size="12">키 추출 불가 속성</text><text x="640" y="220" fill="#fff" font-size="12">M-of-N 관리자 카드</text>
+<text x="250" y="140" font-size="11">Encrypt/</text><text x="250" y="154" font-size="11">Decrypt(id)</text>
+<text x="510" y="200" font-size="11">unwrap</text>
+<text x="380" y="305" font-size="12" fill="#555">위로 갈수록 수명이 짧고 개수가 많으며, 아래(오른쪽)로 갈수록 수명이 길고 보호가 강하다.</text>
+</g>
+<g stroke="#1f4e79" marker-end="url(#a)"><line x1="200" y1="167" x2="298" y2="120"/><line x1="460" y1="207" x2="558" y2="140"/></g>
+</svg>

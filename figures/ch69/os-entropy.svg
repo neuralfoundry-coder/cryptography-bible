@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Pretendard, sans-serif" font-size="13">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker><marker id="r" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#c0392b"/></marker></defs>
+<rect width="760" height="300" fill="#fff"/>
+<text x="380" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">운영체제 난수 파이프라인 (리눅스 5.17 이후 단순화)</text>
+<g text-anchor="middle">
+<rect x="20" y="50" width="150" height="30" fill="#fdf2e9" stroke="#9a7d0a"/><text x="95" y="70">인터럽트 타이밍</text>
+<rect x="20" y="88" width="150" height="30" fill="#fdf2e9" stroke="#9a7d0a"/><text x="95" y="108">CPU 지터</text>
+<rect x="20" y="126" width="150" height="30" fill="#fdf2e9" stroke="#9a7d0a"/><text x="95" y="146">RDRAND / RDSEED</text>
+<rect x="20" y="164" width="150" height="30" fill="#fdf2e9" stroke="#9a7d0a"/><text x="95" y="184">부트로더·저장된 시드</text>
+<rect x="20" y="202" width="150" height="30" fill="#fdf2e9" stroke="#9a7d0a"/><text x="95" y="222">virtio-rng (VM)</text>
+<rect x="230" y="100" width="150" height="80" fill="#eef3f8" stroke="#1f4e79"/><text x="305" y="132" font-weight="bold">입력 풀</text><text x="305" y="152" font-size="12">BLAKE2s 로 혼합</text>
+<rect x="430" y="100" width="150" height="80" fill="#1f4e79"/><text x="505" y="132" fill="#fff" font-weight="bold">ChaCha20 CRNG</text><text x="505" y="152" fill="#fff" font-size="12">주기적 재시드</text>
+<rect x="620" y="60" width="125" height="30" fill="#e9f7ef" stroke="#1e8449"/><text x="682" y="80">getrandom(2)</text>
+<rect x="620" y="100" width="125" height="30" fill="#e9f7ef" stroke="#1e8449"/><text x="682" y="120">/dev/urandom</text>
+<rect x="620" y="140" width="125" height="30" fill="#e9f7ef" stroke="#1e8449"/><text x="682" y="160">/dev/random</text>
+<rect x="620" y="180" width="125" height="30" fill="#e9f7ef" stroke="#1e8449"/><text x="682" y="200">getentropy(3)</text>
+<text x="505" y="215" font-size="12" fill="#c0392b">부팅 직후 충분히 시드되기 전에는</text>
+<text x="505" y="232" font-size="12" fill="#c0392b">getrandom 이 차단(block)된다</text>
+<text x="380" y="280" font-size="12" fill="#555">사용자 공간은 이 경계를 지나 커널의 CSPRNG 출력만 받는다. 엔트로피 "추정·차감"은 더 이상 출력 차단에 쓰이지 않는다.</text>
+</g>
+<g stroke="#1f4e79" marker-end="url(#a)">
+<line x1="170" y1="65" x2="228" y2="115"/><line x1="170" y1="103" x2="228" y2="125"/><line x1="170" y1="141" x2="228" y2="140"/><line x1="170" y1="179" x2="228" y2="155"/><line x1="170" y1="217" x2="228" y2="170"/>
+<line x1="380" y1="140" x2="428" y2="140"/>
+<line x1="580" y1="125" x2="618" y2="75"/><line x1="580" y1="135" x2="618" y2="115"/><line x1="580" y1="145" x2="618" y2="155"/><line x1="580" y1="155" x2="618" y2="195"/>
+</g>
+</svg>

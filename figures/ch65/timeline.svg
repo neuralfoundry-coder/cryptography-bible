@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" font-family="Pretendard, sans-serif" font-size="12">
+<rect width="820" height="420" fill="#ffffff"/>
+<text x="410" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">양자 이후 이행 일정 (2024–2035)</text>
+<g stroke="#999" stroke-width="1">
+<line x1="150" y1="50" x2="150" y2="390"/><line x1="206" y1="50" x2="206" y2="390"/><line x1="262" y1="50" x2="262" y2="390"/><line x1="318" y1="50" x2="318" y2="390"/><line x1="374" y1="50" x2="374" y2="390"/><line x1="430" y1="50" x2="430" y2="390"/><line x1="486" y1="50" x2="486" y2="390"/><line x1="542" y1="50" x2="542" y2="390"/><line x1="598" y1="50" x2="598" y2="390"/><line x1="654" y1="50" x2="654" y2="390"/><line x1="710" y1="50" x2="710" y2="390"/><line x1="766" y1="50" x2="766" y2="390"/>
+</g>
+<g text-anchor="middle" fill="#333">
+<text x="150" y="405">2024</text><text x="206" y="405">2025</text><text x="262" y="405">2026</text><text x="318" y="405">2027</text><text x="374" y="405">2028</text><text x="430" y="405">2029</text><text x="486" y="405">2030</text><text x="542" y="405">2031</text><text x="598" y="405">2032</text><text x="654" y="405">2033</text><text x="710" y="405">2034</text><text x="766" y="405">2035</text>
+</g>
+<g font-weight="bold" fill="#1f4e79"><text x="10" y="85">NIST</text><text x="10" y="165">NSA CNSA 2.0</text><text x="10" y="275">EU 로드맵</text><text x="10" y="355">대한민국</text></g>
+<rect x="150" y="62" width="6" height="36" fill="#1f4e79"/>
+<text x="160" y="76" fill="#1f4e79">FIPS 203/204/205 (2024.8)</text>
+<rect x="486" y="62" width="280" height="16" fill="#9a7d0a" opacity="0.85"/><text x="492" y="74" fill="#fff">2030 이후 고전 공개키 폐기 예정</text>
+<rect x="766" y="82" width="40" height="16" fill="#c0392b"/><text x="700" y="94" fill="#c0392b">2035 금지</text>
+<rect x="206" y="120" width="448" height="14" fill="#eef3f8" stroke="#1f4e79"/><text x="212" y="131">브라우저·서버·클라우드: 2025 지원·선호 → 2033 전용</text>
+<rect x="206" y="140" width="280" height="14" fill="#eef3f8" stroke="#1f4e79"/><text x="212" y="151">소프트웨어·펌웨어 서명: 2025 → 2030 전용</text>
+<rect x="262" y="160" width="224" height="14" fill="#eef3f8" stroke="#1f4e79"/><text x="268" y="171">전통 네트워크 장비(VPN 등): 2026 → 2030</text>
+<rect x="318" y="180" width="336" height="14" fill="#eef3f8" stroke="#1f4e79"/><text x="324" y="191">운영체제: 2027 → 2033</text>
+<rect x="318" y="200" width="6" height="14" fill="#c0392b"/><text x="330" y="211" fill="#c0392b">2027.1.1 신규 도입 장비 CNSA 2.0 지원 필수</text>
+<rect x="760" y="140" width="12" height="74" fill="#1e8449"/><text x="756" y="230" text-anchor="end" fill="#1e8449">2035 모든 NSS 양자 내성</text>
+<rect x="262" y="255" width="6" height="34" fill="#6c3483"/><text x="272" y="266" fill="#6c3483">2026 말: 국가 계획, 인벤토리, 시범 사업 착수</text>
+<rect x="262" y="276" width="224" height="14" fill="#6c3483" opacity="0.7"/><text x="268" y="287" fill="#fff">고위험 사용처: 늦어도 2030 말 완료</text>
+<rect x="262" y="296" width="504" height="14" fill="#6c3483" opacity="0.4"/><text x="268" y="307">중위험 완료·저위험 대부분: 2035 말</text>
+<rect x="150" y="335" width="6" height="14" fill="#1e8449"/><text x="160" y="346">KpqC 최종 선정(4종)</text>
+<rect x="262" y="335" width="6" height="14" fill="#1e8449"/><text x="272" y="346">2026 5개 분야 시범 전환</text>
+<rect x="262" y="355" width="504" height="14" fill="#1e8449" opacity="0.45"/><text x="268" y="366">2030 이행 기반 마련 → 2035 국가 주요 기반시설 전환</text>
+</svg>

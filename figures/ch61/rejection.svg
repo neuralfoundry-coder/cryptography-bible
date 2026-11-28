@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" font-family="Pretendard, sans-serif" font-size="13">
+<rect width="720" height="330" fill="#ffffff"/>
+<text x="360" y="24" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f4e79">거부 샘플링: z = y + c·s 의 분포를 비밀과 무관하게 만들기</text>
+<line x1="60" y1="250" x2="680" y2="250" stroke="#333" stroke-width="1.2"/>
+<rect x="150" y="150" width="400" height="100" fill="#eef3f8" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="350" y="140" text-anchor="middle" fill="#1f4e79">y 의 분포: [−γ, γ] 균등</text>
+<rect x="200" y="110" width="400" height="140" fill="none" stroke="#c0392b" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="610" y="104" text-anchor="end" fill="#c0392b">z = y + c·s : 오른쪽으로 c·s 만큼 이동</text>
+<rect x="200" y="150" width="300" height="100" fill="#1e8449" fill-opacity="0.25" stroke="#1e8449" stroke-width="2"/>
+<text x="350" y="205" text-anchor="middle" fill="#1e8449" font-weight="bold">통과 영역 |z| ≤ γ − β</text>
+<text x="350" y="224" text-anchor="middle" fill="#1e8449">여기서는 어떤 s 에 대해서도 균등</text>
+<rect x="500" y="150" width="100" height="100" fill="#c0392b" fill-opacity="0.25"/>
+<rect x="150" y="150" width="50" height="100" fill="#c0392b" fill-opacity="0.12"/>
+<text x="590" y="292" text-anchor="middle" fill="#c0392b">거부</text>
+<text x="175" y="275" text-anchor="middle" fill="#c0392b">거부</text>
+<g fill="#333" text-anchor="middle">
+<line x1="150" y1="245" x2="150" y2="257" stroke="#333"/><text x="150" y="272">−γ</text>
+<line x1="550" y1="245" x2="550" y2="257" stroke="#333"/><text x="550" y="272">γ</text><line x1="500" y1="245" x2="500" y2="257" stroke="#333"/><text x="500" y="292">γ−β</text>
+<line x1="200" y1="245" x2="200" y2="257" stroke="#333"/><text x="200" y="292">−(γ−β)</text>
+<line x1="350" y1="245" x2="350" y2="257" stroke="#333"/><text x="350" y="272">0</text>
+</g>
+<text x="360" y="318" text-anchor="middle" fill="#6c3483">통과한 z 만 공개하면 z 는 [−(γ−β), γ−β] 균등 분포 — 서명이 s 에 대해 아무것도 말하지 않는다</text>
+</svg>

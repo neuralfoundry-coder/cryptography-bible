@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="Pretendard, sans-serif" font-size="13">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1f4e79"/></marker>
+<marker id="g" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1e8449"/></marker></defs>
+<rect width="760" height="420" fill="#fff"/>
+<text x="20" y="24" font-weight="bold" fill="#1f4e79" font-size="15">원격 증명 흐름 (RATS 용어: 증명자 · 검증자 · 신뢰 당사자)</text>
+<g font-weight="bold" text-anchor="middle">
+<rect x="30" y="40" width="150" height="40" rx="5" fill="#eef3f8" stroke="#1f4e79"/><text x="105" y="65">제조사 CA</text>
+<rect x="215" y="40" width="150" height="40" rx="5" fill="#eef3f8" stroke="#1f4e79"/><text x="290" y="65">증명자(TEE/TPM)</text>
+<rect x="400" y="40" width="150" height="40" rx="5" fill="#eef3f8" stroke="#1f4e79"/><text x="475" y="65">검증자</text>
+<rect x="585" y="40" width="150" height="40" rx="5" fill="#eef3f8" stroke="#1f4e79"/><text x="660" y="65">신뢰 당사자</text>
+</g>
+<g stroke="#999" stroke-dasharray="4,4"><line x1="105" y1="80" x2="105" y2="405"/><line x1="290" y1="80" x2="290" y2="405"/><line x1="475" y1="80" x2="475" y2="405"/><line x1="660" y1="80" x2="660" y2="405"/></g>
+<g stroke="#1f4e79" stroke-width="1.8">
+<line x1="105" y1="110" x2="286" y2="110" marker-end="url(#a)"/>
+<line x1="660" y1="150" x2="479" y2="150" marker-end="url(#a)"/>
+<line x1="475" y1="190" x2="294" y2="190" marker-end="url(#a)"/>
+<line x1="290" y1="260" x2="471" y2="260" marker-end="url(#a)"/>
+<line x1="475" y1="350" x2="656" y2="350" marker-end="url(#a)"/>
+</g>
+<text x="112" y="104" font-size="12">① 공장: 보증 키 인증서 (EK / PCK / VCEK)</text>
+<text x="486" y="144" font-size="12">② "이 기계 믿어도 되나?"</text>
+<text x="302" y="184" font-size="12">③ 도전: 신선한 논스 N</text>
+<rect x="212" y="200" width="156" height="40" rx="4" fill="#fbeeee" stroke="#c0392b"/>
+<text x="290" y="216" text-anchor="middle" font-size="11">측정값 M, 논스 N 을</text><text x="290" y="232" text-anchor="middle" font-size="11">AK로 서명 → Quote/Report</text>
+<text x="300" y="254" font-size="12">④ 증거: Sig(N || M) + 인증서 사슬 + 로그</text>
+<rect x="398" y="272" width="154" height="62" rx="4" fill="#eef7f0" stroke="#1e8449"/>
+<text x="475" y="290" text-anchor="middle" font-size="11">⑤ 사슬 → 서명 검증</text><text x="475" y="306" text-anchor="middle" font-size="11">N 일치(재전송 방지)</text><text x="475" y="322" text-anchor="middle" font-size="11">M이 기준값에 있나? TCB 최신?</text>
+<text x="486" y="344" font-size="12">⑥ 증명 결과(EAR 등)</text>
+<line x1="660" y1="380" x2="294" y2="380" stroke="#1e8449" stroke-width="1.8" marker-end="url(#g)"/>
+<text x="330" y="374" font-size="12" fill="#1e8449">⑦ 비밀 전달 (TLS 세션 키에 결합)</text>
+</svg>

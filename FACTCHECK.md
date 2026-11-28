@@ -20,3 +20,8 @@
 - ch53/54: 샤미르 금고 예시 수치, DNSSEC KSK 복구 7중5, 볼트 기본값, AES 회로 게이트 수, 덴마크 사탕무 경매, GG18/20 취약점
 - ch49/50: GMR 수상 연혁, 지캐시 BCTV14 버그 타임라인, BN254 ~100비트, 이더리움 공개입력 범위검사 사례
 - ch47/48: 캐피털원 경위, LUKS2 세부, SED 취약점·BitLocker, age 형식, CVE-2022-21449, RFC 9700(2025-01), 패스키 30억 '2025년 10월' 월 표기
+- ch55/56: 로닌 해킹 세부, ROS 공격, Alpha-Rays/BitForge/TSSHOCK, 동형암호 연혁(Gentry–Halevi 30분 등)
+- ch57/58: 천정희 외 CLT13 공격, 2022 중국 372큐비트 주장, Yilei Chen 2024 철회, Gidney–Ekerå 2019 수치, IBM Starling/Helios(2차 자료)
+- ch63/64: 맥엘리스 파라미터·크기표, BIKE/HQC 크기, SIDH 붕괴 시간표, Rainbow 53시간, HAWK 3라운드 상태(엇갈림), FIPS 207 초안 공개 여부
+- ch59/60: Kyber Core-SVP 수치, 복호실패 확률, Ueno 외 '재암호화의 저주' 연도 불일치(2021 vs TCHES 2022) 맞출 것, BSI 권고
+- ch61/62: ML-DSA/SLH-DSA 매개변수표 전체(스펙 대조), LMS 1995 특허 기원, FIPS 206 상태
