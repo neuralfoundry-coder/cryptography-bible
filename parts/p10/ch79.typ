@@ -241,7 +241,7 @@ $ W_0 = K_L, quad W_1 = F_o (W_0, "CK"_1) xor K_R, quad W_2 = F_e (W_1, "CK"_2) 
 
 HIGHT(HIGh security and light weigHT)는 2005년 KISA, ETRI, 고려대가 함께 만든 64비트 경량 블록 암호다. 8비트 단위의 덧셈, 회전, XOR만 써서 RFID 태그나 저사양 센서에서 아주 적은 게이트로 구현할 수 있다. 32라운드의 일반화 Feistel 구조이며 ISO/IEC 18033-3에 들어갔다. 다만 64비트 블록은 오늘날 기준으로 생일 한계($2^(32)$ 블록, 약 32GB)가 낮아 대용량 데이터에는 맞지 않는다(19장의 Sweet32 공격을 떠올리자).
 
-LEA(Lightweight Encryption Algorithm)는 2013년 KISA가 발표한 128비트 블록 암호다. 32비트 단위의 덧셈(Addition), 회전(Rotation), XOR만 쓰는 순수 ARX 설계로, S-상자 표가 없어 *캐시 타이밍 공격에 구조적으로 강하고*(39장) 32/64비트 프로세서에서 매우 빠르다. 개발팀은 일반 소프트웨어 환경에서 AES보다 빠른 성능을 보고했다(단, AES-NI 하드웨어 명령이 있는 x86에서는 AES가 앞선다). 2019년 ISO/IEC 29192-2 경량 블록 암호 표준에 등재되었다.
+LEA(Lightweight Encryption Algorithm)는 국가보안기술연구소가 개발해 2013년 발표한 128비트 블록 암호다. 32비트 단위의 덧셈(Addition), 회전(Rotation), XOR만 쓰는 순수 ARX 설계로, S-상자 표가 없어 *캐시 타이밍 공격에 구조적으로 강하고*(39장) 32/64비트 프로세서에서 매우 빠르다. 개발팀은 일반 소프트웨어 환경에서 AES보다 빠른 성능을 보고했다(단, AES-NI 하드웨어 명령이 있는 x86에서는 AES가 앞선다). 2019년 ISO/IEC 29192-2 경량 블록 암호 표준에 등재되었다.
 
 #theorem("ARX의 장단점 (16·21장 복습)")[
   ARX 설계는 상수 시간 구현이 쉽고 하드웨어 표가 필요 없지만, 차분·선형 특성의 분석이 S-상자 기반 설계보다 까다로워 *더 많은 라운드*로 안전 여유를 확보한다. LEA의 24라운드, ChaCha의 20라운드, Speck의 라운드 수가 그런 예다.
@@ -326,7 +326,7 @@ NIST PQC 공모가 진행되던 2021년, 한국은 독자적인 *양자내성암
   columns: (auto, 1fr),
   inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
   [*주체*], [*내용*],
-  [NIST], [FIPS 203/204/205 (2024년 8월). 2024년 11월 초안 IR 8547: 112비트 안전성의 RSA·ECC를 2030년 이후 폐기 권고(deprecated), 2035년 이후 금지(disallowed)],
+  [NIST], [FIPS 203/204/205 (2024년 8월). IR 8547(2024년 11월 초안, 2026년 10월 최종): 양자 취약 RSA·ECC를 2030년 이후 폐기 권고(deprecated), 2035년 이후 금지(disallowed)],
   [NSA (CNSA 2.0)], [국가 안보 시스템용. 2022년 발표. 소프트웨어·펌웨어 서명, 웹, 네트워크 장비 등 범주별로 2030년대 초까지 전환, 2035년 완료 목표],
   [한국], [KpqC 최종 선정(2025년 1월), 시범 전환(2025–2028), 2035년 국가 체계 전환 목표, KCMVP PQC 도입 준비],
   [유럽], [각국 기관(ANSSI, BSI 등)은 대체로 *하이브리드*를 요구하거나 권고. 프랑스 ANSSI는 KpqC 결과도 공식 소식으로 다뤘다],
@@ -350,7 +350,7 @@ NIST PQC 공모가 진행되던 2021년, 한국은 독자적인 *양자내성암
 
 바세나르 이중 용도 목록의 *범주 5 2부*(Category 5 Part 2, 정보 보안)가 암호를 다룬다. 핵심 구조는 이렇다.
 
-- *통제 대상*: 대칭 키 56비트를 넘는 암호, 512비트를 넘는 RSA 등 비대칭 암호, 112비트를 넘는 타원곡선 암호 등 일정 강도 이상의 "보안 알고리즘"을 쓰는 품목. 2018년 총회에서는 양자내성 비대칭 알고리즘을 명시적으로 다루는 기술 주석이 추가되어, 고전 암호와 PQC가 같은 기준으로 취급되도록 했다(미국은 2019년 반영).
+- *통제 대상*: 대칭 키 56비트를 넘는 암호, 512비트를 넘는 RSA 등 비대칭 암호, 112비트를 넘는 타원곡선 암호 등 일정 강도 이상의 "보안 알고리즘"을 쓰는 품목. 이후 개정에서는 양자내성 비대칭 알고리즘도 기술 주석으로 다루어, PQC 역시 같은 틀에서 통제 여부를 판단하도록 했다.
 - *암호 주석(Note 3)*: 일반 소비자가 소매로 살 수 있고, 사용자가 암호 기능을 쉽게 바꿀 수 없는 대중 시장 제품은 통제에서 풀어 준다. 스마트폰, 브라우저, 메신저가 여기 해당한다.
 - *일반 기술 주석·일반 소프트웨어 주석*: 이미 *공개된*(public domain) 기술과 소프트웨어는 통제하지 않는다. 오픈소스의 숨구멍이다.
 - *암호 해독 기능*, 특수 군용·정부용 장비는 여전히 엄격히 통제된다.
@@ -418,7 +418,7 @@ NIST PQC 공모가 진행되던 2021년, 한국은 독자적인 *양자내성암
 - D. Hong et al., "LEA: A 128-Bit Block Cipher for Fast Encryption on Common Processors", WISA 2013.
 - NIST IR 7977, _NIST Cryptographic Standards and Guidelines Development Process_, 2016.
 - NIST FIPS 140-3, _Security Requirements for Cryptographic Modules_, 2019.
-- NIST IR 8547 (초안), _Transition to Post-Quantum Cryptography Standards_, 2024.
+- NIST IR 8547, _Transition to Post-Quantum Cryptography Standards_, 초안 2024, 최종 2026.
 - KpqC 연구단 공모 자료와 각 알고리즘 명세서 (HAETAE, AIMer, SMAUG-T, NTRU+).
 - 국가정보원 암호모듈 검증제도 안내와 검증대상 암호알고리즘 공지.
 - The Wassenaar Arrangement, _List of Dual-Use Goods and Technologies_, Category 5 Part 2.

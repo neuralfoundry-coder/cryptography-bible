@@ -5,9 +5,25 @@
 // 부록 전용 보조 함수 -------------------------------------------------
 // 부록의 긴 표는 쪽을 넘겨 이어지도록 허용한다.
 #show table: set block(breakable: true)
+#show figure: set block(breakable: true)
+// 부록 제목: CHAPTER 대신 APPENDIX A 형식, 그림·표 번호도 A.1 형식
+#set figure(numbering: (..n) => numbering("A.1", counter(heading).get().first(), ..n))
+#show heading.where(level: 1): it => {
+  pagebreak(weak: true, to: "odd")
+  counter(figure.where(kind: image)).update(0)
+  counter(figure.where(kind: table)).update(0)
+  counter(figure.where(kind: raw)).update(0)
+  block(above: 30mm, below: 14mm, width: 100%)[
+    #set par(first-line-indent: 0pt)
+    #text(11pt, fill: accent, weight: "bold")[APPENDIX #counter(heading).display("A")] \
+    #text(24pt, weight: "bold", it.body)
+    #v(-4pt)
+    #line(length: 100%, stroke: 1.2pt + accent)
+  ]
+}
 #let th(..xs) = xs.pos().map(x => text(weight: "bold", x))
 #let tbl(cols, ..cells) = table(
-  columns: cols, inset: 5.5pt, stroke: 0.5pt + gray,
+  columns: cols, inset: 5.5pt, stroke: 0.5pt + gray, align: left + horizon,
   fill: (_, y) => if y == 0 { soft }, ..cells)
 // 16진 문자열을 32자(16바이트) 단위로 끊어 고정폭으로 찍는다.
 #let hx(s) = {
@@ -233,6 +249,103 @@
   [GHASH], [$X_i = (X_(i-1) xor A_i) dot H$, $H = E_K(0^128)$],
   [DES], [16라운드 페이스텔, 키 56비트, 블록 64비트],
 ), caption: [자주 찾는 대칭 암호 상수])
+
+
+== 고전 암호 공식 (7–12장)
+
+#figure(tbl((auto, 1fr),
+  ..th[암호·기법][공식],
+  [시저], [$E(x) = x + k mod 26$, 키 공간 26],
+  [아핀], [$E(x) = a x + b mod 26$, $gcd(a, 26) = 1$. 키 공간 $12 times 26 = 312$. $D(y) = a^(-1)(y - b)$],
+  [단일 치환], [키 공간 $26! approx 2^88$ — 그러나 빈도 분석으로 쉽게 깨진다],
+  [비즈네르], [$c_i = m_i + k_(i mod ell) mod 26$],
+  [프리드먼 키 길이 추정], [$ell approx frac(0.027 N, (N - 1) "IC" - 0.038 N + 0.065)$ (영어 기준)],
+  [힐 암호], [$bold(c) = K bold(m) mod 26$, $gcd(det K, 26) = 1$. 알려진 평문 $n$ 쌍으로 $K = C M^(-1)$],
+  [열 전치], [키 길이 $ell$ 의 순열 $pi$ 로 열 순서를 바꿈. 키 공간 $ell!$],
+  [에니그마 키 공간], [회전자 순서 × 시작 위치 $26^3$ × 링 설정 × 플러그보드 10쌍 $frac(26!, 6! dot 10! dot 2^10) approx 1.5 times 10^14$],
+  [에니그마 성질], [반사판 때문에 어떤 글자도 자기 자신으로 암호화되지 않는다 — 크립(crib) 위치 추정에 쓰임],
+  [완전 비밀성 조건], [$|cal(K)| >= |cal(M)|$ (섀넌). 일회용 패드는 등호에서 달성],
+  [두 번 쓴 패드], [$c_1 xor c_2 = m_1 xor m_2$ — 키가 사라지고 평문끼리의 XOR이 남는다 (베노나)],
+), caption: [고전 암호 공식])
+
+== 운용 모드와 AEAD 한계 (19–20장)
+
+#figure(tbl((auto, 1fr, auto),
+  ..th[모드][암호화][안전 한계 (블록 $n$ 비트)],
+  [ECB], [$C_i = E_K(P_i)$], [없음 (결정적, 패턴 노출)],
+  [CBC], [$C_i = E_K(P_i xor C_(i-1))$, $C_0 = "IV"$ (예측 불가)], [$approx 2^(n/2)$ 블록],
+  [CTR], [$C_i = P_i xor E_K("nonce" || i)$], [카운터 비충돌, $approx 2^(n/2)$ 블록],
+  [CFB / OFB], [$C_i = P_i xor E_K(C_(i-1))$ / 출력 되먹임], [$approx 2^(n/2)$ 블록],
+  [XTS], [$C = E_(K_1)(P xor T) xor T$, $T = E_(K_2)(i) dot alpha^j$], [섹터 단위, 무결성 없음],
+  [GCM], [CTR + GHASH, 태그 $= "GHASH"_H(A, C) xor E_K(J_0)$], [논스 반복 시 인증 키 $H$ 노출],
+  [GCM-SIV], [태그를 먼저 계산해 IV로 사용], [논스 반복 시 같은 평문 여부만 노출],
+  [CCM], [CBC-MAC 후 CTR 암호화], [길이를 미리 알아야 함],
+), caption: [블록 암호 운용 모드 요약])
+
+#figure(tbl((auto, 1fr),
+  ..th[제약][값 (일반적 권고)],
+  [AES-GCM 무작위 96비트 논스], [한 키로 $2^32$ 개 메시지 이하 (충돌 확률 $<= 2^(-32)$, SP 800-38D)],
+  [AES-GCM 한 메시지 최대 길이], [$2^39 - 256$ 비트 (약 64 GiB)],
+  [ChaCha20-Poly1305 한 메시지], [약 $2^38$ 바이트 (256 GiB, 32비트 블록 카운터)],
+  [XChaCha20 무작위 논스], [192비트 — 사실상 무제한 개수의 메시지],
+  [64비트 블록 암호 (3DES 등)], [$2^32$ 블록(32 GiB) 부근에서 충돌 — Sweet32],
+  [CBC 패딩 (PKCS\#7)], [마지막 블록에 $k$ 바이트 값 $k$ 를 $k$ 개 덧붙임 ($1 <= k <= 16$)],
+), caption: [AEAD 사용 한계])
+
+== 계산 복잡도 (6장)
+
+#figure(tbl((auto, 1fr),
+  ..th[개념][정의·관계],
+  [P], [결정적 다항 시간에 풀리는 결정 문제],
+  [NP], [증인을 다항 시간에 검증할 수 있는 결정 문제],
+  [BPP], [확률적 다항 시간, 오류 확률 $<= 1/3$],
+  [BQP], [양자 다항 시간. 인수분해·이산로그 $in$ BQP],
+  [NP-완전], [NP의 모든 문제가 다항 시간에 환원되는 NP 문제 (SAT, 회로 만족)],
+  [일방향 함수 $==>$], [$P != N P$ (역은 알려지지 않음)],
+  [리덕션], [공격자 $cal(A)$ 로 어려운 문제 풀이자 $cal(B)$ 를 만들기: $"Adv"_cal(A) <= k dot "Adv"_cal(B) + epsilon$],
+  [하이브리드 논증], [$H_0 approx H_1 approx dots approx H_q$ 이면 $|Pr[H_0] - Pr[H_q]| <= sum |Pr[H_i] - Pr[H_(i+1)]|$],
+  [갈림 보조정리], [슈노르 계열 증명에서 같은 커밋으로 두 도전을 얻을 확률 $>= epsilon^2 / q - epsilon / 2^lambda$ 꼴],
+), caption: [복잡도 클래스와 증명 기법])
+
+== 영지식 증명과 SNARK (49–52장)
+
+#figure(tbl((auto, 1fr),
+  ..th[개념][공식·성질],
+  [시그마 프로토콜 (슈노르)], [커밋 $t = g^r$, 도전 $c$, 응답 $z = r + c x$. 검증 $g^z = t dot y^c$],
+  [특수 건전성], [같은 $t$ 에 대한 두 응답 $(c, z), (c', z')$ 에서 $x = frac(z - z', c - c')$],
+  [피아트–샤미르], [$c = H("공개 입력" || t)$. 모든 공개 값을 해시에 넣어야 한다(약한 FS 주의)],
+  [R1CS], [$(A bold(z)) circle.small (B bold(z)) = C bold(z)$ ($circle.small$: 성분별 곱)],
+  [QAP], [$A(x) B(x) - C(x) = H(x) Z(x)$, $Z(x) = product (x - omega_i)$],
+  [슈바르츠–지펠 보조정리], [차수 $d$ 인 0 아닌 다항식이 무작위 점에서 0일 확률 $<= d / |FF|$],
+  [KZG 커밋], [$C = [f(tau)]_1$. 증명 $pi = [frac(f(tau) - y, tau - z)]_1$. 검증 $e(C - [y]_1, [1]_2) = e(pi, [tau - z]_2)$],
+  [Groth16 크기], [증명 = $G_1$ 원소 2개 + $G_2$ 원소 1개 (BLS12-381에서 192바이트 압축)],
+  [FRI 접기], [$f(x) = f_e(x^2) + x f_o(x^2)$, $f'(y) = f_e(y) + alpha f_o(y)$ — 매 라운드 차수 절반],
+  [샤미르 비밀 분산], [$f(0) = s$, 차수 $t - 1$. 복원 $s = sum_(i in S) y_i product_(j in S, j != i) frac(x_j, x_j - x_i)$],
+  [펠트만 VSS], [계수 커밋 $C_k = g^(a_k)$. 조각 검증 $g^(y_i) = product_k C_k^(i^k)$],
+  [Paillier], [$c = g^m r^n mod n^2$. $E(m_1) E(m_2) = E(m_1 + m_2)$],
+), caption: [고급 암호 공식])
+
+
+== 크기 참고표
+
+#figure(tbl((auto, auto, auto, 1fr),
+  ..th[알고리즘][공개키][비밀키 / 키][출력 (서명·암호문·태그)],
+  [AES-128 / AES-256], [—], [16 / 32 B], [블록 16 B],
+  [AES-GCM], [—], [16 또는 32 B], [논스 12 B, 태그 16 B],
+  [ChaCha20-Poly1305], [—], [32 B], [논스 12 B (X 변형 24 B), 태그 16 B],
+  [HMAC-SHA-256], [—], [권장 32 B 이상], [32 B],
+  [X25519], [32 B], [32 B], [공유 비밀 32 B],
+  [X448], [56 B], [56 B], [공유 비밀 56 B],
+  [P-256 (ECDH/ECDSA)], [33 B 압축 / 65 B 비압축], [32 B], [ECDSA 서명 64 B (DER 약 70–72 B)],
+  [Ed25519], [32 B], [32 B 시드], [서명 64 B],
+  [Ed448], [57 B], [57 B], [서명 114 B],
+  [RSA-2048 / 3072], [256 / 384 B 모듈러스], [—], [서명·암호문 256 / 384 B],
+  [BLS12-381 BLS (min-pk)], [48 B ($G_1$)], [32 B], [서명 96 B ($G_2$)],
+  [ML-KEM-768], [1184 B], [2400 B (확장형)], [암호문 1088 B, 공유 비밀 32 B],
+  [ML-DSA-65], [1952 B], [4032 B (확장형)], [서명 3309 B],
+  [SLH-DSA-SHA2-128s], [32 B], [64 B], [서명 7856 B],
+), caption: [자주 쓰는 알고리즘의 키·출력 크기])
+
 
 = 부록 B: 표준 테스트 벡터 모음
 
@@ -537,6 +650,21 @@
 - *두 가지 방법으로 대조한다.* 이 책의 crate들은 공식 벡터와 함께 RustCrypto 같은 검증된 구현의 출력과 수백 개 길이에서 비교한다. 블록 경계(예: SHA3-256의 135·136·137바이트) 근처 버그는 이렇게만 잡힌다.
 - *거부 테스트를 넣는다.* 변조된 태그, 곡선 밖의 점, 저위수 점, 잘못된 패딩을 _거부하는지_ 확인하는 음성 테스트가 양성 테스트만큼 중요하다.
 
+=== 벡터가 맞지 않을 때 점검표
+
+#figure(tbl((auto, 1fr),
+  ..th[증상][흔한 원인],
+  [첫 블록만 맞고 이후가 틀림], [카운터 증가 위치·엔디언, CBC의 이전 블록 갱신 누락],
+  [ChaCha20 출력이 통째로 다름], [블록 카운터 시작값(0과 1), 논스 배치(32비트 카운터 + 96비트 논스)],
+  [AES 마지막 라운드만 틀림], [마지막 라운드에서 MixColumns를 생략하지 않음],
+  [해시가 빈 입력에서만 맞음], [패딩 길이 필드의 비트/바이트 단위 혼동, 블록 경계 처리],
+  [GCM 태그만 틀림], [GHASH 비트 반사 표현, 길이 블록(AAD·암호문 비트 길이) 누락],
+  [HMAC이 긴 키에서만 틀림], [블록 크기보다 긴 키를 먼저 해시하지 않음 (RFC 4231 TC6)],
+  [HKDF 출력 길이 오류], [$L > 255 dot "HashLen"$ 검사 누락, 카운터 바이트 1부터 시작하지 않음],
+  [X25519 결과가 다름], [스칼라 클램핑 누락, $u$ 의 최상위 비트 미제거 (RFC 7748 벡터 2)],
+  [Ed25519 공개키가 다름], [시드를 SHA-512로 해시한 뒤 앞 32바이트를 클램핑해야 함],
+), caption: [테스트 벡터 불일치 진단표])
+
 = 부록 C: 용어집 (한·영)
 
 본문에 나오는 주요 용어를 가나다순으로 모았다. 마지막 열은 그 용어가 처음 정의되거나 본격적으로 다뤄지는 장 번호다. 같은 개념에 여러 번역어가 쓰이는 경우 이 책이 택한 말을 표제어로 삼고, 다른 말은 뜻풀이에 적었다.
@@ -662,7 +790,7 @@
   ("수 체 체", "number field sieve (NFS)", 32, "큰 수 인수분해의 가장 빠른 고전 알고리즘"),
   ("순방향 안전성", "forward secrecy", 30, "장기 키가 유출돼도 과거 세션이 안전한 성질"),
   ("순환군", "cyclic group", 3, "원소 하나로 생성되는 군"),
-  ("쉬프트 행", "ShiftRows", 18, "AES 상태의 행을 순환 이동하는 단계"),
+  ("행 이동", "ShiftRows", 18, "AES 상태의 행을 순환 이동하는 단계"),
   ("슈노르 서명", "Schnorr signature", 37, "이산로그 기반의 간결한 서명"),
   ("스칼라 곱", "scalar multiplication", 35, "타원곡선 점을 정수 배 하는 연산"),
   ("스테가노그래피", "steganography", 1, "메시지의 존재 자체를 숨기는 기술"),
@@ -767,7 +895,7 @@
   ("캐시 타이밍 공격", "cache-timing attack", 39, "캐시 적중 여부로 비밀을 추정하는 공격"),
   ("커밋먼트", "commitment", 49, "값을 숨기고(은닉) 바꿀 수 없게(구속) 고정하는 기법"),
   ("커크호프스 원리", "Kerckhoffs's principle", 1, "알고리즘이 공개돼도 키만 비밀이면 안전해야 한다는 원리"),
-  ("케이틀 함수", "Keccak-f", 25, "SHA-3의 1600비트 순열"),
+  ("케착-f 순열", "Keccak-f", 25, "SHA-3의 1600비트 순열"),
   ("콜로서스", "Colossus", 11, "로렌츠 암호 해독용 전자식 계산기"),
   ("키", "key", 1, "암호 연산을 매개변수화하는 비밀 값"),
   ("키 교환", "key exchange", 30, "두 당사자가 공유 키를 합의하는 절차"),
@@ -821,7 +949,6 @@
   ("확장 출력 함수", "extendable-output function (XOF)", 25, "원하는 길이만큼 출력하는 해시(SHAKE)"),
   ("환", "ring", 3, "덧셈과 곱셈이 정의된 대수 구조"),
   ("회전자", "rotor", 10, "전기 배선으로 글자를 치환하며 회전하는 원판"),
-  ("효율성", "efficiency", 6, "계산·통신·저장 비용"),
   ("휘트닝", "whitening", 16, "첫·마지막 라운드 전후에 키를 XOR하는 기법"),
   ("힐 암호", "Hill cipher", 9, "행렬 곱으로 글자 묶음을 치환하는 암호"),
   // 추가 표제어
@@ -852,7 +979,7 @@
   ("산술 회로", "arithmetic circuit", 50, "덧셈·곱셈 게이트로 이루어진 계산 표현"),
   ("상태 있는 서명", "stateful signature", 62, "서명마다 상태를 갱신해야 하는 서명(XMSS, LMS)"),
   ("서명 위조", "forgery", 37, "비밀키 없이 유효한 서명을 만드는 일"),
-  ("섞음 상수", "round constant", 18, "라운드마다 대칭성을 깨려고 넣는 상수"),
+  ("라운드 상수", "round constant", 18, "라운드마다 대칭성을 깨려고 넣는 상수"),
   ("속성 기반 암호", "attribute-based encryption (ABE)", 57, "속성 정책을 만족하는 키만 복호하는 암호"),
   ("순열", "permutation", 16, "집합을 자기 자신으로 보내는 전단사 함수"),
   ("시저 암호", "Caesar cipher", 1, "글자를 일정 칸 미는 치환 암호"),
@@ -866,13 +993,12 @@
   ("오류 정정 부호", "error-correcting code", 63, "오류를 검출·정정하도록 중복을 넣은 부호"),
   ("오용 저항 API", "misuse-resistant API", 73, "잘못 쓰기 어렵게 설계한 인터페이스"),
   ("완전 동형 암호", "fully homomorphic encryption (FHE)", 56, "임의 연산을 암호문 상태에서 할 수 있는 암호"),
-  ("요약 함수", "digest", 23, "해시 출력값(메시지 다이제스트)"),
-  ("위탁 증명", "delegated proof", 74, "다른 주체에게 계산을 맡기고 결과를 증명받는 방식"),
+  ("메시지 다이제스트", "digest", 23, "해시 출력값(메시지 다이제스트)"),
   ("이중 지불", "double spending", 74, "같은 디지털 화폐를 두 번 쓰는 공격"),
   ("일방향 해시 체인", "hash chain", 62, "해시를 반복 적용한 값의 사슬"),
   ("자기준동형", "endomorphism", 35, "군에서 자기 자신으로 가는 준동형"),
   ("작업 증명", "proof of work", 74, "계산 노력을 들였음을 보이는 증명"),
-  ("재연결 공격", "reflection attack", 45, "상대의 응답을 그에게 되돌려 쓰는 공격"),
+  ("반사 공격", "reflection attack", 45, "상대의 응답을 그에게 되돌려 쓰는 공격"),
   ("전자서명 알고리즘", "Digital Signature Algorithm (DSA)", 37, "미국 정부 표준 이산로그 서명"),
   ("준동형사상", "homomorphism", 3, "연산 구조를 보존하는 사상"),
   ("중간자 공격", "man-in-the-middle attack", 30, "양쪽 사이에 끼어 각각과 따로 통신하는 공격"),
@@ -885,7 +1011,7 @@
   ("오프라인 사전 공격", "offline dictionary attack", 45, "가로챈 값으로 패스워드를 오프라인에서 대입하는 공격"),
   ("카마이클 함수", "Carmichael function", 2, "모든 가역원의 위수를 나누는 최소 지수 λ(n)"),
   ("코드 서명", "code signing", 40, "소프트웨어 배포물에 서명해 출처를 보장하는 것"),
-  ("크기 축소", "modulus switching", 56, "동형 암호에서 법을 줄여 잡음을 관리하는 기법"),
+  ("법 전환", "modulus switching", 56, "동형 암호에서 법을 줄여 잡음을 관리하는 기법"),
   ("키 노출", "key compromise", 70, "비밀키가 공격자에게 알려진 상태"),
   ("키 래핑", "key wrapping", 47, "키를 다른 키로 암호화해 보호하는 것"),
   ("키 확장", "key expansion", 18, "AES의 키 스케줄"),
@@ -896,16 +1022,14 @@
   ("평가 키", "evaluation key", 56, "동형 연산에 필요한 공개 보조 키"),
   ("평문 인식", "plaintext awareness", 31, "유효 암호문을 만들려면 평문을 알아야 한다는 성질"),
   ("프라이버시 증폭", "privacy amplification", 75, "부분 노출된 키에서 짧고 안전한 키를 뽑는 단계"),
-  ("필드 원소", "field element", 4, "체의 원소"),
   ("함수 암호", "functional encryption", 57, "키에 따라 평문의 함수값만 알 수 있는 암호"),
   ("해시 투 커브", "hash-to-curve", 38, "임의 문자열을 곡선 위 점으로 보내는 방법(RFC 9380)"),
   ("허위 양성", "false positive", 72, "문제가 없는데 문제로 판정하는 경우"),
   ("형식 검증", "formal verification", 72, "수학적으로 구현의 정확성을 증명하는 방법"),
   ("확률적 암호화", "probabilistic encryption", 6, "같은 평문도 매번 다른 암호문이 나오는 암호화"),
-  ("회복 공격", "key-recovery attack", 22, "비밀키 자체를 알아내는 공격"),
+  ("키 복구 공격", "key-recovery attack", 22, "비밀키 자체를 알아내는 공격"),
   ("회로 만족 문제", "circuit satisfiability", 50, "회로를 참으로 만드는 입력이 있는지 묻는 문제"),
   ("후방 안전성", "post-compromise security", 42, "키 노출 후에도 이후 메시지 보안을 회복하는 성질"),
-  ("흔적 기반 공격", "trace-based attack", 39, "전력·전자파 파형을 분석하는 공격"),
   ("가환군", "abelian group", 3, "교환법칙이 성립하는 군"),
   ("결합 법칙", "associativity", 3, "(ab)c = a(bc)"),
   ("공격 표면", "attack surface", 73, "공격자가 접근할 수 있는 입력·인터페이스 전체"),
@@ -924,11 +1048,10 @@
   ("무작위 함수", "random function", 6, "가능한 함수 중 균등하게 고른 것"),
   ("믹스칼럼", "MixColumns", 18, "AES 상태의 열을 GF(2⁸) 행렬로 섞는 단계"),
   ("바이트 치환", "SubBytes", 18, "AES의 S-박스 적용 단계"),
-  ("반복 키 공격", "key reuse attack", 1, "같은 키를 여러 곳에 써서 생기는 공격"),
   ("보안 칩", "secure element", 71, "변조 저항 키 보관 칩"),
   ("봄브", "Bombe", 10, "에니그마 설정 탐색용 전기기계 장치"),
-  ("비밀 공유 곱셈", "Beaver triple", 54, "MPC에서 곱셈을 위한 사전 계산 삼중항"),
-  ("빔 탐색 체", "sieving", 59, "격자 SVP 풀이용 체 알고리즘"),
+  ("비버 삼중항", "Beaver triple", 54, "MPC에서 곱셈을 위한 사전 계산 삼중항"),
+  ("격자 체", "sieving", 59, "격자 SVP 풀이용 체 알고리즘"),
   ("상호 정보량", "mutual information", 5, "한 변수가 다른 변수에 대해 주는 정보량"),
   ("서비스 거부", "denial of service", 44, "자원 고갈로 서비스를 마비시키는 공격"),
   ("세션 재개", "session resumption", 41, "이전 세션 비밀로 빠르게 다시 연결하는 기능(PSK)"),
@@ -936,31 +1059,30 @@
   ("수출 통제", "export control", 79, "암호 제품의 국외 반출 규제"),
   ("슬라이드 공격", "slide attack", 22, "라운드 키 반복 구조를 이용하는 공격"),
   ("암호 모듈 검증", "cryptographic module validation", 79, "FIPS 140-3·KCMVP 같은 모듈 인증 제도"),
-  ("앵커", "trust anchor", 40, "체인 검증의 신뢰 출발점"),
+  ("신뢰 앵커", "trust anchor", 40, "체인 검증의 신뢰 출발점"),
   ("에니그마 회전자 위치", "ring setting / Ringstellung", 10, "회전자 배선과 글자판의 상대 위치"),
   ("오라클", "oracle", 6, "질의에 답하는 가상의 블랙박스"),
   ("완전 공식", "complete formula", 36, "예외 없이 모든 점 쌍에 성립하는 덧셈 공식"),
   ("유사 무작위성", "pseudorandomness", 6, "효율적으로 무작위와 구별되지 않는 성질"),
-  ("의사난수 생성 장치 상태 복구", "state compromise extension", 69, "PRNG 상태 노출 후의 피해 범위"),
   ("익명성", "anonymity", 76, "행위자의 신원이 드러나지 않는 성질"),
   ("인증 키 교환", "authenticated key exchange (AKE)", 41, "상대 인증을 겸한 키 교환"),
   ("자체 서명 인증서", "self-signed certificate", 40, "자신의 키로 서명한 인증서"),
-  ("재사용 방지 카운터", "monotonic counter", 71, "되돌릴 수 없는 하드웨어 카운터"),
-  ("전방 위조", "existential forgery", 37, "어떤 메시지든 하나의 유효 서명을 만드는 위조"),
+  ("단조 카운터", "monotonic counter", 71, "되돌릴 수 없는 하드웨어 카운터"),
+  ("존재적 위조", "existential forgery", 37, "어떤 메시지든 하나의 유효 서명을 만드는 위조"),
   ("정적 분석", "static analysis", 72, "실행하지 않고 코드를 분석하는 기법"),
   ("주기", "period", 13, "수열이 반복되기까지의 길이"),
   ("증인", "witness", 49, "NP 명제가 참임을 보이는 비밀 정보"),
   ("지연 시간", "latency", 41, "왕복에 걸리는 시간(RTT)"),
   ("최소 다항식", "minimal polynomial", 13, "수열을 생성하는 가장 짧은 되먹임 다항식"),
   ("측정", "measurement", 71, "부팅 구성 요소의 해시를 기록하는 일(TPM PCR)"),
-  ("코덱", "encoding", 1, "데이터 표현을 바꾸는 부호화(Base64 등)"),
+  ("부호화", "encoding", 1, "데이터 표현을 바꾸는 부호화(Base64 등)"),
   ("타원곡선 디지털 서명 알고리즘", "ECDSA", 37, "타원곡선 위의 DSA"),
   ("퍼징", "fuzzing", 72, "무작위 입력으로 버그를 찾는 테스트 기법"),
   ("평균 사례 난이도", "average-case hardness", 59, "무작위 사례에서도 어려운 성질"),
   ("최악 사례 난이도", "worst-case hardness", 59, "가장 어려운 사례에서의 난이도"),
   ("프라이빗 정보 검색", "private information retrieval (PIR)", 76, "무엇을 조회하는지 숨기고 데이터를 받는 기법"),
   ("프라이빗 집합 교집합", "private set intersection (PSI)", 76, "교집합 외에는 드러내지 않고 공통 원소를 찾는 기법"),
-  ("확인 키", "key confirmation", 45, "상대가 같은 키를 얻었음을 확인하는 단계"),
+  ("키 확인", "key confirmation", 45, "상대가 같은 키를 얻었음을 확인하는 단계"),
   ("회전", "rotation", 15, "비트를 순환 이동하는 연산"),
   ("휘발성 메모리 공격", "cold boot attack", 68, "꺼진 직후 메모리에서 키를 읽는 공격"),
   ("흉내 공격", "impersonation attack", 45, "다른 사람인 척하는 공격"),
@@ -977,14 +1099,14 @@
 #text(9pt, fill: gray.darken(30%))[표제어 #sorted-gloss.len()개]
 
 #{
-  set text(8.6pt)
+  set text(9pt)
   set par(justify: false, first-line-indent: 0pt)
   for g in ("ㄱ","ㄴ","ㄷ","ㄹ","ㅁ","ㅂ","ㅅ","ㅇ","ㅈ","ㅊ","ㅋ","ㅌ","ㅍ","ㅎ") {
     let es = sorted-gloss.filter(e => initial(e.at(0)) == g)
     if es.len() > 0 {
       block(above: 1.2em, below: 0.5em, text(12pt, weight: "bold", fill: accent, g))
       table(
-        columns: (30mm, 38mm, 1fr, 8mm), inset: (x: 4pt, y: 3.5pt),
+        columns: (30mm, 38mm, 1fr, 8mm), inset: (x: 4pt, y: 4.5pt),
         stroke: (x, y) => (bottom: 0.3pt + gray.lighten(30%)),
         align: (left, left, left, right),
         table.header(text(weight: "bold")[한글], text(weight: "bold")[영문], text(weight: "bold")[뜻], text(weight: "bold")[장]),
@@ -993,3 +1115,265 @@
     }
   }
 }
+
+= 부록 D: 알고리즘·표준 연표와 권장 매개변수
+
+이 부록은 두 부분으로 이루어진다. 앞부분은 본문에 등장한 알고리즘·표준·사건을 연대순으로 늘어놓은 연표이고, 뒷부분은 *2026년 기준*으로 새 시스템에 무엇을 쓰고 무엇을 쓰지 말아야 하는지를 요약한 표다. 권장 사항은 NIST(SP 800-57, SP 800-131A, FIPS 203–205, IR 8547), IETF RFC, 미국 NSA의 CNSA 2.0, 그리고 주요 라이브러리의 기본값을 종합한 것이다. 규제 환경(국내 KCMVP, 금융권 규정 등)에 따라 의무 사항이 다를 수 있으므로 실제 도입 전에는 해당 기관의 최신 문서를 확인해야 한다.
+
+== 연표
+
+#let era(t) = table.cell(colspan: 2, fill: soft, text(weight: "bold", fill: accent, t))
+#figure(tbl((18mm, 1fr),
+  ..th[연도][사건],
+  era[고전과 기계의 시대 (2부)],
+  [기원전 5세기경], [스파르타의 스키테일(전치 암호) 사용 기록],
+  [기원전 1세기], [시저 암호 (수에토니우스의 기록)],
+  [9세기], [알킨디, 빈도 분석을 기록한 최초의 문헌],
+  [1467], [알베르티, 암호 원판과 다표식 암호],
+  [1553–1586], [벨라소와 비즈네르의 다표식 암호 (이른바 비즈네르 암호)],
+  [1863], [카시스키, 비즈네르 암호의 일반 해법 출판],
+  [1883], [커크호프스, 『군사 암호』에서 설계 원리 제시],
+  [1917], [버냄, XOR 기반 텔레타이프 암호. 이후 모보르뉴가 일회용 패드로 발전],
+  [1918], [셰르비우스, 에니그마 특허 출원],
+  [1932], [리예프스키, 군용 에니그마 배선 복원],
+  [1940], [튜링·웰치먼의 봄브 가동 (블레츨리 파크)],
+  [1944], [콜로서스, 로렌츠 암호 해독에 투입],
+  [1949], [섀넌, 「비밀 시스템의 통신 이론」 발표],
+  era[현대 암호의 탄생 (3–5부)],
+  [1973–1974], [IBM 루시퍼, NBS 공모를 거쳐 DES로 발전],
+  [1976], [디피–헬먼, 「암호학의 새로운 방향」 — 공개키 암호의 개념],
+  [1977], [DES 표준(FIPS 46). RSA 발표],
+  [1979], [샤미르 비밀 분산. 라빈 암호],
+  [1985], [ElGamal 암호. 코블리츠·밀러가 독립적으로 타원곡선 암호 제안. GMR 영지식 증명],
+  [1990–1991], [비햄–샤미르 차분 분석 공개. PGP 공개(1991)],
+  [1992–1993], [MD5(RFC 1321). 마쓰이 선형 분석],
+  [1994], [쇼어 알고리즘. DSA 표준(FIPS 186)],
+  [1995–1996], [SHA-1(FIPS 180-1). HMAC 발표. 그로버 알고리즘],
+  [1998], [EFF Deep Crack, DES 키를 56시간 만에 찾음. 블라이헨바허 공격],
+  [1999], [TLS 1.0 (RFC 2246)],
+  [2001], [AES 표준(FIPS 197). 플루러–만틴–샤미르의 RC4 공격과 WEP 붕괴],
+  [2002], [SHA-2 계열(FIPS 180-2)],
+  era[인터넷 규모 암호와 대형 사고],
+  [2004–2005], [왕샤오윈 등의 MD5 충돌, SHA-1 이론적 공격],
+  [2005–2006], [Poly1305, Curve25519 발표],
+  [2008], [ChaCha 발표, eSTREAM 포트폴리오에 Salsa20 선정. 데비안 OpenSSL 난수 사고 공개],
+  [2009], [젠트리, 최초의 완전 동형 암호],
+  [2010], [HKDF (RFC 5869). 소니 PS3 ECDSA 논스 재사용 사고 공개],
+  [2011], [Ed25519 발표],
+  [2012], [Keccak, SHA-3 공모 우승. BLAKE2 발표],
+  [2013], [스노든 문서 공개, Dual_EC_DRBG 백도어 의혹. 시그널(TextSecure) 래칫 프로토콜],
+  [2014], [하트블리드(OpenSSL). POODLE],
+  [2015], [SHA-3 표준(FIPS 202). 로그잼. RC4 금지(RFC 7465). Argon2, 패스워드 해싱 공모 우승. ChaCha20-Poly1305(RFC 7539)],
+  [2016], [X25519·X448(RFC 7748). NIST PQC 공모 시작. Groth16. Sweet32],
+  [2017], [SHAttered — 최초의 실제 SHA-1 충돌. Ed25519/Ed448(RFC 8032). ROCA. KRACK],
+  [2018], [TLS 1.3 (RFC 8446). 스펙터·멜트다운],
+  [2019], [PLONK 발표],
+  [2020], [BLAKE3 발표. SHA-1 선택 접두사 충돌(Shambles)],
+  [2021], [QUIC(RFC 9000/9001). TLS 1.0/1.1 공식 폐기(RFC 8996). Argon2(RFC 9106)],
+  era[양자 이후로의 이행 (8부)],
+  [2022], [NIST, CRYSTALS-Kyber·Dilithium·Falcon·SPHINCS+ 선정. SIKE(SIDH) 고전 공격으로 붕괴. NSA CNSA 2.0 발표],
+  [2023], [MLS(RFC 9420). NIST, 경량 암호로 Ascon 선정. 시그널 PQXDH 도입],
+  [2024], [FIPS 203(ML-KEM)·204(ML-DSA)·205(SLH-DSA) 발표(8월). 주요 브라우저 X25519MLKEM768 하이브리드 키 교환 기본 활성화. NIST IR 8547 초안: 양자 취약 알고리즘 단계적 폐기 일정],
+  [2025], [NIST, 부호 기반 KEM HQC를 추가 표준 후보로 선정(3월). Ascon 표준(SP 800-232, 8월)],
+  [2026], [NIST IR 8547 최종판(10월). FN-DSA(FIPS 206) 등 추가 PQ 표준화와 하이브리드 배치 확대가 진행 중],
+), caption: [암호 알고리즘·표준·사건 연표])
+
+== 보안 수준과 수명
+
+키 길이를 고를 때는 "지금 깨지지 않는가"가 아니라 "데이터가 비밀이어야 하는 기간 동안 깨지지 않는가"를 물어야 한다. 특히 키 교환은 *지금 수집, 나중 해독*(harvest now, decrypt later) 위협 때문에 서명보다 먼저 양자 이후 방식으로 옮겨야 한다(58·65장).
+
+#figure(tbl((auto, auto, 1fr),
+  ..th[보안 강도][상태 (2026)][비고],
+  [80비트 이하], [사용 금지], [RSA-1024, 160비트 ECC, 2TDEA, SHA-1 서명],
+  [112비트], [기존 시스템 한정 허용], [RSA-2048, 3TDEA(이미 폐기). NIST IR 8547은 2030년 이후 폐기 예정으로 둔다],
+  [128비트], [기본 권장], [AES-128, X25519, P-256, RSA-3072, ML-KEM-512(범주 1)],
+  [192비트], [장기 보호], [AES-192, P-384, ML-KEM-768(범주 3)],
+  [256비트], [최고 등급·정부], [AES-256, ML-KEM-1024·ML-DSA-87(범주 5), CNSA 2.0 요구],
+), caption: [보안 강도별 상태])
+
+== 권장·비권장 요약표 (2026년 기준)
+
+범례: *권장* = 새 시스템의 기본 선택, *허용* = 조건부로 써도 됨, *레거시* = 기존 호환만, *금지* = 쓰지 않는다.
+
+#let ok = text(fill: rgb("#1e8449"), weight: "bold")[권장]
+#let fine = text(fill: rgb("#1f4e79"), weight: "bold")[허용]
+#let legacy = text(fill: rgb("#9a7d0a"), weight: "bold")[레거시]
+#let no = text(fill: accent2, weight: "bold")[금지]
+
+=== 대칭 암호와 AEAD
+
+#figure(tbl((auto, auto, 1fr),
+  ..th[알고리즘][판정][권장 매개변수·조건],
+  [AES-GCM], ok, [AES-128/256, 96비트 논스, 태그 128비트. 한 키당 무작위 논스 메시지 $2^32$ 개 이하],
+  [ChaCha20-Poly1305], ok, [AES 하드웨어 가속이 없는 환경의 기본. 96비트 논스],
+  [XChaCha20-Poly1305], ok, [192비트 무작위 논스로 논스 충돌 걱정을 덜 때],
+  [AES-GCM-SIV], ok, [논스 반복 가능성이 있는 환경 (RFC 8452)],
+  [Ascon-AEAD128], ok, [제약된 IoT 기기 (SP 800-232)],
+  [AES-CCM], fine, [IoT·블루투스 등 기존 표준이 요구할 때],
+  [AES-CBC + HMAC], fine, [암호화 후 MAC(EtM) 순서를 지킬 때만. 새 설계에는 AEAD],
+  [AES-CTR (단독)], legacy, [무결성이 없으므로 반드시 MAC과 결합],
+  [AES-ECB], no, [패턴이 그대로 드러난다 (19장)],
+  [AES-XTS], fine, [디스크 섹터 암호화 전용 (47장)],
+  [3DES], no, [64비트 블록 (Sweet32). NIST는 2023년 말로 암호화 사용 불허],
+  [DES, RC4, Blowfish], no, [키 길이 부족, 편향, 64비트 블록],
+  [ARIA, SEED, LEA], fine, [국내 KCMVP 요구 시. ARIA는 GCM 모드로 (79장)],
+), caption: [대칭 암호 권장 표])
+
+=== 해시·MAC·KDF
+
+#figure(tbl((auto, auto, 1fr),
+  ..th[알고리즘][판정][권장 매개변수·조건],
+  [SHA-256 / SHA-384 / SHA-512], ok, [범용. 길이 확장에 주의 — 키 있는 용도는 HMAC],
+  [SHA-512/256], ok, [64비트 CPU에서 빠르고 길이 확장에 강함],
+  [SHA3-256/512, SHAKE128/256], ok, [다양성 확보, PQC 내부, XOF가 필요할 때],
+  [BLAKE2b/s, BLAKE3], ok, [고성능 해시·MAC (표준 인증이 필요하면 SHA-2/3)],
+  [SHA-1], no, [충돌 공격 실용화. NIST는 2030년까지 완전 퇴출 예정],
+  [MD5], no, [충돌을 초 단위로 생성],
+  [HMAC-SHA-256], ok, [키 32바이트 이상, 태그 128비트 이상, 비교는 상수 시간],
+  [KMAC128/256], ok, [SHA-3 계열 MAC (SP 800-185)],
+  [Poly1305], ok, [일회용 키로만. 보통 ChaCha20-Poly1305 안에서],
+  [AES-CMAC], fine, [블록 암호만 있는 환경],
+  [HKDF-SHA-256], ok, [추출-확장. info로 용도 분리 (28장)],
+  [SP 800-108 KDF], fine, [카운터 모드 HMAC/KMAC, 규제 환경],
+), caption: [해시·MAC·KDF 권장 표])
+
+=== 패스워드 해싱
+
+#figure(tbl((auto, auto, 1fr),
+  ..th[알고리즘][판정][권장 매개변수 (OWASP 2025 지침 수준)],
+  [Argon2id], ok, [m = 19 MiB·t = 2·p = 1 이상, 여유가 있으면 m = 64 MiB 이상. 솔트 16바이트],
+  [scrypt], fine, [N = 2#super[17], r = 8, p = 1 수준],
+  [bcrypt], legacy, [cost 10 이상. 입력 72바이트 제한에 주의],
+  [PBKDF2-HMAC-SHA-256], fine, [FIPS 요구 시. 반복 600,000회 이상],
+  [단순 해시 (SHA-256(pw) 등)], no, [GPU 대입 공격에 무방비],
+), caption: [패스워드 해싱 권장 표])
+
+=== 공개키: 키 교환과 암호화
+
+#figure(tbl((auto, auto, 1fr),
+  ..th[알고리즘][판정][권장 매개변수·조건],
+  [X25519MLKEM768 (하이브리드)], ok, [TLS 1.3 기본 키 교환. 양자 이후 이행의 표준 경로],
+  [ML-KEM-768], ok, [범용 PQ KEM (FIPS 203). 고보안·CNSA 2.0은 ML-KEM-1024],
+  [X25519 / X448], fine, [고전 ECDH. 장기 기밀이 필요하면 하이브리드로],
+  [ECDH P-256 / P-384], fine, [점 검증 필수. FIPS 환경],
+  [RSA-OAEP], legacy, [3072비트 이상. 새 설계에는 KEM],
+  [RSA PKCS\#1 v1.5 암호화], no, [블라이헨바허 계열 공격 (32장)],
+  [유한체 DH], legacy, [RFC 7919 그룹 3072비트 이상, 안전 소수],
+  [512·1024비트 DH, RSA-1024], no, [로그잼, 국가 수준 사전 계산],
+  [HQC], fine, [격자와 다른 가정의 대안 KEM — 표준 확정 후],
+  [Classic McEliece], fine, [공개키가 매우 큼(수백 KB 이상). 특수 용도],
+), caption: [키 교환·공개키 암호 권장 표])
+
+=== 디지털 서명
+
+#figure(tbl((auto, auto, 1fr),
+  ..th[알고리즘][판정][권장 매개변수·조건],
+  [Ed25519], ok, [고전 서명의 기본. 검증 규칙(ZIP-215/RFC 8032 엄격성) 통일에 주의],
+  [ECDSA P-256 / P-384], fine, [결정적 논스(RFC 6979) 또는 검증된 CSPRNG 필수],
+  [RSA-PSS], fine, [3072비트 이상],
+  [RSA PKCS\#1 v1.5 서명], legacy, [기존 인증서 체인 호환],
+  [ML-DSA-65 / 87], ok, [범용 PQ 서명 (FIPS 204). 하이브리드 서명이나 복합 인증서와 함께],
+  [SLH-DSA], ok, [해시만 믿는 보수적 선택. 서명이 크고 느림 — 펌웨어·루트 키],
+  [LMS / XMSS], ok, [상태 관리가 가능한 펌웨어 서명 (SP 800-208, CNSA 2.0)],
+  [FN-DSA (Falcon)], fine, [작은 서명이 필요할 때. 부동소수점 구현 주의, 표준 확정 후],
+  [BLS12-381 BLS], fine, [집계가 필요한 블록체인 합의 등],
+  [DSA, ECDSA secp256k1 (일반 용도)], legacy, [DSA는 FIPS 186-5에서 서명 생성 불허. secp256k1은 블록체인 호환용],
+), caption: [디지털 서명 권장 표])
+
+=== 프로토콜
+
+#figure(tbl((auto, auto, 1fr),
+  ..th[프로토콜][판정][권장 설정],
+  [TLS 1.3], ok, [하이브리드 PQ 키 교환, AES-GCM/ChaCha20-Poly1305. 0-RTT는 멱등 요청만],
+  [TLS 1.2], legacy, [ECDHE + AEAD 스위트만. RSA 키 전송·CBC 스위트 비활성화],
+  [TLS 1.0/1.1, SSL 3.0], no, [RFC 8996로 폐기],
+  [SSH], ok, [`mlkem768x25519-sha256` 또는 `sntrup761x25519-sha512`, Ed25519 호스트 키],
+  [WireGuard], ok, [고정 Noise IK 스위트. PSK 슬롯으로 양자 대비 보강 가능],
+  [IPsec/IKEv2], fine, [RFC 9370 추가 키 교환으로 PQ 하이브리드],
+  [시그널 / MLS], ok, [PQXDH·하이브리드 KEM 사용 버전],
+  [WebAuthn / 패스키], ok, [비밀번호 대체 인증의 기본 (48장)],
+  [JWT], fine, [`alg` 고정(허용 목록), `none` 거부, EdDSA/ES256 선호],
+), caption: [프로토콜 권장 표])
+
+=== 이행 일정 요약
+
+#figure(tbl((auto, 1fr),
+  ..th[기관·문서][주요 일정 (발표 당시 기준)],
+  [NSA CNSA 2.0 (2022, 2024 갱신)], [소프트웨어·펌웨어 서명과 웹·클라우드 서비스부터 PQ 우선 전환, 국가 안보 시스템 전반은 2030년대 초반까지 전환, 2035년 완료 목표],
+  [NIST IR 8547 (2024 초안, 2026 최종)], [RSA·ECC 등 양자 취약 공개키 알고리즘은 2030년 이후 폐기 예정(deprecated), 2035년 이후 불허(disallowed)],
+  [NIST SHA-1 퇴출 (2022 발표)], [2030년 12월 31일까지 SHA-1 사용 중단],
+  [IETF], [TLS·SSH·IKEv2·HPKE·X.509에 하이브리드 및 순수 PQ 방식 표준화 진행],
+), caption: [양자 이후 이행 일정])
+
+#warning[이 부록의 표는 2026년 말 기준의 요약이다. 암호 권장 사항은 새 공격과 표준이 나올 때마다 바뀐다. 표를 그대로 복사해 정책으로 삼기보다, 출처 문서의 최신판과 사용하는 라이브러리의 보안 공지를 정기적으로 확인하는 절차를 함께 마련하라(65·70장).]
+
+== 표준 문서 색인
+
+본문과 이 부록에서 인용한 주요 표준 문서를 번호순으로 모았다. 문서마다 개정판이 이어지므로 실제로 참조할 때는 최신판인지 확인한다.
+
+#figure(tbl((32mm, 1fr, 10mm),
+  ..th[문서][제목·내용][장],
+  table.cell(colspan: 3, fill: soft, text(weight: "bold", fill: accent)[NIST FIPS]),
+  [FIPS 140-3], [암호 모듈 보안 요구 사항], [79],
+  [FIPS 180-4], [보안 해시 표준 (SHA-1, SHA-2 계열)], [24],
+  [FIPS 186-5], [디지털 서명 표준 (RSA, ECDSA, EdDSA)], [37],
+  [FIPS 197], [AES], [18],
+  [FIPS 198-1], [HMAC], [27],
+  [FIPS 202], [SHA-3 표준 (SHA3, SHAKE)], [25],
+  [FIPS 203], [ML-KEM (모듈 격자 기반 KEM)], [60],
+  [FIPS 204], [ML-DSA (모듈 격자 기반 서명)], [61],
+  [FIPS 205], [SLH-DSA (상태 없는 해시 기반 서명)], [62],
+  table.cell(colspan: 3, fill: soft, text(weight: "bold", fill: accent)[NIST SP·IR]),
+  [SP 800-22], [난수 생성기 통계 검정 모음], [5],
+  [SP 800-38A], [블록 암호 운용 모드 (ECB, CBC, CFB, OFB, CTR)], [19],
+  [SP 800-38B], [CMAC], [27],
+  [SP 800-38C], [CCM], [20],
+  [SP 800-38D], [GCM과 GMAC], [20],
+  [SP 800-38E], [저장 장치용 XTS-AES], [47],
+  [SP 800-38F], [키 래핑 (KW, KWP)], [47],
+  [SP 800-56A/B/C], [이산로그·RSA 기반 키 합의와 키 유도], [33],
+  [SP 800-57], [키 관리 권고 (보안 강도 표)], [70],
+  [SP 800-63B], [디지털 신원 — 인증자와 패스워드], [29],
+  [SP 800-90A/B/C], [DRBG, 엔트로피 원천, 난수 생성기 구성], [69],
+  [SP 800-108], [의사난수 함수 기반 KDF], [28],
+  [SP 800-131A], [알고리즘·키 길이 전환 일정], [79],
+  [SP 800-132], [패스워드 기반 키 유도 (PBKDF2)], [29],
+  [SP 800-185], [SHA-3 파생 함수 (cSHAKE, KMAC, TupleHash)], [25],
+  [SP 800-186], [이산로그 기반 암호용 타원곡선 권고], [36],
+  [SP 800-208], [상태 있는 해시 기반 서명 (LMS, XMSS)], [62],
+  [SP 800-232], [Ascon 기반 경량 암호], [21],
+  [IR 8547], [양자 이후 암호로의 전환 일정], [65],
+  table.cell(colspan: 3, fill: soft, text(weight: "bold", fill: accent)[IETF RFC]),
+  [RFC 1321], [MD5], [24],
+  [RFC 2104], [HMAC], [27],
+  [RFC 4231], [HMAC-SHA-2 테스트 벡터], [27],
+  [RFC 4493], [AES-CMAC], [27],
+  [RFC 5280], [X.509 인증서와 CRL 프로파일], [40],
+  [RFC 5794], [ARIA 암호 알고리즘], [79],
+  [RFC 5869], [HKDF], [28],
+  [RFC 6238], [TOTP], [48],
+  [RFC 6962 / 9162], [인증서 투명성], [40],
+  [RFC 6979], [결정적 DSA·ECDSA], [37],
+  [RFC 7465], [TLS에서 RC4 금지], [14],
+  [RFC 7515–7519], [JOSE (JWS, JWE, JWK, JWA)와 JWT], [48],
+  [RFC 7693], [BLAKE2], [26],
+  [RFC 7748], [X25519, X448], [36],
+  [RFC 7914], [scrypt], [29],
+  [RFC 7919], [TLS용 유한체 DH 그룹], [33],
+  [RFC 8017], [PKCS\#1 v2.2 (RSA-OAEP, RSA-PSS)], [31],
+  [RFC 8032], [EdDSA (Ed25519, Ed448)], [37],
+  [RFC 8439], [ChaCha20과 Poly1305], [15],
+  [RFC 8446], [TLS 1.3], [41],
+  [RFC 8448], [TLS 1.3 핸드셰이크 예제 기록], [41],
+  [RFC 8452], [AES-GCM-SIV], [20],
+  [RFC 8555], [ACME], [40],
+  [RFC 8996], [TLS 1.0·1.1 폐기], [41],
+  [RFC 9000 / 9001], [QUIC과 QUIC-TLS], [44],
+  [RFC 9106], [Argon2], [29],
+  [RFC 9180], [HPKE (하이브리드 공개키 암호화)], [47],
+  [RFC 9370], [IKEv2 다중 키 교환], [44],
+  [RFC 9380], [타원곡선 해시 투 커브], [38],
+  [RFC 9420], [MLS], [46],
+  [RFC 9497], [OPRF], [45],
+  [RFC 9591], [FROST 임계 슈노르 서명], [55],
+), caption: [주요 표준 문서 색인])
