@@ -33,7 +33,7 @@ MAC은 비슷해 보이는 세 도구와 혼동되기 쉽다.
 
 #table(
   columns: (auto, auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*도구*], [*키*], [*막는 것*], [*막지 못하는 것*],
   [체크섬·CRC], [없음], [우연한 전송 오류], [의도적 변조. 공격자는 CRC를 다시 계산하면 된다. WEP의 CRC-32 무결성이 그렇게 무너졌다(14장)],
   [해시 $H(m)$], [없음], [해시 값이 안전한 경로로 전달될 때의 변조], [해시 값과 메시지를 함께 바꾸는 공격자],
@@ -68,7 +68,7 @@ MAC을 만드는 가장 일반적인 방법은 *의사난수 함수*(PRF, pseudo
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*계열*], [*대표*], [*핵심 가정*],
   [해시 기반], [HMAC (SHA-256, SHA-512, SHA-1)], [압축 함수가 PRF],
   [블록 암호 기반], [CBC-MAC, CMAC(OMAC1), PMAC], [블록 암호가 PRP],
@@ -143,7 +143,7 @@ $ "NMAC"(K_1, K_2, m) = f_(K_2)(f^*_(K_1)(m) || "pad") $
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*항목*], [*규칙*],
   [키 길이], [출력 길이 $L$ 이상이 이상적(HMAC-SHA-256이면 32바이트). $B$ 보다 길면 해시되므로 이득이 없다. RFC 2104는 $L$ 보다 짧은 키를 권장하지 않는다],
   [태그 절단], [RFC 2104: 해시 길이의 절반 이상, 그리고 80비트 이상. RFC 4231 테스트 케이스 5가 128비트 절단 벡터다],
@@ -260,7 +260,7 @@ GMAC은 IPsec(RFC 4543, ENCR_NULL_AUTH_AES_GMAC), MACsec(IEEE 802.1AE, 무결성
 
 #table(
   columns: (auto, auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*MAC*], [*논스*], [*체*], [*논스 반복 시*],
   [Poly1305 (ChaCha20로 키 유도)], [필요], [$ZZ_(2^(130) - 5)$], [그 메시지의 일회용 키 노출, 같은 논스로 위조],
   [GMAC], [필요], [$"GF"(2^(128))$], [해시 키 $H$ 노출 → 키 전체 위조],
@@ -374,7 +374,7 @@ MAC은 원리가 단순해 보여서 오히려 실수가 많다. 지금까지 �
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*함정*], [*결과*], [*대책*],
   [$H(K || m)$ (SHA-256, MD5)], [길이 확장 위조 (플리커 2009)], [HMAC 또는 KMAC],
   [가변 길이 CBC-MAC], [접합 공격으로 위조], [CMAC],
@@ -395,7 +395,7 @@ MAC은 원리가 단순해 보여서 오히려 실수가 많다. 지금까지 �
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*상황*], [*권장*],
   [일반적인 메시지 인증, API 서명, 웹 훅], [HMAC-SHA-256 (128비트 이상 태그)],
   [암호화와 함께 쓰는 경우], [MAC을 따로 쓰지 말고 AEAD(20장): AES-GCM, ChaCha20-Poly1305],

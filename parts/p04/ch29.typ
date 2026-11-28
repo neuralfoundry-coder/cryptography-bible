@@ -43,7 +43,7 @@ SHA-256 한 번의 비용은 매우 작다. 최신 GPU 한 장은 초당 수십�
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*저장 방식*], [*유출 시 공격자가 하는 일*], [*평가*],
   [평문], [아무것도 할 필요 없음], [최악. RockYou(2009) 3,200만 건],
   [가역 암호화], [키를 훔치거나 ECB 패턴 분석], [키가 같은 서버에 있으므로 사실상 평문. 어도비(2013)],
@@ -154,7 +154,7 @@ PBKDF2의 비용은 반복 횟수 $c$ 에 정비례한다. 하드웨어가 빨�
 #figure(
   table(
     columns: (auto, auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*PRF*], [*반복 횟수*], [*비고*],
     [HMAC-SHA-256], [600,000], [FIPS-140 준수가 필요할 때의 권장 선택],
     [HMAC-SHA-512], [220,000], [64비트 연산으로 GPU에서 상대적으로 덜 유리],
@@ -217,7 +217,7 @@ scrypt의 핵심은 *ROMix*라는 함수다. 블록 혼합 함수 $"BlockMix"$ (
 #figure(
   table(
     columns: (auto, auto, auto, auto),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*N*], [*r*], [*p*], [*메모리*],
     [$2^(17)$], [8], [1], [128 MiB],
     [$2^(16)$], [8], [2], [64 MiB],
@@ -269,7 +269,7 @@ Argon2의 매개변수는 scrypt와 달리 서로 분리되어 있어 직관적�
 #figure(
   table(
     columns: (auto, auto, auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*출처*], [*m (메모리)*], [*t*], [*p*],
     [RFC 9106 제1 권장], [2 GiB], [1], [4 (가능한 한 여유 있는 환경)],
     [RFC 9106 제2 권장], [64 MiB], [3], [4 (메모리가 제한된 환경)],
@@ -324,7 +324,7 @@ RFC 9106 벡터의 매개변수는 m=32KiB, t=3, p=4로, 테스트를 빠르게 
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*전략*], [*장점*], [*단점*],
   [로그인 시 재해싱], [구현 간단, 최종 상태가 깨끗함], [휴면 계정은 약한 채 남음],
   [해시 감싸기], [즉시 전체가 강해짐], [해시 셔킹, 검증 로직이 복잡해짐],
@@ -360,7 +360,7 @@ RFC 9106 벡터의 매개변수는 m=32KiB, t=3, p=4로, 테스트를 빠르게 
 #figure(
   table(
     columns: (auto, auto, auto, auto, 1fr),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*함수*], [*연도*], [*메모리 경도*], [*표준*], [*언제 쓰나*],
     [PBKDF2], [2000], [없음], [RFC 8018, NIST SP 800-132], [FIPS 준수가 필수일 때],
     [bcrypt], [1999], [약함(4KiB)], [사실상 표준], [레거시. 72바이트 제한 주의],

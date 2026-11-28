@@ -31,7 +31,7 @@
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*기준*], [*질문*],
   [안전성], [어떤 가정 아래 IND-CPA 인가? IV/논스 조건은 무엇인가?],
   [패딩], [평문 길이가 블록 배수여야 하는가? 암호문이 길어지는가?],
@@ -159,7 +159,7 @@ $ C xor C' = (P xor S) xor (P' xor S) = P xor P' $
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*전략*], [*장점*], [*위험*],
   [CSPRNG로 128비트 무작위], [상태 불필요, CBC에 필수], [RNG 고장(가상 머신 복제, 부팅 직후) 시 반복],
   [96비트 무작위 논스], [상태 불필요], [약 $2^(32)$ 메시지부터 생일 충돌 확률이 $2^(-32)$ 수준으로 커짐],
@@ -220,7 +220,7 @@ XTS는 BitLocker, FileVault 2, LUKS/dm-crypt, VeraCrypt, 안드로이드 FBE 등
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*환경*], [*권장*], [*이유*],
   [전체 디스크(블록 장치)], [AES-XTS (256비트 키 2개)], [길이 보존, 섹터 랜덤 접근],
   [저사양 안드로이드], [Adiantum (ChaCha12 + AES)], [AES 명령어가 없는 칩에서도 빠름],
@@ -235,7 +235,7 @@ CBC와 ECB는 평문 길이가 블록 배수여야 한다. 가장 널리 쓰이�
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*마지막 블록의 평문 길이*], [*붙는 바이트*],
   [15바이트], [`01`],
   [14바이트], [`02 02`],
@@ -286,7 +286,7 @@ $I[15]$ 를 알았으니, 이제 $C'[15] = I[15] xor 02$ 로 고정해 $P'[15] =
 
 #table(
   columns: (auto, auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*단계*], [*$C'$ 조작*], [*서버 응답*], [*얻은 정보*],
   [1], [$C'[15] = 00, 01, ..., "A4"$], [`A5` 에서 처음 유효], [$P'[15] = "A4" xor "A5" = 01$ ⇒ $I[15] = "A4"$],
   [2], [$C'[14]$ 를 바꿔 재질의], [여전히 유효], [우연한 `02 02` 가 아님을 확인],
@@ -382,7 +382,7 @@ queries = 4927
 #figure(
   table(
     columns: (auto, auto, auto, auto, auto, auto, auto),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*모드*], [*IV 조건*], [*패딩*], [*병렬 암/복*], [*랜덤 접근*], [*오류 전파*], [*$E^(-1)$*],
     [ECB], [없음(결정적)], [필요], [O / O], [O], [1블록], [필요],
     [CBC], [예측 불가 무작위], [필요], [X / O], [복호화만], [1블록+1비트], [필요],

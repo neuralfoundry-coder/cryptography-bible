@@ -31,7 +31,7 @@ Keccak 팀은 이 문제를 압축 함수를 고치는 대신, *압축 함수라
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*항목*], [*머클–담고르 (SHA-2)*], [*스펀지 (SHA-3)*],
   [핵심 부품], [블록 암호 기반 압축 함수 (데이비스–마이어)], [고정 순열 Keccak-f (키 없음, 역함수 존재)],
   [내부 상태], [256 또는 512비트 (= 출력 크기)], [1600비트 (출력보다 훨씬 큼)],
@@ -71,7 +71,7 @@ Keccak 팀은 이 문제를 압축 함수를 고치는 대신, *압축 함수라
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*공격*], [*일반 공격 비용*],
   [충돌], [$min(2^(d\/2), 2^(c\/2))$],
   [역상], [$min(2^d, 2^(c\/2))$],
@@ -137,7 +137,7 @@ $ C[x] = plus.o.big_(y=0)^4 A[x, y], quad D[x] = C[x-1] xor "rot"(C[x+1], 1), qu
 #figure(
   table(
     columns: 6,
-    inset: 6pt, stroke: 0.5pt + gray, align: center,
+    inset: 6pt, stroke: tbl-stroke, align: center,
     fill: (x, y) => if y == 0 or x == 0 { soft },
     [], [$x=0$], [$x=1$], [$x=2$], [$x=3$], [$x=4$],
     [$y=0$], [0], [1], [62], [28], [27],
@@ -207,7 +207,7 @@ FIPS 202(2015년 8월)는 Keccak을 바탕으로 여섯 함수를 정의한다. 
 #figure(
   table(
     columns: (auto, auto, auto, auto, auto, auto),
-    inset: 6pt, stroke: 0.5pt + gray, align: center, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, align: center, fill: tbl-fill,
     [*함수*], [*출력 $d$*], [*용량 $c$*], [*레이트(바이트)*], [*접미사*], [*충돌 / 역상*],
     [SHA3-224], [224], [448], [144], [`01`], [112 / 224],
     [SHA3-256], [256], [512], [136], [`01`], [128 / 256],
@@ -229,7 +229,7 @@ FIPS 202(2015년 8월)는 Keccak을 바탕으로 여섯 함수를 정의한다. 
 
 #table(
   columns: (auto, auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*함수*], [*비트열*], [*첫 패딩 바이트*], [*설명*],
   [SHA-3], [`01` + `1`], [`0x06`], [비트 0=0, 1=1, 2=1(패딩 시작)],
   [SHAKE], [`1111` + `1`], [`0x1F`], [비트 0–3=1, 4=1],
@@ -320,7 +320,7 @@ $N$ 은 NIST가 정의한 함수 이름("KMAC", "TupleHash" 등)을 위한 자�
 
 #table(
   columns: (auto, 1fr, auto),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*함수*], [*정의*], [*예*],
   [`left_encode(x)`], [바이트 수 $n$ 을 앞에, 그 뒤 $x$ 의 빅 엔디언 바이트], [`left_encode(0)` = `01 00`],
   [`right_encode(x)`], [$x$ 의 바이트 뒤에 $n$], [`right_encode(256)` = `01 00 02`],
@@ -334,7 +334,7 @@ $N$ 은 NIST가 정의한 함수 이름("KMAC", "TupleHash" 등)을 위한 자�
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*함수*], [*구성과 쓰임새*],
   [KMAC128/256], [$"cSHAKE"("bytepad"("encode_string"(K), r) || X || "right_encode"(L), L, "KMAC", S)$. 출력 길이 $L$ 이 입력에 들어가므로 길이가 다른 태그는 서로 무관하다. MAC·PRF·KDF (27장).],
   [KMACXOF], [$L$ 자리에 `right_encode(0)` 을 넣어 출력 길이를 미리 정하지 않는 변형.],
@@ -360,7 +360,7 @@ TurboSHAKE와 KangarooTwelve는 IETF CFRG를 거쳐 2025년 RFC 9861로 발행�
 
 #table(
   columns: (auto, auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*함수*], [*라운드*], [*용량*], [*특징*],
   [SHAKE128], [24], [256], [FIPS 202, ML-KEM·ML-DSA·SLH-DSA 내부],
   [TurboSHAKE128], [12], [256], [RFC 9861, 약 2배 빠름],
@@ -389,7 +389,7 @@ SHA3-256("")   = a7ffc6f8bf1ed76651c14756a061d662f580ff4de43b49fa82d80a4b80f8434
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*표준·시스템*], [*SHA-3 계열 사용*],
   [ML-KEM (FIPS 203)], [$H$ = SHA3-256, $G$ = SHA3-512, $J$ = SHAKE256, 행렬 생성 XOF = SHAKE128, PRF = SHAKE256],
   [ML-DSA (FIPS 204)], [SHAKE128로 행렬, SHAKE256으로 마스킹 벡터·도전값·해시],

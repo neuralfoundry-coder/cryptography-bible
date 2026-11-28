@@ -55,7 +55,7 @@ AEAD 전용 알고리즘이 나오기 전, 사람들은 기존의 암호화(예:
 
 #table(
   columns: (auto, 1fr, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*방식*], [*구성*], [*사용 예*], [*평가*],
   [Encrypt-and-MAC (E&M)], [$C = sans("Enc")(P)$, $T = sans("MAC")(P)$], [SSH(초기)], [MAC이 평문 정보를 흘릴 수 있음(결정적 MAC이면 같은 평문 노출). 일반적으로 안전하지 않음],
   [MAC-then-Encrypt (MtE)], [$C = sans("Enc")(P || sans("MAC")(P))$], [SSL/TLS ≤ 1.2 CBC], [특정 모드에서만 안전. 패딩 오라클·Lucky Thirteen의 원인],
@@ -113,7 +113,7 @@ GHASH는 $H$ 를 변수로 하는 다항식이다. 서로 다른 두 메시지 $
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*항목*], [*값과 주의점*],
   [IV 길이], [96비트 권장. 다른 길이면 GHASH로 $J_0$ 를 유도해 충돌 분석이 복잡해짐],
   [메시지 길이], [$2^(39) - 256$ 비트(약 64GiB) 이하. 32비트 카운터가 넘치면 안 됨],
@@ -161,7 +161,7 @@ $ T = ((c_1 r^q + c_2 r^(q-1) + dots.c + c_q r) mod p + s) mod 2^(128) $
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*항목*], [*AES-GCM*], [*ChaCha20-Poly1305*],
   [키], [128 / 256비트], [256비트],
   [논스], [96비트], [96비트 (XChaCha20: 192비트)],
@@ -302,7 +302,7 @@ AEAD 알고리즘 자체보다 더 자주 실수가 일어나는 곳은 *그것�
 
 #table(
   columns: (auto, 1fr, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*프로토콜*], [*논스 구성*], [*AAD*], [*키 수명*],
   [TLS 1.3], [64비트 레코드 번호를 패딩해 고정 IV와 XOR], [레코드 헤더 5바이트], [키 갱신(KeyUpdate) 메시지로 교체],
   [TLS 1.2 GCM], [고정 4바이트 + 명시적 8바이트(구현이 고름)], [순서 번호, 유형, 버전, 길이], [연결 수명],
@@ -344,7 +344,7 @@ $ openssl speed -evp chacha20-poly1305
 #figure(
   table(
     columns: (auto, 1fr, auto),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*상황*], [*권장 AEAD*], [*근거*],
     [일반 서버, AES-NI 있음], [AES-256-GCM 또는 AES-128-GCM], [가장 빠르고 FIPS 승인],
     [모바일·임베디드, AES 가속 없음], [ChaCha20-Poly1305], [상수 시간, 소프트웨어로 빠름],

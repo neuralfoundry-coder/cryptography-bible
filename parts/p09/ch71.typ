@@ -38,7 +38,7 @@ TEE마다 위협 모델은 다르지만 공통된 골격이 있다.
 #figure(
   table(
     columns: (auto, 1fr, 1fr),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*공격자 능력*], [*대부분의 TEE가 막으려는 것*], [*대부분의 TEE가 막지 않는 것*],
     [특권 소프트웨어 (OS·하이퍼바이저)], [메모리 직접 읽기·쓰기, 페이지 테이블 조작에 의한 데이터 노출], [가용성(실행 거부), 많은 경우 페이지 접근 패턴 같은 제어 채널],
     [같은 코어의 다른 소프트웨어], [아키텍처 수준 접근], [마이크로아키텍처 부채널(캐시·분기·투기 실행)은 *부분적으로만*],
@@ -67,7 +67,7 @@ TPM의 구현 형태는 여러 가지다.
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*형태*], [*설명*], [*대표적 약점*],
   [dTPM (이산)], [메인보드의 별도 칩. LPC·SPI·I2C 버스로 CPU와 통신], [버스가 평문이면 스니핑으로 봉인 해제된 키를 가로챌 수 있다],
   [fTPM (펌웨어)], [CPU 안 보안 프로세서(Intel CSME, AMD PSP)의 펌웨어로 구현], [보안 프로세서 자체의 결함·전압 결함 주입],
@@ -237,7 +237,7 @@ Arm은 Armv9에서 *기밀 컴퓨팅 아키텍처*(CCA, Confidential Compute Arc
 #figure(
   table(
     columns: (auto, 1fr, 1fr, 1fr, 1fr, 1fr),
-    inset: 5pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 5pt, stroke: tbl-stroke, fill: tbl-fill,
     text(8.5pt)[*항목*], text(8.5pt)[*TPM 2.0*], text(8.5pt)[*Intel SGX*], text(8.5pt)[*Intel TDX / AMD SEV-SNP*], text(8.5pt)[*Arm TrustZone*], text(8.5pt)[*Apple Secure Enclave*],
     text(8.5pt)[보호 단위], text(8.5pt)[칩 내부 키·PCR], text(8.5pt)[프로세스 안 엔클레이브], text(8.5pt)[VM 전체], text(8.5pt)[보안 세계 전체], text(8.5pt)[별도 보안 코어],
     text(8.5pt)[범용 코드 실행], text(8.5pt)[불가 (고정 명령)], text(8.5pt)[가능, 분할 필요], text(8.5pt)[가능, 기존 OS 그대로], text(8.5pt)[제조사 TA], text(8.5pt)[Apple 펌웨어만],
@@ -284,7 +284,7 @@ TEE의 역사는 공격의 역사이기도 하다. 다음 표는 대표적인 �
 #figure(
   table(
     columns: (auto, auto, auto, 1fr),
-    inset: 5pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 5pt, stroke: tbl-stroke, fill: tbl-fill,
     [*연도*], [*이름*], [*대상*], [*요지*],
     [2017–], [제어 채널·캐시 공격], [SGX], [OS가 페이지 폴트·페이지 테이블로 엔클레이브의 메모리 접근 패턴을 관찰],
     [2018], [Foreshadow (L1TF)], [SGX], [투기 실행으로 L1 캐시의 엔클레이브 데이터를 읽어 봉인·증명 키까지 노출],

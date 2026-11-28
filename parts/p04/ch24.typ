@@ -28,7 +28,7 @@
 
 #table(
   columns: (auto, auto, auto, auto, auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*이름*], [*연도*], [*출력*], [*블록*], [*스텝*], [*현황*],
   [MD4], [1990], [128], [512], [48], [손으로 계산할 수준의 충돌. 폐기],
   [MD5], [1992], [128], [512], [64], [충돌 몇 초, 선택 접두사 충돌 실용. 폐기],
@@ -87,7 +87,7 @@ MD5 압축 함수의 약점은 일찍부터 알려졌다. 1993년 덴 보어(den
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*사건*], [*내용*],
   [2005 위조 X.509 쌍], [렌스트라, 왕, 더 베허르가 같은 서명을 갖는 서로 다른 공개키의 인증서 두 개를 제시],
   [2008 위조 CA 인증서], [소티로프(Sotirov), 스티븐스 등이 플레이스테이션 3 약 200대로 선택 접두사 충돌을 계산해, 실제 상용 CA(RapidSSL)가 MD5로 서명한 웹사이트 인증서와 같은 서명을 갖는 *중간 CA 인증서*를 만듦. 모든 브라우저가 신뢰하는 위조 CA],
@@ -114,7 +114,7 @@ $ W_t = (W_(t-3) xor W_(t-8) xor W_(t-14) xor W_(t-16)) <<< 1, quad 16 <= t < 80
 
 #table(
   columns: (auto, 1fr, auto),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*연도*], [*결과*], [*비용*],
   [1998], [샤보–주: SHA-0 차분 공격], [$2^(61)$],
   [2004], [주(Joux) 외: SHA-0 실제 충돌(같은 해 비함–천(Biham–Chen)은 근접 충돌)], [약 $2^(51)$],
@@ -179,7 +179,7 @@ SHA-512 엔진은 같은 구조를 64비트 워드로 확장한다. 블록은 10
 
 #table(
   columns: (auto, auto, auto, auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*이름*], [*엔진*], [*출력*], [*길이 확장*], [*IV*],
   [SHA-224], [256], [224], [저항 (32비트 숨김)], [9–16번째 소수 제곱근 소수부의 *둘째* 32비트],
   [SHA-256], [256], [256], [취약], [처음 8개 소수 제곱근],
@@ -201,7 +201,7 @@ crate `ch24-sha2` 는 다섯 모듈로 이뤄진다.
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*파일*], [*내용*],
   [`sha256.rs`], [FIPS 180-4 그대로의 SHA-256: 압축 함수, 패딩, 스트리밍 상태, 공식 벡터 테스트],
   [`sha1.rs`], [SHA-1 압축 함수와 FIPS 벡터],
@@ -288,7 +288,7 @@ $|K|$ 를 모르면? 서버에 검증을 요청할 수 있다면 $|K| = 0, 1, 2,
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*대책*], [*이유*],
   [HMAC 사용], [표준 MAC. 바깥 해시가 내부 상태를 감춘다. 27장에서 자세히 다룸],
   [절단 해시 (SHA-384, SHA-512/256)], [출력이 내부 상태의 일부만 드러내므로 나머지 128·256비트를 추측해야 함],

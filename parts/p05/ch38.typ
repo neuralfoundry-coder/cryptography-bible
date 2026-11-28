@@ -40,7 +40,7 @@
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*유형*], [*구조*], [*현황*],
   [유형 1 (대칭)], [$GG_1 = GG_2$. 초특이(supersingular) 곡선], [작은 표수에서 이산로그 공격이 크게 발전해 사실상 폐기],
   [유형 2], [$GG_1 != GG_2$, 효율적 동형사상 $psi: GG_2 -> GG_1$ 존재], [이론 증명에 쓰였으나 실용 이점 없음],
@@ -57,7 +57,7 @@
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*가정*], [*내용*],
   [co-CDH], [$P, a P in GG_1$, $Q, b Q in GG_2$ 가 주어졌을 때 $a b Q$ 계산이 어렵다. BLS 서명의 기반],
   [BDH (쌍선형 DH)], [$P, a P, b P, c P$ 로부터 $e(P, P)^(a b c)$ 계산이 어렵다. 주의 3자 DH, 보네–프랭클린 IBE의 기반],
@@ -122,7 +122,7 @@ $ e_T (P, Q) = f_(r,P)(Q)^((p^k - 1) slash r) $
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*항목*], [*값*],
   [곡선 매개변수], [$x = -"0xd201000000010000"$ (해밍 무게 6)],
   [소수 $p$ (381비트)], [$p = (x - 1)^2 (x^4 - x^2 + 1) slash 3 + x$],
@@ -223,7 +223,7 @@ IETF CFRG의 BLS 서명 초안(draft-irtf-cfrg-bls-signature)은 세 가지 방�
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*스킴*], [*방법*], [*장단점*],
   [Basic (NUL)], [집계 검증 시 모든 메시지가 서로 다를 것을 요구], [추가 데이터 없음. 같은 메시지 다중 서명 불가],
   [Message augmentation (AUG)], [$H(p k || m)$ 에 서명. 공개키가 메시지에 섞임], [메시지가 자동으로 달라짐. 같은 메시지 최적화 불가],
@@ -321,7 +321,7 @@ BLS 서명은 페어링 암호의 한 갈래일 뿐이다.
 
 #table(
   columns: (auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*체계*], [*연도*], [*핵심 아이디어*],
   [주의 3자 DH], [2000], [$e(b P, c P)^a = e(P, P)^(a b c)$, 한 라운드 3자 키 합의],
   [보네–프랭클린 IBE], [2001], [신원 문자열의 해시가 공개키. 57장],

@@ -33,7 +33,7 @@
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*분야*], [*쓰임새*],
   [키 백업], [HSM 마스터 키, 암호화폐 지갑 시드를 여러 장소에 나눠 보관],
   [봉인 해제], [해시코프 볼트(Vault)의 언실(unseal) 키, 클라우드 KMS의 관리자 정족수(quorum)],
@@ -112,7 +112,7 @@ $ f(x) = 1234 + 166 x + 94 x^2 $
 몫은 다음과 같다.
 
 #table(
-  columns: 6, inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft }, align: center,
+  columns: 6, inset: 7pt, stroke: tbl-stroke, fill: tbl-fill, align: center,
   [$x$], [1], [2], [3], [4], [5],
   [$f(x)$], [1494], [1942], [2578], [3402], [4414],
 )
@@ -169,7 +169,7 @@ $t$ 개 몫으로 $f(0)$ 을 구하려면 계수 $t$ 개를 계산해야 하고,
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*연산*], [*비용*], [*비고*],
   [분산], [$n$ 개 점에서 $t - 1$ 차 다항식 평가, $O(n t)$], [호너 법],
   [복원 ($f(0)$ 만)], [$O(t^2)$ 곱셈 + 역원], [계수는 몫 값과 무관해 재사용 가능],
@@ -283,7 +283,7 @@ Feldman과 Pedersen은 안전성의 위치가 정반대다.
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*항목*], [*Feldman VSS*], [*Pedersen VSS*],
   [커밋], [$g^(a_j)$], [$g^(a_j) h^(b_j)$],
   [비밀의 은닉], [계산적 ($g^s$ 공개)], [정보 이론적],
@@ -314,7 +314,7 @@ $ y_i = sum_k f^((k))(i), quad s = sum_k s^((k)) $
 #figure(
   table(
     columns: (auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*단계*], [*참여자 $P_k$ 의 행동*],
     [1. 분산], [무작위 $f^((k))$ 를 골라 커밋 $C_j^((k))$ 방송, $f^((k))(i)$ 를 $P_i$ 에게 비밀 전송],
     [2. 검증], [받은 몫을 커밋으로 검증, 실패 시 고발 방송],
@@ -358,7 +358,7 @@ $ y_i' = y_i + sum_k delta^((k))(i) $
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*함정*], [*결과*], [*대책*],
   [약한 난수로 계수 생성], [계수를 예측하면 몫 하나로 비밀 계산], [CSPRNG 사용, 계수는 사용 후 즉시 소거],
   [평가점 0 또는 중복 허용], [비밀 노출 또는 0으로 나누기], [평가점 검증, 1..n 고정],

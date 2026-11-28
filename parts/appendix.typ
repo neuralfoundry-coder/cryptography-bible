@@ -13,18 +13,13 @@
   counter(figure.where(kind: image)).update(0)
   counter(figure.where(kind: table)).update(0)
   counter(figure.where(kind: raw)).update(0)
-  block(above: 30mm, below: 14mm, width: 100%)[
-    #set par(first-line-indent: 0pt)
-    #text(11pt, fill: accent, weight: "bold")[APPENDIX #counter(heading).display("A")] \
-    #text(24pt, weight: "bold", it.body)
-    #v(-4pt)
-    #line(length: 100%, stroke: 1.2pt + accent)
-  ]
+  context [#metadata((page: here().page(), num: counter(heading).display("A"))) <chap-start>]
+  opener([APPENDIX], counter(heading).display("A"), if it.body.has("text") { it.body.text.replace(regex("^부록 [A-Z]: "), "") } else { it.body })
 }
 #let th(..xs) = xs.pos().map(x => text(weight: "bold", x))
 #let tbl(cols, ..cells) = table(
-  columns: cols, inset: 5.5pt, stroke: 0.5pt + gray, align: left + horizon,
-  fill: (_, y) => if y == 0 { soft }, ..cells)
+  columns: cols, inset: 5.5pt, stroke: tbl-stroke, align: left + horizon,
+  fill: tbl-fill, ..cells)
 // 16진 문자열을 32자(16바이트) 단위로 끊어 고정폭으로 찍는다.
 #let hx(s) = {
   let cs = s.replace(" ", "").clusters()
@@ -37,7 +32,7 @@
   #text(weight: "bold", fill: accent)[#title]
   #linebreak() #text(8pt, fill: gray.darken(30%))[출처: #src · 검증: #raw(crate)]
   #v(-6pt)
-  #table(columns: (30mm, 1fr), inset: 5pt, stroke: 0.4pt + gray,
+  #table(columns: (30mm, 1fr), inset: 5pt, stroke: (x, y) => (top: 0.4pt + hair, bottom: 0.6pt + hair),
     fill: (x, _) => if x == 0 { soft },
     ..rows.pos().map(((k, v)) => (text(8.5pt, k), v)).flatten())
 ]

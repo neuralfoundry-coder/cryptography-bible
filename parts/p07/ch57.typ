@@ -85,7 +85,7 @@ FE의 가장 중요한 성질은 *공모 저항성*(collusion resistance)이다.
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*항목*], [*PKI (인증서 기반)*], [*IBE*],
   [공개키], [무작위 키 + 인증서], [신원 문자열 그 자체],
   [송신 전 필요한 것], [수신자 인증서 조회와 검증], [PKG의 공개 매개변수 하나],
@@ -213,7 +213,7 @@ IBE는 상용 제품과 표준에 꾸준히 쓰였다.
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [], [*KP-ABE (키 정책)*], [*CP-ABE (암호문 정책)*],
   [제안], [고열·판데이·사하이·워터스(GPSW 2006)], [베텐코트·사하이·워터스(BSW 2007)],
   [암호문에 붙는 것], [속성 집합 (예: {2026년, 영상, 서울})], [접근 정책 (예: 재무 AND 팀장)],
@@ -305,7 +305,7 @@ $ c_0 = 2^4 = 16, quad c_1 = 8^4 dot 2^1 = 2 dot 2 = 4, quad c_2 = 9^4 dot 2^2 =
 
 #table(
   columns: (auto, 1fr, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [], [*동형암호 (56장)*], [*함수 암호*], [*MPC (54장)*],
   [계산하는 쪽], [누구나 (암호문 위에서)], [함수 키 소유자], [참여자들의 상호작용],
   [결과 형태], [암호문 (복호 필요)], [평문 $f(x)$], [평문 (합의된 참여자에게)],

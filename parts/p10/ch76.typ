@@ -28,7 +28,7 @@
 
 #table(
   columns: (auto, 1fr, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*기술*], [*보호 대상*], [*안전성 근거*], [*대표 배치*],
   [차분 프라이버시], [통계 결과 속 개인 기여], [통계적 정의(잡음)], [미국 2020 인구 조사, 애플·구글 원격 측정],
   [PIR], [어떤 항목을 조회했는지], [서버 비공모 또는 격자 암호], [인증서 투명성 감사, 연구용 메시지 시스템],
@@ -119,7 +119,7 @@ $ hat(pi) = frac(hat(y) - (1 - p), 2p - 1) $
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*모형*], [*신뢰 가정*], [*대표 사례*],
   [중앙 DP], [수집자가 원자료를 보고 결과에만 잡음], [미국 2020 인구 조사, 기업 내부 분석],
   [지역 DP], [수집자도 믿지 않음, 기기에서 잡음], [구글 RAPPOR(크롬 통계), 애플 키보드·이모지 통계],
@@ -202,7 +202,7 @@ crate `ch76-privacy` 는 세 모듈 `dp.rs`, `psi.rs`, `pir.rs` 로 이뤄진다
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*방식*], [*가정*], [*특징*],
   [전체 다운로드], [없음], [통신 $n$, 데이터가 작으면 최선],
   [2-서버 XOR (CGKS)], [서버 비공모], [단순·빠름, 정보 이론적],
@@ -295,7 +295,7 @@ DH-PSI는 원소당 지수승 몇 번이 필요해, 수백만 원소에서는 �
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*체계*], [*기반*], [*특징*],
   [차움 블라인드 서명 (1982)], [RSA], [단일 사용 토큰, 연결 불가능],
   [Brands 자격증명 (1990년대)], [이산 로그], [속성 선택 공개, 단일 사용],
@@ -333,7 +333,7 @@ IETF Privacy Pass 작업 그룹은 이를 표준화해, 구조(RFC 9576), HTTP �
 
 #table(
   columns: (1fr, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*질문*], [*기술*], [*주의할 점*],
   [통계를 공개해도 개인이 드러나지 않는가?], [차분 프라이버시], [$epsilon$ 공개, 예산 관리, 부동소수점],
   [무엇을 조회했는지 숨길 수 있는가?], [PIR], [서버 계산 $O(n)$, 비공모 가정],

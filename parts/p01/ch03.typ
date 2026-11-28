@@ -29,7 +29,7 @@
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*구조*], [*암호에서의 예*], [*쓰이는 성질*],
   [순환군], [$ZZ_p^*$의 부분군, 타원곡선 군 $E(FF_p)$], [이산 로그·디피–헬만 문제의 어려움],
   [환 $ZZ_n$], [RSA의 $ZZ_N$, $N = p q$], [$ZZ_N^*$의 위수 $phi(N)$을 모르면 $e$제곱근이 어렵다],
@@ -62,7 +62,7 @@
 
 #table(
   columns: (auto, auto, auto),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*개념*], [*곱셈 표기*], [*덧셈 표기*],
   [연산], [$a b$], [$a + b$],
   [항등원], [$1$], [$0$ (타원곡선에서는 무한원점 $cal(O)$)],
@@ -227,7 +227,7 @@ $ ZZ_(m n) tilde.equiv ZZ_m times ZZ_n, quad ZZ_(m n)^* tilde.equiv ZZ_m^* times
 
 #table(
   columns: (auto, 1fr, auto),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*군*], [*이산 로그를 푸는 최선의 방법*], [*난이도*],
   [$(ZZ_n, +)$], [$x g equiv h$는 확장 유클리드로 즉시 풀린다], [다항 시간],
   [$ZZ_p^*$], [지수 계산법·수체 체(NFS)], [준지수 시간],
@@ -340,7 +340,7 @@ $F[x]$는 정수 $ZZ$와 놀라울 만큼 닮았다. 정수에서 하던 거의 
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*개념*], [*정수 $ZZ$*], [*다항식 $F[x]$*],
   [크기], [절댓값 $|a|$], [차수 $deg f$],
   [나눗셈], [$a = q b + r$, $0 <= r < |b|$], [$f = q g + r$, $deg r < deg g$],
@@ -430,7 +430,7 @@ $ R_q tilde.equiv product_(i=0)^(127) FF_q [x] slash (x^2 - zeta^(2 "br"(i) + 1)
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*트레이트*], [*수학적 의미*],
   [`ff::Field`], [체: `add`, `mul`, `invert`(0이면 실패), `square`, `ZERO`, `ONE`],
   [`ff::PrimeField`], [소수체 $FF_p$: 바이트 표현, `MODULUS`, 2의 거듭제곱 근(`ROOT_OF_UNITY`)],

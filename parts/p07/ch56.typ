@@ -33,7 +33,7 @@ $cal(F)$ 가 얼마나 넓은지에 따라 분류한다.
 #figure(
   table(
     columns: (auto, 1fr, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*종류*], [*지원하는 연산*], [*예*],
     [부분 동형 (PHE)], [덧셈 *또는* 곱셈 한 가지를 무제한], [RSA(곱셈), ElGamal(곱셈), 지수 ElGamal·Paillier(덧셈)],
     [준동형 (SHE)], [덧셈과 곱셈 모두, 단 횟수 제한], [BGN(곱셈 1회), 부트스트래핑 없는 BFV/BGV],
@@ -93,7 +93,7 @@ $ c^lambda equiv (1 + n)^(m lambda) equiv 1 + m lambda n quad (mod n^2) $
 #figure(
   table(
     columns: (1fr, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*암호문 연산*], [*평문 효과*],
     [$c_1 dot c_2 mod n^2$], [$m_1 + m_2 mod n$],
     [$c^k mod n^2$], [$k m mod n$ (평문 상수 곱)],
@@ -276,7 +276,7 @@ PBS의 핵심은 *블라인드 회전*(blind rotation)이다.
 #figure(
   table(
     columns: (auto, 1fr, 1fr, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [], [*BFV / BGV*], [*CKKS*], [*TFHE / FHEW*],
     [평문], [$ZZ_t$ 정수 (정확)], [실수·복소수 (근사)], [작은 정수·비트 (정확)],
     [배칭], [수천 슬롯 SIMD], [수천 슬롯 SIMD], [없음 (암호문당 몇 비트)],
@@ -336,7 +336,7 @@ FHE는 "암호문 하나의 잡음 예산"과 "회로 깊이"를 프로그래머
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*장*], [*다루는 내용*],
   [56A CKKS 심화], [근사 산술과 정규 임베딩, 재스케일링과 정밀도 관리, CKKS 부트스트래핑, 슬롯 회전과 SIMD 연산],
   [56B TFHE와 PBS], [LWE·GLWE·GGSW 암호문, 외부곱과 CMux, 블라인드 회전, 룩업 테이블 평가, tfhe-rs 실습],

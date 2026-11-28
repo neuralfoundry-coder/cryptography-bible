@@ -43,3 +43,7 @@
 - 파일 전체를 `#supplement-chapter("56A", 56)[ ... ]` 로 감싼다(첫 줄 import 다음). 안의 `= 제목`이 "CHAPTER 56A"가 되고 절·그림은 56A.1 식으로 번호가 붙는다.
 - 도식 폴더 `figures/ch56a/`, crate `code/crates/ch56a-xxx/` 처럼 소문자 접미사.
 - 미리보기도 동일: `./scripts/preview.sh parts/p07/ch56a.typ`.
+
+## 디자인·찾아보기 (3차)
+- 표는 `stroke: tbl-stroke, fill: tbl-fill` (가로줄만, 머리행 강조)을 쓴다. 장 머리는 템플릿의 `opener`가 그린다.
+- 전체 빌드는 `./scripts/build-index.sh` — PDF 빌드 → 부록 C 표제어를 본문에서 찾아 `data/index.json` 생성 → 재빌드. 용어를 찾아보기에 넣으려면 부록 C의 `gloss`에 추가한다.

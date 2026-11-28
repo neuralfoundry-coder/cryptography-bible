@@ -26,7 +26,7 @@
 #figure(
   table(
     columns: (auto, 1fr, 1fr, 1fr),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*항목*], [*BLAKE (2008)*], [*BLAKE2 (2012)*], [*BLAKE3 (2020)*],
     [출처], [SHA-3 공모전 결선 후보], [RFC 7693 (정보 문서)], [논문·공식 구현, IETF 인터넷 드래프트],
     [반복 구조], [HAIFA (카운터, 솔트)], [HAIFA 단순화 + 매개변수 블록], [이진 머클 트리],
@@ -75,7 +75,7 @@ G 함수는 덧셈(Add), 회전(Rotate), XOR만 쓰는 *ARX* 설계다. 덧셈�
 
 #table(
   columns: (1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*장점*], [*단점*],
   [모든 CPU에 있는 명령만 사용. 표 조회가 없어 캐시 타이밍 부채널이 없다.], [하드웨어에서는 32·64비트 덧셈기가 커서 Keccak보다 면적 효율이 낮다.],
   [SIMD 레지스터에 열 4개를 나란히 넣으면 G 4개가 한 번에 계산된다.], [덧셈의 자리올림 때문에 전력 분석 마스킹이 비싸다(불 마스킹과 산술 마스킹 변환 필요).],
@@ -112,7 +112,7 @@ BLAKE2의 독특한 점은 IV에 *매개변수 블록*(parameter block) 64바이
 #figure(
   table(
     columns: (auto, auto, 1fr),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*오프셋*], [*필드*], [*의미*],
     [0], [출력 길이 nn], [1–64. 출력 길이가 다르면 해시가 완전히 다르다.],
     [1], [키 길이 kk], [0–64. 0이면 키 없는 해시.],
@@ -192,7 +192,7 @@ $ v'_i = v_i xor v_(i+8), quad v'_(i+8) = v_(i+8) xor h_i quad (0 <= i < 8) $
 
 #table(
   columns: (auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*플래그*], [*값*], [*의미*],
   [`CHUNK_START`], [1], [청크의 첫 블록],
   [`CHUNK_END`], [2], [청크의 마지막 블록],
@@ -259,7 +259,7 @@ let k = blake3::derive_key("example.com 2026 file encryption", &ikm);
 #figure(
   table(
     columns: (auto, auto, auto, 1fr),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*해시*], [*라운드*], [*병렬성*], [*소프트웨어 성능 경향 (x86-64, 긴 입력)*],
     [MD5], [64 단계], [없음], [빠르지만 깨짐],
     [SHA-256], [64], [없음 (SHA-NI 가속)], [SHA-NI 있으면 빠름, 없으면 느림],
@@ -288,7 +288,7 @@ BLAKE3의 7라운드는 이 계열에서 가장 논쟁적인 결정이다. 근�
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*관점*], [*논거*],
   [줄여도 된다], [ChaCha·BLAKE 계열은 15년 넘게 집중 분석을 받았고, 공격은 라운드 절반 근처에도 오지 못했다. 남는 라운드는 실제 사용자에게 *비용*으로만 작용한다.],
   [보수적이어야 한다], [해시는 수십 년 저장되는 서명·인증서·커밋에 쓰인다. 미래 공격 기법의 발전은 예측할 수 없고, 라운드를 되돌리는 것은 표준 교체와 같다. SHA-3가 24라운드를 유지하는 이유다.],
@@ -301,7 +301,7 @@ BLAKE3의 7라운드는 이 계열에서 가장 논쟁적인 결정이다. 근�
 
 #table(
   columns: (auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*시스템*], [*해시*], [*용도*],
   [Argon2 (RFC 9106)], [BLAKE2b], [초기 해시 $H_0$, 가변 길이 해시 $H'$. 내부 압축 함수 G도 BLAKE2b의 G를 변형],
   [와이어가드], [BLAKE2s], [노이즈(Noise) 프로토콜의 해시·MAC·HKDF],
@@ -340,7 +340,7 @@ BLAKE3의 7라운드는 이 계열에서 가장 논쟁적인 결정이다. 근�
 #figure(
   table(
     columns: (auto, auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*상황*], [*권장*], [*근거*],
     [규제 준수(FIPS) 필요], [SHA-256/384, SHA3-256], [승인 알고리즘],
     [양자 내성 표준 내부], [SHAKE128/256], [FIPS 203–205가 지정],

@@ -144,7 +144,7 @@ $ L_p [1 slash 3, (64 slash 9)^(1 slash 3)] = exp((1.923 + o(1)) (ln p)^(1 slash
 
 #table(
   columns: (auto, auto, auto, auto),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*안전성 (비트)*], [*유한체 DH의 p*], [*부분군 q*], [*타원곡선*],
   [80], [1024], [160], [160],
   [112], [2048], [224], [224],
@@ -237,7 +237,7 @@ RSA만 시도된 것은 아니다. 1978년 머클과 헬먼은 *배낭 문제*(k
 
 #table(
   columns: (auto, auto, 1fr, auto),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*체계*], [*연도*], [*어려운 문제*], [*운명*],
   [디피–헬먼], [1976], [이산로그(CDH)], [현역 (ECDH 형태로)],
   [RSA], [1977], [소인수분해], [현역, 점차 대체 중],

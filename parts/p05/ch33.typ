@@ -35,8 +35,8 @@
 
 #figure(
   table(
-    columns: 12, inset: 5pt, stroke: 0.5pt + gray, align: center,
-    fill: (_, y) => if y == 0 { soft },
+    columns: 12, inset: 5pt, stroke: tbl-stroke, align: center,
+    fill: tbl-fill,
     [$x$], [1], [2], [3], [4], [5], [6], [7], [8], [9], [10], [11],
     [$5^x mod 23$], [5], [2], [10], [4], [20], [8], [17], [16], [11], [9], [22],
   ),
@@ -65,7 +65,7 @@
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*단계*], [*앨리스*], [*밥*],
   [비밀 선택], [$a = 6$], [$b = 15$],
   [공개값], [$A = 5^6 mod 23 = 8$], [$B = 5^(15) mod 23 = 19$],
@@ -108,7 +108,7 @@ $ "DDH가 어렵다" ==> "CDH가 어렵다" ==> "DLP가 어렵다" $
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*문제*], [*$ZZ_p^*$ 전체*], [*소수 위수 $q$ 부분군*],
   [DLP], [어려움(단, $p-1$ 이 매끄러우면 쉬움)], [어려움],
   [CDH], [어려움], [어려움],
@@ -127,7 +127,7 @@ $ L_p [1/3, (64/9)^(1/3)] = exp((1.923 + o(1)) (ln p)^(1/3) (ln ln p)^(2/3)) $
 #figure(
   table(
     columns: (auto, auto, auto, auto),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*안전성(비트)*], [*유한체 $p$ 크기*], [*부분군 $q$ 크기*], [*ECDH 곡선*],
     [80], [1024], [160], [160],
     [112], [2048], [224], [224],
@@ -163,7 +163,7 @@ DSA(1991)가 채택한 방식으로, 작은 소수 $q$(160–256비트)를 먼�
 #figure(
   table(
     columns: (auto, auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*표준*], [*연도*], [*특징*],
     [RFC 2409 (IKE) 그룹 1, 2], [1998], [768, 1024비트 안전 소수. 오클리(Oakley) 그룹. 지금은 사용 금지 수준],
     [RFC 3526 (MODP) 그룹 14–18], [2003], [2048–8192비트 안전 소수. $pi$ 의 이진 전개로 만들어 "뒷문 없음"을 보임(nothing-up-my-sleeve). 생성원 2],
@@ -195,7 +195,7 @@ $ p = 2^(2048) - 2^(1984) - 1 + 2^(64) dot (floor(2^(1918) pi) + 124476) $
 
 #table(
   columns: (auto, 1fr, auto),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*방법*], [*아이디어*], [*사용 예*],
   [서명된 DH], [각자 자신의 공개값(과 전사)을 장기 서명 키로 서명. 서명 공개키는 인증서로 확인], [TLS 1.3, SSH],
   [STS 프로토콜], [디피·판 오르스콧·위너(1992). 교환 후 공유 키로 암호화한 서명을 주고받아 키 확인까지 수행], [IKE 의 원형],
@@ -289,7 +289,7 @@ $p = 31$, $g = 3$ (생성원)이고 서버의 정적 비밀이 $x = 17$ 이라 �
 
 #table(
   columns: (auto, auto, auto, auto, auto),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*위수 $r$*], [*보낸 $h = 3^(30\/r)$*], [*서버의 $K = h^x$*], [*후보 $h^0, dots, h^(r-1)$*], [*결론*],
   [5], [$3^6 equiv 16$], [$16^(17) equiv 8$], [1, 16, 8, 4, 2], [$x equiv 2 (mod 5)$],
   [3], [$3^(10) equiv 25$], [$25^(17) equiv 5$], [1, 25, 5], [$x equiv 2 (mod 3)$],
@@ -326,7 +326,7 @@ x mod M = 0xc65311689e59b, M = 13082761331670030, 질의 14회
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*방어*], [*내용*],
   [안전 소수 사용], [작은 부분군이 위수 2 하나뿐이라 새는 정보가 최대 1비트. 범위 검사 $2 <= y <= p-2$ 로 차단],
   [부분군 검사], [슈노어 군이면 $y^q equiv 1 (mod p)$ 를 반드시 확인 (NIST SP 800-56A 완전 검증)],
@@ -361,7 +361,7 @@ x mod M = 0xc65311689e59b, M = 13082761331670030, 질의 14회
 
 #table(
   columns: (auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*연도*], [*크기*], [*공개 학계의 유한체 이산로그 기록*],
   [2005], [431비트], [주(Joux)·레르시에(Lercier) 등],
   [2014], [596비트], [부도(Bouvier) 등],
@@ -391,7 +391,7 @@ x mod M = 0xc65311689e59b, M = 13082761331670030, 질의 14회
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*함정*], [*증상*], [*대책*],
   [작은·합성수 $p$], [NFS나 인수분해로 로그가 쉬워짐], [2048비트 이상 표준 안전 소수, 배포 전 검증],
   [부분군 검사 누락], [소부분군 공격으로 정적 비밀 유출], [$y^q equiv 1$ 확인 또는 안전 소수],

@@ -49,7 +49,7 @@
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*제약*], [*결과*],
   [길이 보존], [512바이트 평문은 512바이트 암호문이어야 한다. 논스나 인증 태그를 둘 자리가 없다.],
   [임의 접근], [섹터 하나를 다른 섹터와 독립적으로 읽고 쓸 수 있어야 한다. 디스크 전체를 하나의 CBC 체인으로 묶을 수 없다.],
@@ -104,7 +104,7 @@ XTS의 안전성은 정확히 이해해 두어야 한다. 구조만 보아도 �
 
 #table(
   columns: (1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*지키는 것*], [*지키지 않는 것*],
   [같은 평문 블록이 다른 섹터·다른 위치에서 다른 암호문이 됨], [같은 섹터·같은 위치에 같은 데이터를 다시 쓰면 같은 암호문 (결정성)],
   [암호문 한 블록을 바꾸면 해당 16바이트 평문 전체가 무작위로 망가짐(CBC처럼 조준 비트 뒤집기 불가)], [변조를 *탐지*하지 못함. 망가진 평문이 오류 없이 반환됨],
@@ -154,7 +154,7 @@ macOS의 파일볼트 2는 XTS-AES-128을 쓰며, 애플 실리콘과 T2 칩 맥
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*공격*], [*방법*], [*대책*],
   [콜드 부트], [전원 차단 직후 DRAM을 냉각·덤프해 키 회수], [메모리 암호화(Intel TME, AMD SME), 잠금 시 키 삭제, 최대 절전 모드 사용],
   [DMA 공격], [썬더볼트·PCIe 장치가 메모리를 직접 읽음], [IOMMU 기반 커널 DMA 보호, 잠금 상태에서 새 장치 차단],
@@ -294,7 +294,7 @@ age는 의도적으로 많은 것을 하지 않는다. *서명이 없다.* 따�
 
 #table(
   columns: (auto, 1fr, 1fr, auto),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*기법*], [*가능한 질의*], [*누출*], [*위험도*],
   [결정적 암호화(DET)], [일치 검색, 조인, GROUP BY], [같은 값끼리 같은 암호문 → 빈도 분포], [높음(저엔트로피 열)],
   [블라인드 인덱스], [일치 검색], [빈도 분포(절단 시 일부 완화)], [중간],
@@ -343,7 +343,7 @@ age는 의도적으로 많은 것을 하지 않는다. *서명이 없다.* 따�
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*질문*], [*권장*],
   [노트북·모바일 기기], [OS 기본 FDE(비트락커+PIN, 파일볼트, LUKS2+Argon2id), 잠금 시 최대 절전],
   [클라우드 객체·DB], [스토리지 계층 암호화는 기본으로 켜고, 고객 관리 KMS 키(CMK) 사용],

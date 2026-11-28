@@ -52,7 +52,7 @@
 #figure(
   table(
     columns: (auto, 1fr, auto),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*기준*], [*질문*], [*현대의 대응 개념*],
     [비밀의 양], [암호문에서 평문에 대해 얼마나 알 수 있는가?], [안전성 정의(IND-CPA 등)],
     [키의 크기], [키를 얼마나 짧게, 쉽게 주고받고 바꿀 수 있는가?], [키 길이, 키 교환],
@@ -132,7 +132,7 @@ $ Pr[T_K (m) = c] = Pr[K = m xor c] = 2^(-n) $
 #figure(
   table(
     columns: (auto, auto, auto, auto),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*체계*], [*$|cal(K)|$*], [*$|cal(M)|$*], [*완전 비밀?*],
     [글자 1개, 균등 시프트], [26], [26], [예],
     [글자 1개, 시프트 13가지만], [13], [26], [아니오 ($|cal(K)| < |cal(M)|$)],
@@ -209,7 +209,7 @@ $ D = 4.70 - 1.5 approx 3.2 $
 #figure(
   table(
     columns: (auto, auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*모형*], [*글자당 비트*], [*설명*],
     [균등 분포 $R$], [4.70], [$log_2 26$. 잉여도 0],
     [1차(글자 빈도) $H_1$], [약 4.18], [이 장의 Rust 코드로 계산],
@@ -261,7 +261,7 @@ $ U approx 88.4 / 3.2 approx 28 $
 #figure(
   table(
     columns: (auto, auto, auto, auto),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*체계*], [*$H(K)$ (비트)*], [*$D$*], [*$U$*],
     [시저 암호], [$log_2 26 approx 4.7$], [3.2], [약 1.5글자],
     [단일 치환], [88.4], [3.2], [약 28글자],
@@ -413,7 +413,7 @@ test result: ok. 10 passed; 0 failed; 0 ignored
 #figure(
   table(
     columns: (auto, 1fr, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*구분*], [*정보 이론적 안전성*], [*계산적 안전성*],
     [공격자], [계산 능력 무제한], [다항 시간(확률적) 알고리즘],
     [안전의 정의], [$I(M; C) = 0$ 또는 통계적 거리 0], [구별 이점이 무시할 만큼 작음],

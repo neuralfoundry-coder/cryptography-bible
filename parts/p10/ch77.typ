@@ -23,7 +23,7 @@ AI 시스템은 하나의 프로그램이 아니라 *파이프라인*이다. 데
 #figure(
   table(
     columns: (auto, 1fr, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*단계*], [*대표 위협*], [*암호·보안 도구*],
     [데이터 수집], [원시 데이터 유출, 무단 수집], [연합학습, 지역 차분 프라이버시, 기기 내 처리],
     [학습], [그래디언트 역전, 호기심 많은 서버, 데이터 오염], [보안 집계, DP-SGD, MPC 학습, TEE],
@@ -108,7 +108,7 @@ $ bold(y)_i = bold(x)_i + "PRG"(b_i) + sum_(j > i) bold(m)_(i j) - sum_(j < i) b
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*라운드*], [*클라이언트가 하는 일*], [*서버가 하는 일*],
   [0. 키 공개], [DH 키 쌍 두 개(마스크용, 몫 암호화용) 생성, 공개키 전송], [공개키 목록 $cal(U)_1$ 을 모두에게 방송],
   [1. 몫 배포], [$b_i$, $s k_i$ 를 $(t, n)$ 분할, 각 몫을 수신자 공개키로 암호화], [암호화된 몫을 수신자별로 전달, 응답자 $cal(U)_2$ 기록],
@@ -170,7 +170,7 @@ DP는 암호가 아니다. 키도 없고 계산적 가정도 없다. 그러나 �
 #figure(
   table(
     columns: (auto, 1fr, 1fr, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*도구*], [*보장*], [*비용*], [*ML에서의 쓰임*],
     [동형암호 (56장, 56A–56D장)], [서버가 암호문 그대로 계산, 키 보유자만 결과 확인], [평문 대비 수천–수백만 배, 비선형 함수가 비쌈], [CKKS 근사 추론, TFHE 기반 작은 모델 추론, 암호화된 검색],
     [MPC (54장)], [여러 서버가 비밀 분할된 데이터로 계산, 담합 없으면 안전], [통신량이 병목, 라운드 수], [2–3자 서버 추론·학습, 비교·ReLU는 혼합 프로토콜],
@@ -204,7 +204,7 @@ $ exists bold(W) : quad "Commit"(bold(W)) = c quad and quad f_(bold(W))(bold(x))
 #figure(
   table(
     columns: (auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*접근*], [*아이디어*],
     [범용 SNARK 컴파일 (ezkl 등)], [ONNX 모델을 Halo2 류 PLONKish 회로로 자동 변환. 작은 모델에 실용적.],
     [행렬 곱 전용 증명], [합 검사(sumcheck) 프로토콜로 행렬 곱을 $O(n^2)$ 검증. zkCNN, zkLLM 계열이 이 방향.],
@@ -226,7 +226,7 @@ $ exists bold(W) : quad "Commit"(bold(W)) = c quad and quad f_(bold(W))(bold(x))
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*성질*], [*워터마크*], [*서명·메타데이터 (C2PA 등)*],
   [어디에 있나], [콘텐츠 자체(토큰 선택, 픽셀 값)에 섞여 있음], [파일에 붙은 별도 데이터(매니페스트)],
   [편집에 대해], [어느 정도 살아남도록 설계(강건성)], [한 비트만 바뀌어도 서명 무효, 메타데이터는 쉽게 제거],
@@ -321,7 +321,7 @@ AI가 암호를 *깨는가*? 이 질문에는 두 가지 전혀 다른 답이 �
 #figure(
   table(
     columns: (auto, 1fr, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*실패 유형*], [*전형적인 코드*], [*올바른 방향*],
     [인증 없는 모드], [AES-CBC 또는 AES-CTR만 사용, MAC 없음], [AEAD(AES-GCM, ChaCha20-Poly1305) 사용 (20장)],
     [ECB 기본값], [라이브러리 기본 모드에 맡김(일부 언어 API는 ECB가 기본)], [모드를 명시하고 AEAD 사용],

@@ -28,7 +28,7 @@
 #figure(
   table(
     columns: (auto, auto, auto, auto, auto, auto),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*글자*], [*임펄스 1–5*], [*글자*], [*임펄스 1–5*], [*표기*], [*의미*],
     [A], [`11000`], [E], [`10000`], [`9`], [공백 `00100`],
     [T], [`00001`], [O], [`00011`], [`3`], [줄바꿈 `01000`],
@@ -150,7 +150,7 @@ $ 1/2 + 2 epsilon_psi epsilon_P $
 #figure(
   table(
     columns: (auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*항목*], [*내용*],
     [콜로서스 Mark 1], [약 1,600개의 진공관. 1944년 1월 블레츨리 파크에 설치, 2월부터 실전 작업],
     [콜로서스 Mark 2], [약 2,400개의 진공관. 1944년 6월 1일 가동, 노르망디 상륙 직전],
@@ -243,7 +243,7 @@ $ cargo run --example colossus
 #figure(
   table(
     columns: (auto, auto, auto, auto),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*단계*], [*부호군 1*], [*부호군 2*], [*비고*],
     [부호(평문 단어)], [`36912`], [`50421`], [자릿수 합 21, 12 → 3의 배수],
     [덧셈표], [`+ 84707`], [`+ 13958`], [같은 표 위치를 쓰면 깊이],
@@ -298,7 +298,7 @@ $ cargo run --example colossus
 #figure(
   table(
     columns: (auto, auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*대상*], [*시기*], [*내용과 교훈*],
     [KL-7 (ADONIS)], [1950년대–1980년대], [미국과 NATO의 전자기계식 회전자 암호기. 회전자 기계 시대의 마지막 세대],
     [핫라인], [1963년–], [쿠바 미사일 위기 뒤 개설된 워싱턴–모스크바 직통 전신망. 일회용 테이프 방식으로 암호화했다],
@@ -332,7 +332,7 @@ $ cargo run --example colossus
 #figure(
   table(
     columns: (auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*시기*], [*사건*],
     [1943년 2월 1일], [미 육군 신호정보국(알링턴 홀)이 소련 암호 전문 연구를 시작. 진 그래빌(Gene Grabeel)이 맡았다],
     [1943년 말], [리처드 핼럭(Richard Hallock)이 무역 관련 전문에서 패드 중복의 흔적을 발견],

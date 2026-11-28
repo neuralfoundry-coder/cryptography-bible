@@ -35,7 +35,7 @@
 #figure(
   table(
     columns: (auto, 1fr, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*목표*], [*질문*], [*이 장의 절*],
     [기밀성(IND-CPA)], [암호문만 보고 평문을 알 수 있는가], [매개변수 선정, 격자 공격 비용],
     [복호 결과 안전성(IND-CPA#super[D])], [복호된 결과를 보면 키나 다른 평문을 알 수 있는가], [Li–Micciancio 공격, 후속 공격],
@@ -78,7 +78,7 @@ $ (a, b = -a s + e) in R_q^2, quad R_q = ZZ_q [x] \/ (x^N + 1) $
 #figure(
   table(
     columns: (auto, auto, auto, auto, auto, auto, auto),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     align: center,
     [$N$], [128비트 $log_2 q$], [uSVP], [dec], [dual], [192비트 $log_2 q$], [256비트 $log_2 q$],
     [1024], [27], [131.6], [160.2], [138.7], [19], [14],
@@ -149,7 +149,7 @@ $beta$ 를 구한 뒤 이를 "비트 수"로 바꾸는 방법이 *비용 모형*
 #figure(
   table(
     columns: (auto, 1fr, auto),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*모형*], [*BKZ-β 한 번의 비용*], [*성격*],
     [Core-SVP (ADPS16)], [$2^(0.292 beta)$ (고전), $2^(0.265 beta)$ (양자). 체 한 번 = BKZ 전체], [가장 보수적],
     [BKZ.sieve (HE 표준)], [$8 d dot 2^(0.292 beta + 16.4)$. BKZ 한 번 = 체 $8d$ 번, $o(beta)$ 항을 16.4로 근사], [중간],
@@ -182,7 +182,7 @@ HE 표준은 처음부터 선을 그었다. "알려진 공격이 훨씬 강하�
 #figure(
   table(
     columns: (auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*연구*], [*희소 비밀에 대한 결과(출처 기준)*],
     [HE 표준(2018)], [희소 비밀 표는 싣지 않음, 표준화 비권고],
     [Cheon–Son–Yhee (2021)], [희소 비밀 FHE의 하이브리드 공격 고려 매개변수 제안],
@@ -264,7 +264,7 @@ $ "Dec"^*(c) = frac(c_0 + c_1 s + e_"flood", Delta), quad e_"flood" tilde D_(ZZ,
 #figure(
   table(
     columns: (auto, auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*연도*], [*연구*], [*내용*],
     [2021], [Li–Micciancio (EUROCRYPT)], [CKKS 복호 결과로 키 복구, IND-CPA#super[D] 정의. HEAAN·SEAL·HElib·PALISADE 실험],
     [2022], [Li–Micciancio–Schultz–Sorrell (CRYPTO)], [최악 경우 잡음 증가에 맞춘 홍수로 IND-CPA#super[D] 달성하는 일반 변환],
@@ -404,7 +404,7 @@ IND-CPA는 순환 보안을 *함의하지 않는다*. 일반적인 IND-CPA 암�
 #figure(
   table(
     columns: (auto, 1fr, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*접근*], [*아이디어*], [*비용·한계*],
     [범용 SNARK], [서버가 "$c_"out" = "Eval"(f, c)$" 임을 증명하는 간결한 증명을 함께 보냄], [FHE의 큰 환 연산을 SNARK 회로로 표현하는 비용이 막대],
     [격자 SNARK 결합], [FHE의 다항식 환을 체들로 분해해 체 위 격자 SNARK로 증명 (CiC 2024, KU 뢰번·UNICAMP)], [최초의 비자명 결합 주장, 공개 C++ 구현],
@@ -455,7 +455,7 @@ RISC-V FPGA에서 실제 전력 측정으로 실험한 결과, 평문 암호화�
 #figure(
   table(
     columns: (auto, 1fr, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*구성 요소*], [*누출 경로*], [*대책*],
     [오차·비밀 샘플링], [부호·크기에 따른 분기, 거부 샘플링 시간], [상수 시간 샘플러(중심 이항 등), 분기 없는 코드],
     [NTT·모듈러 곱], [데이터 의존 감산(조건부 보정), 캐시 접근], [분기 없는 몽고메리·바렛 축약, 마스킹],
@@ -475,7 +475,7 @@ RISC-V FPGA에서 실제 전력 측정으로 실험한 결과, 평문 암호화�
 #figure(
   table(
     columns: (auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*단계*], [*확인 사항*],
     [매개변수], [$N$, 전체 $log_2 (Q P)$, $sigma$, 비밀 분포가 HE 표준·2024 지침의 한도 안인가. 어느 비용 모형 기준인가],
     [희소 비밀], [부트스트래핑용 희소 비밀 단계가 있다면 하이브리드 공격까지 고려해 따로 추정했는가],

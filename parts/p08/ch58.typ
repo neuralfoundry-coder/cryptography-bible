@@ -23,7 +23,7 @@
 
 #table(
   columns: (auto, 1fr, 1fr, auto),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*분류*], [*대표 알고리즘*], [*양자 공격*], [*영향*],
   [인수분해], [RSA], [쇼어 (다항식 시간)], [*완전 붕괴*],
   [유한체 이산로그], [DH, DSA, ElGamal], [쇼어], [*완전 붕괴*],
@@ -58,7 +58,7 @@ $ |psi chevron.r = sum_(x=0)^(2^n - 1) alpha_x |x chevron.r $
 
 #table(
   columns: (auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*게이트*], [*행렬/작용*], [*역할*],
   [아다마르 $H$], [$|0 chevron.r -> frac(|0 chevron.r + |1 chevron.r, sqrt(2))$], [균등 중첩 만들기. $n$ 개를 걸면 $2^n$ 개 상태의 균등 중첩],
   [파울리 $X$], [$|0 chevron.r <-> |1 chevron.r$], [양자 NOT],
@@ -245,7 +245,7 @@ NIST는 양자 이후 공모전에서 이 점을 반영해 회로 깊이 상한 
 
 #table(
   columns: (auto, auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*원시 기술*], [*고전 안전성*], [*양자 질의 수*], [*실전 판단*],
   [AES-128 키], [$2^(128)$], [$2^(64)$ (그로버)], [NIST 범주 1의 기준. 대부분 충분],
   [AES-256 키], [$2^(256)$], [$2^(128)$], [장기 비밀, CNSA 2.0 권장],
@@ -337,7 +337,7 @@ NIST는 양자 이후 공모전에서 이 점을 반영해 회로 깊이 상한 
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*기관·문서*], [*내용*],
   [NIST FIPS 203/204/205 (2024. 8)], [ML-KEM, ML-DSA, SLH-DSA 표준 발표 (60–62장)],
   [NIST HQC 선정 (2025. 3)], [부호 기반 KEM을 ML-KEM의 예비로 선정 (63장)],

@@ -37,7 +37,7 @@ C나 Rust 프로그램에서 32바이트 키를 하나 만들었다고 하자. �
 #figure(
   table(
     columns: (auto, 1fr, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*경로*], [*일어나는 일*], [*대응*],
     [스왑(페이징)], [메모리가 부족하면 커널이 페이지를 디스크로 내보낸다. 전원이 꺼진 뒤에도 남는다], [`mlock`, 스왑 암호화(macOS 기본, 리눅스는 설정), 스왑 끄기],
     [최대 절전], [RAM 전체를 디스크 이미지로 저장한다. `mlock`된 페이지도 포함된다], [전체 디스크 암호화, 서버에서는 최대 절전 끄기],
@@ -94,7 +94,7 @@ Rust에서도 문제는 같다. LLVM은 같은 최적화를 한다. 해결의 �
 #figure(
   table(
     columns: (auto, 1fr, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*도구*], [*언제*], [*주의*],
     [`x.zeroize()`], [지울 시점을 직접 정할 때. 배열, `Vec`, `String`, 정수 등에 구현], [호출을 잊으면 끝. 패닉 경로에서는 호출되지 않을 수 있다],
     [`#[derive(Zeroize, ZeroizeOnDrop)]`], [키를 담는 구조체. 드롭될 때 자동으로 모든 필드를 지운다], [공개 필드는 `#[zeroize(skip)]`. 이동으로 남은 사본은 못 지운다],
@@ -173,7 +173,7 @@ let boxed = Box::new(keys);               // 힙으로 이동
 #figure(
   table(
     columns: (auto, 1fr, 1fr, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*기능*], [*리눅스*], [*macOS*], [*윈도*],
     [스왑 방지], [`mlock`], [`mlock`], [`VirtualLock`],
     [덤프 제외], [`MADV_DONTDUMP`], [(영역 단위 없음)], [`WerRegisterExcludedMemoryBlock`],
@@ -245,7 +245,7 @@ Rust의 타입 체계, 특히 *소유권*(ownership)은 이런 규칙을 컴파�
 #figure(
   table(
     columns: (auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*실수*], [*타입 설계*],
     [검증하지 않은 서명 데이터 사용], [`Unverified<T>` → `verify(self, pk) -> Result<Verified<T>>`. 내용 접근은 `Verified` 에만],
     [공개키와 개인키 혼동], [`SigningKey`/`VerifyingKey` 분리. 개인키에서 공개키로만 변환(`verifying_key()`), 역은 없음],
@@ -266,7 +266,7 @@ Rust의 타입 체계, 특히 *소유권*(ownership)은 이런 규칙을 컴파�
 #figure(
   table(
     columns: (auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*단계*], [*확인할 것*],
     [입력], [비밀이 들어오는 버퍼(파일 읽기, 환경 변수, 직렬화 중간값)를 지우는가? 비밀번호 입력은 터미널 에코를 끄는가?],
     [저장], [비밀은 `SecretBox`·`Zeroizing`·`ZeroizeOnDrop` 타입에만 있는가? `Clone`, `Copy`, `Serialize`가 없는가?],

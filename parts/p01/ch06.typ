@@ -49,7 +49,7 @@ $2^(-lambda)$, $2^(-sqrt(lambda))$, $lambda^(-log lambda)$는 무시할 만하�
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*구분*], [*점근적 언어*], [*구체적 해석 (128비트 보안)*],
   [효율적 공격자], [PPT 알고리즘], [시간·메모리 $2^(128)$ 미만],
   [무시할 만한 이점], [$mu(lambda) = lambda^(-omega(1))$], [대략 $2^(-64)$ 이하(응용에 따라 $2^(-128)$)],
@@ -63,7 +63,7 @@ $2^(-lambda)$, $2^(-sqrt(lambda))$, $lambda^(-log lambda)$는 무시할 만하�
 
 #table(
   columns: (auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*보안 수준*], [*대략의 의미*], [*대응 매개변수 예*],
   [80비트], [국가 규모 공격으로 가능. 2010년대에 퇴역], [RSA-1024, SHA-1 충돌(실제로는 더 약함)],
   [112비트], [NIST 최소 허용선(2030년까지)], [RSA-2048, 3DES(2023년 폐지)],
@@ -106,7 +106,7 @@ $2^(-lambda)$, $2^(-sqrt(lambda))$, $lambda^(-log lambda)$는 무시할 만하�
 
 #table(
   columns: (auto, 1fr, auto),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*문제*], [*내용*], [*최선의 고전 공격*],
   [소인수분해], [$N = p q$에서 $p, q$ 찾기], [GNFS, $L_N [1 slash 3, 1.923]$],
   [RSA 문제], [$y = x^e mod N$에서 $x$ 찾기], [소인수분해로 환원],
@@ -236,7 +236,7 @@ $ "일방향함수" <==> "PRG" <==> "PRF" <==> "PRP" <==> "대칭키 암호, MAC
 
 #table(
   columns: (auto, 1fr, auto),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*정의*], [*공격자의 능력과 목표*], [*대표 체계*],
   [IND-EAV], [도청만. 암호화 질의 없음], [OTP, 일회용 스트림],
   [IND-CPA], [암호화 오라클], [CTR, CBC(무작위 IV)],
@@ -347,7 +347,7 @@ $ |Pr[G_0] - Pr[G_n]| <= sum_(i=1)^n |Pr[G_(i-1)] - Pr[G_i]| $
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*모델*], [*가정*], [*예*],
   [표준 모델], [구체적 계산 문제의 어려움만], [크레이머–쇼프 암호, GGM PRF],
   [랜덤 오라클 모델], [해시가 무작위 함수처럼 행동], [RSA-OAEP, RSA-PSS, 슈노르, Ed25519],
@@ -408,7 +408,7 @@ test result: ok. 7 passed; 0 failed
 
 #table(
   columns: (auto, 1fr, auto),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*범주*], [*내용*], [*사례*],
   [정의가 약했다], [실제 공격자가 정의보다 강한 능력을 가졌다], [블라이헨바허(CPA만 고려), BEAST],
   [가정이 틀렸다], [어렵다고 믿은 문제가 쉬웠다], [머클–헬먼 배낭, SIKE(2022)],

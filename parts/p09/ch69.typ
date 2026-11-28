@@ -47,7 +47,7 @@
 
 #table(
   columns: (auto, 1fr, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*생성기*], [*통계 품질*], [*예측 불가능성*], [*용도*],
   [LCG (`rand()` 의 전통 구현)], [낮음], [없음 — 몇 개 출력으로 복구], [암호에 절대 금지],
   [메르센 트위스터], [매우 좋음], [없음 — 624 출력으로 복구], [시뮬레이션],
@@ -93,7 +93,7 @@ NIST SP 800-90B(2018)는 엔트로피 원천(entropy source) 자체를 다룬다
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*문서*], [*다루는 것*],
   [SP 800-90A Rev.1 (2015)], [결정적 난수 비트 생성기(DRBG): Hash\_DRBG, HMAC\_DRBG, CTR\_DRBG. Dual\_EC\_DRBG 는 이 개정판에서 삭제],
   [SP 800-90B (2018)], [엔트로피 원천: 최소 엔트로피 추정, 건강 검사],
@@ -135,7 +135,7 @@ ssize_t getrandom(void *buf, size_t buflen, unsigned int flags);
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*운영체제*], [*권장 인터페이스*], [*비고*],
   [리눅스, 안드로이드], [`getrandom(2)`], [초기 시드 전까지만 차단],
   [macOS, iOS], [`getentropy(3)`, `SecRandomCopyBytes`, `arc4random_buf`], [`getentropy` 는 한 번에 256 바이트까지],
@@ -166,7 +166,7 @@ SP 800-90A 는 DRBG 를 다섯 함수로 정의한다.
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*함수*], [*역할*],
   [Instantiate], [엔트로피 입력, 논스, 개인화 문자열(personalization string)로 초기 상태를 만든다],
   [Generate], [요청한 길이의 출력을 만들고 상태를 갱신한다. 선택적 *추가 입력*(additional input)을 섞을 수 있다],
@@ -181,7 +181,7 @@ SP 800-90A 는 DRBG 를 다섯 함수로 정의한다.
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*DRBG*], [*기반*], [*특징*],
   [Hash\_DRBG], [SHA-2 계열 해시], [구조가 단순. 해시 하나만 있는 환경에 적합],
   [HMAC\_DRBG], [HMAC-SHA-2], [분석이 가장 잘 되어 있고 구현이 짧다. RFC 6979 가 채택],
@@ -246,7 +246,7 @@ NIST 의 암호 알고리즘 검증 프로그램(CAVP, Cryptographic Algorithm V
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*테스트*], [*CAVP 위치*],
   [`cavp_no_reseed_count0`], [no\_reseed, `[AdditionalInputLen = 0]`, COUNT = 0],
   [`cavp_additional_input_count0`], [no\_reseed, `[AdditionalInputLen = 256]`, COUNT = 0],
@@ -272,7 +272,7 @@ test result: ok. 11 passed; 0 failed; 0 ignored
 
 #table(
   columns: (auto, 1fr, auto),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*타입*], [*설명*], [*키 생성에*],
   [`OsRng`], [호출할 때마다 `getrandom` 으로 OS RNG 를 직접 읽는다. 상태 없음], [권장],
   [`ThreadRng` (`rand::thread_rng()`)], [스레드별 ChaCha 기반 생성기. OS 엔트로피로 시드되고 주기적으로 재시드], [가능],
@@ -320,7 +320,7 @@ CSPRNG 는 결정적이다. 같은 상태에서 출발하면 같은 출력이 �
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*대책*], [*막는 것*], [*한계*],
   [매번 `getrandom` 호출, 사용자 공간 상태 없음], [포크, 대부분의 경우 VM 복제(커널이 처리할 때)], [호출 비용],
   [`pthread_atfork` 나 PID 변화 감지 후 재시드], [포크], [PID 재사용, VM 복제는 못 막음],
@@ -343,7 +343,7 @@ VM 세대 ID(VM Generation ID)는 하이퍼바이저가 스냅숏 복원이나 �
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*항목*], [*내용*],
   [취약 기간], [2006년 9월 패키지부터 2008년 5월 공지까지],
   [식별자], [DSA-1571, CVE-2008-0166],
@@ -396,7 +396,7 @@ PS3 는 극단적인 경우지만, 논스가 *완전히 같지 않고 조금 치
 
 #table(
   columns: (auto, auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*사건*], [*연도*], [*근본 원인*], [*교훈*],
   [넷스케이프 SSL], [1995], [시각·PID 로 시드], [예측 가능한 값은 엔트로피가 아니다],
   [데비안 OpenSSL], [2006–08], [엔트로피 혼합 코드 삭제], [RNG 실패는 기능 테스트로 안 보인다],

@@ -35,7 +35,7 @@
 #figure(
   table(
     columns: (auto, auto, auto, auto),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft }, align: center,
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill, align: center,
     [*식*], [*수학 ($mod$)*], [*Rust `%`*], [*Rust `rem_euclid`*],
     [$17, 5$], [$2$], [`2`], [`2`],
     [$-17, 5$], [$3$], [`-2`], [`3`],
@@ -74,7 +74,7 @@ $b = a k$인 정수 $k$가 있으면 "$a$가 $b$를 나눈다"고 하고 $a | b$
 #figure(
   table(
     columns: (auto, auto, auto),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft }, align: center,
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill, align: center,
     [*비트 수*], [*소수일 확률 $approx 1 \/ ln 2^b$*], [*홀수만 볼 때 평균 시도 횟수*],
     [64], [1/44], [22],
     [512], [1/355], [177],
@@ -129,7 +129,7 @@ $ r_i = a x_i + b y_i $
 #figure(
   table(
     columns: (auto, auto, auto, auto, auto),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft }, align: center,
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill, align: center,
     [*단계*], [*$q$*], [*$r$*], [*$x$*], [*$y$*],
     [0], [], [240], [1], [0],
     [1], [], [46], [0], [1],
@@ -198,7 +198,7 @@ $ZZ_n$에서 뺄셈은 언제나 가능하다. $a$의 덧셈 역원은 $n - a$�
 #figure(
   table(
     columns: (auto, auto, auto, auto),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft }, align: center,
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill, align: center,
     [*비트 ($13 = 1101_2$, 하위부터)*], [*현재 밑 $b^(2^i) mod 13$*], [*곱하는가*], [*결과 $r$*],
     [1], [$7$], [예], [$7$],
     [0], [$7^2 = 49 equiv 10$], [아니오], [$7$],
@@ -374,7 +374,7 @@ $n$이 정해진 범위 안에 있으면, 특정 밑 몇 개만 검사해도 결
 #figure(
   table(
     columns: (auto, auto, 1fr),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*검사*], [*종류*], [*특징*],
     [시행 나눗셈], [결정적], [작은 수 또는 사전 걸러 내기 전용],
     [페르마], [확률적], [카마이클 수에 무력. 단독 사용 금지],

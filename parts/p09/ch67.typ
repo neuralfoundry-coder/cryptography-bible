@@ -39,7 +39,7 @@
 #figure(
   table(
     columns: (auto, 1fr, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*규칙*], [*금지되는 코드*], [*Rust에서 숨어 있는 곳*],
     [비밀 분기 금지], [`if`, `match`, `while` 조건, 조기 `return`, `?`], [`&&`·`||` 단락 평가, `==` (슬라이스는 `memcmp`), `Option`/`Result` 조합자, `max`/`min`, `iter().position()`],
     [비밀 주소 금지], [`table[secret]`, 비밀 오프셋 포인터], [`match` 를 점프 테이블로 컴파일, `HashMap` 키, 비밀 길이 `Vec` 할당],
@@ -264,7 +264,7 @@ ct_eq     n=300000 |t|=   0.90 cropped |t|=   0.29
 #figure(
   table(
     columns: (auto, 1fr, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*증상*], [*가능한 원인*], [*대처*],
     [상수 시간 코드에서 $|t|$ 가 큼], [측정 직전 클래스별 코드 차이, 입력 메모리 배치 차이], [입력 미리 생성, 같은 버퍼 위치 사용, 순서 섞기],
     [누출 코드에서 $|t|$ 가 작음], [타이머 해상도 부족, 고정 클래스가 누출을 자극 못 함], [반복 호출, 사이클 카운터, 고정 값 다양화],
@@ -285,7 +285,7 @@ ct_eq     n=300000 |t|=   0.90 cropped |t|=   0.29
 #figure(
   table(
     columns: (auto, auto, 1fr, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*도구 부류*], [*수준*], [*잡는 것*], [*놓치는 것*],
     [dudect 측정], [실제 CPU], [모든 원인의 시간 차이(하드웨어 포함)], [자극하지 못한 경로, 작은 누출],
     [ctgrind/TIMECOP], [바이너리, 실행 경로], [비밀 분기·주소(컴파일러가 만든 것 포함)], [실행 안 한 경로, 가변 지연 명령],

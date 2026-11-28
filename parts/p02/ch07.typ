@@ -38,7 +38,7 @@
 #figure(
   table(
     columns: (auto, auto, auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*암호*], [*순열 규칙*], [*키 개수*], [*대표 사례*],
     [아트바시(Atbash)], [$pi(x) = 25 - x$], [1], [히브리 성경 예레미야서의 '세삭(Sheshach)'],
     [시저(Caesar)], [$pi(x) = x + k$], [26], [수에토니우스가 전한 카이사르의 편지, ROT13],
@@ -96,7 +96,7 @@
 
 #table(
   columns: 13,
-  inset: 5pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 5pt, stroke: tbl-stroke, fill: tbl-fill,
   [$a$], [1], [3], [5], [7], [9], [11], [15], [17], [19], [21], [23], [25],
   [$a^(-1)$], [1], [9], [21], [15], [3], [19], [7], [23], [11], [5], [17], [25],
 )
@@ -129,7 +129,7 @@ $ y_1 - y_2 equiv a(x_1 - x_2) mod 26 $
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray,
+  inset: 7pt, stroke: tbl-stroke,
   [평문], [`A B C D E F G H I J K L M N O P Q R S T U V W X Y Z`],
   [암호(ZEBRAS)], [`Z E B R A S C D F G H I J K L M N O P Q T U V W X Y`],
 )
@@ -146,7 +146,7 @@ $ y_1 - y_2 equiv a(x_1 - x_2) mod 26 $
 
 #table(
   columns: (auto, 1fr, auto),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*빈도 집단*], [*영어 글자*], [*합계 비율(대략)*],
   [최고 빈도], [E], [12.7%],
   [높음], [T A O I N S H R], [약 57%],
@@ -205,7 +205,7 @@ LSHVGQDPDTCUTOLTLCKRGKCOFSNLOCFPOLCOFGRGPXMLGQDPBFGVCRGQOOLT
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*단서*], [*해독자가 얻는 정보*],
   [가장 흔한 기호], [E 후보(짧은 글에서는 T, A, O일 수도 있다)],
   [가장 흔한 삼중자], [THE, AND 후보. THE가 정해지면 T, H, E 세 글자가 한꺼번에 풀린다.],
@@ -304,7 +304,7 @@ $ U approx frac(log_2 |cal(K)|, D), quad D = log_2 26 - H_L $
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*방어책*], [*아이디어*], [*약점*],
   [널(null) 기호], [의미 없는 기호를 섞어 빈도를 흐린다.], [널은 바이그램 문맥이 이상해 결국 드러난다.],
   [철자 오류·생략], [일부러 틀리게 써서 통계를 흐린다.], [수신자도 읽기 어렵다. 효과가 미미하다.],

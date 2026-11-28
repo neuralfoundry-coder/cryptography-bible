@@ -26,7 +26,7 @@
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*종류*], [*예*], [*목표와 한계*],
   [오류 검출 부호], [CRC-32, Adler-32], [무작위 비트 오류 검출. 선형이라 의도적 조작에 무력],
   [비암호 해시], [FNV, MurmurHash3, xxHash], [빠른 분산. 충돌을 일부러 만들 수 있어 HashDoS에 취약],
@@ -114,7 +114,7 @@
 
 #table(
   columns: (auto, auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*출력 길이*], [*역상 비용*], [*충돌 비용*], [*평가*],
   [64비트], [$2^(64)$], [$2^(32)$], [노트북으로 몇 초. 유발이 공격한 라빈 서명의 길이],
   [128비트 (MD5)], [$2^(128)$], [$2^(64)$], [일반 공격만으로도 대규모 자원이면 가능. 구조 공격으로 이미 붕괴],
@@ -188,7 +188,7 @@ $m$ 개 프로세서를 쓰면 시간이 $sqrt(N) slash m$ 으로 *선형* 가�
 
 #table(
   columns: (auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*이름*], [*식*], [*쓰임*],
   [데이비스–마이어 (Davies–Meyer)], [$h_i = E_(M_i)(h_(i-1)) xor h_(i-1)$], [MD5, SHA-1, SHA-2 (덧셈 변형)],
   [마티아스–마이어–오세아스 (MMO)], [$h_i = E_(h_(i-1))(M_i) xor M_i$], [AES 기반 해시, Zigbee],
@@ -234,7 +234,7 @@ MD 해시의 출력은 *마지막 체인 값 그 자체*다. 따라서 $H(M)$ �
 
 #table(
   columns: (auto, 1fr, auto),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*대책*], [*아이디어*], [*예*],
   [와이드 파이프 (Lucks, 2005)], [내부 체인 값을 출력의 두 배 이상으로 잡고 마지막에 절단. 내부 충돌 비용이 $2^n$ 이 되어 주의 공격이 무력해진다], [SHA-512/256, SHA-384],
   [마지막 블록 특수 처리], [마지막 압축에 다른 함수나 플래그 사용. 길이 확장 차단], [BLAKE2의 최종 플래그],
@@ -265,7 +265,7 @@ SHA-3(25장)는 스펀지, BLAKE2·BLAKE3(26장)는 HAIFA와 트리 구조를 �
 
 #table(
   columns: (auto, 1fr, auto),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*응용*], [*필요한 성질*], [*충돌이 깨지면?*],
   [디지털 서명 (해시 후 서명)], [충돌 저항 (공격자가 서명할 문서를 고를 수 있으면)], [위조 가능 (MD5 위조 인증서)],
   [파일 무결성 (공식 배포)], [제2 역상 저항], [배포자가 악의적이면 위험],
@@ -284,7 +284,7 @@ SHA-3(25장)는 스펀지, BLAKE2·BLAKE3(26장)는 HAIFA와 트리 구조를 �
 
 #table(
   columns: (auto, auto, auto, auto),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*해시*], [*고전 충돌*], [*고전 역상*], [*양자 역상 (그로버)*],
   [SHA-256], [$2^(128)$], [$2^(256)$], [$approx 2^(128)$],
   [SHA-384], [$2^(192)$], [$2^(384)$], [$approx 2^(192)$],
@@ -298,7 +298,7 @@ crate `ch23-hashdef` 는 출력을 짧게 자른 "작은 해시"로 이 장의 �
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*파일*], [*내용*],
   [`toy.rs`], [SHA-256 앞 $n$ 비트로 만든 작은 해시와 소금 붙인 인스턴스],
   [`birthday.rs`], [표 방식 생일 공격, 평균 시도 횟수 측정, 플로이드 rho],

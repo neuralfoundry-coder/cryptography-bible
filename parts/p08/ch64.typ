@@ -21,7 +21,7 @@
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [], [*동종사상(isogeny)*], [*다변수(multivariate)*],
   [어려운 문제], [두 초특이 타원곡선 사이의 동종사상 찾기], [유한체 위 다변수 이차 연립방정식 풀기(MQ)],
   [강점], [키·서명이 매우 작다], [서명이 매우 작고 검증이 빠르다],
@@ -109,7 +109,7 @@ SIDH와 그 KEM 버전 SIKE는 공개키가 수백 바이트로 양자내성 KEM
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*SIKE 파라미터*], [*Castryck–Decru 원 논문 보고 (단일 코어, 대략)*],
   [SIKEp434 (레벨 1)], [약 1시간 (62분)],
   [SIKEp503 (레벨 2)], [약 2시간 19분],
@@ -206,7 +206,7 @@ MQ 문제는 $FF_2$ 위에서도 NP-완전이고, 무작위 인스턴스에 대�
 
 #table(
   columns: (auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*설계*], [*연도*], [*운명*],
   [마쓰모토–이마이 (C\*)], [1988], [파타랭(Patarin)의 선형화 공격(1995)으로 붕괴],
   [HFE], [1996], [기본형은 그뢰브너 기저·MinRank 공격에 취약. 변형(HFEv-, GeMSS)은 NIST 3라운드까지 갔으나 2020년대 MinRank 개선으로 크게 약화],
@@ -285,7 +285,7 @@ UOV와 후속 설계의 크기는 대략 다음과 같다(레벨 1, NIST 추가 
 
 #table(
   columns: (auto, auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*체계*], [*공개키*], [*서명*], [*비고*],
   [UOV], [수십~수백 KB], [약 100바이트대], [가장 보수적인 다변수 서명],
   [MAYO], [약 1–5 KB], [수백 바이트], [UOV의 키 축소 변형],
@@ -302,7 +302,7 @@ NIST는 2022년 7월 ML-DSA, SLH-DSA, FN-DSA(Falcon)를 서명 표준으로 고�
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*시점*], [*진행*],
   [2022.9], [추가 서명 공모 발표],
   [2023.6 마감, 2023.7 발표], [1라운드 후보 40여 개 공개],
@@ -316,7 +316,7 @@ NIST는 2022년 7월 ML-DSA, SLH-DSA, FN-DSA(Falcon)를 서명 표준으로 고�
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*계열*], [*후보*],
   [다변수], [UOV, MAYO, SNOVA, QR-UOV],
   [MPC-in-the-head / VOLE-in-the-head], [MQOM(MQ 문제), SDitH(신드롬 복호, 63장), FAEST(AES를 일방향 함수로)],

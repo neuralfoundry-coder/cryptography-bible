@@ -53,7 +53,7 @@
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*성질*], [*좋은 기저*], [*나쁜 기저*],
   [벡터 길이], [최단 벡터에 가까움], [매우 김],
   [벡터 사이 각], [직교에 가까움], [거의 평행],
@@ -141,7 +141,7 @@ LWE를 격자로 보자. $cal(L)_q (A) = { bold(y) in ZZ^m : bold(y) equiv A bol
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*분포*], [*장점*], [*단점*],
   [이산 가우스], [이론 귀착에 맞음, 가장 작은 잡음당 안전성], [샘플링이 느리고 상수 시간 구현이 어려움],
   [중심 이항 (CBD)], [비트 세기만으로 생성, 상수 시간], [꼬리가 짧아 분석이 약간 다름],
@@ -231,7 +231,7 @@ $k = 1$ 이면 Ring-LWE, $n = 1$ 이면 평범한 LWE다. 모듈 LWE는 그 사�
 
 #table(
   columns: (auto, auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*문제*], [*표본 하나의 크기*], [*곱셈 비용*], [*대표 방식*],
   [LWE], [$n$ 개 $ZZ_q$ (행렬 $n times n$)], [$O(n^2)$], [FrodoKEM],
   [Ring-LWE], [다항식 1개 ($n$ 계수)], [$O(n log n)$], [NewHope (NIST 2라운드 탈락)],
@@ -310,7 +310,7 @@ LLL보다 강한 축소는 *BKZ*(Block Korkine–Zolotarev, Schnorr–Euchner 19
 #figure(
   table(
     columns: (auto, 1fr, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*알고리즘*], [*출력 품질 (루트 에르미트 인자)*], [*비용*],
     [LLL], [약 $1.0219$ (실험)], [다항 시간],
     [BKZ-20], [약 $1.0128$ (실험)], [수 초–수 분 (중간 차원)],

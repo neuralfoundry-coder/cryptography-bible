@@ -25,7 +25,7 @@ TLS(Transport Layer Security)는 넷스케이프의 SSL 2.0(1995)과 3.0(1996)�
 #figure(
   table(
     columns: (auto, 1fr, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*항목*], [*TLS 1.2*], [*TLS 1.3*],
     [키 교환], [정적 RSA, 정적 DH, DHE, ECDHE], [(EC)DHE 와 PSK 만. 정적 RSA 제거 → 항상 전방향 안전성],
     [대칭 암호], [RC4, 3DES, CBC+HMAC, GCM, ...], [AEAD 만 (AES-GCM, ChaCha20-Poly1305, AES-CCM)],
@@ -143,7 +143,7 @@ RFC 8448(Thomson, 2019)은 TLS 1.3 핸드셰이크 몇 가지의 *모든 중간�
 #figure(
   table(
     columns: (auto, auto, 1fr),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*단계*], [*입력*], [*출력(앞 8바이트)*],
     [ECDHE], [클라이언트 개인키 `49af42ba...`, 서버 공개키 `c9828876...`], [`8bd4054fb55b9d63`],
     [Early Secret], [Extract(0, 0)], [`33ad0a1c607ec03b`],
@@ -236,7 +236,7 @@ test result: ok. 9 passed; 0 failed
 #figure(
   table(
     columns: (auto, auto, 1fr),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*필드*], [*크기*], [*내용*],
     [opaque_type], [1], [항상 23(application_data). 진짜 유형은 숨긴다],
     [legacy_record_version], [2], [항상 0x0303],
@@ -339,7 +339,7 @@ ML-KEM 은 KEM 이라서 "서버 공개키"가 없다. 대신 서버는 클라�
 #figure(
   table(
     columns: (auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*시점*], [*사건*],
     [2016], [구글이 크롬 카나리에서 NewHope 하이브리드 실험 (CECPQ1)],
     [2019], [구글·클라우드플레어의 CECPQ2 실험 (HRSS, SIKE)],
@@ -408,7 +408,7 @@ TLS 1.3은 프로토콜 수준의 알려진 공격 대부분을 설계로 막았
 
 #table(
   columns: (auto, auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*공격*], [*연도*], [*TLS 1.3 에서*],
   [BEAST], [2011], [CBC 제거로 불가],
   [CRIME / BREACH], [2012/2013], [TLS 압축 제거(BREACH 는 HTTP 압축이라 여전히 응용 문제)],

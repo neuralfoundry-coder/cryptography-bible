@@ -26,7 +26,7 @@ Noise는 그 뼈대를 *정형화*한 것이다. 페린은 핸드셰이크를 �
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*관점*], [*TLS 1.3*], [*Noise 기반 프로토콜*],
   [암호 협상], [암호군·그룹·서명 알고리즘을 매번 협상], [프로토콜 이름에 고정. 협상 없음],
   [신원], [X.509 인증서 체인, PKI], [원시 공개키(32바이트). 신뢰는 응용이 결정],
@@ -61,7 +61,7 @@ Noise_XX_25519_ChaChaPoly_BLAKE2s
 #figure(
   table(
     columns: (auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*토큰*], [*보내는 쪽이 하는 일*],
     [`e`], [새 임시 키 쌍을 만들고 공개키를 *평문으로* 보낸다. 해시 $h$ 에 섞는다.],
     [`s`], [자신의 정적 공개키를 보낸다. 이미 키가 있으면 *암호화해서* 보낸다(`EncryptAndHash`).],
@@ -187,7 +187,7 @@ WhatsApp은 2016년 종단간 암호화 백서에서 클라이언트–서버 �
 
 #table(
   columns: (auto, auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*패턴*], [*메시지*], [*첫 데이터*], [*대표 사용처*],
   [NN], [2], [1 RTT], [익명 DH(인증은 상위 계층)],
   [NK], [2], [0-RTT], [클라이언트 익명, 서버 키 고정],
@@ -203,7 +203,7 @@ WhatsApp은 2016년 종단간 암호화 백서에서 클라이언트–서버 �
 
 #table(
   columns: (auto, auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*단계*], [*동작*], [*상태 변화*],
   [초기화], [`InitializeSymmetric`], [이름이 32바이트를 넘으므로 $h = H("Noise_IK_25519_ChaChaPoly_BLAKE2s")$, $c k = h$, $k$ 없음],
   [프롤로그], [`MixHash(prologue)`], [$h <- H(h || "prologue")$ (비어 있어도 수행)],
@@ -229,7 +229,7 @@ psk의 위치는 보장을 바꾼다. `psk0`이라면 첫 메시지부터 psk가
 
 #table(
   columns: (auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*시스템*], [*패턴*], [*비고*],
   [WireGuard], [IKpsk2], [커널 VPN. 리눅스, 윈도, macOS, 안드로이드 등],
   [WhatsApp 클라이언트–서버], [Noise Pipes(XX, IK, XXfallback)], [메시지 종단간 암호화(시그널 프로토콜)와는 별도 계층],
@@ -290,7 +290,7 @@ test result: ok. 6 passed; 0 failed
 #figure(
   table(
     columns: (auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*snow API*], [*Noise 명세 대응*],
     [`Builder::new(params)`], [프로토콜 이름 → `InitializeSymmetric`],
     [`.prologue(bytes)`], [`MixHash(prologue)`],
@@ -339,7 +339,7 @@ WireGuard의 핸드셰이크는 `Noise_IKpsk2_25519_ChaChaPoly_BLAKE2s`이다. �
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*장치*], [*목적*],
   [TAI64N 타임스탬프], [IK 첫 메시지 재전송 방지. 응답자는 피어별로 가장 큰 타임스탬프를 기억하고 그보다 작거나 같으면 무시한다.],
   [`mac1`], [응답자 공개키에서 유도한 키로 계산한 MAC. 응답자 공개키를 모르는 사람의 패킷을 DH 계산 없이 즉시 버린다. 스캐너에게 WireGuard는 "닫힌 포트"처럼 보인다.],
@@ -358,7 +358,7 @@ WireGuard에는 연결 상태나 협상 메시지가 없는 대신 몇 개의 �
 #figure(
   table(
     columns: (auto, auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*상수*], [*값*], [*의미*],
     [`REKEY_AFTER_TIME`], [120초], [세션 키가 이보다 오래되면 개시자가 새 핸드셰이크를 시작],
     [`REJECT_AFTER_TIME`], [180초], [이보다 오래된 키로는 송수신하지 않음],
@@ -405,7 +405,7 @@ WireGuard는 처음부터 형식 분석을 염두에 두고 설계되었다. 도
 #figure(
   table(
     columns: (auto, 1fr, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*방식*], [*장점*], [*단점*],
     [수동 psk 배포], [WireGuard 그대로 사용], [키 배포·교체를 운영자가 관리],
     [Rosenpass 등 외부 PQ 교환 → psk], [자동 갱신, 하이브리드 보안], [별도 데몬·포트],

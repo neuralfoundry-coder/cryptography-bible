@@ -30,7 +30,7 @@
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*관점*], [*공개키 키 교환 (ECDH, ML-KEM)*], [*양자 키 분배 (BB84 등)*],
   [안전성 근거], [수학 문제의 계산 난이도(가정)], [양자역학(측정 교란, 복제 불가)],
   [사후 해독(HNDL)], [가정이 깨지면 저장된 트래픽이 해독됨], [키 교환 단계는 사후 해독에 안전],
@@ -104,7 +104,7 @@ ${|H chevron.r, |V chevron.r}$ 를 *직교 기저*(rectilinear basis, $+$), ${|D
 #figure(
   table(
     columns: 11,
-    inset: 5pt, stroke: 0.5pt + gray, align: center,
+    inset: 5pt, stroke: tbl-stroke, align: center,
     fill: (x, y) => if x == 0 { soft },
     [위치], [1], [2], [3], [4], [5], [6], [7], [8], [9], [10],
     [앨리스 비트], [0], [1], [1], [0], [1], [0], [0], [1], [1], [0],
@@ -147,7 +147,7 @@ $ "QBER" = frac(1, 2) dot 0 + frac(1, 2) dot frac(1, 2) = frac(1, 4) = 25 % $
 
 #table(
   columns: (auto, auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*QBER*], [*$h(Q)$*], [*키율 $1-2h(Q)$*], [*해석*],
   [1%], [0.081], [0.838], [양호한 실험실 광섬유],
   [3%], [0.194], [0.611], [실제 배치 수준],
@@ -194,7 +194,7 @@ $mu = 0.1$ 이면 약 90%의 펄스는 비어 있고, 약 0.5%는 광자를 두 
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*변형*], [*아이디어*], [*의의*],
   [BB84 + 미끼 상태], [세기가 다른 펄스로 단일 광자 기여 추정], [PNS 공격 대응, 상용 표준],
   [B92 (1992)], [비직교 상태 두 개만 사용], [단순하지만 손실에 약함],
@@ -310,7 +310,7 @@ QKD는 실험실을 벗어난 지 오래다. 스위스 ID Quantique, 일본 도�
 
 #table(
   columns: (auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*사례*], [*시기*], [*특징*],
   [베넷–브라사르 첫 실험], [1989], [32cm 공기 중 채널],
   [DARPA 양자 네트워크(미국)], [2003년 무렵], [보스턴 일대 신뢰 노드 시험망],
@@ -332,7 +332,7 @@ QKD의 안전성 증명은 수학적으로 견고하지만, 지난 20년 동안 
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*공격*], [*원리*], [*대책*],
   [검출기 눈멀게 하기(blinding)], [밝은 빛으로 단일 광자 검출기를 고전 모드로 바꾼 뒤, 원하는 결과만 "클릭"하게 조종], [광 세기 감시, MDI-QKD],
   [시간 이동(time-shift)], [검출기 효율의 시간 불일치를 이용해 결과를 편향], [검출 창 무작위화],
@@ -366,7 +366,7 @@ NCSC의 백서 「양자 네트워킹 기술」(Quantum Networking Technologies)
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*기관·지역*], [*입장 요지*],
   [미국 NSA], [국가 안보 시스템에 QKD·양자 암호 사용을 권하지 않음. PQC(CNSA 2.0) 전환을 권고],
   [영국 NCSC], [정부·군사 용도 승인하지 않음. 다른 분야도 QKD 단독 의존 금지. PQC 일차 권고],

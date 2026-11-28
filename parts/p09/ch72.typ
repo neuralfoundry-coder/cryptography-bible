@@ -41,7 +41,7 @@
 #figure(
   table(
     columns: (auto, 1fr, auto),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*유형*], [*예*], [*잡을 수 있었던 도구*],
     [범위·특수값 검사 누락], [ECDSA $r = 0$ 또는 $s = 0$ 허용(자바, 2022), 곡선 위에 없는 점 수용(무효 곡선 공격)], [Wycheproof],
     [비교 길이 오류], [MAC·태그를 받은 길이만큼만 비교, 빈 태그 허용], [Wycheproof, 속성 테스트],
@@ -190,7 +190,7 @@ Wycheproof가 "누군가 생각해 낸 공격"을 담는다면, *속성 기반 �
 #figure(
   table(
     columns: (auto, 1fr),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*속성의 종류*], [*예*],
     [왕복(round-trip)], [$sans("Dec")(K, sans("Enc")(K, m)) = m$, $sans("Verify")("pk", m, sans("Sign")("sk", m)) = "true"$, 인코딩·디코딩],
     [변조 거부], [태그·암호문·서명의 임의 비트를 뒤집으면 거부],
@@ -314,7 +314,7 @@ $ cargo +nightly fuzz run verify
 #figure(
   table(
     columns: (auto, auto, 1fr),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*증명 대상*], [*질문*], [*도구 예*],
     [기능 정확성], [코드 = 수학 명세?], [fiat-crypto, HACL\*, hax+F\*, SAW, Jasmin],
     [메모리 안전성], [범위 밖 접근·정수 넘침이 없나?], [F\*/Low\*, Rust 타입 체계 + 검증기, Jasmin],
@@ -387,7 +387,7 @@ pub fn mul_fast(a: u64, b: u64) -> u64 { /* ... */ }
 #figure(
   table(
     columns: (auto, 1fr, 1fr),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*상황*], [*최소 기준*], [*권장 추가*],
     [응용 프로그램이 암호 라이브러리를 *사용*], [검증된 라이브러리 선택(libcrux, aws-lc-rs, RustCrypto 등), 자기 프로토콜의 왕복·변조 거부 테스트], [자기 코드의 파서·직렬화 퍼징, 프로토콜 모델 검사(ProVerif/Tamarin)],
     [암호 *라이브러리*를 개발], [모든 알고리즘의 KAT + Wycheproof 전체, 차분 테스트, CI 퍼징(OSS-Fuzz 등록)], [핵심 산술 형식 검증(fiat-crypto 코드 사용, hax), 상수 시간 검사(67장)],

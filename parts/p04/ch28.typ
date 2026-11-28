@@ -37,7 +37,7 @@ KDF라는 이름이 붙기 전에는 다음과 같은 임시방편이 흔했다.
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*방식*], [*문제*],
   [공유 비밀을 그대로 AES 키로 자름], [DH 원소의 편향된 비트가 그대로 키가 된다. 출력보다 긴 키가 필요하면 방법이 없다],
   [$K_"enc" = H(sigma)$, $K_"mac" = H(sigma)$ 의 일부], [두 키가 강하게 연관되거나 같다. 한 키의 노출이 다른 키로 번진다],
@@ -123,7 +123,7 @@ info 매개변수는 HKDF의 확장 단계에서 *용도와 맥락*을 지정한
 
 #table(
   columns: (auto, auto, auto),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*매개변수*], [*비밀성*], [*역할*],
   [IKM], [비밀], [엔트로피 원천 (DH 출력, 마스터 키)],
   [salt], [공개 가능, 무작위 권장], [추출기 시드, 세션별 PRK 분리],
@@ -194,7 +194,7 @@ Rev.1(2022)은 *KMAC 기반 KDF*를 추가했다. KMAC은 출력 길이와 사�
 
 #table(
   columns: (auto, 1fr, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*특징*], [*HKDF (RFC 5869)*], [*SP 800-108 카운터*], [*SP 800-56C 2단계*],
   [입력], [임의 IKM], [균일한 키 $K_I$], [공유 비밀 $Z$],
   [추출 단계], [HMAC(salt, IKM)], [없음], [HMAC 또는 CMAC],
@@ -319,7 +319,7 @@ $ "MK"_i = "HMAC"("CK"_i, "0x01"), quad "CK"_(i+1) = "HMAC"("CK"_i, "0x02") $
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*프로토콜*], [*KDF*], [*영역 분리 방식*],
   [TLS 1.2], [$P_"SHA256"$ (HMAC 기반 PRF)], [ASCII 레이블 (`"key expansion"` 등)],
   [TLS 1.3 / QUIC], [HKDF-SHA-256/384], [HkdfLabel (`"tls13 "`, QUIC은 `"quic key"` 등)],

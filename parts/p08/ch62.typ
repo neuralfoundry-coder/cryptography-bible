@@ -24,7 +24,7 @@
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*종류*], [*장점*], [*단점*],
   [상태 유지(stateful): XMSS, LMS], [서명이 작다(1–3 KB). 빠르다. 보안 증명이 깔끔하다.], [서명할 때마다 상태(사용한 키 번호)를 갱신해야 하며, 실수하면 치명적이다. 서명 횟수에 상한이 있다.],
   [상태 없음(stateless): SLH-DSA], [일반 서명처럼 쓸 수 있다. 공개키 32–64바이트.], [서명이 크다(7.8–50 KB). 서명이 느리다.],
@@ -153,7 +153,7 @@ test result: ok. 9 passed; 0 failed
 #figure(
   table(
     columns: (auto, 1fr, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [], [*XMSS / XMSS#super[MT]*], [*LMS / HSS*],
     [규격], [RFC 8391 (2018)], [RFC 8554 (2019)],
     [설계 계보], [부흐만·다멘·휠싱 (2011), WOTS+ 사용], [레이턴·미칼리 (1995년 특허), LM-OTS 사용],
@@ -176,7 +176,7 @@ SP 800-208은 중요한 조건을 붙였다. 상태 유지 해시 서명의 *키
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*상황*], [*무엇이 잘못되는가*], [*대책*],
   [백업 복원], [어제 백업한 비밀키를 복원하면, 어제 이후 쓴 잎 번호가 다시 쓰인다.], [비밀키를 백업하지 않거나, 복원 시 번호를 크게 건너뛴다. 남은 잎을 미리 나눠 둔다.],
   [VM 스냅숏·복제], [스냅숏에서 되살린 VM, 같은 이미지로 띄운 두 VM이 같은 상태를 갖는다.], [키를 VM 밖(HSM)에 둔다. SP 800-208이 하드웨어를 요구하는 이유.],
@@ -230,7 +230,7 @@ SLH-DSA의 하이퍼트리는 높이 $h'$ 인 XMSS 트리를 $d$ 층으로 쌓�
 #figure(
   table(
     columns: (auto, auto, auto, auto, auto, auto),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     align: (left, center, center, center, right, right),
     [*매개변수*], [*$n$*], [*$h$ / $d$*], [*$k$ / $a$*], [*공개키*], [*서명*],
     [SLH-DSA-\*-128s], [16], [63 / 7], [14 / 12], [32], [7,856],
@@ -263,7 +263,7 @@ FIPS 205는 해시 계열을 SHA2와 SHAKE 두 가지로 정의한다. SHA2 계�
 
 #table(
   columns: (auto, 1fr, auto),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*용도*], [*고려 사항*], [*적합한 방식*],
   [펌웨어·부트로더 서명], [서명은 드물고 통제된 곳에서, 검증은 작은 장치에서. 수십 년 유효], [LMS/HSS, XMSS (SP 800-208, CNSA 2.0)],
   [루트 인증서·장기 문서], [서명 크기보다 장기 안전성이 중요], [SLH-DSA-s 계열, 또는 LMS],

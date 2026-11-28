@@ -66,7 +66,7 @@ NP-완전성은 *최악의 경우*에 대한 진술이라 암호의 안전성을
 
 #table(
   columns: (1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*구조가 있는 부호 (비밀)*], [*무작위처럼 보이는 부호 (공개)*],
   [고파 부호, 리드–솔로몬, MDPC 등은 다항 시간 복호기가 있다], [일반 선형 부호의 복호는 NP-완전, 최선의 알고리즘도 지수 시간],
   [복호 알고리즘이 부호의 대수적 구조(다항식, 근)를 쓴다], [구조를 모르면 정보 집합 복호 같은 일반 공격밖에 없다],
@@ -152,7 +152,7 @@ $ Pr["성공"] = binom(n - t, k) slash binom(n, k) $
 
 #table(
   columns: (auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*알고리즘*], [*연도*], [*아이디어*],
   [Prange], [1962], [오류가 정보 집합을 완전히 피하길 기다린다],
   [Lee–Brickell], [1988], [정보 집합 안에 오류가 $p$ 개(작은 수) 있는 경우도 허용],
@@ -214,7 +214,7 @@ test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured
 
 #table(
   columns: (auto, auto, auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*파라미터*], [$n$], [$k$], [$t$], [$log_2 (1 - k/n)^(-t)$],
   [장난감 해밍], [7], [4], [1], [약 1.2],
   [맥엘리스 1978], [1024], [524], [50], [약 51.8],
@@ -233,7 +233,7 @@ NIST 양자내성 공모에 제출된 *Classic McEliece*는 번스타인, 랑게
 
 #table(
   columns: (auto, auto, auto, auto, auto),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*파라미터 세트*], [$(m, n, t)$], [*공개키*], [*암호문*], [*보안 범주*],
   [mceliece348864], [(12, 3488, 64)], [261,120 B], [96 B], [1],
   [mceliece460896], [(13, 4608, 96)], [524,160 B], [156 B], [3],
@@ -294,7 +294,7 @@ NIST 양자내성 공모에 제출된 *Classic McEliece*는 번스타인, 랑게
 
 #table(
   columns: (auto, 1fr, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*항목 (레벨 1, 대략)*], [*Classic McEliece*], [*BIKE*], [*HQC*],
   [부호], [이진 고파 (숨김)], [QC-MDPC (숨김)], [RM+RS 연접 (공개)],
   [공개키], [약 261KB], [약 1.5KB], [약 2.2KB],
@@ -312,7 +312,7 @@ NIST 양자내성 공모에 제출된 *Classic McEliece*는 번스타인, 랑게
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*시점*], [*사건*],
   [2016.12], [NIST 양자내성 공모 시작],
   [2022.7], [ML-KEM 등 1차 선정. BIKE·Classic McEliece·HQC·SIKE 4라운드 진출],

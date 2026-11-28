@@ -35,7 +35,7 @@
 
 #table(
   columns: (auto, 1fr, auto),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*종류*], [*예*], [*전형적 수명*],
   [루트 키 / 마스터 키], [HSM 안의 도메인 키, CA 루트 서명 키], [수 년 \~ 수십 년],
   [키 암호화 키(KEK)], [KMS 의 고객 관리 키(CMK)], [1년 내외로 순환],
@@ -144,7 +144,7 @@ DEK 를 감쌀 때 AEAD 의 연관 데이터(AAD)에 *KEK ID* 를 넣으면, 공
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*수준*], [*하는 일*], [*효과*],
   [1. 새 버전 활성화], [새 KEK 버전을 primary 로 지정. 새 데이터는 새 버전으로 감싼다. 옛 데이터는 그대로], [앞으로의 노출 제한. 비용 거의 0],
   [2. 다시 감싸기(rewrap)], [옛 봉투의 DEK 를 옛 KEK 로 풀고 새 KEK 로 다시 감싼다. 데이터 암호문은 그대로], [옛 KEK 를 파기할 수 있게 됨],
@@ -205,7 +205,7 @@ FIPS 140 은 미국 정부가 암호 모듈에 요구하는 인증 표준이다.
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*수준*], [*요구 사항 요지*],
   [Level 1], [승인된 알고리즘의 올바른 구현. 소프트웨어 모듈도 가능],
   [Level 2], [변조 흔적(tamper-evidence), 역할 기반 인증],
@@ -228,7 +228,7 @@ FIPS 140 은 미국 정부가 암호 모듈에 요구하는 인증 표준이다.
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*연산*], [*동작*],
   [`GenerateDataKey(key_id, context)`], [새 DEK 를 만들어 *평문 DEK 와 감싼 DEK 를 함께* 돌려준다. 평문은 메모리에서만 쓰고, 감싼 것은 저장한다],
   [`Decrypt(wrapped, context)`], [감싼 DEK 를 풀어 평문 DEK 를 돌려준다. 맥락이 다르면 실패],
@@ -257,7 +257,7 @@ PKCS\#11 의 주요 개념은 다음과 같다.
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*개념*], [*설명*],
   [슬롯(slot)], [토큰을 꽂는 논리적 자리. 카드 리더 하나, HSM 파티션 하나],
   [토큰(token)], [실제 키를 담는 장치나 파티션],
@@ -329,7 +329,7 @@ KMIP(Key Management Interoperability Protocol)는 OASIS 가 만든 *키 관리 �
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*인터페이스*], [*형태*], [*주 용도*],
   [PKCS\#11], [C API (공유 라이브러리)], [HSM·스마트카드 연산, 코드 서명, TLS 개인키],
   [KMIP], [네트워크 프로토콜 (TLS 위)], [스토리지·DB 의 중앙 키 관리],
@@ -356,7 +356,7 @@ KMIP(Key Management Interoperability Protocol)는 OASIS 가 만든 *키 관리 �
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*유형*], [*전형적 모습*], [*대책*],
   [하드코딩], [소스 코드·설정 파일·컨테이너 이미지에 키], [비밀 스캐너, KMS·시크릿 매니저, 커밋 전 훅],
   [과도한 범위], [한 키로 전 고객·전 환경·전 용도], [용도별·환경별·테넌트별 키, HKDF 레이블],

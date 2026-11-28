@@ -46,7 +46,7 @@ Rust의 소유권과 빌림 검사는 *메모리 안전성*을 컴파일 시간�
 
 #table(
   columns: (1fr, auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*위험*], [*Rust가 막는가*], [*보완 수단*],
   [버퍼 오버플로·해제 후 사용], [막음(safe Rust)], [`unsafe` 최소화, `#![forbid(unsafe_code)]`],
   [정수 오버플로], [디버그 빌드에서 패닉, 릴리스는 래핑], [`checked_*`, `wrapping_*` 명시],
@@ -71,7 +71,7 @@ RustCrypto는 단일 크레이트가 아니라 GitHub 조직 아래의 수십 �
 
 #table(
   columns: (auto, 1fr, auto),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*트레이트 크레이트*], [*역할*], [*구현 예*],
   [`cipher`], [블록·스트림 암호 공통 인터페이스], [`aes`, `chacha20`, `des`],
   [`digest`], [해시·XOF 인터페이스(`Digest`, `ExtendableOutput`)], [`sha2`, `sha3`, `blake2`],
@@ -139,7 +139,7 @@ arkworks는 *연구용*이라는 점을 분명히 알고 써야 한다. 상수 �
 #figure(
   table(
     columns: (auto, 1fr, 1fr, 1fr, 1fr, 1fr),
-    inset: 5pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 5pt, stroke: tbl-stroke, fill: tbl-fill,
     text(size: 9pt)[*항목*], text(size: 9pt)[*RustCrypto*], text(size: 9pt)[*ring*], text(size: 9pt)[*aws-lc-rs*], text(size: 9pt)[*dalek*], text(size: 9pt)[*arkworks*],
     [언어], [순수 Rust], [Rust + C/어셈블리], [C 바인딩], [순수 Rust(+선택적 SIMD)], [순수 Rust],
     [범위], [매우 넓음], [좁고 엄선], [넓음(ring 이상)], [커브25519만], [체·곡선·SNARK],
@@ -186,7 +186,7 @@ test result: ok. 3 passed; 0 failed; 0 ignored
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*관점*], [*RustCrypto*], [*ring / aws-lc-rs*],
   [키 생성], [`ChaCha20Poly1305::new(key)`], [`UnboundKey::new(&ALG, key)?`],
   [알고리즘 선택], [타입(컴파일 시간)], [값 `&'static Algorithm`(런타임)],
@@ -238,7 +238,7 @@ ring의 `Ed25519KeyPair::from_seed_unchecked`라는 이름에도 ring의 태도�
 
 #table(
   columns: (1fr, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*상황*], [*추천 출발점*],
   [웹 서비스의 HTTPS 클라이언트·서버], [rustls(기본 aws-lc-rs 공급자) + hyper/reqwest],
   [미국 연방·FedRAMP 환경], [rustls + aws-lc-rs `fips`],
@@ -262,7 +262,7 @@ RustSec은 Rust 보안 대응 워킹그룹이 관리하는 crates.io 패키지�
 
 #table(
   columns: (auto, auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*권고*], [*크레이트*], [*내용*],
   [RUSTSEC-2022-0093], [ed25519-dalek < 2], [이중 공개 키 서명 함수 오라클],
   [RUSTSEC-2023-0071], [rsa], [Marvin 공격: 비상수 시간 복호화로 인한 키 복구 가능성],
@@ -316,7 +316,7 @@ deny = [{ name = "openssl-sys" }]
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*도구*], [*질문*], [*한계*],
   [cargo-audit], [알려진 취약점이 있는가?], [아직 보고되지 않은 문제는 모름],
   [cargo-deny], [우리 정책(라이선스·출처·금지 목록)을 어기는가?], [정책의 질에 달림],

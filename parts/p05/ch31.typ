@@ -82,7 +82,7 @@ $gcd(e, m) = 1$ 이면 확장 유클리드 알고리즘이 $e x + m y = 1$ 인 �
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*단계*], [*계산*],
   [모듈], [$n = 61 times 53 = 3233$],
   [오일러·카마이클], [$phi(n) = 60 times 52 = 3120$, $lambda(n) = "lcm"(60, 52) = 780$],
@@ -180,7 +180,7 @@ $ h = q_"inv" dot (m_1 - m_2) mod p, quad m = m_2 + h dot q. $
 #figure(
   table(
     columns: (auto, 1fr, auto),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*성질*], [*결과*], [*예*],
     [결정성], [후보가 적은 평문(예/아니요, 금액, 투표)은 전수 대입으로 복구], [암호화된 "YES"/"NO"],
     [곱셈 준동형], [$c_1 c_2 = (m_1 m_2)^e$: 암호문을 변조해 평문을 예측 가능하게 바꾼다], [$c dot 2^e$ 는 $2m$ 의 암호문],
@@ -269,7 +269,7 @@ $"emBits" = |n| - 1$, $"emLen" = ceil("emBits" / 8)$ 이라 하자.
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*항목*], [*PKCS \#1 v1.5 서명*], [*PSS*],
   [결정성], [결정적 (같은 메시지 → 같은 서명)], [확률적 (솔트)],
   [안전성 증명], [2018년에야 (조건부)], [랜덤 오라클에서 손실 없는 귀착],
@@ -320,7 +320,7 @@ $ L_n [1/3, (64/9)^(1/3)] = exp((1.923 + o(1)) (ln n)^(1/3) (ln ln n)^(2/3)) $
 #figure(
   table(
     columns: (auto, auto, auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*대칭 보안 강도*], [*RSA 모듈*], [*ECC 키*], [*비고*],
     [80비트], [1024], [160], [폐기 (2013년 이후 사용 금지)],
     [112비트], [2048], [224], [현재 최소 요구],

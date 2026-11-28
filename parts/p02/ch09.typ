@@ -32,7 +32,7 @@
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*성질*], [*치환 암호*], [*전치 암호*],
   [바뀌는 것], [글자의 정체], [글자의 위치],
   [글자 빈도], [바뀐다(그러나 분포 모양은 유지)], [*그대로* 유지된다],
@@ -93,7 +93,7 @@ W . . . E . . . C . . . R . . . L . . . T . . . E
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*사용 주체·시기*], [*내용*],
   [독일군, 1914년], [*위브치(Übchi)*라 불린 이중 열 전치를 야전에서 썼다. 프랑스 암호국은 같은 키로 보낸 많은 전문을 이용해 이를 풀었고, 독일은 1914년 말 더 단순한 체계로 바꾸었다.],
   [영국 SOE, 1940년대], [점령지 요원들이 외운 시의 단어로 키를 만드는 *시 암호(poem code)*로 이중 전치를 했다. 레오 마크스(Leo Marks)는 회고록 『Between Silk and Cyanide』에서 이 방식의 위험(시가 알려지면 모든 전문이 노출됨)을 고발하고 일회용 키(WOK)로 바꾸었다.],
@@ -138,7 +138,7 @@ $ S(a, b) = sum_(i) log P(a_i b_i) $
 
 #table(
   columns: (auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*기법*], [*필요한 것*], [*핵심 아이디어*],
   [빈도·IC 검사], [암호문 하나], [전치는 글자 빈도를 바꾸지 않는다],
   [모음 비율], [암호문 하나], [올바른 열 수에서 행별 모음 분포가 고르다],
@@ -174,7 +174,7 @@ $ S(a, b) = sum_(i) log P(a_i b_i) $
 키는 두 부분이다. 36글자(A–Z, 0–9)를 무작위로 배열한 정사각형과, 전치용 키워드다. 예를 들어 정사각형이 다음과 같다고 하자.
 
 #table(
-  columns: 7, inset: 5pt, stroke: 0.5pt + gray, align: center,
+  columns: 7, inset: 5pt, stroke: tbl-stroke, align: center,
   fill: (x, y) => if x == 0 or y == 0 { soft },
   [], [*A*], [*D*], [*F*], [*G*], [*V*], [*X*],
   [*A*], [N], [A], [1], [C], [3], [H],
@@ -289,7 +289,7 @@ $ C = K P quad arrow.double quad K = C P^(-1) mod 26 $
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*요소*], [*힐 암호 (1929)*], [*AES MixColumns (2001)*],
   [대수 구조], [$ZZ_26$ 위 $n times n$ 행렬], [$"GF"(2^8)$ 위 $4 times 4$ MDS 행렬],
   [역할], [암호 전체], [확산 단계 하나],
@@ -330,7 +330,7 @@ Z340 사례는 두 가지를 말해 준다. 첫째, 치환과 전치를 *섞는 
 
 #table(
   columns: (auto, auto, 1fr, auto),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*체계*], [*시기*], [*구성*], [*결말*],
   [위브치], [1914], [이중 열 전치], [프랑스가 해독],
   [ADFGVX], [1918], [폴리비오스 분할 + 열 전치], [팽뱅이 일부 해독],
@@ -348,7 +348,7 @@ Z340 사례는 두 가지를 말해 준다. 첫째, 치환과 전치를 *섞는 
 
 #table(
   columns: (auto, 1fr, auto),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*모듈*], [*내용*], [*검증 벡터*],
   [`transpose`], [스키테일, 레일 펜스, 열 전치(불완전 행 허용)], [위키백과 레일 펜스·ZEBRAS 예],
   [`adfgvx`], [6×6 분할 + 열 전치], [왕복·길이 검사],

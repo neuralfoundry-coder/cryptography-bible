@@ -23,7 +23,7 @@
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*관점*], [*요구 사항*],
   [ECDLP 안전성], [큰 소수 위수 $n$ ($approx 2^(2 lambda)$), 큰 임베딩 차수, $\#E != p$, 판별식 0 아님, CM 판별식이 큼],
   [구현 안전성], [상수 시간 래더가 자연스러울 것, 완전한(예외 없는) 덧셈 공식, 꼬임 안전성, 점 검증 없이도 안전한 인코딩, 빠른 모듈러 축약을 위한 특수 소수],
@@ -192,7 +192,7 @@ P-256의 꼬임 위수를 직접 인수분해하면 $3 dot 5 dot 13 dot 179 dot 
 #figure(
   table(
     columns: (auto, auto, auto, auto, auto),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*곡선*], [*체 크기*], [*보조인자*], [*형태*], [*주 용도*],
     [P-256], [$2^(256) - 2^(224) + dots.c$], [1], [바이어슈트라스 $a = -3$], [TLS 인증서, WebAuthn, HSM],
     [P-384], [384비트], [1], [바이어슈트라스 $a = -3$], [CNSA 1.0, 정부 시스템],
@@ -230,7 +230,7 @@ RFC 7748의 X448은 X25519와 구조가 같다. 클램핑은 하위 2비트를 �
 
 #table(
   columns: (auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*인코딩*], [*크기 (256비트 곡선)*], [*특징*],
   [SEC 1 비압축 `04‖x‖y`], [65바이트], [디코드가 쉽지만 곡선 위 검사 필수],
   [SEC 1 압축 `02/03‖x`], [33바이트], [제곱근 계산 필요. 비제곱수 $x$ 는 자동 거부],
@@ -263,7 +263,7 @@ RFC 9380(2023, 「Hashing to Elliptic Curves」)은 이를 상수 시간으로 �
 
 #table(
   columns: (auto, auto, auto, auto),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*단계*], [*비트*], [*$R_0$*], [*$R_1$*],
   [시작], [—], [$cal(O)$], [$G = (5, 1)$],
   [1], [1], [$G = (5, 1)$], [$2G = (6, 3)$],

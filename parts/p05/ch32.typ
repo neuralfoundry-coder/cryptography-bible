@@ -156,7 +156,7 @@ $ 2 B <= m s - r n < 3 B quad "인 정수" r "가 존재한다". $
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*단계*], [*내용*],
   [2a. 첫 탐색], [$s_1 = ceil(n / (3 B))$ 부터 하나씩 늘리며 오라클이 "정상"이라 답하는 첫 $s$ 를 찾는다. 이 단계가 질의의 대부분을 차지한다.],
   [2b. 다중 구간], [가능 구간이 여러 개 남았으면 $s$ 를 계속 하나씩 늘려 다음 "정상" 값을 찾는다.],
@@ -188,7 +188,7 @@ TLS 표준은 1999년 TLS 1.0부터 대책을 넣었다. *형식이 틀려도 �
 #figure(
   table(
     columns: (auto, auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*연도*], [*이름*], [*오라클의 출처*],
     [1998], [블라이헨바허], [SSL 서버의 명시적 오류 메시지],
     [2003], [클리마–포코르니–로사], [TLS 버전 번호 검사로 생기는 차이(구현 결함)],
@@ -270,7 +270,7 @@ $ gcd(s'^e - m mod n, n) = p. $
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*대책*], [*내용*],
   [상수 시간 산술], [비밀에 따라 분기하거나 메모리 주소를 바꾸지 않는다. 몽고메리 사다리, 고정 창(window) 거듭제곱.],
   [블라인딩(blinding)], [복호 전 무작위 $r$ 로 $c' = c r^e$ 를 만들고 결과에 $r^(-1)$ 을 곱한다. 공격자가 고른 $c$ 와 실제 연산 입력의 상관을 끊는다.],
@@ -287,7 +287,7 @@ $ gcd(s'^e - m mod n, n) = p. $
 #figure(
   table(
     columns: (auto, auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*알고리즘*], [*복잡도*], [*특징*],
     [시행 나눗셈], [$O(sqrt(n))$], [작은 인수 제거용],
     [폴라드 로 (1975)], [$O(n^(1/4))$], [생일 역설; 작은 인수에 유리],
@@ -316,7 +316,7 @@ GNFS는 정수 대신 *대수적 수체*에서 매끄러운 원소를 찾음으�
 #figure(
   table(
     columns: (auto, auto, auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*수*], [*비트*], [*연도*], [*방법과 규모*],
     [RSA-129], [426], [1994], [이차 체, 인터넷 자원봉사자 600여 명],
     [RSA-155], [512], [1999], [GNFS; 512비트 키의 종말],

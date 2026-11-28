@@ -25,7 +25,7 @@
 #figure(
   table(
     columns: (auto, auto, auto, auto),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*안전성(비트)*], [*대칭 키*], [*RSA / 유한체 DH*], [*타원곡선*],
     [80], [80], [1024], [160],
     [112], [112], [2048], [224],
@@ -187,7 +187,7 @@ $E(FF_p)$ 는 유한 아벨 군이고, 항상 순환군이거나 두 순환군�
 
 #table(
   columns: (1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*곱셈군 $ZZ_p^*$*], [*타원곡선 군 $E(FF_p)$*],
   [곱 $g dot h$], [합 $P + Q$],
   [제곱 $g^2$], [두 배 $[2]P$],
@@ -240,7 +240,7 @@ $k$ 를 이진수로 쓰고 최상위 비트부터 읽으며, 비트마다 누�
 #figure(
   table(
     columns: (auto, auto, auto),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*좌표계*], [*두 배*], [*덧셈*],
     [아핀], [$1 I + 2M + 2S$], [$1 I + 2M + 1S$],
     [표준 사영 $(X slash Z, Y slash Z)$], [$5M + 6S$ 안팎], [$12M + 2S$ 안팎],
@@ -327,7 +327,7 @@ test result: ok. 6 passed; 0 failed; 0 ignored
 
 #table(
   columns: (auto, 1fr, auto),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*약점*], [*공격 원리*], [*판별 조건*],
   [합성수 위수], [폴리그–헬먼으로 작은 소인수별 분할 정복], [$n$ 이 큰 소수가 아님],
   [초특이·낮은 임베딩 차수], [MOV/FR 공격: 바일(Weil)·테이트(Tate) 짝으로 ECDLP를 $FF_(p^k)^*$ 의 DLP로 옮겨 지수 계산 적용 (1993)], [$n | p^k - 1$ 인 작은 $k$],

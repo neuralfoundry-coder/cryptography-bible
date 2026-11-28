@@ -26,7 +26,7 @@
 #figure(
   table(
     columns: (auto, auto, 1fr),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*부*], [*제목*], [*내용*],
     [1부], [기초], [암호학의 목표와 위협 모델, 정수론, 군·환·체, 유한체, 확률과 정보이론, 계산 복잡도와 증명 가능 안전성 (1–6장)],
     [2부], [고전 암호], [치환·다표식·전치 암호, 에니그마와 봄브, 로렌츠·퍼플·베노나, 섀넌의 비밀 시스템 이론 (7–12장)],
@@ -77,7 +77,7 @@ cd code/crates/ch20-aead && cargo test   # 직접 실행해도 된다
 
 #table(
   columns: (auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*표기*], [*뜻*],
   [$ZZ_n$, $ZZ_n^*$], [정수 모듈로 $n$, 그 곱셈군(가역원 전체)],
   [$FF_q$, $"GF"(2^n)$], [원소가 $q$개인 유한체, 표수 2의 확대체],

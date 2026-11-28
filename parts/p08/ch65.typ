@@ -46,7 +46,7 @@
 
 #table(
   columns: (auto, auto, auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*자산*], [*비밀 수명 $x$*], [*이행 시간 $y$*], [*판단*],
   [TLS 세션의 웹 검색 기록], [수일–수년], [1–2년(브라우저·CDN)], [이미 하이브리드 키 교환이 대세],
   [정부 외교 전문], [25년 이상], [5–10년], [최우선. CNSA 2.0이 2030년대 초를 목표로 하는 이유],
@@ -71,7 +71,7 @@ $z$ 에 대해서는 이 책이 단정할 수 있는 것이 없다. 다만 몇 �
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*방식*], [*장점*], [*단점*],
   [순수 PQ], [단순, 작은 공격 표면, 장기적 최종 형태], [새 알고리즘의 미지 약점에 무방비],
   [하이브리드], [둘 중 하나만 안전하면 됨, 규제 이행기와 호환], [크기·연산 증가, 결합 설계 실수 위험, 복잡도],
@@ -141,7 +141,7 @@ $ "ss" = "SHA3-256"("ss"_M || "ss"_X || "ct"_X || "pk"_X || "XWingLabel") $
 
 #table(
   columns: (auto, auto, auto, auto),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*항목*], [*X25519*], [*ML-KEM-768*], [*X-Wing*],
   [공개(캡슐화) 키], [32 B], [1184 B], [1216 B],
   [암호문], [32 B], [1088 B], [1120 B],
@@ -206,7 +206,7 @@ test result: ok. 5 passed; 0 failed; 0 ignored
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*방식*], [*구조*], [*특징*],
   [복합(composite) 서명], [하나의 알고리즘 식별자 아래 ML-DSA와 ECDSA/EdDSA 서명을 함께 담음 (IETF LAMPS 초안)], [검증자는 *둘 다* 확인. 기존 X.509 구조 유지],
   [이중 인증서], [고전 인증서와 PQ 인증서 두 개를 따로 발급], [구현 단순, 관리 부담·크기 증가],
@@ -273,7 +273,7 @@ NIST는 2024년 8월 FIPS 203(ML-KEM), FIPS 204(ML-DSA), FIPS 205(SLH-DSA)를 �
 
 #table(
   columns: (1.3fr, 1fr, 0.6fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*알고리즘 범주*], [*2030년 이후*], [*2035년 이후*],
   [112비트 안전성 RSA·ECC 서명(RSA-2048 등)], [폐기 예정(deprecated)], [금지(disallowed)],
   [128비트 이상 RSA·ECDSA·EdDSA 서명(P-256, Ed25519 등)], [초안: 2035년까지 허용 → 최종판: 2030년 이후 폐기 예정으로 보도], [금지],
@@ -288,7 +288,7 @@ NSA는 2022년 9월 국가안보시스템(NSS)용 *상용 국가안보 알고리
 
 #table(
   columns: (auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*용도*], [*CNSA 2.0 알고리즘*],
   [대칭 암호], [AES-256],
   [해시], [SHA-384, SHA-512],
@@ -301,7 +301,7 @@ NSA는 2022년 9월 국가안보시스템(NSS)용 *상용 국가안보 알고리
 
 #table(
   columns: (1fr, auto, auto),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*범주*], [*지원·선호*], [*전용*],
   [소프트웨어·펌웨어 서명], [2025], [2030],
   [웹 브라우저·서버, 클라우드 서비스], [2025], [2033],
@@ -331,7 +331,7 @@ EU 로드맵은 하이브리드 사용을 열어 두며, 독일 BSI·프랑스 A
 
 #table(
   columns: (auto, 1fr, 1fr, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*관할*], [*핵심 문서*], [*중간 목표*], [*최종 목표*],
   [미국 연방], [NIST IR 8547], [2030 이후 고전 공개키 폐기 예정], [2035 이후 금지],
   [미국 NSS], [CNSA 2.0], [2027 신규 도입 지원, 범주별 2030–2033 전용], [2035 전면 양자 내성],
@@ -354,7 +354,7 @@ Y2K의 교훈 그대로, 첫 번째 일은 *어디에 암호가 있는지* 아�
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*방법*], [*찾는 것*], [*놓치는 것*],
   [소스 정적 분석], [라이브러리 호출, 하드코딩된 알고리즘 이름, 키 길이 상수], [동적으로 선택되는 알고리즘, 서드파티 바이너리],
   [의존성 분석(SBOM)], [OpenSSL, BoringSSL, RustCrypto 등 암호 라이브러리 버전], [라이브러리 안에서 실제 쓰는 알고리즘],

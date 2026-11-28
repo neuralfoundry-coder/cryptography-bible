@@ -86,7 +86,7 @@ out = s2 + 5
 #figure(
   table(
     columns: (auto, auto, auto, auto, auto),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*제약*], [*$a_i$*], [*$b_i$*], [*$c_i$*], [*의미*],
     [1], [$(0,0,1,0,0,0)$], [$(0,0,1,0,0,0)$], [$(0,0,0,1,0,0)$], [$x dot x = s_1$],
     [2], [$(0,0,0,1,0,0)$], [$(0,0,1,0,0,0)$], [$(0,0,0,0,1,0)$], [$s_1 dot x = y$],
@@ -159,7 +159,7 @@ $ A_w (X) dot B_w (X) - C_w (X) = H(X) dot Z(X) $
 #figure(
   table(
     columns: (auto, auto, 1fr),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*다항식*], [*$X = 1,2,3,4$ 에서의 값*], [*계수 $(X^0, X^1, X^2, X^3)$*],
     [$A_x (X)$], [$1, 0, 1, 0$], [$8, -34/3, 5, -2/3$],
     [$A_(s_1) (X)$], [$0, 1, 0, 0$], [$-6, 19/2, -4, 1/2$],
@@ -208,7 +208,7 @@ $ e([a]_1, [b]_2) = e(G_1, G_2)^(a b) $
 
 #table(
   columns: (auto, 1fr, auto),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*연산*], [*지수 속에서 가능한가*], [*방법*],
   [덧셈 $[a + b]$], [가능], [군 덧셈 $[a] + [b]$],
   [스칼라 곱 $[k a]$ ($k$ 공개)], [가능], [스칼라 곱셈],
@@ -267,7 +267,7 @@ $ C delta = sum_("priv") w_j L_j + H Z + s delta (alpha + a + r delta) + r delta
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*비밀*], [*역할*],
   [$tau$], [QAP 항등식을 검사할 비밀 점. 알려지면 슈워츠–지펠 논리가 무너진다.],
   [$alpha, beta$], [$A$, $B$, $C$ 가 *같은* 증인으로 계산되도록 묶는다. $L_j = beta A_j + alpha B_j + C_j$ 가 세 다항식을 한 덩어리로 만든다.],
@@ -283,7 +283,7 @@ Groth16의 건전성은 *일반 군 모델*(generic group model)에서 증명된
 #figure(
   table(
     columns: (auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*항목*], [*크기·비용*],
     [증명], [$GG_1$ 원소 2개 + $GG_2$ 원소 1개. BN254에서 압축 시 128바이트(32 + 64 + 32)],
     [검증], [페어링 3번($e(alpha, beta)$ 는 미리 계산) + 공개 입력 수 $ell$ 에 비례하는 $GG_1$ MSM],

@@ -46,7 +46,7 @@
 #figure(
   table(
     columns: (auto, 1fr, 1fr, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*구분*], [*다중 서명(multisig)*], [*다중 서명 집계(MuSig2 등)*], [*임계 서명(FROST 등)*],
     [키], [참가자마다 독립 키 $n$ 개], [독립 키 $n$ 개를 하나로 집계], [하나의 키를 $n$ 몫으로 분산],
     [정족수], [$t$-of-$n$ 가능], [$n$-of-$n$ 만], [$t$-of-$n$],
@@ -224,7 +224,7 @@ RFC 9591은 다섯 개의 암호군(ciphersuite)을 정의한다.
 #figure(
   table(
     columns: (auto, auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*암호군*], [*해시*], [*비고*],
     [FROST(Ed25519, SHA-512)], [SHA-512], [결과가 RFC 8032 Ed25519 검증기로 검증된다],
     [FROST(ristretto255, SHA-512)], [SHA-512], [소위수 문제가 없는 소수 위수 군. 이 장의 구현],
@@ -326,7 +326,7 @@ $ r = (k G)_x mod ell, quad s = k^(-1) (H(m) + r x) mod ell $
 #figure(
   table(
     columns: (auto, auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*프로토콜*], [*연도*], [*특징*],
     [Lindell 2017], [2017], [2자(2-of-2) ECDSA. Paillier로 $k^(-1)$ 처리. 모바일 지갑과 서버의 공동 서명에 널리 쓰임],
     [GG18 (Gennaro–Goldfeder)], [2018], [$t$-of-$n$. Paillier 기반 MtA와 범위 증명. 첫 실용적 다자간 임계 ECDSA],

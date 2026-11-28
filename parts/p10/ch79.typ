@@ -49,7 +49,7 @@
 #figure(
   table(
     columns: (auto, auto, auto, 1fr),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*공모*], [*기간*], [*결과*], [*비고*],
     [AES], [1997–2000], [Rijndael → FIPS 197 (2001)], [15개 후보, 3차 공개 회의. 공개 경쟁 모델의 원형],
     [SHA-3], [2007–2012], [Keccak → FIPS 202 (2015)], [SHA-1 붕괴 공포 속에 시작. 51개 1라운드 후보],
@@ -99,7 +99,7 @@ IETF 작업반은 프로토콜을 설계하지만 새 원시 연산을 만들지
 #figure(
   table(
     columns: (auto, auto, 1fr),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*RFC*], [*내용*], [*이 책의 장*],
     [5794], [ARIA 블록 암호], [79장 (이 장)],
     [4269], [SEED 블록 암호], [79장],
@@ -126,7 +126,7 @@ ISO 표준은 그림 79.1처럼 신규 과제(NP) → 작업 초안(WD) → 위�
 
 #table(
   columns: (auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*표준*], [*내용*],
   [ISO/IEC 18033-3], [블록 암호: AES, Camellia, SEED, HIGHT 등],
   [ISO/IEC 18033-4], [스트림 암호],
@@ -145,7 +145,7 @@ ISO 표준은 그림 79.1처럼 신규 과제(NP) → 작업 초안(WD) → 위�
 
 #table(
   columns: (auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*국가*], [*대표 알고리즘*],
   [한국], [SEED, ARIA, HIGHT, LEA(블록), LSH(해시), KCDSA·EC-KCDSA(서명), KpqC 선정 PQC],
   [일본], [Camellia(미쓰비시·NTT), CRYPTREC 권고 목록],
@@ -197,7 +197,7 @@ KCMVP(Korea Cryptographic Module Validation Program)는 국가·공공기관이 
 #figure(
   table(
     columns: (auto, auto, auto, auto, auto, 1fr),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*이름*], [*연도*], [*블록*], [*키*], [*라운드*], [*구조와 용도*],
     [SEED], [1999], [128], [128 (SEED 256은 256)], [16], [Feistel. 전자상거래·금융. RFC 4269, ISO/IEC 18033-3],
     [ARIA], [2004], [128], [128/192/256], [12/14/16], [SPN(대합 구조). 공공 기본 블록 암호. KS X 1213, RFC 5794],
@@ -286,7 +286,7 @@ NIST PQC 공모가 진행되던 2021년, 한국은 독자적인 *양자내성암
 
 #table(
   columns: (auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*시기*], [*내용*],
   [2022년 11월], [1라운드: 16개 후보 공개 (서명·KEM)],
   [2023년 12월], [2라운드: 8개로 축소],
@@ -300,7 +300,7 @@ NIST PQC 공모가 진행되던 2021년, 한국은 독자적인 *양자내성암
 #figure(
   table(
     columns: (auto, auto, auto, 1fr),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*이름*], [*종류*], [*기반 문제*], [*설계 특징*],
     [HAETAE], [서명], [모듈 격자 (MLWE/MSIS)], [ML-DSA와 같은 Fiat–Shamir with aborts 계열. 거부 샘플링을 초입방체 대신 *초구(hyperball)* 분포로 해 서명 크기를 줄였다],
     [AIMer], [서명], [대칭 원시 연산의 일방향성], [MPC-in-the-head 방식의 영지식 증명으로 서명. 키 관계는 전용 대칭 함수 AIM. 안전성이 격자와 독립적이라 다양성을 준다],
@@ -324,7 +324,7 @@ NIST PQC 공모가 진행되던 2021년, 한국은 독자적인 *양자내성암
 
 #table(
   columns: (auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*주체*], [*내용*],
   [NIST], [FIPS 203/204/205 (2024년 8월). IR 8547(2024년 11월 초안, 2026년 10월 27일 최종): 양자 취약 RSA·ECC를 2030년 이후 폐기 권고(deprecated), 2035년 이후 금지(disallowed)],
   [NSA (CNSA 2.0)], [국가 안보 시스템용. 2022년 발표. 소프트웨어·펌웨어 서명, 웹, 네트워크 장비 등 범주별로 2030년대 초까지 전환, 2035년 완료 목표],
@@ -378,7 +378,7 @@ NIST PQC 공모가 진행되던 2021년, 한국은 독자적인 *양자내성암
 
 #table(
   columns: (auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*질문*], [*확인할 것*],
   [어느 시장에 파는가], [국내 공공: KCMVP 검증필 모듈. 미국 연방: FIPS 140-3. 정보보호제품이면 CC 인증 여부],
   [알고리즘 선택], [국제 상호운용: NIST/IETF 표준. 국내 공공: 검증대상 목록(ARIA, LEA, SHA-2, LSH 등) 포함 여부],

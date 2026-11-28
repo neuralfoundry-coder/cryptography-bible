@@ -1,0 +1,20943 @@
+{
+"ko": [
+{
+"head": "ㄱ",
+"entries": [
+{
+"term": "가블드 회로",
+"sub": "garbled circuit",
+"pages": [
+[
+1329,
+1329,
+1371,
+true
+],
+[
+1331,
+1331,
+1373,
+true
+],
+[
+1333,
+1337,
+1375,
+true
+]
+],
+"more": true
+},
+{
+"term": "가우스 휴리스틱",
+"sub": "Gaussian heuristic",
+"pages": [
+[
+1582,
+1582,
+1624,
+true
+],
+[
+2152,
+2152,
+2194,
+false
+]
+],
+"more": false
+},
+{
+"term": "가젯 분해",
+"sub": "gadget decomposition",
+"pages": [
+[
+1437,
+1437,
+1479,
+false
+],
+[
+1442,
+1444,
+1484,
+false
+],
+[
+1447,
+1447,
+1489,
+false
+],
+[
+1460,
+1460,
+1502,
+false
+],
+[
+1464,
+1465,
+1506,
+false
+]
+],
+"more": false
+},
+{
+"term": "가환군",
+"sub": "abelian group",
+"pages": [
+[
+863,
+863,
+905,
+false
+],
+[
+1717,
+1717,
+1759,
+false
+],
+[
+1732,
+1732,
+1774,
+false
+]
+],
+"more": false
+},
+{
+"term": "갈루아 자기동형",
+"sub": "Galois automorphism",
+"pages": [
+[
+1399,
+1399,
+1441,
+true
+],
+[
+1409,
+1409,
+1451,
+false
+],
+[
+1419,
+1419,
+1461,
+false
+],
+[
+1502,
+1503,
+1544,
+false
+],
+[
+1508,
+1508,
+1550,
+false
+]
+],
+"more": false
+},
+{
+"term": "거부 샘플링",
+"sub": "rejection sampling",
+"pages": [
+[
+1226,
+1226,
+1268,
+false
+],
+[
+1490,
+1490,
+1532,
+false
+],
+[
+1635,
+1636,
+1677,
+true
+],
+[
+1638,
+1639,
+1680,
+true
+],
+[
+1642,
+1642,
+1684,
+true
+]
+],
+"more": true
+},
+{
+"term": "검색 가능 암호",
+"sub": "searchable encryption",
+"pages": [
+[
+1157,
+1157,
+1199,
+true
+],
+[
+1159,
+1159,
+1201,
+true
+],
+[
+1176,
+1176,
+1218,
+true
+],
+[
+1178,
+1180,
+1220,
+true
+]
+],
+"more": false
+},
+{
+"term": "검증 가능 비밀 분산",
+"sub": "verifiable secret sharing",
+"pages": [
+[
+1305,
+1305,
+1347,
+true
+],
+[
+1307,
+1307,
+1349,
+true
+],
+[
+1309,
+1309,
+1351,
+true
+]
+],
+"more": true
+},
+{
+"term": "검증 가능 지연 함수",
+"sub": "verifiable delay function",
+"pages": [
+[
+65,
+65,
+107,
+false
+],
+[
+2069,
+2070,
+2111,
+true
+],
+[
+2074,
+2076,
+2116,
+true
+]
+],
+"more": false
+},
+{
+"term": "검증자",
+"sub": "verifier",
+"pages": [
+[
+8,
+8,
+50,
+false
+],
+[
+751,
+751,
+793,
+false
+],
+[
+1208,
+1214,
+1250,
+true
+],
+[
+1216,
+1216,
+1258,
+true
+],
+[
+1219,
+1222,
+1261,
+true
+]
+],
+"more": true
+},
+{
+"term": "격자",
+"sub": "lattice",
+"pages": [
+[
+3,
+3,
+45,
+false
+],
+[
+5,
+11,
+47,
+false
+],
+[
+1579,
+1585,
+1621,
+true
+],
+[
+1587,
+1587,
+1629,
+true
+],
+[
+1589,
+1589,
+1631,
+true
+]
+],
+"more": true
+},
+{
+"term": "격자 체",
+"sub": "sieving",
+"pages": [
+[
+716,
+716,
+758,
+false
+],
+[
+1126,
+1126,
+1168,
+false
+]
+],
+"more": false
+},
+{
+"term": "격자 축소",
+"sub": "lattice reduction",
+"pages": [
+[
+137,
+137,
+179,
+false
+],
+[
+915,
+915,
+957,
+false
+],
+[
+1580,
+1580,
+1622,
+true
+],
+[
+1584,
+1585,
+1626,
+true
+],
+[
+1594,
+1595,
+1636,
+true
+]
+],
+"more": true
+},
+{
+"term": "결정적 무작위 비트 생성기",
+"sub": "DRBG",
+"pages": [
+[
+22,
+23,
+64,
+false
+],
+[
+105,
+105,
+147,
+false
+],
+[
+1839,
+1839,
+1881,
+true
+],
+[
+1841,
+1841,
+1883,
+true
+],
+[
+1843,
+1843,
+1885,
+true
+]
+],
+"more": true
+},
+{
+"term": "결정적 서명",
+"sub": "deterministic signature",
+"pages": [
+[
+916,
+916,
+958,
+true
+],
+[
+923,
+923,
+965,
+true
+],
+[
+1380,
+1380,
+1422,
+false
+],
+[
+1635,
+1635,
+1677,
+false
+]
+],
+"more": true
+},
+{
+"term": "결합 법칙",
+"sub": "associativity",
+"pages": [
+[
+57,
+57,
+99,
+true
+],
+[
+68,
+68,
+110,
+true
+],
+[
+78,
+78,
+120,
+true
+],
+[
+505,
+505,
+547,
+false
+],
+[
+863,
+863,
+905,
+false
+]
+],
+"more": true
+},
+{
+"term": "경량 암호",
+"sub": "lightweight cryptography",
+"pages": [
+[
+330,
+330,
+372,
+false
+],
+[
+364,
+364,
+406,
+false
+],
+[
+507,
+511,
+549,
+true
+],
+[
+513,
+513,
+555,
+true
+],
+[
+515,
+515,
+557,
+true
+]
+],
+"more": true
+},
+{
+"term": "계산적 안전성",
+"sub": "computational security",
+"pages": [
+[
+3,
+3,
+45,
+true
+],
+[
+13,
+14,
+55,
+true
+],
+[
+22,
+22,
+64,
+true
+],
+[
+115,
+115,
+157,
+false
+],
+[
+119,
+119,
+161,
+false
+]
+],
+"more": true
+},
+{
+"term": "고급 암호화 표준",
+"sub": "Advanced Encryption Standard",
+"pages": [
+[
+437,
+437,
+479,
+true
+]
+],
+"more": false
+},
+{
+"term": "고전 암호",
+"sub": "classical cipher",
+"pages": [
+[
+10,
+10,
+52,
+false
+],
+[
+18,
+18,
+60,
+false
+],
+[
+162,
+162,
+204,
+true
+],
+[
+171,
+171,
+213,
+true
+]
+],
+"more": true
+},
+{
+"term": "공개키",
+"sub": "public key",
+"pages": [
+[
+6,
+6,
+48,
+false
+],
+[
+9,
+10,
+51,
+false
+],
+[
+739,
+741,
+781,
+true
+],
+[
+743,
+745,
+785,
+true
+],
+[
+747,
+747,
+789,
+true
+]
+],
+"more": true
+},
+{
+"term": "공개키 기반 구조",
+"sub": "public key infrastructure",
+"pages": [
+[
+985,
+986,
+1027,
+true
+]
+],
+"more": false
+},
+{
+"term": "공개키 암호",
+"sub": "public-key cryptography",
+"pages": [
+[
+6,
+6,
+48,
+false
+],
+[
+9,
+10,
+51,
+false
+],
+[
+739,
+741,
+781,
+true
+],
+[
+743,
+745,
+785,
+true
+],
+[
+747,
+747,
+789,
+true
+]
+],
+"more": true
+},
+{
+"term": "공격 표면",
+"sub": "attack surface",
+"pages": [
+[
+358,
+358,
+400,
+false
+],
+[
+1004,
+1004,
+1046,
+false
+],
+[
+1044,
+1044,
+1086,
+false
+],
+[
+1192,
+1192,
+1234,
+false
+],
+[
+1379,
+1379,
+1421,
+false
+]
+],
+"more": true
+},
+{
+"term": "공유 비밀",
+"sub": "shared secret",
+"pages": [
+[
+8,
+8,
+50,
+false
+],
+[
+666,
+666,
+708,
+false
+],
+[
+745,
+746,
+787,
+true
+],
+[
+748,
+749,
+790,
+true
+],
+[
+756,
+756,
+798,
+true
+]
+],
+"more": true
+},
+{
+"term": "공통 기준",
+"sub": "Common Criteria",
+"pages": [
+[
+1883,
+1883,
+1925,
+false
+]
+],
+"more": false
+},
+{
+"term": "공통 모듈 공격",
+"sub": "common modulus attack",
+"pages": [
+[
+765,
+765,
+807,
+false
+],
+[
+787,
+787,
+829,
+true
+],
+[
+793,
+794,
+835,
+true
+],
+[
+809,
+809,
+851,
+true
+]
+],
+"more": false
+},
+{
+"term": "교대 다표식",
+"sub": "polyalphabetic",
+"pages": [
+[
+185,
+186,
+227,
+true
+]
+],
+"more": false
+},
+{
+"term": "교차 프로토콜 공격",
+"sub": "cross-protocol attack",
+"pages": [
+[
+904,
+904,
+946,
+false
+],
+[
+1963,
+1963,
+2005,
+false
+]
+],
+"more": false
+},
+{
+"term": "구별 불가능성",
+"sub": "indistinguishability",
+"pages": [
+[
+4,
+4,
+46,
+false
+],
+[
+10,
+10,
+52,
+false
+],
+[
+140,
+140,
+182,
+true
+],
+[
+143,
+143,
+185,
+true
+]
+],
+"more": true
+},
+{
+"term": "구별자",
+"sub": "distinguisher",
+"pages": [
+[
+79,
+79,
+121,
+false
+],
+[
+115,
+115,
+157,
+false
+],
+[
+140,
+143,
+182,
+true
+],
+[
+148,
+149,
+190,
+true
+],
+[
+153,
+153,
+195,
+true
+]
+],
+"more": true
+},
+{
+"term": "구속성",
+"sub": "binding",
+"pages": [
+[
+1258,
+1258,
+1300,
+false
+],
+[
+1261,
+1261,
+1303,
+false
+],
+[
+1322,
+1322,
+1364,
+false
+]
+],
+"more": false
+},
+{
+"term": "구현 공격",
+"sub": "implementation attack",
+"pages": [
+[
+361,
+361,
+403,
+false
+],
+[
+458,
+458,
+500,
+false
+],
+[
+787,
+787,
+829,
+false
+],
+[
+805,
+805,
+847,
+false
+],
+[
+1489,
+1489,
+1531,
+false
+]
+],
+"more": true
+},
+{
+"term": "군",
+"sub": "group",
+"pages": [
+[
+3,
+3,
+45,
+false
+],
+[
+6,
+6,
+48,
+false
+],
+[
+55,
+69,
+97,
+true
+],
+[
+71,
+73,
+113,
+true
+],
+[
+75,
+75,
+117,
+true
+]
+],
+"more": true
+},
+{
+"term": "권한 분리",
+"sub": "privilege separation",
+"pages": [
+[
+1105,
+1105,
+1147,
+false
+],
+[
+1815,
+1815,
+1857,
+false
+],
+[
+1984,
+1984,
+2026,
+false
+]
+],
+"more": false
+},
+{
+"term": "균등 분포",
+"sub": "uniform distribution",
+"pages": [
+[
+58,
+58,
+100,
+false
+],
+[
+106,
+106,
+148,
+true
+],
+[
+108,
+108,
+150,
+true
+],
+[
+114,
+114,
+156,
+true
+],
+[
+140,
+140,
+182,
+false
+]
+],
+"more": true
+},
+{
+"term": "그로버 알고리즘",
+"sub": "Grover's algorithm",
+"pages": [
+[
+135,
+135,
+177,
+false
+],
+[
+410,
+410,
+452,
+false
+],
+[
+1555,
+1556,
+1597,
+true
+],
+[
+1566,
+1566,
+1608,
+true
+]
+],
+"more": true
+},
+{
+"term": "기밀 컴퓨팅",
+"sub": "confidential computing",
+"pages": [
+[
+1891,
+1892,
+1933,
+true
+],
+[
+1908,
+1908,
+1950,
+true
+],
+[
+1914,
+1914,
+1956,
+true
+],
+[
+1916,
+1916,
+1958,
+true
+],
+[
+2042,
+2042,
+2084,
+false
+],
+[
+2132,
+2132,
+2174,
+false
+]
+],
+"more": false
+},
+{
+"term": "기밀성",
+"sub": "confidentiality",
+"pages": [
+[
+3,
+3,
+45,
+true
+],
+[
+6,
+7,
+48,
+true
+],
+[
+25,
+25,
+67,
+true
+],
+[
+231,
+231,
+273,
+false
+],
+[
+281,
+281,
+323,
+false
+]
+],
+"more": true
+},
+{
+"term": "기약다항식",
+"sub": "irreducible polynomial",
+"pages": [
+[
+70,
+71,
+112,
+true
+],
+[
+73,
+73,
+115,
+true
+],
+[
+81,
+82,
+123,
+false
+],
+[
+87,
+87,
+129,
+false
+]
+],
+"more": true
+},
+{
+"term": "기저",
+"sub": "basis",
+"pages": [
+[
+37,
+37,
+79,
+false
+],
+[
+82,
+82,
+124,
+false
+],
+[
+1579,
+1582,
+1621,
+true
+],
+[
+1594,
+1598,
+1636,
+true
+],
+[
+1600,
+1602,
+1642,
+true
+]
+],
+"more": true
+},
+{
+"term": "기준점",
+"sub": "base point / generator",
+"pages": [
+[
+744,
+744,
+786,
+false
+],
+[
+866,
+866,
+908,
+true
+],
+[
+868,
+868,
+910,
+true
+],
+[
+887,
+889,
+929,
+false
+]
+],
+"more": true
+},
+{
+"term": "길이 확장 공격",
+"sub": "length-extension attack",
+"pages": [
+[
+568,
+568,
+610,
+false
+],
+[
+571,
+571,
+613,
+false
+],
+[
+587,
+587,
+629,
+true
+],
+[
+601,
+601,
+643,
+true
+],
+[
+603,
+603,
+645,
+true
+]
+],
+"more": true
+}
+]
+},
+{
+"head": "ㄴ",
+"entries": [
+{
+"term": "난독화",
+"sub": "obfuscation",
+"pages": [
+[
+181,
+181,
+223,
+false
+],
+[
+949,
+949,
+991,
+false
+],
+[
+1525,
+1525,
+1567,
+true
+],
+[
+1527,
+1527,
+1569,
+true
+],
+[
+1529,
+1529,
+1571,
+true
+]
+],
+"more": true
+},
+{
+"term": "난수",
+"sub": "random number",
+"pages": [
+[
+4,
+4,
+46,
+false
+],
+[
+9,
+9,
+51,
+false
+],
+[
+1839,
+1849,
+1881,
+true
+],
+[
+1851,
+1851,
+1893,
+true
+],
+[
+1853,
+1855,
+1895,
+true
+]
+],
+"more": true
+},
+{
+"term": "난수 생성기",
+"sub": "random number generator",
+"pages": [
+[
+22,
+23,
+64,
+false
+],
+[
+113,
+113,
+155,
+false
+],
+[
+1839,
+1840,
+1881,
+true
+],
+[
+1842,
+1843,
+1884,
+true
+],
+[
+1860,
+1860,
+1902,
+true
+]
+],
+"more": true
+},
+{
+"term": "내부 상태",
+"sub": "internal state",
+"pages": [
+[
+120,
+121,
+162,
+false
+],
+[
+131,
+131,
+173,
+false
+],
+[
+314,
+314,
+356,
+true
+],
+[
+316,
+316,
+358,
+true
+],
+[
+334,
+334,
+376,
+true
+]
+],
+"more": true
+},
+{
+"term": "논스",
+"sub": "nonce",
+"pages": [
+[
+9,
+9,
+51,
+false
+],
+[
+22,
+24,
+64,
+false
+],
+[
+461,
+462,
+503,
+true
+],
+[
+466,
+468,
+508,
+true
+],
+[
+480,
+480,
+522,
+true
+]
+],
+"more": true
+},
+{
+"term": "논스 오용 저항",
+"sub": "nonce-misuse resistance",
+"pages": [
+[
+281,
+281,
+323,
+false
+],
+[
+380,
+380,
+422,
+false
+],
+[
+498,
+498,
+540,
+true
+],
+[
+514,
+514,
+556,
+false
+],
+[
+1831,
+1831,
+1873,
+false
+]
+],
+"more": false
+},
+{
+"term": "논스 재사용",
+"sub": "nonce reuse",
+"pages": [
+[
+155,
+155,
+197,
+false
+],
+[
+202,
+202,
+244,
+false
+],
+[
+485,
+485,
+527,
+true
+],
+[
+492,
+492,
+534,
+true
+],
+[
+498,
+499,
+540,
+true
+]
+],
+"more": true
+},
+{
+"term": "누출 내성 암호",
+"sub": "leakage-resilient cryptography",
+"pages": [
+[
+957,
+957,
+999,
+true
+]
+],
+"more": false
+}
+]
+},
+{
+"head": "ㄷ",
+"entries": [
+{
+"term": "다변수 암호",
+"sub": "multivariate cryptography",
+"pages": [
+[
+1711,
+1711,
+1753,
+true
+],
+[
+1713,
+1713,
+1755,
+true
+],
+[
+1715,
+1715,
+1757,
+true
+]
+],
+"more": true
+},
+{
+"term": "다운그레이드 공격",
+"sub": "downgrade attack",
+"pages": [
+[
+356,
+356,
+398,
+false
+],
+[
+358,
+358,
+400,
+false
+],
+[
+382,
+382,
+424,
+false
+],
+[
+1104,
+1104,
+1146,
+false
+],
+[
+1106,
+1106,
+1148,
+false
+]
+],
+"more": true
+},
+{
+"term": "다자간 계산",
+"sub": "multi-party computation",
+"pages": [
+[
+152,
+152,
+194,
+false
+],
+[
+306,
+306,
+348,
+false
+],
+[
+1329,
+1331,
+1371,
+true
+],
+[
+1333,
+1333,
+1375,
+true
+],
+[
+1335,
+1335,
+1377,
+true
+]
+],
+"more": true
+},
+{
+"term": "다중 서명",
+"sub": "multi-signature",
+"pages": [
+[
+910,
+910,
+952,
+false
+],
+[
+939,
+940,
+981,
+false
+],
+[
+1356,
+1357,
+1398,
+true
+],
+[
+1362,
+1362,
+1404,
+true
+]
+],
+"more": true
+},
+{
+"term": "다항식 커밋먼트",
+"sub": "polynomial commitment",
+"pages": [
+[
+950,
+950,
+992,
+false
+],
+[
+1257,
+1259,
+1299,
+true
+],
+[
+1261,
+1263,
+1303,
+true
+],
+[
+1265,
+1265,
+1307,
+true
+],
+[
+1282,
+1282,
+1324,
+false
+]
+],
+"more": true
+},
+{
+"term": "다항식 환",
+"sub": "polynomial ring",
+"pages": [
+[
+55,
+55,
+97,
+true
+],
+[
+68,
+70,
+110,
+true
+],
+[
+73,
+73,
+115,
+true
+],
+[
+1392,
+1392,
+1434,
+false
+],
+[
+1410,
+1411,
+1452,
+false
+]
+],
+"more": true
+},
+{
+"term": "단일 치환 암호",
+"sub": "monoalphabetic substitution",
+"pages": [
+[
+5,
+5,
+47,
+false
+],
+[
+18,
+18,
+60,
+false
+],
+[
+161,
+163,
+203,
+true
+],
+[
+165,
+165,
+207,
+true
+],
+[
+167,
+167,
+209,
+true
+]
+],
+"more": true
+},
+{
+"term": "단조 카운터",
+"sub": "monotonic counter",
+"pages": [
+[
+1915,
+1915,
+1957,
+true
+]
+],
+"more": false
+},
+{
+"term": "대수 공격",
+"sub": "algebraic attack",
+"pages": [
+[
+12,
+12,
+54,
+false
+],
+[
+313,
+313,
+355,
+false
+],
+[
+550,
+551,
+592,
+true
+],
+[
+553,
+553,
+595,
+true
+]
+],
+"more": true
+},
+{
+"term": "대칭 암호",
+"sub": "symmetric cipher",
+"pages": [
+[
+9,
+9,
+51,
+true
+],
+[
+24,
+24,
+66,
+true
+],
+[
+82,
+82,
+124,
+false
+],
+[
+311,
+311,
+353,
+false
+]
+],
+"more": true
+},
+{
+"term": "더블 래칫",
+"sub": "Double Ratchet",
+"pages": [
+[
+7,
+7,
+49,
+false
+],
+[
+709,
+709,
+751,
+false
+],
+[
+1037,
+1037,
+1079,
+true
+],
+[
+1042,
+1046,
+1084,
+true
+],
+[
+1051,
+1051,
+1093,
+true
+]
+],
+"more": true
+},
+{
+"term": "데이터 암호화 키",
+"sub": "data encryption key",
+"pages": [
+[
+1165,
+1165,
+1207,
+true
+],
+[
+1178,
+1178,
+1220,
+true
+],
+[
+1757,
+1757,
+1799,
+false
+],
+[
+1868,
+1868,
+1910,
+false
+],
+[
+1870,
+1870,
+1912,
+false
+],
+[
+1873,
+1873,
+1915,
+false
+]
+],
+"more": false
+},
+{
+"term": "도메인 분리",
+"sub": "domain separation",
+"pages": [
+[
+385,
+385,
+427,
+false
+],
+[
+513,
+514,
+555,
+false
+],
+[
+516,
+516,
+558,
+false
+],
+[
+531,
+531,
+573,
+false
+],
+[
+573,
+573,
+615,
+false
+]
+],
+"more": true
+},
+{
+"term": "동종사상",
+"sub": "isogeny",
+"pages": [
+[
+937,
+937,
+979,
+false
+],
+[
+1711,
+1721,
+1753,
+true
+],
+[
+1723,
+1723,
+1765,
+true
+],
+[
+1725,
+1725,
+1767,
+true
+],
+[
+2081,
+2081,
+2123,
+false
+]
+],
+"more": true
+},
+{
+"term": "동종사상 암호",
+"sub": "isogeny-based cryptography",
+"pages": [
+[
+1713,
+1713,
+1755,
+true
+],
+[
+1716,
+1717,
+1758,
+true
+]
+],
+"more": false
+},
+{
+"term": "동형 암호",
+"sub": "homomorphic encryption",
+"pages": [
+[
+24,
+24,
+66,
+false
+],
+[
+38,
+38,
+80,
+false
+],
+[
+1383,
+1385,
+1425,
+true
+],
+[
+1387,
+1387,
+1429,
+true
+],
+[
+1389,
+1391,
+1431,
+true
+]
+],
+"more": true
+},
+{
+"term": "디지털 서명",
+"sub": "digital signature",
+"pages": [
+[
+6,
+7,
+48,
+false
+],
+[
+22,
+22,
+64,
+false
+],
+[
+907,
+909,
+949,
+true
+],
+[
+911,
+911,
+953,
+true
+],
+[
+913,
+913,
+955,
+true
+]
+],
+"more": true
+},
+{
+"term": "디피–헬먼 키 교환",
+"sub": "Diffie–Hellman key exchange",
+"pages": [
+[
+813,
+813,
+855,
+false
+],
+[
+835,
+835,
+877,
+false
+],
+[
+1331,
+1331,
+1373,
+false
+],
+[
+1714,
+1714,
+1756,
+false
+]
+],
+"more": false
+}
+]
+},
+{
+"head": "ㄹ",
+"entries": [
+{
+"term": "라그랑주 보간",
+"sub": "Lagrange interpolation",
+"pages": [
+[
+947,
+947,
+989,
+false
+],
+[
+1231,
+1231,
+1273,
+false
+],
+[
+1305,
+1305,
+1347,
+true
+],
+[
+1308,
+1308,
+1350,
+true
+],
+[
+1310,
+1310,
+1352,
+true
+]
+],
+"more": true
+},
+{
+"term": "라그랑주 정리",
+"sub": "Lagrange's theorem",
+"pages": [
+[
+36,
+36,
+78,
+false
+],
+[
+55,
+57,
+97,
+true
+],
+[
+59,
+61,
+101,
+true
+],
+[
+63,
+64,
+105,
+true
+],
+[
+82,
+82,
+124,
+false
+]
+],
+"more": true
+},
+{
+"term": "라운드",
+"sub": "round",
+"pages": [
+[
+41,
+42,
+83,
+false
+],
+[
+46,
+46,
+88,
+false
+],
+[
+389,
+390,
+431,
+true
+],
+[
+392,
+406,
+434,
+true
+],
+[
+409,
+411,
+451,
+true
+]
+],
+"more": true
+},
+{
+"term": "라운드 상수",
+"sub": "round constant",
+"pages": [
+[
+401,
+401,
+443,
+false
+],
+[
+411,
+411,
+453,
+false
+],
+[
+444,
+444,
+486,
+true
+]
+],
+"more": true
+},
+{
+"term": "라운드 키",
+"sub": "round key",
+"pages": [
+[
+247,
+247,
+289,
+false
+],
+[
+296,
+297,
+338,
+false
+],
+[
+390,
+390,
+432,
+true
+],
+[
+392,
+394,
+434,
+true
+],
+[
+396,
+403,
+438,
+true
+]
+],
+"more": true
+},
+{
+"term": "라운드 함수",
+"sub": "round function",
+"pages": [
+[
+247,
+247,
+289,
+false
+],
+[
+297,
+297,
+339,
+false
+],
+[
+390,
+390,
+432,
+true
+],
+[
+393,
+393,
+435,
+true
+],
+[
+395,
+395,
+437,
+true
+]
+],
+"more": true
+},
+{
+"term": "랜덤 비컨",
+"sub": "randomness beacon",
+"pages": [
+[
+2070,
+2070,
+2112,
+true
+],
+[
+2082,
+2082,
+2124,
+true
+]
+],
+"more": false
+},
+{
+"term": "랜덤 오라클",
+"sub": "random oracle",
+"pages": [
+[
+118,
+118,
+160,
+false
+],
+[
+133,
+133,
+175,
+true
+],
+[
+150,
+153,
+192,
+true
+],
+[
+155,
+155,
+197,
+true
+],
+[
+559,
+559,
+601,
+false
+]
+],
+"more": true
+},
+{
+"term": "레벨",
+"sub": "level",
+"pages": [
+[
+1137,
+1138,
+1179,
+false
+],
+[
+1194,
+1194,
+1236,
+false
+],
+[
+1399,
+1401,
+1441,
+true
+],
+[
+1405,
+1405,
+1447,
+true
+]
+],
+"more": true
+},
+{
+"term": "레이트",
+"sub": "rate",
+"pages": [
+[
+12,
+12,
+54,
+false
+],
+[
+24,
+24,
+66,
+false
+],
+[
+615,
+616,
+657,
+true
+],
+[
+618,
+618,
+660,
+true
+],
+[
+624,
+626,
+666,
+true
+]
+],
+"more": true
+},
+{
+"term": "레인보우 테이블",
+"sub": "rainbow table",
+"pages": [
+[
+12,
+12,
+54,
+false
+],
+[
+713,
+713,
+755,
+true
+],
+[
+715,
+715,
+757,
+true
+],
+[
+717,
+719,
+759,
+true
+],
+[
+734,
+735,
+776,
+true
+]
+],
+"more": false
+},
+{
+"term": "로그잼",
+"sub": "Logjam",
+"pages": [
+[
+811,
+811,
+853,
+true
+],
+[
+817,
+817,
+859,
+true
+],
+[
+828,
+832,
+870,
+true
+],
+[
+846,
+846,
+888,
+false
+],
+[
+850,
+850,
+892,
+false
+]
+],
+"more": true
+},
+{
+"term": "루트 인증서",
+"sub": "root certificate",
+"pages": [
+[
+892,
+892,
+934,
+false
+],
+[
+986,
+986,
+1028,
+true
+],
+[
+1636,
+1636,
+1678,
+false
+],
+[
+1682,
+1682,
+1724,
+false
+],
+[
+1736,
+1736,
+1778,
+false
+]
+],
+"more": false
+},
+{
+"term": "링 LWE",
+"sub": "Ring-LWE",
+"pages": [
+[
+1579,
+1579,
+1621,
+true
+],
+[
+1593,
+1594,
+1635,
+true
+],
+[
+1604,
+1605,
+1646,
+true
+],
+[
+1642,
+1642,
+1684,
+false
+]
+],
+"more": false
+}
+]
+},
+{
+"head": "ㅁ",
+"entries": [
+{
+"term": "마스킹",
+"sub": "masking",
+"pages": [
+[
+364,
+364,
+406,
+false
+],
+[
+385,
+385,
+427,
+false
+],
+[
+955,
+955,
+997,
+true
+],
+[
+957,
+957,
+999,
+true
+],
+[
+960,
+960,
+1002,
+true
+]
+],
+"more": true
+},
+{
+"term": "마스터 키",
+"sub": "master key",
+"pages": [
+[
+399,
+400,
+441,
+false
+],
+[
+410,
+411,
+452,
+false
+],
+[
+1868,
+1868,
+1910,
+true
+]
+],
+"more": true
+},
+{
+"term": "머클 트리",
+"sub": "Merkle tree",
+"pages": [
+[
+560,
+560,
+602,
+true
+],
+[
+572,
+573,
+614,
+true
+],
+[
+585,
+585,
+627,
+true
+],
+[
+641,
+642,
+683,
+false
+],
+[
+649,
+649,
+691,
+false
+]
+],
+"more": true
+},
+{
+"term": "머클–담고르 구조",
+"sub": "Merkle–Damgård construction",
+"pages": [
+[
+113,
+113,
+155,
+false
+],
+[
+566,
+566,
+608,
+true
+],
+[
+584,
+584,
+626,
+true
+],
+[
+668,
+668,
+710,
+false
+],
+[
+1895,
+1895,
+1937,
+false
+]
+],
+"more": false
+},
+{
+"term": "메모리 하드 함수",
+"sub": "memory-hard function",
+"pages": [
+[
+637,
+637,
+679,
+false
+],
+[
+1118,
+1118,
+1160,
+false
+],
+[
+1121,
+1121,
+1163,
+false
+],
+[
+1163,
+1163,
+1205,
+false
+]
+],
+"more": false
+},
+{
+"term": "메시지 다이제스트",
+"sub": "digest",
+"pages": [
+[
+1663,
+1663,
+1705,
+false
+],
+[
+1666,
+1666,
+1708,
+false
+],
+[
+1668,
+1668,
+1710,
+false
+],
+[
+1678,
+1679,
+1720,
+false
+],
+[
+1684,
+1684,
+1726,
+false
+]
+],
+"more": false
+},
+{
+"term": "메시지 인증 코드",
+"sub": "message authentication code",
+"pages": [
+[
+306,
+306,
+348,
+false
+],
+[
+560,
+560,
+602,
+false
+],
+[
+665,
+667,
+707,
+true
+],
+[
+669,
+669,
+711,
+true
+],
+[
+671,
+671,
+713,
+true
+]
+],
+"more": true
+},
+{
+"term": "메시지 확장",
+"sub": "message schedule",
+"pages": [
+[
+287,
+287,
+329,
+false
+]
+],
+"more": false
+},
+{
+"term": "멱등원",
+"sub": "idempotent",
+"pages": [
+[
+1025,
+1025,
+1067,
+false
+]
+],
+"more": false
+},
+{
+"term": "모듈 LWE",
+"sub": "Module-LWE",
+"pages": [
+[
+1594,
+1594,
+1636,
+true
+]
+],
+"more": false
+},
+{
+"term": "모듈러 산술",
+"sub": "modular arithmetic",
+"pages": [
+[
+14,
+14,
+56,
+false
+],
+[
+27,
+27,
+69,
+true
+],
+[
+32,
+32,
+74,
+true
+],
+[
+65,
+65,
+107,
+false
+],
+[
+819,
+819,
+861,
+false
+]
+],
+"more": false
+},
+{
+"term": "모듈러 역원",
+"sub": "modular inverse",
+"pages": [
+[
+24,
+24,
+66,
+false
+],
+[
+43,
+43,
+85,
+true
+],
+[
+52,
+52,
+94,
+true
+],
+[
+161,
+161,
+203,
+false
+]
+],
+"more": true
+},
+{
+"term": "모듈러스",
+"sub": "modulus",
+"pages": [
+[
+14,
+14,
+56,
+false
+],
+[
+50,
+50,
+92,
+true
+],
+[
+760,
+760,
+802,
+false
+]
+],
+"more": true
+},
+{
+"term": "모듈러스 사슬",
+"sub": "modulus chain",
+"pages": [
+[
+1409,
+1410,
+1451,
+true
+],
+[
+1415,
+1415,
+1457,
+true
+]
+],
+"more": false
+},
+{
+"term": "몽고메리 곱셈",
+"sub": "Montgomery multiplication",
+"pages": [
+[
+45,
+45,
+87,
+true
+],
+[
+81,
+81,
+123,
+false
+],
+[
+83,
+85,
+125,
+false
+],
+[
+958,
+958,
+1000,
+false
+]
+],
+"more": false
+},
+{
+"term": "몽고메리 래더",
+"sub": "Montgomery ladder",
+"pages": [
+[
+35,
+35,
+77,
+false
+],
+[
+53,
+53,
+95,
+false
+],
+[
+885,
+885,
+927,
+true
+],
+[
+889,
+890,
+931,
+true
+],
+[
+897,
+897,
+939,
+true
+]
+],
+"more": true
+},
+{
+"term": "무결성",
+"sub": "integrity",
+"pages": [
+[
+3,
+3,
+45,
+true
+],
+[
+6,
+7,
+48,
+true
+],
+[
+20,
+20,
+62,
+true
+],
+[
+231,
+231,
+273,
+false
+],
+[
+281,
+281,
+323,
+false
+]
+],
+"more": true
+},
+{
+"term": "무시 가능 함수",
+"sub": "negligible function",
+"pages": [
+[
+2150,
+2150,
+2192,
+false
+]
+],
+"more": false
+},
+{
+"term": "무작위 순열",
+"sub": "random permutation",
+"pages": [
+[
+13,
+13,
+55,
+false
+],
+[
+150,
+150,
+192,
+false
+],
+[
+390,
+391,
+432,
+true
+],
+[
+395,
+395,
+437,
+true
+],
+[
+397,
+397,
+439,
+true
+]
+],
+"more": true
+},
+{
+"term": "무작위 함수",
+"sub": "random function",
+"pages": [
+[
+150,
+150,
+192,
+true
+],
+[
+152,
+152,
+194,
+true
+],
+[
+156,
+156,
+198,
+true
+],
+[
+297,
+297,
+339,
+false
+],
+[
+370,
+370,
+412,
+false
+]
+],
+"more": true
+},
+{
+"term": "무작위성 추출기",
+"sub": "randomness extractor",
+"pages": [
+[
+118,
+118,
+160,
+false
+],
+[
+693,
+694,
+735,
+true
+]
+],
+"more": false
+},
+{
+"term": "믹스칼럼",
+"sub": "MixColumns",
+"pages": [
+[
+56,
+56,
+98,
+false
+],
+[
+82,
+82,
+124,
+false
+],
+[
+437,
+439,
+479,
+true
+],
+[
+442,
+443,
+484,
+true
+],
+[
+445,
+448,
+487,
+true
+]
+],
+"more": true
+},
+{
+"term": "밀러–라빈 검사",
+"sub": "Miller–Rabin test",
+"pages": [
+[
+27,
+27,
+69,
+true
+],
+[
+40,
+42,
+82,
+true
+]
+],
+"more": false
+}
+]
+},
+{
+"head": "ㅂ",
+"entries": [
+{
+"term": "바이어슈트라스 형",
+"sub": "Weierstrass form",
+"pages": [
+[
+860,
+860,
+902,
+true
+],
+[
+881,
+882,
+923,
+true
+],
+[
+887,
+887,
+929,
+false
+],
+[
+2151,
+2151,
+2193,
+false
+]
+],
+"more": false
+},
+{
+"term": "바이트 치환",
+"sub": "SubBytes",
+"pages": [
+[
+181,
+181,
+223,
+false
+],
+[
+362,
+362,
+404,
+false
+]
+],
+"more": false
+},
+{
+"term": "바일 페어링",
+"sub": "Weil pairing",
+"pages": [
+[
+931,
+931,
+973,
+true
+],
+[
+934,
+934,
+976,
+true
+]
+],
+"more": false
+},
+{
+"term": "반복 제곱",
+"sub": "square-and-multiply",
+"pages": [
+[
+27,
+27,
+69,
+true
+],
+[
+34,
+35,
+76,
+true
+],
+[
+42,
+43,
+84,
+true
+],
+[
+2070,
+2071,
+2112,
+false
+],
+[
+2148,
+2148,
+2190,
+false
+]
+],
+"more": true
+},
+{
+"term": "반복 해시",
+"sub": "iterated hash",
+"pages": [
+[
+113,
+113,
+155,
+false
+],
+[
+559,
+559,
+601,
+true
+],
+[
+566,
+566,
+608,
+true
+],
+[
+669,
+670,
+711,
+false
+]
+],
+"more": false
+},
+{
+"term": "반사 공격",
+"sub": "reflection attack",
+"pages": [
+[
+696,
+696,
+738,
+false
+],
+[
+703,
+703,
+745,
+false
+],
+[
+1116,
+1116,
+1158,
+true
+]
+],
+"more": false
+},
+{
+"term": "배타적 논리합",
+"sub": "exclusive OR",
+"pages": [
+[
+7,
+7,
+49,
+true
+],
+[
+16,
+16,
+58,
+true
+],
+[
+19,
+22,
+61,
+true
+],
+[
+56,
+58,
+98,
+false
+],
+[
+70,
+70,
+112,
+false
+]
+],
+"more": true
+},
+{
+"term": "백도어",
+"sub": "backdoor",
+"pages": [
+[
+278,
+278,
+320,
+false
+],
+[
+507,
+507,
+549,
+false
+],
+[
+589,
+589,
+631,
+false
+],
+[
+1058,
+1058,
+1100,
+false
+],
+[
+1097,
+1097,
+1139,
+false
+]
+],
+"more": true
+},
+{
+"term": "법 전환",
+"sub": "modulus switching",
+"pages": [
+[
+1383,
+1383,
+1425,
+true
+],
+[
+1399,
+1399,
+1441,
+true
+],
+[
+1401,
+1401,
+1443,
+true
+],
+[
+1437,
+1437,
+1479,
+false
+],
+[
+1451,
+1452,
+1493,
+false
+]
+],
+"more": true
+},
+{
+"term": "벡터 커밋먼트",
+"sub": "vector commitment",
+"pages": [
+[
+1282,
+1282,
+1324,
+false
+],
+[
+1978,
+1978,
+2020,
+true
+],
+[
+1987,
+1987,
+2029,
+true
+]
+],
+"more": false
+},
+{
+"term": "변조 감지",
+"sub": "tamper evidence",
+"pages": [
+[
+1883,
+1883,
+1925,
+true
+]
+],
+"more": false
+},
+{
+"term": "변형 가능성",
+"sub": "malleability",
+"pages": [
+[
+7,
+7,
+49,
+false
+],
+[
+306,
+306,
+348,
+false
+],
+[
+314,
+314,
+356,
+false
+],
+[
+379,
+379,
+421,
+false
+],
+[
+465,
+465,
+507,
+false
+]
+],
+"more": true
+},
+{
+"term": "보안 매개변수",
+"sub": "security parameter",
+"pages": [
+[
+134,
+134,
+176,
+true
+],
+[
+1226,
+1226,
+1268,
+false
+],
+[
+1300,
+1300,
+1342,
+false
+]
+],
+"more": true
+},
+{
+"term": "보안 수준",
+"sub": "security level",
+"pages": [
+[
+3,
+3,
+45,
+true
+],
+[
+13,
+14,
+55,
+true
+],
+[
+112,
+112,
+154,
+false
+],
+[
+133,
+133,
+175,
+false
+]
+],
+"more": true
+},
+{
+"term": "보안 증명",
+"sub": "security proof",
+"pages": [
+[
+255,
+255,
+297,
+false
+],
+[
+1110,
+1110,
+1152,
+false
+],
+[
+1114,
+1114,
+1156,
+false
+],
+[
+1120,
+1120,
+1162,
+false
+],
+[
+1662,
+1662,
+1704,
+false
+],
+[
+1675,
+1675,
+1717,
+false
+]
+],
+"more": false
+},
+{
+"term": "보안 칩",
+"sub": "secure element",
+"pages": [
+[
+51,
+51,
+93,
+false
+],
+[
+860,
+860,
+902,
+false
+],
+[
+1194,
+1194,
+1236,
+false
+],
+[
+1893,
+1893,
+1935,
+true
+],
+[
+1916,
+1916,
+1958,
+true
+]
+],
+"more": false
+},
+{
+"term": "복호",
+"sub": "decryption",
+"pages": [
+[
+7,
+7,
+49,
+true
+],
+[
+9,
+10,
+51,
+true
+],
+[
+15,
+16,
+57,
+true
+],
+[
+37,
+37,
+79,
+false
+],
+[
+52,
+52,
+94,
+false
+]
+],
+"more": true
+},
+{
+"term": "봄브",
+"sub": "Bombe",
+"pages": [
+[
+235,
+235,
+277,
+true
+],
+[
+243,
+246,
+285,
+true
+],
+[
+253,
+256,
+295,
+true
+],
+[
+2192,
+2192,
+2234,
+false
+]
+],
+"more": false
+},
+{
+"term": "봉투 암호화",
+"sub": "envelope encryption",
+"pages": [
+[
+1157,
+1157,
+1199,
+true
+],
+[
+1163,
+1163,
+1205,
+true
+],
+[
+1165,
+1167,
+1207,
+true
+],
+[
+1192,
+1192,
+1234,
+false
+],
+[
+1757,
+1757,
+1799,
+false
+]
+],
+"more": true
+},
+{
+"term": "부분 동형 암호",
+"sub": "partially homomorphic encryption",
+"pages": [
+[
+1385,
+1385,
+1427,
+true
+],
+[
+1390,
+1390,
+1432,
+true
+],
+[
+1403,
+1403,
+1445,
+true
+]
+],
+"more": false
+},
+{
+"term": "부분군",
+"sub": "subgroup",
+"pages": [
+[
+38,
+39,
+80,
+false
+],
+[
+49,
+49,
+91,
+false
+],
+[
+56,
+56,
+98,
+true
+],
+[
+58,
+62,
+100,
+true
+],
+[
+64,
+65,
+106,
+true
+]
+],
+"more": true
+},
+{
+"term": "부분군 위수",
+"sub": "subgroup order",
+"pages": [
+[
+748,
+749,
+790,
+false
+],
+[
+760,
+760,
+802,
+false
+],
+[
+936,
+936,
+978,
+false
+]
+],
+"more": false
+},
+{
+"term": "부인 방지",
+"sub": "non-repudiation",
+"pages": [
+[
+3,
+3,
+45,
+true
+],
+[
+6,
+8,
+48,
+true
+],
+[
+25,
+25,
+67,
+true
+],
+[
+667,
+667,
+709,
+false
+],
+[
+751,
+751,
+793,
+false
+]
+],
+"more": true
+},
+{
+"term": "부채널",
+"sub": "side channel",
+"pages": [
+[
+4,
+4,
+46,
+false
+],
+[
+11,
+12,
+53,
+false
+],
+[
+956,
+956,
+998,
+true
+]
+],
+"more": true
+},
+{
+"term": "부트스트래핑",
+"sub": "bootstrapping",
+"pages": [
+[
+1383,
+1384,
+1425,
+true
+],
+[
+1400,
+1403,
+1442,
+true
+],
+[
+1405,
+1406,
+1447,
+true
+],
+[
+1409,
+1410,
+1451,
+false
+],
+[
+1414,
+1416,
+1456,
+false
+]
+],
+"more": true
+},
+{
+"term": "부호 기반 암호",
+"sub": "code-based cryptography",
+"pages": [
+[
+1687,
+1691,
+1729,
+true
+],
+[
+1693,
+1693,
+1735,
+true
+],
+[
+1695,
+1695,
+1737,
+true
+]
+],
+"more": true
+},
+{
+"term": "부호화",
+"sub": "encoding",
+"pages": [
+[
+3,
+4,
+45,
+true
+],
+[
+25,
+25,
+67,
+true
+],
+[
+108,
+108,
+150,
+false
+],
+[
+266,
+266,
+308,
+false
+]
+],
+"more": true
+},
+{
+"term": "분산 키 생성",
+"sub": "distributed key generation",
+"pages": [
+[
+948,
+948,
+990,
+false
+],
+[
+1305,
+1306,
+1347,
+false
+],
+[
+1355,
+1355,
+1397,
+true
+],
+[
+1359,
+1359,
+1401,
+true
+]
+],
+"more": true
+},
+{
+"term": "분할 정복",
+"sub": "divide and conquer",
+"pages": [
+[
+246,
+246,
+288,
+false
+],
+[
+324,
+324,
+366,
+false
+],
+[
+880,
+880,
+922,
+false
+],
+[
+967,
+967,
+1009,
+false
+],
+[
+981,
+981,
+1023,
+false
+],
+[
+1283,
+1283,
+1325,
+false
+]
+],
+"more": false
+},
+{
+"term": "블라이헨바허 공격",
+"sub": "Bleichenbacher's attack",
+"pages": [
+[
+772,
+772,
+814,
+false
+],
+[
+797,
+798,
+839,
+true
+],
+[
+801,
+801,
+843,
+true
+],
+[
+808,
+809,
+850,
+true
+],
+[
+980,
+980,
+1022,
+false
+]
+],
+"more": true
+},
+{
+"term": "블라인드 회전",
+"sub": "blind rotation",
+"pages": [
+[
+1401,
+1402,
+1443,
+true
+],
+[
+1405,
+1405,
+1447,
+true
+],
+[
+1437,
+1437,
+1479,
+false
+],
+[
+1450,
+1456,
+1492,
+false
+]
+],
+"more": true
+},
+{
+"term": "블록 암호",
+"sub": "block cipher",
+"pages": [
+[
+6,
+6,
+48,
+false
+],
+[
+110,
+110,
+152,
+false
+],
+[
+389,
+393,
+431,
+true
+],
+[
+395,
+395,
+437,
+true
+],
+[
+397,
+397,
+439,
+true
+]
+],
+"more": true
+},
+{
+"term": "비대화형 영지식 증명",
+"sub": "non-interactive zero knowledge",
+"pages": [
+[
+950,
+950,
+992,
+false
+],
+[
+1540,
+1540,
+1582,
+false
+]
+],
+"more": false
+},
+{
+"term": "비밀 분산",
+"sub": "secret sharing",
+"pages": [
+[
+13,
+13,
+55,
+false
+],
+[
+38,
+38,
+80,
+false
+],
+[
+1305,
+1311,
+1347,
+true
+],
+[
+1313,
+1313,
+1355,
+true
+],
+[
+1315,
+1317,
+1357,
+true
+]
+],
+"more": true
+},
+{
+"term": "비밀 분산 조각",
+"sub": "share",
+"pages": [
+[
+620,
+620,
+662,
+false
+],
+[
+947,
+948,
+989,
+false
+],
+[
+1305,
+1306,
+1347,
+true
+],
+[
+1308,
+1308,
+1350,
+true
+],
+[
+1313,
+1316,
+1355,
+true
+]
+],
+"more": true
+},
+{
+"term": "비밀키",
+"sub": "secret key / private key",
+"pages": [
+[
+8,
+9,
+50,
+true
+],
+[
+67,
+67,
+109,
+false
+],
+[
+115,
+115,
+157,
+false
+]
+],
+"more": true
+},
+{
+"term": "비버 삼중항",
+"sub": "Beaver triple",
+"pages": [
+[
+1346,
+1346,
+1388,
+true
+]
+],
+"more": false
+},
+{
+"term": "비즈네르 암호",
+"sub": "Vigenère cipher",
+"pages": [
+[
+5,
+5,
+47,
+false
+],
+[
+20,
+20,
+62,
+false
+],
+[
+185,
+188,
+227,
+true
+],
+[
+190,
+190,
+232,
+true
+],
+[
+193,
+193,
+235,
+true
+]
+],
+"more": true
+},
+{
+"term": "비트 보안",
+"sub": "bits of security",
+"pages": [
+[
+3,
+3,
+45,
+true
+],
+[
+9,
+9,
+51,
+true
+],
+[
+13,
+13,
+55,
+true
+],
+[
+67,
+67,
+109,
+false
+],
+[
+135,
+135,
+177,
+false
+]
+],
+"more": true
+},
+{
+"term": "빈도 분석",
+"sub": "frequency analysis",
+"pages": [
+[
+3,
+3,
+45,
+false
+],
+[
+5,
+5,
+47,
+false
+],
+[
+161,
+161,
+203,
+true
+],
+[
+163,
+163,
+205,
+true
+],
+[
+165,
+165,
+207,
+true
+]
+],
+"more": true
+}
+]
+},
+{
+"head": "ㅅ",
+"entries": [
+{
+"term": "사영 좌표",
+"sub": "projective coordinates",
+"pages": [
+[
+859,
+859,
+901,
+true
+],
+[
+863,
+863,
+905,
+true
+],
+[
+868,
+868,
+910,
+true
+],
+[
+873,
+873,
+915,
+true
+],
+[
+2151,
+2151,
+2193,
+false
+]
+],
+"more": false
+},
+{
+"term": "사이드채널 공격",
+"sub": "side-channel attack",
+"pages": [
+[
+955,
+957,
+997,
+true
+],
+[
+959,
+959,
+1001,
+true
+],
+[
+961,
+961,
+1003,
+true
+],
+[
+1467,
+1467,
+1509,
+false
+],
+[
+1489,
+1490,
+1531,
+false
+]
+],
+"more": true
+},
+{
+"term": "산술 회로",
+"sub": "arithmetic circuit",
+"pages": [
+[
+1231,
+1231,
+1273,
+true
+],
+[
+1233,
+1235,
+1275,
+true
+],
+[
+1237,
+1237,
+1279,
+true
+],
+[
+1266,
+1266,
+1308,
+false
+],
+[
+1346,
+1346,
+1388,
+false
+]
+],
+"more": true
+},
+{
+"term": "상관 공격",
+"sub": "correlation attack",
+"pages": [
+[
+313,
+313,
+355,
+true
+],
+[
+324,
+325,
+366,
+true
+],
+[
+336,
+336,
+378,
+true
+]
+],
+"more": false
+},
+{
+"term": "상수 시간",
+"sub": "constant time",
+"pages": [
+[
+23,
+24,
+65,
+false
+],
+[
+28,
+28,
+70,
+false
+],
+[
+1787,
+1789,
+1829,
+true
+],
+[
+1791,
+1793,
+1833,
+true
+],
+[
+1795,
+1801,
+1837,
+true
+]
+],
+"more": true
+},
+{
+"term": "상호 정보량",
+"sub": "mutual information",
+"pages": [
+[
+285,
+285,
+327,
+false
+],
+[
+289,
+290,
+331,
+false
+],
+[
+956,
+956,
+998,
+false
+]
+],
+"more": false
+},
+{
+"term": "상호작용 증명",
+"sub": "interactive proof",
+"pages": [
+[
+1207,
+1208,
+1249,
+true
+],
+[
+1221,
+1221,
+1263,
+true
+],
+[
+1223,
+1223,
+1265,
+true
+],
+[
+1227,
+1228,
+1269,
+true
+]
+],
+"more": false
+},
+{
+"term": "생성원",
+"sub": "generator",
+"pages": [
+[
+39,
+39,
+81,
+false
+],
+[
+49,
+49,
+91,
+false
+],
+[
+55,
+55,
+97,
+true
+],
+[
+58,
+65,
+100,
+true
+],
+[
+78,
+79,
+120,
+true
+]
+],
+"more": true
+},
+{
+"term": "생일 공격",
+"sub": "birthday attack",
+"pages": [
+[
+112,
+112,
+154,
+true
+],
+[
+560,
+560,
+602,
+false
+],
+[
+564,
+564,
+606,
+false
+]
+],
+"more": true
+},
+{
+"term": "생일 한계",
+"sub": "birthday bound",
+"pages": [
+[
+110,
+110,
+152,
+true
+],
+[
+130,
+130,
+172,
+true
+],
+[
+150,
+150,
+192,
+false
+],
+[
+154,
+155,
+196,
+false
+]
+],
+"more": true
+},
+{
+"term": "서명",
+"sub": "signature",
+"pages": [
+[
+6,
+7,
+48,
+false
+],
+[
+9,
+9,
+51,
+false
+],
+[
+907,
+919,
+949,
+true
+],
+[
+921,
+923,
+963,
+true
+],
+[
+925,
+929,
+967,
+true
+]
+],
+"more": true
+},
+{
+"term": "서명 위조",
+"sub": "forgery",
+"pages": [
+[
+147,
+147,
+189,
+false
+],
+[
+771,
+771,
+813,
+false
+],
+[
+793,
+793,
+835,
+false
+],
+[
+1004,
+1004,
+1046,
+false
+],
+[
+1643,
+1643,
+1685,
+false
+]
+],
+"more": true
+},
+{
+"term": "서비스 거부",
+"sub": "denial of service",
+"pages": [
+[
+7,
+7,
+49,
+false
+],
+[
+713,
+713,
+755,
+false
+],
+[
+1059,
+1059,
+1101,
+false
+],
+[
+1135,
+1135,
+1177,
+false
+],
+[
+1199,
+1199,
+1241,
+false
+]
+],
+"more": true
+},
+{
+"term": "선택 암호문 공격",
+"sub": "chosen-ciphertext attack",
+"pages": [
+[
+10,
+10,
+52,
+false
+],
+[
+391,
+391,
+433,
+false
+],
+[
+487,
+487,
+529,
+false
+],
+[
+505,
+505,
+547,
+false
+],
+[
+772,
+772,
+814,
+false
+]
+],
+"more": true
+},
+{
+"term": "선택 평문 공격",
+"sub": "chosen-plaintext attack",
+"pages": [
+[
+10,
+10,
+52,
+false
+],
+[
+275,
+275,
+317,
+false
+],
+[
+416,
+416,
+458,
+false
+],
+[
+420,
+420,
+462,
+false
+],
+[
+483,
+483,
+525,
+false
+]
+],
+"more": true
+},
+{
+"term": "선형 되먹임 시프트 레지스터",
+"sub": "linear feedback shift register",
+"pages": [
+[
+313,
+313,
+355,
+true
+],
+[
+316,
+316,
+358,
+true
+],
+[
+330,
+330,
+372,
+true
+]
+],
+"more": false
+},
+{
+"term": "선형 분석",
+"sub": "linear cryptanalysis",
+"pages": [
+[
+533,
+533,
+575,
+true
+],
+[
+542,
+542,
+584,
+true
+],
+[
+545,
+545,
+587,
+true
+],
+[
+553,
+553,
+595,
+true
+],
+[
+2192,
+2192,
+2234,
+false
+]
+],
+"more": false
+},
+{
+"term": "세션 재개",
+"sub": "session resumption",
+"pages": [
+[
+1023,
+1023,
+1065,
+true
+],
+[
+1062,
+1062,
+1104,
+false
+],
+[
+1103,
+1103,
+1145,
+false
+]
+],
+"more": false
+},
+{
+"term": "세션 키",
+"sub": "session key",
+"pages": [
+[
+9,
+9,
+51,
+false
+],
+[
+129,
+129,
+171,
+false
+],
+[
+326,
+326,
+368,
+false
+],
+[
+529,
+529,
+571,
+false
+],
+[
+692,
+692,
+734,
+false
+]
+],
+"more": true
+},
+{
+"term": "소거 부호",
+"sub": "erasure code",
+"pages": [
+[
+1056,
+1056,
+1098,
+false
+],
+[
+1060,
+1060,
+1102,
+false
+]
+],
+"more": false
+},
+{
+"term": "소부분군 공격",
+"sub": "small-subgroup attack",
+"pages": [
+[
+38,
+38,
+80,
+false
+],
+[
+56,
+56,
+98,
+false
+],
+[
+811,
+811,
+853,
+true
+],
+[
+817,
+817,
+859,
+true
+],
+[
+819,
+819,
+861,
+true
+]
+],
+"more": true
+},
+{
+"term": "소수",
+"sub": "prime number",
+"pages": [
+[
+23,
+23,
+65,
+false
+],
+[
+27,
+30,
+69,
+true
+],
+[
+33,
+35,
+75,
+true
+],
+[
+38,
+42,
+80,
+true
+],
+[
+59,
+60,
+101,
+false
+]
+],
+"more": true
+},
+{
+"term": "소수 판정",
+"sub": "primality test",
+"pages": [
+[
+27,
+27,
+69,
+true
+],
+[
+39,
+42,
+81,
+true
+],
+[
+45,
+45,
+87,
+true
+],
+[
+136,
+136,
+178,
+false
+],
+[
+765,
+766,
+807,
+false
+]
+],
+"more": true
+},
+{
+"term": "소인수분해",
+"sub": "integer factorization",
+"pages": [
+[
+5,
+6,
+47,
+false
+],
+[
+13,
+14,
+55,
+false
+],
+[
+22,
+23,
+64,
+false
+],
+[
+29,
+30,
+71,
+false
+],
+[
+36,
+36,
+78,
+false
+]
+],
+"more": true
+},
+{
+"term": "속성 기반 암호",
+"sub": "attribute-based encryption",
+"pages": [
+[
+950,
+950,
+992,
+false
+],
+[
+1525,
+1525,
+1567,
+true
+],
+[
+1527,
+1527,
+1569,
+true
+],
+[
+1529,
+1529,
+1571,
+true
+]
+],
+"more": true
+},
+{
+"term": "솔트",
+"sub": "salt",
+"pages": [
+[
+106,
+106,
+148,
+false
+],
+[
+120,
+120,
+162,
+false
+],
+[
+713,
+721,
+755,
+true
+],
+[
+723,
+724,
+765,
+true
+],
+[
+727,
+727,
+769,
+true
+]
+],
+"more": true
+},
+{
+"term": "쇼어 알고리즘",
+"sub": "Shor's algorithm",
+"pages": [
+[
+66,
+66,
+108,
+false
+],
+[
+135,
+135,
+177,
+false
+],
+[
+1555,
+1562,
+1597,
+true
+],
+[
+1564,
+1564,
+1606,
+true
+],
+[
+1566,
+1566,
+1608,
+true
+]
+],
+"more": true
+},
+{
+"term": "수 체 체",
+"sub": "number field sieve",
+"pages": [
+[
+14,
+14,
+56,
+false
+],
+[
+66,
+66,
+108,
+false
+],
+[
+787,
+787,
+829,
+true
+],
+[
+807,
+807,
+849,
+true
+]
+],
+"more": true
+},
+{
+"term": "수출 통제",
+"sub": "export control",
+"pages": [
+[
+755,
+755,
+797,
+false
+],
+[
+2097,
+2097,
+2139,
+true
+],
+[
+2104,
+2104,
+2146,
+true
+],
+[
+2117,
+2120,
+2159,
+true
+],
+[
+2128,
+2128,
+2170,
+false
+]
+],
+"more": false
+},
+{
+"term": "순방향 안전성",
+"sub": "forward secrecy",
+"pages": [
+[
+7,
+7,
+49,
+false
+],
+[
+382,
+382,
+424,
+false
+],
+[
+755,
+755,
+797,
+true
+],
+[
+760,
+760,
+802,
+true
+]
+],
+"more": true
+},
+{
+"term": "순열",
+"sub": "permutation",
+"pages": [
+[
+13,
+13,
+55,
+false
+],
+[
+139,
+139,
+181,
+false
+],
+[
+389,
+391,
+431,
+true
+],
+[
+393,
+393,
+435,
+true
+],
+[
+395,
+397,
+437,
+true
+]
+],
+"more": true
+},
+{
+"term": "순환 보안",
+"sub": "circular security",
+"pages": [
+[
+1405,
+1405,
+1447,
+true
+],
+[
+1433,
+1433,
+1475,
+false
+],
+[
+1467,
+1467,
+1509,
+false
+],
+[
+1469,
+1469,
+1511,
+false
+],
+[
+1486,
+1487,
+1528,
+false
+],
+[
+1492,
+1493,
+1534,
+false
+]
+],
+"more": false
+},
+{
+"term": "순환군",
+"sub": "cyclic group",
+"pages": [
+[
+55,
+56,
+97,
+true
+],
+[
+58,
+59,
+100,
+true
+],
+[
+66,
+66,
+108,
+true
+],
+[
+83,
+83,
+125,
+false
+],
+[
+97,
+97,
+139,
+false
+]
+],
+"more": true
+},
+{
+"term": "슈노르 서명",
+"sub": "Schnorr signature",
+"pages": [
+[
+150,
+150,
+192,
+false
+],
+[
+887,
+887,
+929,
+false
+],
+[
+910,
+912,
+952,
+true
+],
+[
+919,
+919,
+961,
+true
+],
+[
+925,
+925,
+967,
+true
+]
+],
+"more": true
+},
+{
+"term": "스칼라 곱",
+"sub": "scalar multiplication",
+"pages": [
+[
+57,
+57,
+99,
+false
+],
+[
+78,
+78,
+120,
+false
+],
+[
+859,
+859,
+901,
+true
+],
+[
+866,
+868,
+908,
+true
+],
+[
+870,
+870,
+912,
+true
+]
+],
+"more": true
+},
+{
+"term": "스테가노그래피",
+"sub": "steganography",
+"pages": [
+[
+4,
+5,
+46,
+true
+],
+[
+25,
+25,
+67,
+true
+]
+],
+"more": false
+},
+{
+"term": "스트림 암호",
+"sub": "stream cipher",
+"pages": [
+[
+7,
+7,
+49,
+false
+],
+[
+22,
+22,
+64,
+false
+],
+[
+313,
+317,
+355,
+true
+],
+[
+319,
+319,
+361,
+true
+],
+[
+321,
+321,
+363,
+true
+]
+],
+"more": true
+},
+{
+"term": "스펀지 구조",
+"sub": "sponge construction",
+"pages": [
+[
+507,
+507,
+549,
+false
+],
+[
+571,
+571,
+613,
+false
+],
+[
+639,
+639,
+681,
+true
+],
+[
+665,
+665,
+707,
+false
+],
+[
+668,
+668,
+710,
+false
+],
+[
+676,
+676,
+718,
+false
+]
+],
+"more": false
+},
+{
+"term": "슬라이드 공격",
+"sub": "slide attack",
+"pages": [
+[
+389,
+389,
+431,
+false
+],
+[
+399,
+401,
+441,
+false
+],
+[
+550,
+551,
+592,
+true
+],
+[
+553,
+553,
+595,
+true
+]
+],
+"more": true
+},
+{
+"term": "슬롯 회전",
+"sub": "slot rotation",
+"pages": [
+[
+1405,
+1405,
+1447,
+true
+],
+[
+1419,
+1419,
+1461,
+false
+],
+[
+1433,
+1433,
+1475,
+false
+],
+[
+1498,
+1498,
+1540,
+false
+]
+],
+"more": false
+},
+{
+"term": "시그마 프로토콜",
+"sub": "Sigma protocol",
+"pages": [
+[
+1207,
+1207,
+1249,
+true
+],
+[
+1212,
+1214,
+1254,
+true
+],
+[
+1216,
+1216,
+1258,
+true
+],
+[
+1717,
+1717,
+1759,
+false
+],
+[
+2155,
+2155,
+2197,
+false
+]
+],
+"more": true
+},
+{
+"term": "시드",
+"sub": "seed",
+"pages": [
+[
+118,
+118,
+160,
+false
+],
+[
+120,
+121,
+162,
+false
+],
+[
+1840,
+1845,
+1882,
+true
+],
+[
+1847,
+1849,
+1889,
+true
+],
+[
+1853,
+1857,
+1895,
+true
+]
+],
+"more": true
+},
+{
+"term": "시저 암호",
+"sub": "Caesar cipher",
+"pages": [
+[
+3,
+3,
+45,
+true
+],
+[
+5,
+5,
+47,
+true
+],
+[
+14,
+16,
+56,
+true
+],
+[
+58,
+58,
+100,
+false
+],
+[
+106,
+106,
+148,
+false
+]
+],
+"more": true
+},
+{
+"term": "신뢰 설정",
+"sub": "trusted setup",
+"pages": [
+[
+1116,
+1117,
+1158,
+false
+],
+[
+1120,
+1120,
+1162,
+false
+],
+[
+1231,
+1231,
+1273,
+true
+],
+[
+1245,
+1246,
+1287,
+true
+],
+[
+1248,
+1248,
+1290,
+true
+]
+],
+"more": true
+},
+{
+"term": "신뢰 실행 환경",
+"sub": "trusted execution environment",
+"pages": [
+[
+1520,
+1520,
+1562,
+false
+],
+[
+1891,
+1893,
+1933,
+true
+],
+[
+1895,
+1895,
+1937,
+true
+],
+[
+1897,
+1897,
+1939,
+true
+],
+[
+2041,
+2041,
+2083,
+false
+]
+],
+"more": true
+},
+{
+"term": "신뢰 앵커",
+"sub": "trust anchor",
+"pages": [
+[
+986,
+987,
+1028,
+true
+],
+[
+990,
+990,
+1032,
+true
+],
+[
+993,
+993,
+1035,
+true
+],
+[
+1572,
+1572,
+1614,
+false
+],
+[
+1576,
+1576,
+1618,
+false
+]
+],
+"more": true
+},
+{
+"term": "신원 기반 암호",
+"sub": "identity-based encryption",
+"pages": [
+[
+931,
+931,
+973,
+false
+],
+[
+1525,
+1525,
+1567,
+true
+],
+[
+1527,
+1529,
+1569,
+true
+],
+[
+1531,
+1531,
+1573,
+true
+],
+[
+2083,
+2083,
+2125,
+false
+]
+],
+"more": true
+},
+{
+"term": "실행 추적",
+"sub": "execution trace",
+"pages": [
+[
+1287,
+1287,
+1329,
+true
+],
+[
+1289,
+1289,
+1331,
+true
+],
+[
+1302,
+1302,
+1344,
+true
+],
+[
+1987,
+1987,
+2029,
+false
+],
+[
+1993,
+1993,
+2035,
+false
+]
+],
+"more": false
+},
+{
+"term": "쌍선형 사상",
+"sub": "bilinear map",
+"pages": [
+[
+66,
+66,
+108,
+false
+],
+[
+748,
+748,
+790,
+false
+],
+[
+931,
+932,
+973,
+true
+]
+],
+"more": true
+},
+{
+"term": "쌍인수",
+"sub": "cofactor",
+"pages": [
+[
+2151,
+2151,
+2193,
+false
+]
+],
+"more": false
+}
+]
+},
+{
+"head": "ㅇ",
+"entries": [
+{
+"term": "아기걸음-거인걸음",
+"sub": "baby-step giant-step",
+"pages": [
+[
+815,
+815,
+857,
+false
+],
+[
+835,
+838,
+877,
+true
+],
+[
+879,
+879,
+921,
+false
+]
+],
+"more": true
+},
+{
+"term": "아핀 암호",
+"sub": "affine cipher",
+"pages": [
+[
+161,
+161,
+203,
+true
+],
+[
+164,
+166,
+206,
+true
+],
+[
+171,
+172,
+213,
+true
+],
+[
+182,
+182,
+224,
+true
+],
+[
+308,
+308,
+350,
+false
+]
+],
+"more": false
+},
+{
+"term": "안전 소수",
+"sub": "safe prime",
+"pages": [
+[
+39,
+39,
+81,
+false
+],
+[
+42,
+42,
+84,
+false
+],
+[
+811,
+811,
+853,
+true
+],
+[
+815,
+817,
+857,
+true
+],
+[
+819,
+823,
+861,
+true
+]
+],
+"more": true
+},
+{
+"term": "안전한 채널",
+"sub": "secure channel",
+"pages": [
+[
+7,
+7,
+49,
+false
+],
+[
+19,
+19,
+61,
+false
+],
+[
+1068,
+1068,
+1110,
+false
+],
+[
+1071,
+1071,
+1113,
+false
+]
+],
+"more": false
+},
+{
+"term": "암시적 거부",
+"sub": "implicit rejection",
+"pages": [
+[
+2152,
+2152,
+2194,
+false
+]
+],
+"more": false
+},
+{
+"term": "암호",
+"sub": "cipher",
+"pages": [
+[
+1,
+1,
+43,
+false
+],
+[
+3,
+30,
+45,
+true
+],
+[
+32,
+32,
+74,
+false
+]
+],
+"more": true
+},
+{
+"term": "암호 모듈 검증",
+"sub": "cryptographic module validation",
+"pages": [
+[
+527,
+527,
+569,
+false
+],
+[
+2097,
+2097,
+2139,
+true
+],
+[
+2101,
+2101,
+2143,
+true
+],
+[
+2105,
+2105,
+2147,
+true
+],
+[
+2121,
+2121,
+2163,
+true
+]
+],
+"more": false
+},
+{
+"term": "암호 민첩성",
+"sub": "crypto agility",
+"pages": [
+[
+358,
+358,
+400,
+false
+],
+[
+382,
+382,
+424,
+false
+],
+[
+1735,
+1735,
+1777,
+true
+],
+[
+1748,
+1749,
+1790,
+true
+],
+[
+1759,
+1760,
+1801,
+true
+]
+],
+"more": true
+},
+{
+"term": "암호 분석",
+"sub": "cryptanalysis",
+"pages": [
+[
+3,
+4,
+45,
+true
+],
+[
+15,
+15,
+57,
+true
+],
+[
+23,
+23,
+65,
+true
+],
+[
+264,
+264,
+306,
+false
+],
+[
+297,
+297,
+339,
+false
+]
+],
+"more": true
+},
+{
+"term": "암호 스위트",
+"sub": "cipher suite",
+"pages": [
+[
+382,
+382,
+424,
+false
+]
+],
+"more": false
+},
+{
+"term": "암호 인벤토리",
+"sub": "cryptographic inventory",
+"pages": [
+[
+1573,
+1573,
+1615,
+false
+],
+[
+1735,
+1735,
+1777,
+true
+],
+[
+1755,
+1755,
+1797,
+true
+],
+[
+2142,
+2142,
+2184,
+false
+]
+],
+"more": false
+},
+{
+"term": "암호문",
+"sub": "ciphertext",
+"pages": [
+[
+5,
+5,
+47,
+true
+],
+[
+7,
+11,
+49,
+true
+],
+[
+15,
+15,
+57,
+true
+],
+[
+58,
+58,
+100,
+false
+],
+[
+96,
+96,
+138,
+false
+]
+],
+"more": true
+},
+{
+"term": "암호학",
+"sub": "cryptography",
+"pages": [
+[
+1,
+1,
+43,
+false
+],
+[
+3,
+30,
+45,
+true
+],
+[
+32,
+32,
+74,
+false
+]
+],
+"more": true
+},
+{
+"term": "암호화",
+"sub": "encryption",
+"pages": [
+[
+3,
+7,
+45,
+true
+],
+[
+9,
+11,
+51,
+true
+],
+[
+16,
+16,
+58,
+true
+],
+[
+34,
+34,
+76,
+false
+],
+[
+50,
+50,
+92,
+false
+]
+],
+"more": true
+},
+{
+"term": "압착",
+"sub": "squeeze",
+"pages": [
+[
+356,
+356,
+398,
+false
+]
+],
+"more": false
+},
+{
+"term": "압축 함수",
+"sub": "compression function",
+"pages": [
+[
+152,
+152,
+194,
+false
+],
+[
+383,
+383,
+425,
+false
+],
+[
+559,
+560,
+601,
+true
+],
+[
+566,
+567,
+608,
+true
+],
+[
+570,
+571,
+612,
+true
+]
+],
+"more": true
+},
+{
+"term": "앨리스와 밥",
+"sub": "Alice and Bob",
+"pages": [
+[
+7,
+9,
+49,
+true
+],
+[
+741,
+741,
+783,
+false
+],
+[
+746,
+746,
+788,
+false
+]
+],
+"more": true
+},
+{
+"term": "양자 내성 암호",
+"sub": "post-quantum cryptography",
+"pages": [
+[
+527,
+527,
+569,
+false
+],
+[
+636,
+636,
+678,
+false
+],
+[
+1573,
+1573,
+1615,
+true
+]
+],
+"more": true
+},
+{
+"term": "양자 컴퓨터",
+"sub": "quantum computer",
+"pages": [
+[
+6,
+6,
+48,
+false
+],
+[
+9,
+9,
+51,
+false
+],
+[
+1555,
+1559,
+1597,
+true
+],
+[
+1561,
+1561,
+1603,
+true
+],
+[
+1566,
+1566,
+1608,
+true
+]
+],
+"more": true
+},
+{
+"term": "양자 키 분배",
+"sub": "quantum key distribution",
+"pages": [
+[
+119,
+119,
+161,
+false
+],
+[
+306,
+306,
+348,
+false
+],
+[
+1995,
+1997,
+2037,
+true
+],
+[
+1999,
+1999,
+2041,
+true
+],
+[
+2001,
+2001,
+2043,
+true
+]
+],
+"more": true
+},
+{
+"term": "에니그마",
+"sub": "Enigma",
+"pages": [
+[
+5,
+5,
+47,
+false
+],
+[
+15,
+15,
+57,
+false
+],
+[
+235,
+247,
+277,
+true
+],
+[
+249,
+249,
+291,
+true
+],
+[
+251,
+251,
+293,
+true
+]
+],
+"more": true
+},
+{
+"term": "에드워즈 곡선",
+"sub": "Edwards curve",
+"pages": [
+[
+864,
+864,
+906,
+false
+],
+[
+888,
+889,
+930,
+true
+],
+[
+895,
+895,
+937,
+true
+],
+[
+905,
+905,
+947,
+true
+],
+[
+921,
+921,
+963,
+false
+],
+[
+1222,
+1222,
+1264,
+false
+]
+],
+"more": false
+},
+{
+"term": "엔트로피",
+"sub": "entropy",
+"pages": [
+[
+23,
+23,
+65,
+false
+],
+[
+50,
+51,
+92,
+false
+],
+[
+105,
+106,
+147,
+true
+],
+[
+108,
+110,
+150,
+true
+],
+[
+118,
+121,
+160,
+true
+]
+],
+"more": true
+},
+{
+"term": "역상 저항",
+"sub": "preimage resistance",
+"pages": [
+[
+4,
+4,
+46,
+false
+],
+[
+113,
+113,
+155,
+false
+],
+[
+559,
+559,
+601,
+true
+],
+[
+561,
+563,
+603,
+true
+],
+[
+569,
+569,
+611,
+true
+]
+],
+"more": true
+},
+{
+"term": "연관 키 공격",
+"sub": "related-key attack",
+"pages": [
+[
+444,
+444,
+486,
+false
+],
+[
+446,
+447,
+488,
+false
+],
+[
+521,
+521,
+563,
+false
+],
+[
+550,
+550,
+592,
+true
+],
+[
+553,
+553,
+595,
+true
+]
+],
+"more": false
+},
+{
+"term": "영지식 증명",
+"sub": "zero-knowledge proof",
+"pages": [
+[
+8,
+8,
+50,
+false
+],
+[
+24,
+24,
+66,
+false
+],
+[
+1207,
+1207,
+1249,
+true
+],
+[
+1209,
+1209,
+1251,
+true
+],
+[
+1211,
+1211,
+1253,
+true
+]
+],
+"more": true
+},
+{
+"term": "오라클",
+"sub": "oracle",
+"pages": [
+[
+118,
+118,
+160,
+false
+],
+[
+133,
+133,
+175,
+true
+],
+[
+143,
+147,
+185,
+true
+],
+[
+150,
+153,
+192,
+true
+],
+[
+281,
+281,
+323,
+false
+]
+],
+"more": true
+},
+{
+"term": "오류 정정 부호",
+"sub": "error-correcting code",
+"pages": [
+[
+329,
+329,
+371,
+false
+],
+[
+337,
+337,
+379,
+false
+],
+[
+1283,
+1283,
+1325,
+false
+],
+[
+1687,
+1688,
+1729,
+true
+]
+],
+"more": false
+},
+{
+"term": "오용 저항 API",
+"sub": "misuse-resistant API",
+"pages": [
+[
+1944,
+1944,
+1986,
+true
+],
+[
+1954,
+1954,
+1996,
+true
+],
+[
+1964,
+1964,
+2006,
+true
+]
+],
+"more": false
+},
+{
+"term": "오일러 정리",
+"sub": "Euler's theorem",
+"pages": [
+[
+27,
+27,
+69,
+true
+],
+[
+35,
+36,
+77,
+true
+],
+[
+52,
+52,
+94,
+true
+],
+[
+64,
+64,
+106,
+false
+],
+[
+78,
+78,
+120,
+false
+]
+],
+"more": true
+},
+{
+"term": "오일러 피 함수",
+"sub": "Euler's totient function",
+"pages": [
+[
+34,
+35,
+76,
+true
+],
+[
+44,
+44,
+86,
+true
+],
+[
+57,
+57,
+99,
+false
+],
+[
+62,
+62,
+104,
+false
+],
+[
+165,
+165,
+207,
+false
+],
+[
+2147,
+2147,
+2189,
+false
+]
+],
+"more": false
+},
+{
+"term": "오프라인 사전 공격",
+"sub": "offline dictionary attack",
+"pages": [
+[
+818,
+818,
+860,
+false
+],
+[
+1098,
+1098,
+1140,
+false
+],
+[
+1109,
+1109,
+1151,
+true
+],
+[
+1111,
+1111,
+1153,
+true
+],
+[
+1116,
+1116,
+1158,
+true
+],
+[
+1126,
+1128,
+1168,
+true
+]
+],
+"more": false
+},
+{
+"term": "완전 동형 암호",
+"sub": "fully homomorphic encryption",
+"pages": [
+[
+1401,
+1401,
+1443,
+true
+],
+[
+1403,
+1403,
+1445,
+true
+],
+[
+1430,
+1430,
+1472,
+false
+],
+[
+1450,
+1450,
+1492,
+false
+]
+],
+"more": true
+},
+{
+"term": "완전 비밀성",
+"sub": "perfect secrecy",
+"pages": [
+[
+19,
+20,
+61,
+false
+],
+[
+22,
+22,
+64,
+false
+],
+[
+285,
+291,
+327,
+true
+],
+[
+298,
+299,
+340,
+true
+],
+[
+306,
+308,
+348,
+true
+]
+],
+"more": true
+},
+{
+"term": "완전 순방향 안전성",
+"sub": "perfect forward secrecy",
+"pages": [
+[
+818,
+818,
+860,
+false
+]
+],
+"more": false
+},
+{
+"term": "외부곱",
+"sub": "external product",
+"pages": [
+[
+1405,
+1405,
+1447,
+true
+],
+[
+1437,
+1438,
+1479,
+false
+],
+[
+1442,
+1444,
+1484,
+false
+]
+],
+"more": true
+},
+{
+"term": "운용 모드",
+"sub": "mode of operation",
+"pages": [
+[
+287,
+287,
+329,
+false
+],
+[
+390,
+390,
+432,
+false
+],
+[
+461,
+463,
+503,
+true
+],
+[
+465,
+465,
+507,
+true
+],
+[
+467,
+467,
+509,
+true
+]
+],
+"more": true
+},
+{
+"term": "원격 증명",
+"sub": "remote attestation",
+"pages": [
+[
+1488,
+1488,
+1530,
+false
+],
+[
+1891,
+1891,
+1933,
+true
+],
+[
+1893,
+1893,
+1935,
+true
+],
+[
+1895,
+1895,
+1937,
+true
+],
+[
+2042,
+2042,
+2084,
+false
+]
+],
+"more": true
+},
+{
+"term": "원시원",
+"sub": "primitive element",
+"pages": [
+[
+83,
+83,
+125,
+true
+],
+[
+87,
+87,
+129,
+true
+],
+[
+470,
+470,
+512,
+false
+],
+[
+2149,
+2149,
+2191,
+false
+]
+],
+"more": false
+},
+{
+"term": "위수",
+"sub": "order",
+"pages": [
+[
+36,
+36,
+78,
+false
+],
+[
+38,
+39,
+80,
+false
+],
+[
+55,
+69,
+97,
+true
+],
+[
+78,
+79,
+120,
+true
+]
+],
+"more": true
+},
+{
+"term": "위협 모델",
+"sub": "threat model",
+"pages": [
+[
+3,
+3,
+45,
+true
+],
+[
+11,
+11,
+53,
+true
+],
+[
+25,
+25,
+67,
+true
+],
+[
+277,
+277,
+319,
+false
+],
+[
+1038,
+1038,
+1080,
+false
+]
+],
+"more": true
+},
+{
+"term": "유사 무작위성",
+"sub": "pseudorandomness",
+"pages": [
+[
+263,
+263,
+305,
+false
+]
+],
+"more": false
+},
+{
+"term": "유일 해독 거리",
+"sub": "unicity distance",
+"pages": [
+[
+18,
+18,
+60,
+false
+],
+[
+171,
+171,
+213,
+false
+],
+[
+285,
+286,
+327,
+true
+],
+[
+291,
+291,
+333,
+true
+],
+[
+293,
+295,
+335,
+true
+]
+],
+"more": true
+},
+{
+"term": "유한체",
+"sub": "finite field",
+"pages": [
+[
+24,
+24,
+66,
+false
+],
+[
+55,
+57,
+97,
+false
+],
+[
+81,
+83,
+123,
+true
+],
+[
+85,
+85,
+127,
+true
+],
+[
+87,
+87,
+129,
+true
+]
+],
+"more": true
+},
+{
+"term": "은닉성",
+"sub": "hiding",
+"pages": [
+[
+1258,
+1258,
+1300,
+false
+],
+[
+1261,
+1261,
+1303,
+false
+]
+],
+"more": false
+},
+{
+"term": "의사난수 생성기",
+"sub": "pseudorandom generator",
+"pages": [
+[
+22,
+22,
+64,
+false
+],
+[
+113,
+113,
+155,
+false
+],
+[
+133,
+133,
+175,
+true
+],
+[
+140,
+141,
+182,
+true
+]
+],
+"more": true
+},
+{
+"term": "의사난수 순열",
+"sub": "pseudorandom permutation",
+"pages": [
+[
+147,
+147,
+189,
+false
+],
+[
+179,
+179,
+221,
+false
+],
+[
+389,
+391,
+431,
+true
+],
+[
+393,
+393,
+435,
+true
+],
+[
+395,
+395,
+437,
+true
+]
+],
+"more": true
+},
+{
+"term": "의사난수 함수",
+"sub": "pseudorandom function",
+"pages": [
+[
+334,
+334,
+376,
+false
+],
+[
+370,
+370,
+412,
+false
+],
+[
+389,
+390,
+431,
+false
+],
+[
+416,
+416,
+458,
+false
+],
+[
+667,
+667,
+709,
+false
+]
+],
+"more": true
+},
+{
+"term": "이데알",
+"sub": "ideal",
+"pages": [
+[
+55,
+55,
+97,
+true
+],
+[
+72,
+73,
+114,
+true
+],
+[
+76,
+77,
+118,
+true
+],
+[
+79,
+79,
+121,
+true
+],
+[
+1593,
+1593,
+1635,
+false
+],
+[
+2148,
+2148,
+2190,
+false
+]
+],
+"more": false
+},
+{
+"term": "이산 푸리에 변환",
+"sub": "discrete Fourier transform",
+"pages": [
+[
+81,
+81,
+123,
+true
+],
+[
+97,
+97,
+139,
+true
+],
+[
+99,
+99,
+141,
+true
+],
+[
+1610,
+1610,
+1652,
+false
+]
+],
+"more": false
+},
+{
+"term": "이산로그 문제",
+"sub": "discrete logarithm problem",
+"pages": [
+[
+55,
+55,
+97,
+false
+],
+[
+66,
+66,
+108,
+false
+],
+[
+811,
+815,
+853,
+true
+],
+[
+817,
+817,
+859,
+true
+],
+[
+819,
+819,
+861,
+true
+]
+],
+"more": true
+},
+{
+"term": "이중 지불",
+"sub": "double spending",
+"pages": [
+[
+78,
+78,
+120,
+false
+],
+[
+1254,
+1254,
+1296,
+false
+],
+[
+1978,
+1978,
+2020,
+true
+]
+],
+"more": false
+},
+{
+"term": "이차잉여",
+"sub": "quadratic residue",
+"pages": [
+[
+38,
+39,
+80,
+true
+],
+[
+49,
+49,
+91,
+true
+],
+[
+62,
+62,
+104,
+false
+],
+[
+65,
+65,
+107,
+false
+]
+],
+"more": true
+},
+{
+"term": "익명 자격증명",
+"sub": "anonymous credential",
+"pages": [
+[
+7,
+7,
+49,
+false
+],
+[
+1058,
+1058,
+1100,
+false
+],
+[
+2019,
+2020,
+2061,
+true
+],
+[
+2036,
+2039,
+2078,
+true
+]
+],
+"more": true
+},
+{
+"term": "익명성",
+"sub": "anonymity",
+"pages": [
+[
+7,
+8,
+49,
+false
+],
+[
+734,
+734,
+776,
+false
+],
+[
+1025,
+1025,
+1067,
+false
+],
+[
+2021,
+2021,
+2063,
+true
+],
+[
+2038,
+2038,
+2080,
+true
+],
+[
+2137,
+2137,
+2179,
+false
+]
+],
+"more": false
+},
+{
+"term": "인증",
+"sub": "authentication",
+"pages": [
+[
+3,
+3,
+45,
+true
+],
+[
+6,
+7,
+48,
+true
+],
+[
+11,
+11,
+53,
+true
+],
+[
+51,
+51,
+93,
+false
+],
+[
+95,
+95,
+137,
+false
+]
+],
+"more": true
+},
+{
+"term": "인증 경로",
+"sub": "authentication path",
+"pages": [
+[
+573,
+573,
+615,
+false
+],
+[
+985,
+985,
+1027,
+false
+],
+[
+1661,
+1661,
+1703,
+true
+],
+[
+1671,
+1671,
+1713,
+true
+],
+[
+1675,
+1676,
+1717,
+true
+]
+],
+"more": true
+},
+{
+"term": "인증 기관",
+"sub": "certificate authority",
+"pages": [
+[
+11,
+11,
+53,
+false
+],
+[
+751,
+751,
+793,
+false
+],
+[
+985,
+986,
+1027,
+true
+]
+],
+"more": true
+},
+{
+"term": "인증 암호",
+"sub": "authenticated encryption",
+"pages": [
+[
+7,
+7,
+49,
+false
+],
+[
+461,
+461,
+503,
+false
+],
+[
+485,
+487,
+527,
+true
+],
+[
+489,
+489,
+531,
+true
+],
+[
+491,
+491,
+533,
+true
+]
+],
+"more": true
+},
+{
+"term": "인증 키 교환",
+"sub": "authenticated key exchange",
+"pages": [
+[
+1109,
+1110,
+1151,
+false
+],
+[
+1119,
+1119,
+1161,
+false
+],
+[
+2103,
+2103,
+2145,
+false
+]
+],
+"more": false
+},
+{
+"term": "인증서",
+"sub": "certificate",
+"pages": [
+[
+22,
+23,
+64,
+false
+],
+[
+51,
+51,
+93,
+false
+],
+[
+985,
+987,
+1027,
+true
+],
+[
+989,
+993,
+1031,
+true
+],
+[
+995,
+995,
+1037,
+true
+]
+],
+"more": true
+},
+{
+"term": "인증서 투명성",
+"sub": "Certificate Transparency",
+"pages": [
+[
+573,
+573,
+615,
+false
+],
+[
+985,
+985,
+1027,
+true
+],
+[
+989,
+989,
+1031,
+true
+],
+[
+999,
+999,
+1041,
+true
+],
+[
+1057,
+1057,
+1099,
+false
+]
+],
+"more": true
+},
+{
+"term": "인증서 폐지",
+"sub": "certificate revocation",
+"pages": [
+[
+998,
+998,
+1040,
+true
+],
+[
+1889,
+1889,
+1931,
+false
+]
+],
+"more": false
+},
+{
+"term": "일방향 함수",
+"sub": "one-way function",
+"pages": [
+[
+133,
+133,
+175,
+true
+],
+[
+136,
+141,
+178,
+true
+],
+[
+155,
+156,
+197,
+true
+],
+[
+366,
+366,
+408,
+false
+],
+[
+395,
+395,
+437,
+false
+]
+],
+"more": true
+},
+{
+"term": "일치지수",
+"sub": "index of coincidence",
+"pages": [
+[
+185,
+185,
+227,
+true
+],
+[
+187,
+189,
+229,
+true
+],
+[
+191,
+195,
+233,
+true
+],
+[
+208,
+208,
+250,
+false
+],
+[
+2150,
+2150,
+2192,
+false
+]
+],
+"more": true
+},
+{
+"term": "일회용 서명",
+"sub": "one-time signature",
+"pages": [
+[
+1533,
+1533,
+1575,
+false
+],
+[
+1661,
+1665,
+1703,
+true
+],
+[
+1671,
+1671,
+1713,
+true
+],
+[
+1677,
+1677,
+1719,
+true
+],
+[
+1683,
+1683,
+1725,
+true
+]
+],
+"more": false
+},
+{
+"term": "일회용 패드",
+"sub": "one-time pad",
+"pages": [
+[
+3,
+3,
+45,
+true
+],
+[
+5,
+5,
+47,
+true
+],
+[
+13,
+13,
+55,
+true
+],
+[
+57,
+58,
+99,
+false
+],
+[
+78,
+78,
+120,
+false
+]
+],
+"more": true
+},
+{
+"term": "임계 서명",
+"sub": "threshold signature",
+"pages": [
+[
+1222,
+1222,
+1264,
+false
+],
+[
+1356,
+1359,
+1398,
+true
+],
+[
+1361,
+1362,
+1403,
+true
+],
+[
+1378,
+1378,
+1420,
+true
+],
+[
+1915,
+1915,
+1957,
+false
+]
+],
+"more": true
+},
+{
+"term": "임계 암호",
+"sub": "threshold cryptography",
+"pages": [
+[
+925,
+925,
+967,
+false
+],
+[
+1355,
+1359,
+1397,
+true
+],
+[
+1361,
+1361,
+1403,
+true
+],
+[
+1363,
+1363,
+1405,
+true
+],
+[
+1403,
+1403,
+1445,
+false
+]
+],
+"more": true
+},
+{
+"term": "임베딩 차수",
+"sub": "embedding degree",
+"pages": [
+[
+880,
+880,
+922,
+false
+],
+[
+882,
+882,
+924,
+false
+],
+[
+931,
+931,
+973,
+true
+],
+[
+934,
+935,
+976,
+true
+],
+[
+952,
+952,
+994,
+true
+]
+],
+"more": true
+}
+]
+},
+{
+"head": "ㅈ",
+"entries": [
+{
+"term": "자기준동형",
+"sub": "endomorphism",
+"pages": [
+[
+1979,
+1979,
+2021,
+false
+]
+],
+"more": false
+},
+{
+"term": "자체 서명 인증서",
+"sub": "self-signed certificate",
+"pages": [
+[
+1030,
+1030,
+1072,
+false
+]
+],
+"more": false
+},
+{
+"term": "자코비안 좌표",
+"sub": "Jacobian coordinates",
+"pages": [
+[
+2151,
+2151,
+2193,
+false
+]
+],
+"more": false
+},
+{
+"term": "작업 증명",
+"sub": "proof of work",
+"pages": [
+[
+560,
+560,
+602,
+false
+],
+[
+563,
+563,
+605,
+false
+],
+[
+1971,
+1973,
+2013,
+true
+],
+[
+1990,
+1990,
+2032,
+true
+]
+],
+"more": true
+},
+{
+"term": "잡음",
+"sub": "noise / error",
+"pages": [
+[
+6,
+6,
+48,
+false
+],
+[
+109,
+109,
+151,
+false
+],
+[
+1383,
+1383,
+1425,
+true
+],
+[
+1390,
+1392,
+1432,
+true
+],
+[
+1394,
+1395,
+1436,
+true
+]
+],
+"more": true
+},
+{
+"term": "잡음 홍수",
+"sub": "noise flooding / smudging",
+"pages": [
+[
+1467,
+1469,
+1509,
+true
+],
+[
+1477,
+1479,
+1519,
+true
+],
+[
+1492,
+1492,
+1534,
+true
+],
+[
+2126,
+2126,
+2168,
+false
+],
+[
+2135,
+2135,
+2177,
+false
+]
+],
+"more": true
+},
+{
+"term": "재선형화",
+"sub": "relinearization",
+"pages": [
+[
+1383,
+1384,
+1425,
+true
+],
+[
+1392,
+1392,
+1434,
+true
+],
+[
+1394,
+1394,
+1436,
+true
+],
+[
+1409,
+1409,
+1451,
+false
+],
+[
+1414,
+1414,
+1456,
+false
+]
+],
+"more": true
+},
+{
+"term": "재스케일링",
+"sub": "rescaling",
+"pages": [
+[
+1405,
+1405,
+1447,
+true
+],
+[
+1410,
+1410,
+1452,
+false
+],
+[
+1415,
+1415,
+1457,
+false
+],
+[
+2126,
+2126,
+2168,
+false
+],
+[
+2144,
+2144,
+2186,
+false
+]
+],
+"more": false
+},
+{
+"term": "재암호화 검사",
+"sub": "re-encryption check",
+"pages": [
+[
+1550,
+1550,
+1592,
+false
+],
+[
+1625,
+1626,
+1667,
+true
+],
+[
+1632,
+1632,
+1674,
+true
+],
+[
+1707,
+1707,
+1749,
+false
+],
+[
+2152,
+2152,
+2194,
+false
+]
+],
+"more": false
+},
+{
+"term": "저장 데이터 암호화",
+"sub": "encryption at rest",
+"pages": [
+[
+1157,
+1159,
+1199,
+true
+],
+[
+1161,
+1161,
+1203,
+true
+],
+[
+1163,
+1163,
+1205,
+true
+],
+[
+1868,
+1868,
+1910,
+false
+]
+],
+"more": true
+},
+{
+"term": "적분 공격",
+"sub": "integral attack",
+"pages": [
+[
+534,
+534,
+576,
+true
+],
+[
+547,
+548,
+589,
+true
+],
+[
+550,
+550,
+592,
+true
+],
+[
+553,
+553,
+595,
+true
+]
+],
+"more": false
+},
+{
+"term": "전송 계층 보안",
+"sub": "Transport Layer Security",
+"pages": [
+[
+5,
+5,
+47,
+false
+],
+[
+7,
+7,
+49,
+false
+],
+[
+1009,
+1017,
+1051,
+true
+],
+[
+1019,
+1023,
+1061,
+true
+],
+[
+1025,
+1027,
+1067,
+true
+]
+],
+"more": true
+},
+{
+"term": "전수 조사",
+"sub": "brute force / exhaustive search",
+"pages": [
+[
+3,
+3,
+45,
+true
+],
+[
+5,
+5,
+47,
+true
+],
+[
+12,
+12,
+54,
+true
+],
+[
+76,
+76,
+118,
+false
+],
+[
+106,
+106,
+148,
+false
+]
+],
+"more": true
+},
+{
+"term": "전자서명 알고리즘",
+"sub": "Digital Signature Algorithm",
+"pages": [
+[
+6,
+6,
+48,
+false
+],
+[
+12,
+12,
+54,
+false
+],
+[
+910,
+910,
+952,
+true
+],
+[
+912,
+912,
+954,
+true
+],
+[
+914,
+914,
+956,
+true
+]
+],
+"more": true
+},
+{
+"term": "전치 암호",
+"sub": "transposition cipher",
+"pages": [
+[
+5,
+5,
+47,
+false
+],
+[
+166,
+166,
+208,
+false
+],
+[
+207,
+209,
+249,
+true
+],
+[
+211,
+211,
+253,
+true
+],
+[
+213,
+213,
+255,
+true
+]
+],
+"more": true
+},
+{
+"term": "정규 부분군",
+"sub": "normal subgroup",
+"pages": [
+[
+65,
+65,
+107,
+true
+],
+[
+2148,
+2148,
+2190,
+false
+]
+],
+"more": false
+},
+{
+"term": "정보이론적 안전성",
+"sub": "information-theoretic security",
+"pages": [
+[
+3,
+3,
+45,
+false
+],
+[
+25,
+25,
+67,
+false
+],
+[
+286,
+286,
+328,
+true
+],
+[
+305,
+306,
+347,
+true
+]
+],
+"more": true
+},
+{
+"term": "정적 분석",
+"sub": "static analysis",
+"pages": [
+[
+1755,
+1755,
+1797,
+false
+],
+[
+1964,
+1964,
+2006,
+false
+]
+],
+"more": false
+},
+{
+"term": "정준 임베딩",
+"sub": "canonical embedding",
+"pages": [
+[
+1409,
+1411,
+1451,
+true
+],
+[
+1433,
+1433,
+1475,
+true
+]
+],
+"more": false
+},
+{
+"term": "제로화",
+"sub": "zeroization",
+"pages": [
+[
+379,
+379,
+421,
+false
+],
+[
+410,
+410,
+452,
+false
+]
+],
+"more": false
+},
+{
+"term": "존재적 위조",
+"sub": "existential forgery",
+"pages": [
+[
+667,
+667,
+709,
+false
+],
+[
+771,
+771,
+813,
+false
+],
+[
+777,
+777,
+819,
+false
+],
+[
+908,
+909,
+950,
+true
+]
+],
+"more": false
+},
+{
+"term": "주기",
+"sub": "period",
+"pages": [
+[
+120,
+120,
+162,
+false
+],
+[
+179,
+179,
+221,
+false
+],
+[
+313,
+313,
+355,
+true
+],
+[
+315,
+315,
+357,
+true
+],
+[
+317,
+318,
+359,
+true
+]
+],
+"more": true
+},
+{
+"term": "준동형사상",
+"sub": "homomorphism",
+"pages": [
+[
+55,
+55,
+97,
+true
+],
+[
+65,
+65,
+107,
+true
+],
+[
+69,
+69,
+111,
+true
+],
+[
+1383,
+1383,
+1425,
+false
+],
+[
+1731,
+1731,
+1773,
+false
+]
+],
+"more": true
+},
+{
+"term": "중간 일치 공격",
+"sub": "meet-in-the-middle attack",
+"pages": [
+[
+163,
+163,
+205,
+false
+],
+[
+413,
+414,
+455,
+true
+],
+[
+422,
+423,
+464,
+true
+],
+[
+431,
+432,
+473,
+true
+],
+[
+435,
+435,
+477,
+true
+]
+],
+"more": false
+},
+{
+"term": "중간자 공격",
+"sub": "man-in-the-middle attack",
+"pages": [
+[
+255,
+255,
+297,
+false
+],
+[
+750,
+750,
+792,
+true
+],
+[
+759,
+759,
+801,
+true
+],
+[
+811,
+812,
+853,
+false
+]
+],
+"more": true
+},
+{
+"term": "중국인의 나머지 정리",
+"sub": "Chinese remainder theorem",
+"pages": [
+[
+27,
+27,
+69,
+true
+],
+[
+36,
+36,
+78,
+true
+],
+[
+43,
+43,
+85,
+true
+],
+[
+56,
+56,
+98,
+false
+],
+[
+66,
+66,
+108,
+false
+]
+],
+"more": true
+},
+{
+"term": "증명 가능 안전성",
+"sub": "provable security",
+"pages": [
+[
+133,
+133,
+175,
+true
+],
+[
+135,
+135,
+177,
+true
+],
+[
+137,
+137,
+179,
+true
+],
+[
+510,
+510,
+552,
+false
+]
+],
+"more": true
+},
+{
+"term": "증명자",
+"sub": "prover",
+"pages": [
+[
+8,
+8,
+50,
+false
+],
+[
+910,
+911,
+952,
+false
+],
+[
+1208,
+1214,
+1250,
+true
+],
+[
+1216,
+1216,
+1258,
+true
+],
+[
+1219,
+1222,
+1261,
+true
+]
+],
+"more": true
+},
+{
+"term": "증인",
+"sub": "witness",
+"pages": [
+[
+39,
+41,
+81,
+false
+],
+[
+385,
+385,
+427,
+false
+],
+[
+1208,
+1209,
+1250,
+true
+],
+[
+1211,
+1212,
+1253,
+true
+],
+[
+1214,
+1214,
+1256,
+true
+]
+],
+"more": true
+},
+{
+"term": "지문",
+"sub": "fingerprint",
+"pages": [
+[
+4,
+4,
+46,
+false
+],
+[
+252,
+252,
+294,
+false
+],
+[
+559,
+560,
+601,
+true
+]
+],
+"more": true
+},
+{
+"term": "지수 계산법",
+"sub": "index calculus",
+"pages": [
+[
+14,
+14,
+56,
+false
+],
+[
+66,
+66,
+108,
+false
+],
+[
+835,
+836,
+877,
+true
+],
+[
+845,
+846,
+887,
+true
+],
+[
+849,
+850,
+891,
+true
+]
+],
+"more": true
+},
+{
+"term": "지식 증명",
+"sub": "proof of knowledge",
+"pages": [
+[
+8,
+8,
+50,
+false
+],
+[
+24,
+24,
+66,
+false
+],
+[
+1207,
+1207,
+1249,
+true
+],
+[
+1209,
+1209,
+1251,
+true
+],
+[
+1211,
+1215,
+1253,
+true
+]
+],
+"more": true
+},
+{
+"term": "지연 시간",
+"sub": "latency",
+"pages": [
+[
+468,
+468,
+510,
+false
+],
+[
+523,
+523,
+565,
+false
+],
+[
+1171,
+1171,
+1213,
+false
+],
+[
+1460,
+1460,
+1502,
+false
+],
+[
+1884,
+1884,
+1926,
+false
+],
+[
+2072,
+2072,
+2114,
+false
+]
+],
+"more": false
+},
+{
+"term": "집계 서명",
+"sub": "aggregate signature",
+"pages": [
+[
+938,
+938,
+980,
+true
+],
+[
+952,
+952,
+994,
+true
+]
+],
+"more": false
+}
+]
+},
+{
+"head": "ㅊ",
+"entries": [
+{
+"term": "차분 분석",
+"sub": "differential cryptanalysis",
+"pages": [
+[
+533,
+533,
+575,
+true
+],
+[
+537,
+537,
+579,
+true
+],
+[
+539,
+539,
+581,
+true
+],
+[
+958,
+958,
+1000,
+false
+],
+[
+2062,
+2062,
+2104,
+false
+]
+],
+"more": true
+},
+{
+"term": "차분 프라이버시",
+"sub": "differential privacy",
+"pages": [
+[
+1352,
+1352,
+1394,
+false
+],
+[
+1519,
+1520,
+1561,
+false
+],
+[
+2019,
+2022,
+2061,
+true
+],
+[
+2025,
+2025,
+2067,
+true
+],
+[
+2027,
+2028,
+2069,
+true
+]
+],
+"more": true
+},
+{
+"term": "차원",
+"sub": "dimension",
+"pages": [
+[
+12,
+12,
+54,
+false
+],
+[
+82,
+82,
+124,
+false
+],
+[
+1579,
+1580,
+1621,
+true
+],
+[
+1582,
+1585,
+1624,
+true
+],
+[
+1588,
+1588,
+1630,
+true
+]
+],
+"more": true
+},
+{
+"term": "채널 바인딩",
+"sub": "channel binding",
+"pages": [
+[
+1075,
+1075,
+1117,
+false
+],
+[
+1088,
+1088,
+1130,
+false
+],
+[
+1128,
+1128,
+1170,
+true
+]
+],
+"more": false
+},
+{
+"term": "체",
+"sub": "field",
+"pages": [
+[
+4,
+5,
+46,
+false
+],
+[
+7,
+11,
+49,
+false
+],
+[
+55,
+59,
+97,
+true
+],
+[
+61,
+61,
+103,
+true
+],
+[
+63,
+73,
+105,
+true
+]
+],
+"more": true
+},
+{
+"term": "체인 검증",
+"sub": "chain validation",
+"pages": [
+[
+991,
+991,
+1033,
+true
+],
+[
+1289,
+1289,
+1331,
+false
+],
+[
+1306,
+1306,
+1348,
+false
+],
+[
+1949,
+1949,
+1991,
+false
+]
+],
+"more": false
+},
+{
+"term": "초특이 곡선",
+"sub": "supersingular curve",
+"pages": [
+[
+933,
+933,
+975,
+false
+],
+[
+1548,
+1548,
+1590,
+false
+],
+[
+1711,
+1714,
+1753,
+true
+],
+[
+1717,
+1717,
+1759,
+true
+]
+],
+"more": false
+},
+{
+"term": "최근접 벡터 문제",
+"sub": "closest vector problem",
+"pages": [
+[
+1579,
+1579,
+1621,
+true
+],
+[
+1582,
+1582,
+1624,
+true
+]
+],
+"more": false
+},
+{
+"term": "최단 벡터 문제",
+"sub": "shortest vector problem",
+"pages": [
+[
+1391,
+1391,
+1433,
+false
+],
+[
+1579,
+1579,
+1621,
+true
+],
+[
+1582,
+1582,
+1624,
+true
+],
+[
+2152,
+2152,
+2194,
+false
+]
+],
+"more": false
+},
+{
+"term": "최소 엔트로피",
+"sub": "min-entropy",
+"pages": [
+[
+105,
+105,
+147,
+true
+],
+[
+108,
+109,
+150,
+true
+],
+[
+118,
+118,
+160,
+true
+],
+[
+692,
+692,
+734,
+false
+],
+[
+694,
+694,
+736,
+false
+]
+],
+"more": true
+},
+{
+"term": "추출-확장",
+"sub": "extract-then-expand",
+"pages": [
+[
+691,
+691,
+733,
+true
+],
+[
+710,
+710,
+752,
+true
+],
+[
+2195,
+2195,
+2237,
+false
+]
+],
+"more": false
+},
+{
+"term": "추측 공격",
+"sub": "guessing attack",
+"pages": [
+[
+110,
+110,
+152,
+false
+],
+[
+667,
+667,
+709,
+false
+],
+[
+713,
+714,
+755,
+false
+],
+[
+716,
+716,
+758,
+false
+],
+[
+734,
+734,
+776,
+false
+]
+],
+"more": false
+},
+{
+"term": "충돌",
+"sub": "collision",
+"pages": [
+[
+4,
+4,
+46,
+false
+],
+[
+8,
+8,
+50,
+false
+],
+[
+559,
+574,
+601,
+true
+],
+[
+576,
+576,
+618,
+true
+],
+[
+579,
+579,
+621,
+true
+]
+],
+"more": true
+},
+{
+"term": "충돌 저항",
+"sub": "collision resistance",
+"pages": [
+[
+4,
+4,
+46,
+false
+],
+[
+112,
+113,
+154,
+false
+],
+[
+559,
+563,
+601,
+true
+],
+[
+566,
+568,
+608,
+true
+],
+[
+572,
+572,
+614,
+true
+]
+],
+"more": true
+},
+{
+"term": "측정",
+"sub": "measurement",
+"pages": [
+[
+11,
+11,
+53,
+false
+],
+[
+53,
+53,
+95,
+false
+],
+[
+1891,
+1893,
+1933,
+true
+],
+[
+1895,
+1897,
+1937,
+true
+],
+[
+1899,
+1899,
+1941,
+true
+]
+],
+"more": true
+},
+{
+"term": "치환 암호",
+"sub": "substitution cipher",
+"pages": [
+[
+5,
+5,
+47,
+false
+],
+[
+18,
+18,
+60,
+false
+],
+[
+161,
+163,
+203,
+true
+],
+[
+165,
+165,
+207,
+true
+],
+[
+167,
+167,
+209,
+true
+]
+],
+"more": true
+},
+{
+"term": "치환–순열 네트워크",
+"sub": "substitution–permutation network",
+"pages": [
+[
+219,
+219,
+261,
+false
+],
+[
+296,
+296,
+338,
+false
+],
+[
+438,
+438,
+480,
+false
+]
+],
+"more": false
+}
+]
+},
+{
+"head": "ㅋ",
+"entries": [
+{
+"term": "카마이클 함수",
+"sub": "Carmichael function",
+"pages": [
+[
+761,
+761,
+803,
+false
+],
+[
+763,
+763,
+805,
+false
+],
+[
+768,
+768,
+810,
+false
+],
+[
+2147,
+2147,
+2189,
+false
+]
+],
+"more": false
+},
+{
+"term": "카시스키 검사",
+"sub": "Kasiski examination",
+"pages": [
+[
+185,
+185,
+227,
+true
+],
+[
+188,
+191,
+230,
+true
+],
+[
+197,
+197,
+239,
+true
+],
+[
+205,
+205,
+247,
+true
+]
+],
+"more": false
+},
+{
+"term": "캐시 타이밍 공격",
+"sub": "cache-timing attack",
+"pages": [
+[
+88,
+88,
+130,
+false
+],
+[
+334,
+334,
+376,
+false
+],
+[
+361,
+362,
+403,
+false
+],
+[
+434,
+434,
+476,
+false
+],
+[
+447,
+447,
+489,
+false
+]
+],
+"more": true
+},
+{
+"term": "커밋먼트",
+"sub": "commitment",
+"pages": [
+[
+560,
+560,
+602,
+false
+],
+[
+569,
+569,
+611,
+false
+],
+[
+572,
+572,
+614,
+false
+],
+[
+610,
+610,
+652,
+false
+],
+[
+933,
+933,
+975,
+false
+]
+],
+"more": true
+},
+{
+"term": "커크호프스 원리",
+"sub": "Kerckhoffs's principle",
+"pages": [
+[
+3,
+3,
+45,
+true
+],
+[
+11,
+11,
+53,
+true
+],
+[
+13,
+13,
+55,
+true
+],
+[
+163,
+163,
+205,
+false
+],
+[
+187,
+187,
+229,
+false
+]
+],
+"more": true
+},
+{
+"term": "케착-f 순열",
+"sub": "Keccak-f",
+"pages": [
+[
+613,
+613,
+655,
+true
+],
+[
+615,
+615,
+657,
+true
+],
+[
+617,
+619,
+659,
+true
+],
+[
+2153,
+2153,
+2195,
+false
+],
+[
+2163,
+2163,
+2205,
+false
+]
+],
+"more": true
+},
+{
+"term": "코드 서명",
+"sub": "code signing",
+"pages": [
+[
+787,
+787,
+829,
+false
+],
+[
+908,
+909,
+950,
+false
+],
+[
+986,
+986,
+1028,
+true
+],
+[
+1004,
+1004,
+1046,
+true
+]
+],
+"more": true
+},
+{
+"term": "콜로서스",
+"sub": "Colossus",
+"pages": [
+[
+259,
+267,
+301,
+true
+],
+[
+269,
+269,
+311,
+true
+],
+[
+271,
+271,
+313,
+true
+],
+[
+2192,
+2192,
+2234,
+false
+]
+],
+"more": true
+},
+{
+"term": "큐비트",
+"sub": "qubit",
+"pages": [
+[
+782,
+782,
+824,
+false
+],
+[
+880,
+880,
+922,
+false
+],
+[
+1555,
+1561,
+1597,
+true
+],
+[
+1566,
+1566,
+1608,
+true
+],
+[
+1569,
+1572,
+1611,
+true
+]
+],
+"more": true
+},
+{
+"term": "키",
+"sub": "key",
+"pages": [
+[
+3,
+12,
+45,
+true
+],
+[
+14,
+16,
+56,
+true
+],
+[
+18,
+25,
+60,
+true
+],
+[
+27,
+27,
+69,
+false
+],
+[
+29,
+30,
+71,
+false
+]
+],
+"more": true
+},
+{
+"term": "키 관리",
+"sub": "key management",
+"pages": [
+[
+4,
+4,
+46,
+false
+],
+[
+23,
+25,
+65,
+false
+],
+[
+1867,
+1869,
+1909,
+true
+],
+[
+1871,
+1873,
+1913,
+true
+],
+[
+1875,
+1875,
+1917,
+true
+]
+],
+"more": true
+},
+{
+"term": "키 관리 서비스",
+"sub": "key management service",
+"pages": [
+[
+1165,
+1165,
+1207,
+false
+],
+[
+1519,
+1519,
+1561,
+false
+],
+[
+1883,
+1883,
+1925,
+true
+],
+[
+1916,
+1916,
+1958,
+false
+]
+],
+"more": false
+},
+{
+"term": "키 교환",
+"sub": "key exchange",
+"pages": [
+[
+7,
+7,
+49,
+false
+],
+[
+9,
+9,
+51,
+false
+],
+[
+755,
+755,
+797,
+true
+],
+[
+760,
+760,
+802,
+true
+]
+],
+"more": true
+},
+{
+"term": "키 노출",
+"sub": "key compromise",
+"pages": [
+[
+676,
+676,
+718,
+false
+],
+[
+1219,
+1219,
+1261,
+false
+],
+[
+1228,
+1228,
+1270,
+false
+],
+[
+1873,
+1873,
+1915,
+true
+]
+],
+"more": false
+},
+{
+"term": "키 래핑",
+"sub": "key wrapping",
+"pages": [
+[
+1757,
+1757,
+1799,
+false
+],
+[
+2199,
+2199,
+2241,
+false
+]
+],
+"more": false
+},
+{
+"term": "키 복구 공격",
+"sub": "key-recovery attack",
+"pages": [
+[
+370,
+370,
+412,
+false
+],
+[
+514,
+514,
+556,
+false
+],
+[
+534,
+534,
+576,
+true
+],
+[
+538,
+538,
+580,
+true
+]
+],
+"more": true
+},
+{
+"term": "키 분리",
+"sub": "key separation",
+"pages": [
+[
+670,
+670,
+712,
+false
+],
+[
+672,
+672,
+714,
+false
+],
+[
+691,
+691,
+733,
+true
+],
+[
+696,
+697,
+738,
+true
+],
+[
+703,
+704,
+745,
+true
+]
+],
+"more": true
+},
+{
+"term": "키 순환",
+"sub": "key rotation",
+"pages": [
+[
+1080,
+1080,
+1122,
+false
+],
+[
+1487,
+1487,
+1529,
+false
+],
+[
+1867,
+1867,
+1909,
+true
+],
+[
+1873,
+1873,
+1915,
+true
+],
+[
+1876,
+1877,
+1918,
+true
+]
+],
+"more": true
+},
+{
+"term": "키 스위칭",
+"sub": "key switching",
+"pages": [
+[
+1409,
+1410,
+1451,
+true
+],
+[
+1414,
+1420,
+1456,
+true
+],
+[
+1423,
+1426,
+1465,
+true
+],
+[
+1433,
+1433,
+1475,
+true
+]
+],
+"more": false
+},
+{
+"term": "키 스케줄",
+"sub": "key schedule",
+"pages": [
+[
+303,
+303,
+345,
+false
+],
+[
+339,
+339,
+381,
+false
+],
+[
+389,
+389,
+431,
+true
+],
+[
+391,
+391,
+433,
+true
+],
+[
+393,
+393,
+435,
+true
+]
+],
+"more": true
+},
+{
+"term": "키 암호화 키",
+"sub": "key encryption key",
+"pages": [
+[
+1165,
+1165,
+1207,
+true
+],
+[
+1757,
+1757,
+1799,
+false
+],
+[
+1833,
+1833,
+1875,
+false
+],
+[
+1868,
+1868,
+1910,
+false
+],
+[
+1873,
+1873,
+1915,
+false
+],
+[
+1963,
+1963,
+2005,
+false
+]
+],
+"more": false
+},
+{
+"term": "키 유도 함수",
+"sub": "key derivation function",
+"pages": [
+[
+691,
+693,
+733,
+true
+],
+[
+695,
+695,
+737,
+true
+],
+[
+697,
+697,
+739,
+true
+],
+[
+748,
+748,
+790,
+false
+],
+[
+814,
+814,
+856,
+false
+]
+],
+"more": true
+},
+{
+"term": "키 재설정",
+"sub": "rekeying",
+"pages": [
+[
+510,
+510,
+552,
+false
+]
+],
+"more": false
+},
+{
+"term": "키 캡슐화 메커니즘",
+"sub": "key encapsulation mechanism",
+"pages": [
+[
+1607,
+1608,
+1649,
+true
+]
+],
+"more": false
+},
+{
+"term": "키 확인",
+"sub": "key confirmation",
+"pages": [
+[
+78,
+78,
+120,
+false
+],
+[
+818,
+818,
+860,
+false
+],
+[
+1113,
+1113,
+1155,
+true
+],
+[
+1115,
+1116,
+1157,
+true
+],
+[
+1123,
+1123,
+1165,
+true
+]
+],
+"more": true
+},
+{
+"term": "키 확장",
+"sub": "key expansion",
+"pages": [
+[
+437,
+438,
+479,
+true
+],
+[
+443,
+444,
+485,
+true
+],
+[
+448,
+449,
+490,
+true
+],
+[
+636,
+636,
+678,
+false
+],
+[
+702,
+702,
+744,
+false
+]
+],
+"more": true
+},
+{
+"term": "키스트림",
+"sub": "keystream",
+"pages": [
+[
+7,
+7,
+49,
+false
+],
+[
+22,
+22,
+64,
+false
+],
+[
+313,
+315,
+355,
+true
+],
+[
+320,
+320,
+362,
+true
+],
+[
+324,
+324,
+366,
+true
+]
+],
+"more": true
+}
+]
+},
+{
+"head": "ㅌ",
+"entries": [
+{
+"term": "타원곡선",
+"sub": "elliptic curve",
+"pages": [
+[
+5,
+5,
+47,
+false
+],
+[
+14,
+14,
+56,
+false
+],
+[
+859,
+861,
+901,
+true
+],
+[
+863,
+869,
+905,
+true
+],
+[
+871,
+871,
+913,
+true
+]
+],
+"more": true
+},
+{
+"term": "타원곡선 디지털 서명 알고리즘",
+"sub": "ECDSA",
+"pages": [
+[
+6,
+6,
+48,
+false
+],
+[
+23,
+23,
+65,
+false
+],
+[
+907,
+907,
+949,
+true
+],
+[
+909,
+910,
+951,
+true
+],
+[
+912,
+916,
+954,
+true
+]
+],
+"more": true
+},
+{
+"term": "타원곡선 디피–헬먼",
+"sub": "ECDH",
+"pages": [
+[
+749,
+749,
+791,
+false
+],
+[
+813,
+813,
+855,
+false
+]
+],
+"more": false
+},
+{
+"term": "타원곡선 이산로그 문제",
+"sub": "ECDLP",
+"pages": [
+[
+859,
+859,
+901,
+true
+],
+[
+878,
+878,
+920,
+true
+]
+],
+"more": false
+},
+{
+"term": "타이밍 공격",
+"sub": "timing attack",
+"pages": [
+[
+24,
+24,
+66,
+false
+],
+[
+35,
+35,
+77,
+false
+],
+[
+955,
+955,
+997,
+true
+],
+[
+957,
+959,
+999,
+true
+]
+],
+"more": true
+},
+{
+"term": "타임락 퍼즐",
+"sub": "time-lock puzzle",
+"pages": [
+[
+2069,
+2072,
+2111,
+true
+],
+[
+2074,
+2074,
+2116,
+true
+],
+[
+2093,
+2093,
+2135,
+true
+]
+],
+"more": false
+},
+{
+"term": "태그",
+"sub": "tag",
+"pages": [
+[
+7,
+7,
+49,
+false
+],
+[
+95,
+96,
+137,
+false
+],
+[
+665,
+675,
+707,
+true
+],
+[
+677,
+677,
+719,
+true
+],
+[
+679,
+679,
+721,
+true
+]
+],
+"more": true
+},
+{
+"term": "테스트 다항식",
+"sub": "test polynomial",
+"pages": [
+[
+1401,
+1402,
+1443,
+true
+],
+[
+1406,
+1406,
+1448,
+true
+],
+[
+1437,
+1437,
+1479,
+false
+],
+[
+1439,
+1439,
+1481,
+false
+]
+],
+"more": true
+},
+{
+"term": "테스트 벡터",
+"sub": "test vector",
+"pages": [
+[
+24,
+24,
+66,
+false
+],
+[
+49,
+49,
+91,
+false
+],
+[
+1919,
+1923,
+1961,
+true
+],
+[
+1925,
+1925,
+1967,
+true
+],
+[
+1927,
+1927,
+1969,
+true
+]
+],
+"more": true
+},
+{
+"term": "토큰",
+"sub": "token",
+"pages": [
+[
+117,
+117,
+159,
+false
+],
+[
+316,
+316,
+358,
+false
+],
+[
+1183,
+1185,
+1225,
+true
+],
+[
+1187,
+1193,
+1229,
+true
+],
+[
+1195,
+1195,
+1237,
+true
+]
+],
+"more": true
+},
+{
+"term": "통계적 거리",
+"sub": "statistical distance",
+"pages": [
+[
+105,
+105,
+147,
+true
+],
+[
+114,
+117,
+156,
+true
+],
+[
+126,
+126,
+168,
+true
+],
+[
+140,
+140,
+182,
+false
+],
+[
+149,
+149,
+191,
+false
+]
+],
+"more": true
+},
+{
+"term": "투명성 로그",
+"sub": "transparency log",
+"pages": [
+[
+989,
+989,
+1031,
+false
+],
+[
+999,
+999,
+1041,
+false
+],
+[
+2069,
+2070,
+2111,
+true
+],
+[
+2084,
+2084,
+2126,
+true
+],
+[
+2091,
+2093,
+2133,
+true
+]
+],
+"more": true
+},
+{
+"term": "트랩도어 함수",
+"sub": "trapdoor function",
+"pages": [
+[
+133,
+133,
+175,
+false
+]
+],
+"more": false
+},
+{
+"term": "트리 기반 그룹 키",
+"sub": "TreeKEM",
+"pages": [
+[
+1133,
+1135,
+1175,
+true
+],
+[
+1137,
+1137,
+1179,
+true
+],
+[
+1139,
+1143,
+1181,
+true
+]
+],
+"more": true
+},
+{
+"term": "트리 해싱",
+"sub": "tree hashing",
+"pages": [
+[
+570,
+570,
+612,
+false
+],
+[
+584,
+584,
+626,
+false
+]
+],
+"more": false
+},
+{
+"term": "특이 곡선",
+"sub": "singular curve",
+"pages": [
+[
+861,
+861,
+903,
+true
+],
+[
+870,
+870,
+912,
+true
+],
+[
+880,
+880,
+922,
+true
+],
+[
+933,
+933,
+975,
+false
+],
+[
+1548,
+1548,
+1590,
+false
+]
+],
+"more": true
+}
+]
+},
+{
+"head": "ㅍ",
+"entries": [
+{
+"term": "판별식",
+"sub": "discriminant",
+"pages": [
+[
+795,
+795,
+837,
+false
+],
+[
+861,
+861,
+903,
+true
+],
+[
+864,
+864,
+906,
+true
+],
+[
+870,
+871,
+912,
+true
+],
+[
+886,
+886,
+928,
+false
+]
+],
+"more": true
+},
+{
+"term": "패딩",
+"sub": "padding",
+"pages": [
+[
+10,
+10,
+52,
+false
+],
+[
+36,
+36,
+78,
+false
+],
+[
+461,
+462,
+503,
+true
+],
+[
+464,
+464,
+506,
+true
+],
+[
+466,
+466,
+508,
+true
+]
+],
+"more": true
+},
+{
+"term": "패딩 오라클 공격",
+"sub": "padding oracle attack",
+"pages": [
+[
+461,
+461,
+503,
+true
+],
+[
+471,
+473,
+513,
+true
+],
+[
+477,
+477,
+519,
+true
+],
+[
+787,
+787,
+829,
+false
+],
+[
+796,
+796,
+838,
+false
+]
+],
+"more": false
+},
+{
+"term": "패스워드 해싱",
+"sub": "password hashing",
+"pages": [
+[
+4,
+4,
+46,
+false
+],
+[
+291,
+291,
+333,
+false
+],
+[
+713,
+717,
+755,
+true
+],
+[
+719,
+719,
+761,
+true
+],
+[
+721,
+721,
+763,
+true
+]
+],
+"more": true
+},
+{
+"term": "패스키",
+"sub": "passkey",
+"pages": [
+[
+1129,
+1129,
+1171,
+false
+],
+[
+1183,
+1184,
+1225,
+true
+],
+[
+1194,
+1195,
+1236,
+true
+],
+[
+1199,
+1200,
+1241,
+true
+],
+[
+1908,
+1908,
+1950,
+false
+]
+],
+"more": true
+},
+{
+"term": "퍼징",
+"sub": "fuzzing",
+"pages": [
+[
+637,
+637,
+679,
+false
+],
+[
+1004,
+1004,
+1046,
+false
+],
+[
+1919,
+1921,
+1961,
+true
+],
+[
+1923,
+1923,
+1965,
+true
+],
+[
+1925,
+1925,
+1967,
+true
+]
+],
+"more": true
+},
+{
+"term": "페르마 소정리",
+"sub": "Fermat's little theorem",
+"pages": [
+[
+27,
+27,
+69,
+true
+],
+[
+32,
+32,
+74,
+true
+],
+[
+34,
+35,
+76,
+true
+],
+[
+64,
+64,
+106,
+false
+],
+[
+73,
+73,
+115,
+false
+]
+],
+"more": true
+},
+{
+"term": "페어링",
+"sub": "pairing",
+"pages": [
+[
+66,
+66,
+108,
+false
+],
+[
+82,
+82,
+124,
+false
+],
+[
+931,
+935,
+973,
+true
+],
+[
+937,
+941,
+979,
+true
+],
+[
+943,
+945,
+985,
+true
+]
+],
+"more": true
+},
+{
+"term": "페이스텔 구조",
+"sub": "Feistel network",
+"pages": [
+[
+394,
+394,
+436,
+true
+],
+[
+597,
+597,
+639,
+false
+]
+],
+"more": false
+},
+{
+"term": "평가 키",
+"sub": "evaluation key",
+"pages": [
+[
+1384,
+1384,
+1426,
+true
+],
+[
+1392,
+1392,
+1434,
+true
+],
+[
+1399,
+1399,
+1441,
+true
+],
+[
+1455,
+1455,
+1497,
+false
+],
+[
+1460,
+1461,
+1502,
+false
+]
+],
+"more": true
+},
+{
+"term": "평균 사례 난이도",
+"sub": "average-case hardness",
+"pages": [
+[
+754,
+754,
+796,
+false
+]
+],
+"more": false
+},
+{
+"term": "평문",
+"sub": "plaintext",
+"pages": [
+[
+7,
+11,
+49,
+true
+],
+[
+15,
+15,
+57,
+true
+],
+[
+18,
+21,
+60,
+true
+],
+[
+58,
+58,
+100,
+false
+],
+[
+96,
+96,
+138,
+false
+]
+],
+"more": true
+},
+{
+"term": "평문 인식",
+"sub": "plaintext awareness",
+"pages": [
+[
+776,
+776,
+818,
+true
+]
+],
+"more": false
+},
+{
+"term": "폐기",
+"sub": "deprecation",
+"pages": [
+[
+14,
+14,
+56,
+false
+],
+[
+265,
+265,
+307,
+false
+],
+[
+2102,
+2102,
+2144,
+true
+],
+[
+2117,
+2117,
+2159,
+true
+],
+[
+2119,
+2119,
+2161,
+true
+]
+],
+"more": true
+},
+{
+"term": "폴라드 로",
+"sub": "Pollard's rho",
+"pages": [
+[
+66,
+67,
+108,
+false
+],
+[
+112,
+112,
+154,
+false
+],
+[
+835,
+836,
+877,
+true
+],
+[
+838,
+840,
+880,
+true
+],
+[
+849,
+849,
+891,
+true
+]
+],
+"more": true
+},
+{
+"term": "폴리그–헬먼 알고리즘",
+"sub": "Pohlig–Hellman algorithm",
+"pages": [
+[
+38,
+38,
+80,
+false
+],
+[
+760,
+760,
+802,
+false
+]
+],
+"more": false
+},
+{
+"term": "표본 추출",
+"sub": "sample extraction",
+"pages": [
+[
+105,
+105,
+147,
+false
+],
+[
+116,
+117,
+158,
+false
+],
+[
+1437,
+1437,
+1479,
+true
+],
+[
+1451,
+1453,
+1493,
+true
+],
+[
+1459,
+1460,
+1501,
+true
+]
+],
+"more": true
+},
+{
+"term": "표수",
+"sub": "characteristic",
+"pages": [
+[
+70,
+70,
+112,
+false
+],
+[
+82,
+82,
+124,
+true
+],
+[
+88,
+88,
+130,
+true
+],
+[
+92,
+92,
+134,
+true
+],
+[
+849,
+849,
+891,
+false
+]
+],
+"more": true
+},
+{
+"term": "프라이버시 보존 머신러닝",
+"sub": "privacy-preserving machine learning",
+"pages": [
+[
+2044,
+2044,
+2086,
+true
+]
+],
+"more": false
+},
+{
+"term": "프라이버시 증폭",
+"sub": "privacy amplification",
+"pages": [
+[
+119,
+119,
+161,
+false
+],
+[
+1995,
+1995,
+2037,
+true
+],
+[
+1999,
+1999,
+2041,
+true
+],
+[
+2001,
+2002,
+2043,
+true
+],
+[
+2016,
+2016,
+2058,
+true
+]
+],
+"more": false
+},
+{
+"term": "프라이빗 정보 검색",
+"sub": "private information retrieval",
+"pages": [
+[
+1402,
+1405,
+1444,
+false
+],
+[
+1495,
+1499,
+1537,
+false
+],
+[
+2019,
+2020,
+2061,
+true
+],
+[
+2028,
+2030,
+2070,
+true
+],
+[
+2038,
+2040,
+2080,
+true
+]
+],
+"more": true
+},
+{
+"term": "프라이빗 집합 교집합",
+"sub": "private set intersection",
+"pages": [
+[
+268,
+270,
+310,
+false
+],
+[
+1518,
+1518,
+1560,
+false
+],
+[
+1522,
+1523,
+1564,
+false
+],
+[
+2019,
+2020,
+2061,
+true
+],
+[
+2031,
+2033,
+2073,
+true
+],
+[
+2035,
+2039,
+2077,
+true
+]
+],
+"more": false
+},
+{
+"term": "프로그래머블 부트스트래핑",
+"sub": "programmable bootstrapping",
+"pages": [
+[
+1383,
+1383,
+1425,
+true
+],
+[
+1401,
+1401,
+1443,
+true
+],
+[
+1405,
+1406,
+1447,
+true
+],
+[
+1437,
+1439,
+1479,
+false
+],
+[
+1441,
+1441,
+1483,
+false
+]
+],
+"more": true
+},
+{
+"term": "프로베니우스 사상",
+"sub": "Frobenius map",
+"pages": [
+[
+70,
+70,
+112,
+false
+],
+[
+96,
+96,
+138,
+true
+]
+],
+"more": false
+},
+{
+"term": "플러그보드",
+"sub": "plugboard",
+"pages": [
+[
+235,
+237,
+277,
+true
+],
+[
+239,
+247,
+281,
+true
+],
+[
+249,
+249,
+291,
+true
+],
+[
+265,
+265,
+307,
+false
+],
+[
+274,
+274,
+316,
+false
+]
+],
+"more": true
+},
+{
+"term": "피아트–샤미르 변환",
+"sub": "Fiat–Shamir transform",
+"pages": [
+[
+150,
+150,
+192,
+false
+],
+[
+570,
+570,
+612,
+false
+],
+[
+1207,
+1207,
+1249,
+true
+],
+[
+1211,
+1211,
+1253,
+true
+],
+[
+1214,
+1214,
+1256,
+true
+]
+],
+"more": true
+}
+]
+},
+{
+"head": "ㅎ",
+"entries": [
+{
+"term": "하드웨어 보안 모듈",
+"sub": "hardware security module",
+"pages": [
+[
+11,
+11,
+53,
+false
+],
+[
+282,
+282,
+324,
+false
+],
+[
+1882,
+1882,
+1924,
+true
+]
+],
+"more": true
+},
+{
+"term": "하이브리드 암호",
+"sub": "hybrid encryption",
+"pages": [
+[
+9,
+9,
+51,
+false
+],
+[
+773,
+773,
+815,
+false
+],
+[
+853,
+853,
+895,
+false
+],
+[
+1136,
+1136,
+1178,
+false
+],
+[
+1153,
+1153,
+1195,
+false
+]
+],
+"more": false
+},
+{
+"term": "하이브리드 키 교환",
+"sub": "hybrid key exchange",
+"pages": [
+[
+710,
+710,
+752,
+false
+],
+[
+712,
+712,
+754,
+false
+],
+[
+1735,
+1738,
+1777,
+true
+],
+[
+1757,
+1757,
+1799,
+true
+]
+],
+"more": true
+},
+{
+"term": "함수 암호",
+"sub": "functional encryption",
+"pages": [
+[
+1525,
+1527,
+1567,
+true
+],
+[
+1529,
+1529,
+1571,
+true
+],
+[
+1531,
+1531,
+1573,
+true
+],
+[
+2131,
+2132,
+2173,
+false
+]
+],
+"more": true
+},
+{
+"term": "해시 기반 서명",
+"sub": "hash-based signature",
+"pages": [
+[
+560,
+560,
+602,
+false
+],
+[
+563,
+563,
+605,
+false
+],
+[
+1661,
+1663,
+1703,
+true
+],
+[
+1665,
+1665,
+1707,
+true
+],
+[
+1667,
+1667,
+1709,
+true
+]
+],
+"more": true
+},
+{
+"term": "해시 투 커브",
+"sub": "hash-to-curve",
+"pages": [
+[
+2200,
+2200,
+2242,
+false
+]
+],
+"more": false
+},
+{
+"term": "해시 함수",
+"sub": "hash function",
+"pages": [
+[
+110,
+110,
+152,
+false
+],
+[
+150,
+150,
+192,
+false
+],
+[
+559,
+561,
+601,
+true
+],
+[
+563,
+563,
+605,
+true
+],
+[
+565,
+567,
+607,
+true
+]
+],
+"more": true
+},
+{
+"term": "핸드셰이크",
+"sub": "handshake",
+"pages": [
+[
+23,
+23,
+65,
+false
+],
+[
+382,
+383,
+424,
+false
+],
+[
+1009,
+1013,
+1051,
+true
+],
+[
+1015,
+1020,
+1057,
+true
+],
+[
+1022,
+1023,
+1064,
+true
+]
+],
+"more": true
+},
+{
+"term": "행 이동",
+"sub": "ShiftRows",
+"pages": [
+[
+439,
+439,
+481,
+true
+],
+[
+1580,
+1580,
+1622,
+false
+]
+],
+"more": false
+},
+{
+"term": "형식 검증",
+"sub": "formal verification",
+"pages": [
+[
+23,
+24,
+65,
+false
+],
+[
+153,
+153,
+195,
+false
+],
+[
+1919,
+1921,
+1961,
+true
+],
+[
+1923,
+1923,
+1965,
+true
+],
+[
+1925,
+1925,
+1967,
+true
+]
+],
+"more": true
+},
+{
+"term": "혼돈",
+"sub": "confusion",
+"pages": [
+[
+207,
+208,
+249,
+false
+],
+[
+214,
+214,
+256,
+false
+],
+[
+285,
+286,
+327,
+true
+],
+[
+295,
+297,
+337,
+true
+],
+[
+301,
+301,
+343,
+true
+]
+],
+"more": true
+},
+{
+"term": "확률적 암호화",
+"sub": "probabilistic encryption",
+"pages": [
+[
+11,
+11,
+53,
+false
+],
+[
+133,
+133,
+175,
+true
+],
+[
+306,
+306,
+348,
+false
+]
+],
+"more": false
+},
+{
+"term": "확산",
+"sub": "diffusion",
+"pages": [
+[
+81,
+81,
+123,
+false
+],
+[
+207,
+208,
+249,
+false
+],
+[
+285,
+286,
+327,
+true
+],
+[
+295,
+297,
+337,
+true
+],
+[
+301,
+301,
+343,
+true
+]
+],
+"more": true
+},
+{
+"term": "확장 유클리드 호제법",
+"sub": "extended Euclidean algorithm",
+"pages": [
+[
+57,
+57,
+99,
+false
+],
+[
+79,
+79,
+121,
+false
+],
+[
+85,
+85,
+127,
+false
+],
+[
+87,
+87,
+129,
+false
+],
+[
+2147,
+2147,
+2189,
+false
+]
+],
+"more": false
+},
+{
+"term": "확장 출력 함수",
+"sub": "extendable-output function",
+"pages": [
+[
+613,
+613,
+655,
+true
+],
+[
+625,
+625,
+667,
+true
+]
+],
+"more": false
+},
+{
+"term": "환",
+"sub": "ring",
+"pages": [
+[
+5,
+7,
+47,
+false
+],
+[
+9,
+9,
+51,
+false
+],
+[
+55,
+59,
+97,
+true
+],
+[
+61,
+61,
+103,
+true
+],
+[
+63,
+63,
+105,
+true
+]
+],
+"more": true
+},
+{
+"term": "회로 만족 문제",
+"sub": "circuit satisfiability",
+"pages": [
+[
+1233,
+1233,
+1275,
+true
+]
+],
+"more": false
+},
+{
+"term": "회로 프라이버시",
+"sub": "circuit privacy",
+"pages": [
+[
+1404,
+1404,
+1446,
+true
+],
+[
+1467,
+1469,
+1509,
+false
+],
+[
+1477,
+1477,
+1519,
+false
+],
+[
+1480,
+1480,
+1522,
+false
+],
+[
+1491,
+1492,
+1533,
+false
+],
+[
+1518,
+1518,
+1560,
+false
+]
+],
+"more": false
+},
+{
+"term": "회전",
+"sub": "rotation",
+"pages": [
+[
+5,
+5,
+47,
+false
+],
+[
+89,
+89,
+131,
+false
+],
+[
+361,
+363,
+403,
+true
+],
+[
+365,
+368,
+407,
+true
+],
+[
+371,
+371,
+413,
+true
+]
+],
+"more": true
+},
+{
+"term": "회전자",
+"sub": "rotor",
+"pages": [
+[
+5,
+5,
+47,
+false
+],
+[
+186,
+186,
+228,
+false
+],
+[
+235,
+243,
+277,
+true
+],
+[
+245,
+247,
+287,
+true
+],
+[
+249,
+251,
+291,
+true
+]
+],
+"more": true
+},
+{
+"term": "후방 안전성",
+"sub": "post-compromise security",
+"pages": [
+[
+316,
+316,
+358,
+false
+],
+[
+1839,
+1839,
+1881,
+false
+],
+[
+1841,
+1841,
+1883,
+false
+],
+[
+1848,
+1848,
+1890,
+false
+],
+[
+1853,
+1853,
+1895,
+false
+],
+[
+1865,
+1865,
+1907,
+false
+]
+],
+"more": false
+},
+{
+"term": "휘트닝",
+"sub": "whitening",
+"pages": [
+[
+424,
+424,
+466,
+false
+]
+],
+"more": false
+},
+{
+"term": "흡수",
+"sub": "absorb",
+"pages": [
+[
+72,
+72,
+114,
+false
+],
+[
+356,
+356,
+398,
+false
+],
+[
+615,
+617,
+657,
+true
+],
+[
+625,
+627,
+667,
+true
+],
+[
+629,
+629,
+671,
+true
+]
+],
+"more": true
+},
+{
+"term": "희소 비밀",
+"sub": "sparse secret",
+"pages": [
+[
+1423,
+1423,
+1465,
+true
+],
+[
+1433,
+1433,
+1475,
+true
+],
+[
+1467,
+1467,
+1509,
+false
+],
+[
+1472,
+1475,
+1514,
+false
+]
+],
+"more": true
+},
+{
+"term": "힐 암호",
+"sub": "Hill cipher",
+"pages": [
+[
+58,
+58,
+100,
+false
+],
+[
+166,
+166,
+208,
+false
+],
+[
+207,
+207,
+249,
+true
+],
+[
+217,
+219,
+259,
+true
+],
+[
+228,
+228,
+270,
+true
+]
+],
+"more": true
+}
+]
+},
+{
+"head": "B",
+"entries": [
+{
+"term": "BFV·BGV",
+"sub": "Brakerski/Fan–Vercauteren, Brakerski–Gentry–Vaikuntanathan",
+"pages": [
+[
+1468,
+1468,
+1510,
+false
+],
+[
+1479,
+1479,
+1521,
+false
+],
+[
+1481,
+1481,
+1523,
+false
+],
+[
+1489,
+1489,
+1531,
+false
+],
+[
+1491,
+1492,
+1533,
+false
+],
+[
+2132,
+2132,
+2174,
+false
+]
+],
+"more": false
+}
+]
+},
+{
+"head": "C",
+"entries": [
+{
+"term": "CKKS",
+"sub": "Cheon–Kim–Kim–Song scheme",
+"pages": [
+[
+1383,
+1384,
+1425,
+true
+],
+[
+1399,
+1406,
+1441,
+true
+],
+[
+1409,
+1411,
+1451,
+false
+],
+[
+1413,
+1417,
+1455,
+false
+]
+],
+"more": true
+},
+{
+"term": "CMux",
+"sub": "controlled multiplexer",
+"pages": [
+[
+1401,
+1402,
+1443,
+true
+],
+[
+1405,
+1405,
+1447,
+true
+],
+[
+1437,
+1437,
+1479,
+false
+],
+[
+1444,
+1444,
+1486,
+false
+]
+],
+"more": true
+}
+]
+},
+{
+"head": "G",
+"entries": [
+{
+"term": "GLWE·GGSW",
+"sub": "general LWE / general GSW",
+"pages": [
+[
+1405,
+1405,
+1447,
+true
+]
+],
+"more": false
+}
+]
+},
+{
+"head": "I",
+"entries": [
+{
+"term": "IND-CPA^D",
+"sub": "IND-CPA with decryption oracle",
+"pages": [
+[
+1463,
+1463,
+1505,
+false
+],
+[
+1468,
+1468,
+1510,
+false
+],
+[
+1482,
+1482,
+1524,
+false
+],
+[
+2055,
+2055,
+2097,
+false
+]
+],
+"more": false
+}
+]
+},
+{
+"head": "L",
+"entries": [
+{
+"term": "lattice-estimator",
+"sub": "lattice estimator",
+"pages": [
+[
+1404,
+1405,
+1446,
+false
+],
+[
+1456,
+1456,
+1498,
+false
+],
+[
+1467,
+1468,
+1509,
+true
+],
+[
+1472,
+1473,
+1514,
+true
+],
+[
+1475,
+1475,
+1517,
+true
+]
+],
+"more": true
+}
+]
+},
+{
+"head": "R",
+"entries": [
+{
+"term": "RNS 표현",
+"sub": "residue number system",
+"pages": [
+[
+1399,
+1399,
+1441,
+false
+],
+[
+1409,
+1409,
+1451,
+false
+],
+[
+1418,
+1418,
+1460,
+false
+],
+[
+1515,
+1515,
+1557,
+false
+]
+],
+"more": false
+}
+]
+},
+{
+"head": "T",
+"entries": [
+{
+"term": "TFHE",
+"sub": "Torus FHE",
+"pages": [
+[
+1383,
+1384,
+1425,
+true
+],
+[
+1401,
+1403,
+1443,
+true
+],
+[
+1405,
+1407,
+1447,
+true
+],
+[
+1422,
+1422,
+1464,
+false
+],
+[
+1430,
+1431,
+1472,
+false
+]
+],
+"more": true
+}
+]
+}
+],
+"en": [
+{
+"head": "A",
+"entries": [
+{
+"term": "ABE (attribute-based encryption)",
+"sub": "속성 기반 암호",
+"pages": [
+[
+950,
+950,
+992,
+false
+],
+[
+1525,
+1525,
+1567,
+true
+],
+[
+1527,
+1529,
+1569,
+true
+],
+[
+1531,
+1531,
+1573,
+true
+]
+],
+"more": true
+},
+{
+"term": "abelian group",
+"sub": "가환군",
+"pages": [
+[
+57,
+57,
+99,
+true
+]
+],
+"more": false
+},
+{
+"term": "absorb",
+"sub": "흡수",
+"pages": [
+[
+616,
+616,
+658,
+true
+],
+[
+626,
+629,
+668,
+true
+],
+[
+1293,
+1295,
+1335,
+false
+]
+],
+"more": false
+},
+{
+"term": "AE (authenticated encryption)",
+"sub": "인증 암호",
+"pages": [
+[
+7,
+7,
+49,
+false
+],
+[
+485,
+487,
+527,
+true
+],
+[
+498,
+498,
+540,
+true
+],
+[
+506,
+506,
+548,
+true
+],
+[
+531,
+531,
+573,
+false
+]
+],
+"more": false
+},
+{
+"term": "AES (Advanced Encryption Standard)",
+"sub": "고급 암호화 표준",
+"pages": [
+[
+3,
+6,
+45,
+false
+],
+[
+9,
+9,
+51,
+false
+],
+[
+437,
+449,
+479,
+true
+],
+[
+451,
+453,
+493,
+true
+],
+[
+455,
+459,
+497,
+true
+]
+],
+"more": true
+},
+{
+"term": "affine cipher",
+"sub": "아핀 암호",
+"pages": [
+[
+165,
+165,
+207,
+true
+],
+[
+173,
+173,
+215,
+true
+]
+],
+"more": false
+},
+{
+"term": "AKE (authenticated key exchange)",
+"sub": "인증 키 교환",
+"pages": [
+[
+1110,
+1110,
+1152,
+false
+],
+[
+1117,
+1119,
+1159,
+false
+],
+[
+1129,
+1130,
+1171,
+false
+]
+],
+"more": false
+},
+{
+"term": "algebraic attack",
+"sub": "대수 공격",
+"pages": [
+[
+325,
+325,
+367,
+false
+]
+],
+"more": false
+},
+{
+"term": "anonymity",
+"sub": "익명성",
+"pages": [
+[
+7,
+7,
+49,
+false
+],
+[
+734,
+734,
+776,
+false
+],
+[
+2021,
+2021,
+2063,
+true
+],
+[
+2039,
+2039,
+2081,
+true
+]
+],
+"more": false
+},
+{
+"term": "anonymous credential",
+"sub": "익명 자격증명",
+"pages": [
+[
+2036,
+2036,
+2078,
+true
+]
+],
+"more": false
+},
+{
+"term": "authentication",
+"sub": "인증",
+"pages": [
+[
+6,
+6,
+48,
+true
+],
+[
+506,
+506,
+548,
+false
+],
+[
+664,
+664,
+706,
+false
+]
+],
+"more": true
+},
+{
+"term": "average-case hardness",
+"sub": "평균 사례 난이도",
+"pages": [
+[
+754,
+754,
+796,
+false
+]
+],
+"more": false
+}
+]
+},
+{
+"head": "B",
+"entries": [
+{
+"term": "baby-step giant-step",
+"sub": "아기걸음-거인걸음",
+"pages": [
+[
+748,
+748,
+790,
+false
+]
+],
+"more": false
+},
+{
+"term": "basis",
+"sub": "기저",
+"pages": [
+[
+1417,
+1417,
+1459,
+false
+],
+[
+1580,
+1580,
+1622,
+true
+],
+[
+1596,
+1596,
+1638,
+true
+],
+[
+1598,
+1601,
+1640,
+true
+],
+[
+1721,
+1721,
+1763,
+false
+]
+],
+"more": true
+},
+{
+"term": "Beaver triple",
+"sub": "비버 삼중항",
+"pages": [
+[
+1346,
+1346,
+1388,
+true
+]
+],
+"more": false
+},
+{
+"term": "bilinear map",
+"sub": "쌍선형 사상",
+"pages": [
+[
+932,
+932,
+974,
+true
+],
+[
+1530,
+1530,
+1572,
+false
+]
+],
+"more": false
+},
+{
+"term": "binding",
+"sub": "구속성",
+"pages": [
+[
+1170,
+1170,
+1212,
+false
+],
+[
+1258,
+1258,
+1300,
+false
+],
+[
+1320,
+1320,
+1362,
+false
+],
+[
+1363,
+1363,
+1405,
+false
+],
+[
+1371,
+1374,
+1413,
+false
+]
+],
+"more": true
+},
+{
+"term": "blind rotation",
+"sub": "블라인드 회전",
+"pages": [
+[
+1402,
+1402,
+1444,
+true
+],
+[
+1451,
+1451,
+1493,
+false
+]
+],
+"more": false
+},
+{
+"term": "block cipher",
+"sub": "블록 암호",
+"pages": [
+[
+104,
+104,
+146,
+false
+],
+[
+414,
+414,
+456,
+false
+],
+[
+435,
+435,
+477,
+false
+],
+[
+469,
+469,
+511,
+false
+],
+[
+483,
+483,
+525,
+false
+]
+],
+"more": true
+},
+{
+"term": "Bombe",
+"sub": "봄브",
+"pages": [
+[
+244,
+244,
+286,
+true
+]
+],
+"more": false
+},
+{
+"term": "bootstrapping",
+"sub": "부트스트래핑",
+"pages": [
+[
+1383,
+1383,
+1425,
+true
+],
+[
+1406,
+1407,
+1448,
+true
+],
+[
+1435,
+1435,
+1477,
+false
+],
+[
+1465,
+1465,
+1507,
+false
+]
+],
+"more": false
+}
+]
+},
+{
+"head": "C",
+"entries": [
+{
+"term": "CA (certificate authority)",
+"sub": "인증 기관",
+"pages": [
+[
+112,
+112,
+154,
+false
+],
+[
+587,
+588,
+629,
+false
+],
+[
+985,
+992,
+1027,
+true
+],
+[
+994,
+995,
+1036,
+true
+],
+[
+997,
+1007,
+1039,
+true
+]
+],
+"more": true
+},
+{
+"term": "canonical embedding",
+"sub": "정준 임베딩",
+"pages": [
+[
+1400,
+1400,
+1442,
+false
+],
+[
+1409,
+1409,
+1451,
+true
+]
+],
+"more": false
+},
+{
+"term": "Carmichael function",
+"sub": "카마이클 함수",
+"pages": [
+[
+763,
+763,
+805,
+false
+]
+],
+"more": false
+},
+{
+"term": "CCA (chosen-ciphertext attack)",
+"sub": "선택 암호문 공격",
+"pages": [
+[
+10,
+10,
+52,
+false
+],
+[
+25,
+25,
+67,
+false
+],
+[
+133,
+133,
+175,
+true
+]
+],
+"more": true
+},
+{
+"term": "certificate",
+"sub": "인증서",
+"pages": [
+[
+573,
+573,
+615,
+false
+],
+[
+612,
+612,
+654,
+false
+],
+[
+985,
+985,
+1027,
+true
+],
+[
+987,
+987,
+1029,
+true
+],
+[
+992,
+993,
+1034,
+true
+]
+],
+"more": true
+},
+{
+"term": "characteristic",
+"sub": "표수",
+"pages": [
+[
+70,
+70,
+112,
+false
+],
+[
+243,
+243,
+285,
+false
+],
+[
+252,
+254,
+294,
+false
+],
+[
+256,
+256,
+298,
+false
+],
+[
+295,
+295,
+337,
+false
+]
+],
+"more": true
+},
+{
+"term": "cipher",
+"sub": "암호",
+"pages": [
+[
+104,
+104,
+146,
+false
+],
+[
+161,
+161,
+203,
+false
+],
+[
+165,
+165,
+207,
+false
+],
+[
+173,
+173,
+215,
+false
+],
+[
+195,
+195,
+237,
+false
+]
+],
+"more": true
+},
+{
+"term": "cipher suite",
+"sub": "암호 스위트",
+"pages": [
+[
+1010,
+1010,
+1052,
+true
+]
+],
+"more": false
+},
+{
+"term": "ciphertext",
+"sub": "암호문",
+"pages": [
+[
+337,
+337,
+379,
+false
+],
+[
+466,
+466,
+508,
+false
+],
+[
+470,
+470,
+512,
+false
+],
+[
+496,
+496,
+538,
+false
+],
+[
+784,
+784,
+826,
+false
+]
+],
+"more": true
+},
+{
+"term": "circular security",
+"sub": "순환 보안",
+"pages": [
+[
+1433,
+1433,
+1475,
+false
+],
+[
+1464,
+1464,
+1506,
+false
+]
+],
+"more": false
+},
+{
+"term": "cofactor",
+"sub": "쌍인수",
+"pages": [
+[
+68,
+68,
+110,
+false
+],
+[
+78,
+78,
+120,
+false
+],
+[
+895,
+895,
+937,
+true
+]
+],
+"more": true
+},
+{
+"term": "collision",
+"sub": "충돌",
+"pages": [
+[
+108,
+108,
+150,
+false
+],
+[
+113,
+114,
+155,
+false
+],
+[
+561,
+561,
+603,
+true
+],
+[
+563,
+563,
+605,
+true
+],
+[
+575,
+576,
+617,
+true
+]
+],
+"more": true
+},
+{
+"term": "collision resistance",
+"sub": "충돌 저항",
+"pages": [
+[
+561,
+561,
+603,
+true
+],
+[
+563,
+563,
+605,
+true
+],
+[
+585,
+585,
+627,
+true
+]
+],
+"more": false
+},
+{
+"term": "Colossus",
+"sub": "콜로서스",
+"pages": [
+[
+260,
+260,
+302,
+true
+],
+[
+266,
+266,
+308,
+true
+],
+[
+273,
+273,
+315,
+true
+],
+[
+283,
+283,
+325,
+true
+]
+],
+"more": false
+},
+{
+"term": "commitment",
+"sub": "커밋먼트",
+"pages": [
+[
+1257,
+1257,
+1299,
+false
+],
+[
+1280,
+1280,
+1322,
+false
+],
+[
+1371,
+1374,
+1413,
+false
+],
+[
+1637,
+1637,
+1679,
+false
+]
+],
+"more": false
+},
+{
+"term": "Common Criteria",
+"sub": "공통 기준",
+"pages": [
+[
+1883,
+1883,
+1925,
+false
+]
+],
+"more": false
+},
+{
+"term": "computational security",
+"sub": "계산적 안전성",
+"pages": [
+[
+295,
+295,
+337,
+false
+]
+],
+"more": false
+},
+{
+"term": "confidential computing",
+"sub": "기밀 컴퓨팅",
+"pages": [
+[
+1891,
+1891,
+1933,
+true
+]
+],
+"more": false
+},
+{
+"term": "confidentiality",
+"sub": "기밀성",
+"pages": [
+[
+6,
+6,
+48,
+true
+],
+[
+483,
+483,
+525,
+false
+]
+],
+"more": false
+},
+{
+"term": "confusion",
+"sub": "혼돈",
+"pages": [
+[
+219,
+219,
+261,
+false
+],
+[
+296,
+296,
+338,
+true
+],
+[
+392,
+392,
+434,
+false
+],
+[
+417,
+417,
+459,
+false
+],
+[
+1189,
+1190,
+1231,
+false
+]
+],
+"more": false
+},
+{
+"term": "constant time",
+"sub": "상수 시간",
+"pages": [
+[
+959,
+959,
+1001,
+false
+],
+[
+982,
+982,
+1024,
+false
+],
+[
+1812,
+1812,
+1854,
+true
+]
+],
+"more": false
+},
+{
+"term": "controlled multiplexer",
+"sub": "CMux",
+"pages": [
+[
+1444,
+1444,
+1486,
+false
+]
+],
+"more": false
+},
+{
+"term": "correlation attack",
+"sub": "상관 공격",
+"pages": [
+[
+324,
+324,
+366,
+true
+]
+],
+"more": false
+},
+{
+"term": "CPA (chosen-plaintext attack)",
+"sub": "선택 평문 공격",
+"pages": [
+[
+10,
+10,
+52,
+false
+],
+[
+25,
+25,
+67,
+false
+],
+[
+133,
+133,
+175,
+true
+],
+[
+143,
+145,
+185,
+true
+],
+[
+147,
+147,
+189,
+true
+]
+],
+"more": true
+},
+{
+"term": "CRT (Chinese remainder theorem)",
+"sub": "중국인의 나머지 정리",
+"pages": [
+[
+27,
+27,
+69,
+true
+],
+[
+36,
+38,
+78,
+true
+],
+[
+40,
+40,
+82,
+true
+],
+[
+66,
+69,
+108,
+false
+],
+[
+73,
+73,
+115,
+false
+]
+],
+"more": true
+},
+{
+"term": "cryptanalysis",
+"sub": "암호 분석",
+"pages": [
+[
+4,
+4,
+46,
+true
+],
+[
+23,
+23,
+65,
+true
+],
+[
+178,
+178,
+220,
+false
+],
+[
+182,
+183,
+224,
+false
+]
+],
+"more": true
+},
+{
+"term": "crypto agility",
+"sub": "암호 민첩성",
+"pages": [
+[
+358,
+358,
+400,
+false
+],
+[
+382,
+382,
+424,
+false
+],
+[
+1735,
+1735,
+1777,
+true
+]
+],
+"more": true
+},
+{
+"term": "cryptographic module validation",
+"sub": "암호 모듈 검증",
+"pages": [
+[
+2105,
+2105,
+2147,
+true
+]
+],
+"more": false
+},
+{
+"term": "cryptography",
+"sub": "암호학",
+"pages": [
+[
+4,
+4,
+46,
+true
+],
+[
+26,
+26,
+68,
+true
+],
+[
+131,
+131,
+173,
+false
+],
+[
+156,
+156,
+198,
+false
+]
+],
+"more": true
+},
+{
+"term": "CT (Certificate Transparency)",
+"sub": "인증서 투명성",
+"pages": [
+[
+458,
+458,
+500,
+false
+],
+[
+512,
+512,
+554,
+false
+],
+[
+985,
+985,
+1027,
+true
+],
+[
+999,
+1001,
+1041,
+true
+],
+[
+1005,
+1006,
+1047,
+true
+]
+],
+"more": true
+},
+{
+"term": "CVP (closest vector problem)",
+"sub": "최근접 벡터 문제",
+"pages": [
+[
+1579,
+1579,
+1621,
+true
+],
+[
+1582,
+1583,
+1624,
+true
+],
+[
+1604,
+1604,
+1646,
+true
+]
+],
+"more": false
+},
+{
+"term": "cyclic group",
+"sub": "순환군",
+"pages": [
+[
+58,
+58,
+100,
+true
+]
+],
+"more": false
+}
+]
+},
+{
+"head": "D",
+"entries": [
+{
+"term": "decryption",
+"sub": "복호",
+"pages": [
+[
+471,
+471,
+513,
+false
+],
+[
+1430,
+1431,
+1472,
+false
+],
+[
+1484,
+1485,
+1526,
+false
+]
+],
+"more": false
+},
+{
+"term": "DEK (data encryption key)",
+"sub": "데이터 암호화 키",
+"pages": [
+[
+1163,
+1163,
+1205,
+true
+],
+[
+1165,
+1172,
+1207,
+true
+],
+[
+1179,
+1181,
+1221,
+true
+],
+[
+1757,
+1757,
+1799,
+false
+],
+[
+1867,
+1868,
+1909,
+false
+]
+],
+"more": true
+},
+{
+"term": "differential cryptanalysis",
+"sub": "차분 분석",
+"pages": [
+[
+309,
+309,
+351,
+false
+],
+[
+398,
+398,
+440,
+false
+],
+[
+533,
+533,
+575,
+true
+],
+[
+554,
+554,
+596,
+true
+]
+],
+"more": true
+},
+{
+"term": "differential privacy",
+"sub": "차분 프라이버시",
+"pages": [
+[
+1435,
+1435,
+1477,
+false
+],
+[
+1478,
+1478,
+1520,
+false
+],
+[
+1493,
+1493,
+1535,
+false
+],
+[
+2040,
+2040,
+2082,
+true
+],
+[
+2054,
+2054,
+2096,
+false
+]
+],
+"more": false
+},
+{
+"term": "diffusion",
+"sub": "확산",
+"pages": [
+[
+213,
+213,
+255,
+false
+],
+[
+219,
+219,
+261,
+false
+],
+[
+296,
+296,
+338,
+true
+],
+[
+302,
+302,
+344,
+true
+]
+],
+"more": true
+},
+{
+"term": "digest",
+"sub": "메시지 다이제스트",
+"pages": [
+[
+138,
+138,
+180,
+false
+],
+[
+141,
+141,
+183,
+false
+],
+[
+560,
+560,
+602,
+true
+],
+[
+574,
+574,
+616,
+true
+],
+[
+581,
+582,
+623,
+true
+]
+],
+"more": true
+},
+{
+"term": "digital signature",
+"sub": "디지털 서명",
+"pages": [
+[
+54,
+54,
+96,
+false
+],
+[
+751,
+751,
+793,
+false
+],
+[
+908,
+908,
+950,
+true
+],
+[
+912,
+912,
+954,
+true
+],
+[
+929,
+929,
+971,
+true
+]
+],
+"more": true
+},
+{
+"term": "distinguisher",
+"sub": "구별자",
+"pages": [
+[
+141,
+143,
+183,
+true
+],
+[
+148,
+148,
+190,
+true
+],
+[
+154,
+154,
+196,
+true
+],
+[
+403,
+403,
+445,
+false
+],
+[
+407,
+407,
+449,
+false
+]
+],
+"more": true
+},
+{
+"term": "DKG (distributed key generation)",
+"sub": "분산 키 생성",
+"pages": [
+[
+948,
+948,
+990,
+false
+],
+[
+1305,
+1306,
+1347,
+false
+],
+[
+1355,
+1355,
+1397,
+true
+],
+[
+1357,
+1357,
+1399,
+true
+],
+[
+1359,
+1361,
+1401,
+true
+]
+],
+"more": true
+},
+{
+"term": "DLP (discrete logarithm problem)",
+"sub": "이산로그 문제",
+"pages": [
+[
+66,
+66,
+108,
+false
+],
+[
+137,
+137,
+179,
+false
+],
+[
+811,
+811,
+853,
+true
+],
+[
+814,
+815,
+856,
+true
+],
+[
+832,
+832,
+874,
+true
+]
+],
+"more": true
+},
+{
+"term": "domain separation",
+"sub": "도메인 분리",
+"pages": [
+[
+677,
+677,
+719,
+false
+],
+[
+691,
+691,
+733,
+true
+],
+[
+704,
+704,
+746,
+true
+],
+[
+1013,
+1013,
+1055,
+false
+],
+[
+1192,
+1192,
+1234,
+false
+],
+[
+1364,
+1364,
+1406,
+false
+]
+],
+"more": false
+},
+{
+"term": "Double Ratchet",
+"sub": "더블 래칫",
+"pages": [
+[
+709,
+709,
+751,
+false
+],
+[
+712,
+712,
+754,
+false
+],
+[
+756,
+756,
+798,
+false
+],
+[
+1060,
+1060,
+1102,
+true
+],
+[
+1133,
+1133,
+1175,
+false
+]
+],
+"more": false
+},
+{
+"term": "DRBG",
+"sub": "결정적 무작위 비트 생성기",
+"pages": [
+[
+22,
+23,
+64,
+false
+],
+[
+105,
+105,
+147,
+false
+],
+[
+1839,
+1839,
+1881,
+true
+],
+[
+1841,
+1841,
+1883,
+true
+],
+[
+1843,
+1843,
+1885,
+true
+]
+],
+"more": true
+},
+{
+"term": "DSA (Digital Signature Algorithm)",
+"sub": "전자서명 알고리즘",
+"pages": [
+[
+6,
+6,
+48,
+false
+],
+[
+12,
+12,
+54,
+false
+],
+[
+910,
+910,
+952,
+true
+],
+[
+912,
+912,
+954,
+true
+],
+[
+914,
+914,
+956,
+true
+]
+],
+"more": true
+}
+]
+},
+{
+"head": "E",
+"entries": [
+{
+"term": "ECDH",
+"sub": "타원곡선 디피–헬먼",
+"pages": [
+[
+702,
+702,
+744,
+false
+],
+[
+710,
+710,
+752,
+false
+],
+[
+885,
+885,
+927,
+true
+],
+[
+892,
+892,
+934,
+true
+],
+[
+901,
+901,
+943,
+true
+]
+],
+"more": true
+},
+{
+"term": "ECDLP",
+"sub": "타원곡선 이산로그 문제",
+"pages": [
+[
+22,
+22,
+64,
+false
+],
+[
+152,
+152,
+194,
+false
+],
+[
+859,
+859,
+901,
+true
+],
+[
+867,
+867,
+909,
+true
+],
+[
+878,
+880,
+920,
+true
+]
+],
+"more": true
+},
+{
+"term": "ECDSA",
+"sub": "타원곡선 디지털 서명 알고리즘",
+"pages": [
+[
+6,
+6,
+48,
+false
+],
+[
+23,
+23,
+65,
+false
+],
+[
+907,
+907,
+949,
+true
+],
+[
+909,
+910,
+951,
+true
+],
+[
+912,
+916,
+954,
+true
+]
+],
+"more": true
+},
+{
+"term": "elliptic curve",
+"sub": "타원곡선",
+"pages": [
+[
+883,
+884,
+925,
+true
+],
+[
+905,
+906,
+947,
+false
+],
+[
+912,
+912,
+954,
+false
+]
+],
+"more": true
+},
+{
+"term": "embedding degree",
+"sub": "임베딩 차수",
+"pages": [
+[
+934,
+934,
+976,
+true
+]
+],
+"more": false
+},
+{
+"term": "encoding",
+"sub": "부호화",
+"pages": [
+[
+4,
+4,
+46,
+true
+],
+[
+987,
+987,
+1029,
+false
+],
+[
+1426,
+1426,
+1468,
+false
+],
+[
+1431,
+1431,
+1473,
+false
+],
+[
+1544,
+1544,
+1586,
+false
+],
+[
+1746,
+1746,
+1788,
+false
+]
+],
+"more": false
+},
+{
+"term": "encryption",
+"sub": "암호화",
+"pages": [
+[
+4,
+4,
+46,
+true
+],
+[
+7,
+7,
+49,
+true
+],
+[
+26,
+26,
+68,
+true
+],
+[
+104,
+104,
+146,
+false
+],
+[
+156,
+156,
+198,
+false
+]
+],
+"more": true
+},
+{
+"term": "encryption at rest",
+"sub": "저장 데이터 암호화",
+"pages": [
+[
+1158,
+1158,
+1200,
+true
+]
+],
+"more": false
+},
+{
+"term": "Enigma",
+"sub": "에니그마",
+"pages": [
+[
+247,
+247,
+289,
+true
+],
+[
+249,
+254,
+291,
+true
+],
+[
+257,
+257,
+299,
+true
+]
+],
+"more": false
+},
+{
+"term": "entropy",
+"sub": "엔트로피",
+"pages": [
+[
+108,
+108,
+150,
+true
+],
+[
+126,
+128,
+168,
+true
+],
+[
+130,
+130,
+172,
+true
+],
+[
+290,
+290,
+332,
+false
+],
+[
+292,
+292,
+334,
+false
+]
+],
+"more": true
+},
+{
+"term": "envelope encryption",
+"sub": "봉투 암호화",
+"pages": [
+[
+1157,
+1157,
+1199,
+true
+],
+[
+1165,
+1165,
+1207,
+true
+],
+[
+1872,
+1872,
+1914,
+false
+]
+],
+"more": false
+},
+{
+"term": "erasure code",
+"sub": "소거 부호",
+"pages": [
+[
+1056,
+1056,
+1098,
+false
+]
+],
+"more": false
+},
+{
+"term": "execution trace",
+"sub": "실행 추적",
+"pages": [
+[
+1287,
+1287,
+1329,
+true
+]
+],
+"more": false
+},
+{
+"term": "external product",
+"sub": "외부곱",
+"pages": [
+[
+1443,
+1443,
+1485,
+false
+]
+],
+"more": false
+},
+{
+"term": "extract-then-expand",
+"sub": "추출-확장",
+"pages": [
+[
+118,
+118,
+160,
+false
+],
+[
+691,
+691,
+733,
+true
+]
+],
+"more": false
+}
+]
+},
+{
+"head": "F",
+"entries": [
+{
+"term": "Feistel network",
+"sub": "페이스텔 구조",
+"pages": [
+[
+415,
+415,
+457,
+false
+]
+],
+"more": false
+},
+{
+"term": "FHE (fully homomorphic encryption)",
+"sub": "완전 동형 암호",
+"pages": [
+[
+1383,
+1385,
+1425,
+true
+],
+[
+1390,
+1391,
+1432,
+true
+],
+[
+1398,
+1398,
+1440,
+true
+],
+[
+1431,
+1431,
+1473,
+false
+],
+[
+1435,
+1435,
+1477,
+false
+]
+],
+"more": true
+},
+{
+"term": "field",
+"sub": "체",
+"pages": [
+[
+33,
+33,
+75,
+false
+],
+[
+55,
+55,
+97,
+true
+],
+[
+68,
+70,
+110,
+true
+],
+[
+77,
+78,
+119,
+true
+],
+[
+82,
+82,
+124,
+false
+]
+],
+"more": true
+},
+{
+"term": "fingerprint",
+"sub": "지문",
+"pages": [
+[
+560,
+560,
+602,
+true
+]
+],
+"more": false
+},
+{
+"term": "finite field",
+"sub": "유한체",
+"pages": [
+[
+760,
+760,
+802,
+false
+],
+[
+833,
+833,
+875,
+false
+],
+[
+883,
+883,
+925,
+false
+],
+[
+953,
+953,
+995,
+false
+]
+],
+"more": false
+},
+{
+"term": "forgery",
+"sub": "서명 위조",
+"pages": [
+[
+506,
+506,
+548,
+false
+],
+[
+608,
+609,
+650,
+false
+],
+[
+612,
+612,
+654,
+false
+],
+[
+690,
+690,
+732,
+false
+],
+[
+1664,
+1665,
+1706,
+false
+],
+[
+1670,
+1670,
+1712,
+false
+]
+],
+"more": false
+},
+{
+"term": "formal verification",
+"sub": "형식 검증",
+"pages": [
+[
+1060,
+1060,
+1102,
+false
+],
+[
+1083,
+1083,
+1125,
+false
+],
+[
+1936,
+1936,
+1978,
+true
+]
+],
+"more": false
+},
+{
+"term": "forward secrecy",
+"sub": "순방향 안전성",
+"pages": [
+[
+7,
+7,
+49,
+false
+],
+[
+382,
+382,
+424,
+false
+],
+[
+755,
+755,
+797,
+true
+],
+[
+760,
+760,
+802,
+true
+]
+],
+"more": true
+},
+{
+"term": "functional encryption",
+"sub": "함수 암호",
+"pages": [
+[
+1525,
+1526,
+1567,
+true
+],
+[
+1551,
+1551,
+1593,
+true
+]
+],
+"more": false
+},
+{
+"term": "fuzzing",
+"sub": "퍼징",
+"pages": [
+[
+637,
+637,
+679,
+false
+],
+[
+1783,
+1783,
+1825,
+false
+],
+[
+1934,
+1934,
+1976,
+true
+]
+],
+"more": false
+}
+]
+},
+{
+"head": "G",
+"entries": [
+{
+"term": "garbled circuit",
+"sub": "가블드 회로",
+"pages": [
+[
+1329,
+1329,
+1371,
+true
+],
+[
+1354,
+1354,
+1396,
+true
+]
+],
+"more": false
+},
+{
+"term": "generator",
+"sub": "생성원",
+"pages": [
+[
+58,
+58,
+100,
+true
+],
+[
+61,
+63,
+103,
+true
+],
+[
+78,
+78,
+120,
+true
+],
+[
+314,
+315,
+356,
+false
+],
+[
+324,
+325,
+366,
+false
+]
+],
+"more": true
+},
+{
+"term": "group",
+"sub": "군",
+"pages": [
+[
+55,
+55,
+97,
+true
+],
+[
+57,
+58,
+99,
+true
+],
+[
+62,
+62,
+104,
+true
+],
+[
+209,
+209,
+251,
+false
+],
+[
+274,
+274,
+316,
+false
+]
+],
+"more": true
+},
+{
+"term": "guessing attack",
+"sub": "추측 공격",
+"pages": [
+[
+714,
+714,
+756,
+false
+]
+],
+"more": false
+}
+]
+},
+{
+"head": "H",
+"entries": [
+{
+"term": "handshake",
+"sub": "핸드셰이크",
+"pages": [
+[
+707,
+707,
+749,
+false
+],
+[
+1010,
+1010,
+1052,
+true
+],
+[
+1014,
+1016,
+1056,
+true
+],
+[
+1018,
+1019,
+1060,
+true
+],
+[
+1060,
+1060,
+1102,
+false
+]
+],
+"more": true
+},
+{
+"term": "hash function",
+"sub": "해시 함수",
+"pages": [
+[
+560,
+560,
+602,
+true
+],
+[
+585,
+585,
+627,
+true
+],
+[
+663,
+663,
+705,
+false
+]
+],
+"more": false
+},
+{
+"term": "hash-based signature",
+"sub": "해시 기반 서명",
+"pages": [
+[
+1684,
+1685,
+1726,
+true
+]
+],
+"more": false
+},
+{
+"term": "hash-to-curve",
+"sub": "해시 투 커브",
+"pages": [
+[
+1322,
+1322,
+1364,
+false
+],
+[
+2033,
+2033,
+2075,
+false
+]
+],
+"more": false
+},
+{
+"term": "hiding",
+"sub": "은닉성",
+"pages": [
+[
+971,
+971,
+1013,
+false
+],
+[
+1229,
+1229,
+1271,
+true
+],
+[
+1258,
+1258,
+1300,
+false
+],
+[
+1362,
+1362,
+1404,
+false
+],
+[
+1371,
+1373,
+1413,
+false
+],
+[
+1907,
+1907,
+1949,
+false
+]
+],
+"more": false
+},
+{
+"term": "homomorphic encryption",
+"sub": "동형 암호",
+"pages": [
+[
+1354,
+1354,
+1396,
+false
+],
+[
+1384,
+1384,
+1426,
+true
+],
+[
+1403,
+1403,
+1445,
+true
+],
+[
+1406,
+1407,
+1448,
+true
+],
+[
+1409,
+1409,
+1451,
+false
+]
+],
+"more": true
+},
+{
+"term": "homomorphism",
+"sub": "준동형사상",
+"pages": [
+[
+65,
+65,
+107,
+true
+],
+[
+771,
+771,
+813,
+false
+],
+[
+851,
+851,
+893,
+false
+],
+[
+855,
+855,
+897,
+false
+],
+[
+1389,
+1389,
+1431,
+false
+]
+],
+"more": false
+},
+{
+"term": "HSM (hardware security module)",
+"sub": "하드웨어 보안 모듈",
+"pages": [
+[
+282,
+282,
+324,
+false
+],
+[
+434,
+434,
+476,
+false
+],
+[
+1867,
+1870,
+1909,
+true
+],
+[
+1873,
+1873,
+1915,
+true
+],
+[
+1876,
+1876,
+1918,
+true
+]
+],
+"more": true
+}
+]
+},
+{
+"head": "I",
+"entries": [
+{
+"term": "IBE (identity-based encryption)",
+"sub": "신원 기반 암호",
+"pages": [
+[
+933,
+933,
+975,
+false
+],
+[
+950,
+950,
+992,
+false
+],
+[
+1525,
+1525,
+1567,
+true
+],
+[
+1527,
+1529,
+1569,
+true
+],
+[
+1531,
+1537,
+1573,
+true
+]
+],
+"more": true
+},
+{
+"term": "ideal",
+"sub": "이데알",
+"pages": [
+[
+72,
+72,
+114,
+true
+],
+[
+76,
+77,
+118,
+true
+],
+[
+295,
+295,
+337,
+false
+],
+[
+1307,
+1307,
+1349,
+false
+]
+],
+"more": true
+},
+{
+"term": "idempotent",
+"sub": "멱등원",
+"pages": [
+[
+1025,
+1025,
+1067,
+false
+]
+],
+"more": false
+},
+{
+"term": "implicit rejection",
+"sub": "암시적 거부",
+"pages": [
+[
+1625,
+1625,
+1667,
+true
+],
+[
+1744,
+1744,
+1786,
+false
+],
+[
+1962,
+1962,
+2004,
+false
+]
+],
+"more": false
+},
+{
+"term": "index calculus",
+"sub": "지수 계산법",
+"pages": [
+[
+748,
+748,
+790,
+false
+],
+[
+815,
+815,
+857,
+false
+],
+[
+835,
+835,
+877,
+true
+],
+[
+845,
+845,
+887,
+true
+],
+[
+860,
+860,
+902,
+false
+]
+],
+"more": false
+},
+{
+"term": "index of coincidence",
+"sub": "일치지수",
+"pages": [
+[
+185,
+185,
+227,
+true
+],
+[
+192,
+192,
+234,
+true
+],
+[
+194,
+194,
+236,
+true
+],
+[
+206,
+206,
+248,
+true
+]
+],
+"more": false
+},
+{
+"term": "indistinguishability",
+"sub": "구별 불가능성",
+"pages": [
+[
+143,
+143,
+185,
+true
+],
+[
+288,
+288,
+330,
+false
+],
+[
+1226,
+1226,
+1268,
+false
+],
+[
+1551,
+1551,
+1593,
+false
+]
+],
+"more": false
+},
+{
+"term": "information-theoretic security",
+"sub": "정보이론적 안전성",
+"pages": [
+[
+286,
+286,
+328,
+true
+],
+[
+1996,
+1996,
+2038,
+false
+]
+],
+"more": false
+},
+{
+"term": "integer factorization",
+"sub": "소인수분해",
+"pages": [
+[
+784,
+784,
+826,
+true
+]
+],
+"more": false
+},
+{
+"term": "integral attack",
+"sub": "적분 공격",
+"pages": [
+[
+547,
+547,
+589,
+true
+]
+],
+"more": false
+},
+{
+"term": "integrity",
+"sub": "무결성",
+"pages": [
+[
+6,
+6,
+48,
+true
+],
+[
+387,
+387,
+429,
+false
+],
+[
+666,
+666,
+708,
+false
+]
+],
+"more": true
+},
+{
+"term": "interactive proof",
+"sub": "상호작용 증명",
+"pages": [
+[
+1207,
+1207,
+1249,
+true
+],
+[
+1228,
+1228,
+1270,
+true
+]
+],
+"more": false
+},
+{
+"term": "isogeny",
+"sub": "동종사상",
+"pages": [
+[
+937,
+937,
+979,
+false
+],
+[
+1712,
+1712,
+1754,
+true
+],
+[
+1714,
+1714,
+1756,
+true
+],
+[
+1732,
+1733,
+1774,
+true
+]
+],
+"more": false
+},
+{
+"term": "iterated hash",
+"sub": "반복 해시",
+"pages": [
+[
+585,
+585,
+627,
+true
+],
+[
+639,
+639,
+681,
+false
+]
+],
+"more": false
+}
+]
+},
+{
+"head": "K",
+"entries": [
+{
+"term": "Kasiski examination",
+"sub": "카시스키 검사",
+"pages": [
+[
+190,
+190,
+232,
+true
+]
+],
+"more": false
+},
+{
+"term": "KDF (key derivation function)",
+"sub": "키 유도 함수",
+"pages": [
+[
+22,
+22,
+64,
+false
+],
+[
+24,
+24,
+66,
+false
+],
+[
+691,
+693,
+733,
+true
+],
+[
+697,
+697,
+739,
+true
+],
+[
+700,
+703,
+742,
+true
+]
+],
+"more": true
+},
+{
+"term": "Keccak-f",
+"sub": "케착-f 순열",
+"pages": [
+[
+613,
+613,
+655,
+true
+],
+[
+615,
+615,
+657,
+true
+],
+[
+617,
+619,
+659,
+true
+],
+[
+2153,
+2153,
+2195,
+false
+],
+[
+2163,
+2163,
+2205,
+false
+]
+],
+"more": true
+},
+{
+"term": "KEK (key encryption key)",
+"sub": "키 암호화 키",
+"pages": [
+[
+1165,
+1167,
+1207,
+true
+],
+[
+1169,
+1170,
+1211,
+true
+],
+[
+1179,
+1181,
+1221,
+true
+],
+[
+1757,
+1757,
+1799,
+false
+],
+[
+1867,
+1868,
+1909,
+false
+]
+],
+"more": true
+},
+{
+"term": "KEM (key encapsulation mechanism)",
+"sub": "키 캡슐화 메커니즘",
+"pages": [
+[
+12,
+13,
+54,
+false
+],
+[
+22,
+22,
+64,
+false
+],
+[
+1607,
+1611,
+1649,
+true
+],
+[
+1613,
+1613,
+1655,
+true
+],
+[
+1615,
+1615,
+1657,
+true
+]
+],
+"more": true
+},
+{
+"term": "key",
+"sub": "키",
+"pages": [
+[
+16,
+17,
+58,
+true
+],
+[
+21,
+21,
+63,
+true
+],
+[
+26,
+26,
+68,
+true
+],
+[
+80,
+80,
+122,
+false
+],
+[
+131,
+131,
+173,
+false
+]
+],
+"more": true
+},
+{
+"term": "key compromise",
+"sub": "키 노출",
+"pages": [
+[
+1068,
+1068,
+1110,
+false
+]
+],
+"more": false
+},
+{
+"term": "key confirmation",
+"sub": "키 확인",
+"pages": [
+[
+1013,
+1013,
+1055,
+false
+]
+],
+"more": false
+},
+{
+"term": "key exchange",
+"sub": "키 교환",
+"pages": [
+[
+1097,
+1097,
+1139,
+false
+],
+[
+1106,
+1106,
+1148,
+false
+],
+[
+1109,
+1110,
+1151,
+false
+],
+[
+1117,
+1117,
+1159,
+false
+],
+[
+1130,
+1130,
+1172,
+false
+],
+[
+1633,
+1633,
+1675,
+false
+]
+],
+"more": false
+},
+{
+"term": "key expansion",
+"sub": "키 확장",
+"pages": [
+[
+709,
+709,
+751,
+false
+]
+],
+"more": false
+},
+{
+"term": "key management",
+"sub": "키 관리",
+"pages": [
+[
+26,
+26,
+68,
+false
+],
+[
+1155,
+1155,
+1197,
+false
+],
+[
+1887,
+1887,
+1929,
+true
+],
+[
+1890,
+1890,
+1932,
+true
+]
+],
+"more": false
+},
+{
+"term": "key rotation",
+"sub": "키 순환",
+"pages": [
+[
+1876,
+1876,
+1918,
+true
+]
+],
+"more": false
+},
+{
+"term": "key schedule",
+"sub": "키 스케줄",
+"pages": [
+[
+399,
+399,
+441,
+true
+],
+[
+419,
+419,
+461,
+false
+],
+[
+567,
+567,
+609,
+false
+],
+[
+724,
+724,
+766,
+false
+],
+[
+1014,
+1014,
+1056,
+false
+],
+[
+2144,
+2144,
+2186,
+false
+]
+],
+"more": false
+},
+{
+"term": "key separation",
+"sub": "키 분리",
+"pages": [
+[
+691,
+691,
+733,
+true
+],
+[
+703,
+703,
+745,
+true
+]
+],
+"more": false
+},
+{
+"term": "key switching",
+"sub": "키 스위칭",
+"pages": [
+[
+1452,
+1452,
+1494,
+false
+],
+[
+1502,
+1502,
+1544,
+false
+]
+],
+"more": false
+},
+{
+"term": "key wrapping",
+"sub": "키 래핑",
+"pages": [
+[
+498,
+498,
+540,
+false
+],
+[
+1870,
+1870,
+1912,
+false
+],
+[
+1890,
+1890,
+1932,
+false
+]
+],
+"more": false
+},
+{
+"term": "keystream",
+"sub": "키스트림",
+"pages": [
+[
+314,
+314,
+356,
+true
+],
+[
+334,
+334,
+376,
+true
+],
+[
+348,
+349,
+390,
+false
+],
+[
+377,
+378,
+419,
+false
+],
+[
+2072,
+2073,
+2114,
+false
+]
+],
+"more": false
+},
+{
+"term": "KMS (key management service)",
+"sub": "키 관리 서비스",
+"pages": [
+[
+486,
+486,
+528,
+false
+],
+[
+692,
+692,
+734,
+false
+],
+[
+1867,
+1868,
+1909,
+true
+],
+[
+1870,
+1870,
+1912,
+true
+],
+[
+1873,
+1873,
+1915,
+true
+]
+],
+"more": true
+}
+]
+},
+{
+"head": "L",
+"entries": [
+{
+"term": "latency",
+"sub": "지연 시간",
+"pages": [
+[
+508,
+508,
+550,
+false
+],
+[
+532,
+532,
+574,
+false
+]
+],
+"more": false
+},
+{
+"term": "lattice",
+"sub": "격자",
+"pages": [
+[
+80,
+80,
+122,
+false
+],
+[
+1404,
+1405,
+1446,
+false
+],
+[
+1579,
+1579,
+1621,
+true
+],
+[
+1587,
+1587,
+1629,
+true
+],
+[
+1594,
+1594,
+1636,
+true
+]
+],
+"more": true
+},
+{
+"term": "lattice reduction",
+"sub": "격자 축소",
+"pages": [
+[
+1594,
+1594,
+1636,
+true
+],
+[
+1605,
+1605,
+1647,
+true
+]
+],
+"more": false
+},
+{
+"term": "leakage-resilient cryptography",
+"sub": "누출 내성 암호",
+"pages": [
+[
+957,
+957,
+999,
+true
+]
+],
+"more": false
+},
+{
+"term": "length-extension attack",
+"sub": "길이 확장 공격",
+"pages": [
+[
+568,
+568,
+610,
+false
+],
+[
+665,
+665,
+707,
+false
+]
+],
+"more": false
+},
+{
+"term": "level",
+"sub": "레벨",
+"pages": [
+[
+387,
+387,
+429,
+false
+],
+[
+531,
+531,
+573,
+false
+],
+[
+1407,
+1407,
+1449,
+true
+]
+],
+"more": true
+},
+{
+"term": "LFSR (linear feedback shift register)",
+"sub": "선형 되먹임 시프트 레지스터",
+"pages": [
+[
+246,
+246,
+288,
+false
+],
+[
+313,
+313,
+355,
+true
+],
+[
+315,
+327,
+357,
+true
+],
+[
+329,
+331,
+371,
+true
+],
+[
+340,
+341,
+382,
+false
+]
+],
+"more": true
+},
+{
+"term": "lightweight cryptography",
+"sub": "경량 암호",
+"pages": [
+[
+506,
+507,
+548,
+false
+],
+[
+531,
+532,
+573,
+true
+]
+],
+"more": false
+},
+{
+"term": "linear cryptanalysis",
+"sub": "선형 분석",
+"pages": [
+[
+218,
+218,
+260,
+false
+],
+[
+398,
+398,
+440,
+false
+],
+[
+542,
+542,
+584,
+true
+],
+[
+554,
+554,
+596,
+true
+]
+],
+"more": true
+},
+{
+"term": "Logjam",
+"sub": "로그잼",
+"pages": [
+[
+356,
+356,
+398,
+false
+],
+[
+739,
+739,
+781,
+false
+],
+[
+811,
+811,
+853,
+true
+],
+[
+828,
+829,
+870,
+true
+]
+],
+"more": true
+}
+]
+},
+{
+"head": "M",
+"entries": [
+{
+"term": "MAC (message authentication code)",
+"sub": "메시지 인증 코드",
+"pages": [
+[
+6,
+7,
+48,
+false
+],
+[
+9,
+9,
+51,
+false
+],
+[
+683,
+683,
+725,
+true
+],
+[
+686,
+689,
+728,
+true
+]
+],
+"more": true
+},
+{
+"term": "malleability",
+"sub": "변형 가능성",
+"pages": [
+[
+7,
+7,
+49,
+false
+],
+[
+306,
+306,
+348,
+false
+],
+[
+314,
+314,
+356,
+false
+],
+[
+379,
+379,
+421,
+false
+],
+[
+465,
+465,
+507,
+false
+]
+],
+"more": true
+},
+{
+"term": "masking",
+"sub": "마스킹",
+"pages": [
+[
+385,
+385,
+427,
+false
+],
+[
+620,
+620,
+662,
+false
+],
+[
+971,
+971,
+1013,
+true
+],
+[
+1118,
+1119,
+1160,
+false
+],
+[
+1657,
+1657,
+1699,
+false
+],
+[
+2045,
+2045,
+2087,
+false
+]
+],
+"more": false
+},
+{
+"term": "master key",
+"sub": "마스터 키",
+"pages": [
+[
+1901,
+1901,
+1943,
+false
+]
+],
+"more": false
+},
+{
+"term": "measurement",
+"sub": "측정",
+"pages": [
+[
+1892,
+1892,
+1934,
+true
+],
+[
+1896,
+1897,
+1938,
+true
+],
+[
+1909,
+1909,
+1951,
+true
+],
+[
+2017,
+2017,
+2059,
+false
+]
+],
+"more": false
+},
+{
+"term": "memory-hard function",
+"sub": "메모리 하드 함수",
+"pages": [
+[
+664,
+664,
+706,
+false
+]
+],
+"more": false
+},
+{
+"term": "Merkle tree",
+"sub": "머클 트리",
+"pages": [
+[
+573,
+573,
+615,
+true
+],
+[
+1005,
+1005,
+1047,
+false
+],
+[
+1030,
+1030,
+1072,
+false
+]
+],
+"more": true
+},
+{
+"term": "min-entropy",
+"sub": "최소 엔트로피",
+"pages": [
+[
+108,
+108,
+150,
+true
+],
+[
+692,
+692,
+734,
+false
+],
+[
+1842,
+1842,
+1884,
+false
+]
+],
+"more": false
+},
+{
+"term": "misuse-resistant API",
+"sub": "오용 저항 API",
+"pages": [
+[
+1944,
+1944,
+1986,
+true
+]
+],
+"more": false
+},
+{
+"term": "MixColumns",
+"sub": "믹스칼럼",
+"pages": [
+[
+56,
+56,
+98,
+false
+],
+[
+82,
+82,
+124,
+false
+],
+[
+437,
+439,
+479,
+true
+],
+[
+442,
+443,
+484,
+true
+],
+[
+445,
+448,
+487,
+true
+]
+],
+"more": true
+},
+{
+"term": "mode of operation",
+"sub": "운용 모드",
+"pages": [
+[
+461,
+461,
+503,
+true
+],
+[
+506,
+506,
+548,
+false
+]
+],
+"more": false
+},
+{
+"term": "Module-LWE",
+"sub": "모듈 LWE",
+"pages": [
+[
+1579,
+1579,
+1621,
+true
+],
+[
+1587,
+1587,
+1629,
+true
+],
+[
+1593,
+1594,
+1635,
+true
+],
+[
+1607,
+1608,
+1649,
+false
+],
+[
+1631,
+1631,
+1673,
+false
+]
+],
+"more": true
+},
+{
+"term": "modulus",
+"sub": "모듈러스",
+"pages": [
+[
+78,
+78,
+120,
+false
+],
+[
+94,
+94,
+136,
+false
+],
+[
+776,
+777,
+818,
+false
+],
+[
+779,
+779,
+821,
+false
+],
+[
+794,
+794,
+836,
+false
+]
+],
+"more": true
+},
+{
+"term": "modulus switching",
+"sub": "법 전환",
+"pages": [
+[
+1399,
+1399,
+1441,
+true
+]
+],
+"more": false
+},
+{
+"term": "monoalphabetic substitution",
+"sub": "단일 치환 암호",
+"pages": [
+[
+161,
+161,
+203,
+true
+]
+],
+"more": false
+},
+{
+"term": "Montgomery ladder",
+"sub": "몽고메리 래더",
+"pages": [
+[
+967,
+967,
+1009,
+false
+],
+[
+1796,
+1796,
+1838,
+false
+]
+],
+"more": false
+},
+{
+"term": "MPC (multi-party computation)",
+"sub": "다자간 계산",
+"pages": [
+[
+1246,
+1246,
+1288,
+false
+],
+[
+1253,
+1253,
+1295,
+false
+],
+[
+1329,
+1331,
+1371,
+true
+],
+[
+1333,
+1333,
+1375,
+true
+],
+[
+1335,
+1335,
+1377,
+true
+]
+],
+"more": true
+},
+{
+"term": "mutual information",
+"sub": "상호 정보량",
+"pages": [
+[
+109,
+109,
+151,
+true
+]
+],
+"more": false
+}
+]
+},
+{
+"head": "N",
+"entries": [
+{
+"term": "negligible function",
+"sub": "무시 가능 함수",
+"pages": [
+[
+134,
+134,
+176,
+true
+]
+],
+"more": false
+},
+{
+"term": "NFS (number field sieve)",
+"sub": "수 체 체",
+"pages": [
+[
+66,
+66,
+108,
+false
+],
+[
+137,
+137,
+179,
+false
+],
+[
+808,
+808,
+850,
+true
+]
+],
+"more": true
+},
+{
+"term": "NIZK (non-interactive zero knowledge)",
+"sub": "비대화형 영지식 증명",
+"pages": [
+[
+1222,
+1222,
+1264,
+true
+],
+[
+1227,
+1228,
+1269,
+true
+],
+[
+1256,
+1256,
+1298,
+false
+]
+],
+"more": false
+},
+{
+"term": "non-repudiation",
+"sub": "부인 방지",
+"pages": [
+[
+6,
+6,
+48,
+true
+],
+[
+667,
+667,
+709,
+false
+],
+[
+751,
+751,
+793,
+false
+]
+],
+"more": false
+},
+{
+"term": "nonce",
+"sub": "논스",
+"pages": [
+[
+281,
+281,
+323,
+false
+],
+[
+333,
+335,
+375,
+false
+],
+[
+462,
+462,
+504,
+true
+],
+[
+467,
+467,
+509,
+true
+]
+],
+"more": true
+},
+{
+"term": "nonce-misuse resistance",
+"sub": "논스 오용 저항",
+"pages": [
+[
+380,
+380,
+422,
+false
+]
+],
+"more": false
+},
+{
+"term": "normal subgroup",
+"sub": "정규 부분군",
+"pages": [
+[
+65,
+65,
+107,
+true
+]
+],
+"more": false
+}
+]
+},
+{
+"head": "O",
+"entries": [
+{
+"term": "obfuscation",
+"sub": "난독화",
+"pages": [
+[
+1539,
+1539,
+1581,
+true
+],
+[
+1551,
+1551,
+1593,
+true
+]
+],
+"more": false
+},
+{
+"term": "one-time pad",
+"sub": "일회용 패드",
+"pages": [
+[
+19,
+19,
+61,
+true
+]
+],
+"more": false
+},
+{
+"term": "one-way function",
+"sub": "일방향 함수",
+"pages": [
+[
+138,
+138,
+180,
+true
+],
+[
+751,
+751,
+793,
+false
+],
+[
+762,
+762,
+804,
+false
+]
+],
+"more": false
+},
+{
+"term": "oracle",
+"sub": "오라클",
+"pages": [
+[
+156,
+156,
+198,
+true
+],
+[
+403,
+403,
+445,
+false
+],
+[
+461,
+461,
+503,
+false
+]
+],
+"more": true
+},
+{
+"term": "order",
+"sub": "위수",
+"pages": [
+[
+57,
+57,
+99,
+true
+],
+[
+61,
+63,
+103,
+true
+],
+[
+65,
+65,
+107,
+true
+],
+[
+177,
+177,
+219,
+false
+],
+[
+210,
+210,
+252,
+false
+]
+],
+"more": true
+}
+]
+},
+{
+"head": "P",
+"entries": [
+{
+"term": "padding",
+"sub": "패딩",
+"pages": [
+[
+461,
+461,
+503,
+true
+],
+[
+477,
+477,
+519,
+true
+],
+[
+483,
+483,
+525,
+true
+],
+[
+579,
+579,
+621,
+false
+],
+[
+593,
+594,
+635,
+false
+]
+],
+"more": true
+},
+{
+"term": "pairing",
+"sub": "페어링",
+"pages": [
+[
+748,
+748,
+790,
+false
+],
+[
+880,
+880,
+922,
+false
+],
+[
+940,
+942,
+982,
+true
+],
+[
+949,
+949,
+991,
+true
+],
+[
+953,
+953,
+995,
+true
+]
+],
+"more": true
+},
+{
+"term": "passkey",
+"sub": "패스키",
+"pages": [
+[
+1129,
+1129,
+1171,
+false
+],
+[
+1199,
+1199,
+1241,
+true
+],
+[
+1204,
+1204,
+1246,
+true
+],
+[
+1908,
+1908,
+1950,
+false
+],
+[
+2133,
+2133,
+2175,
+false
+]
+],
+"more": false
+},
+{
+"term": "password hashing",
+"sub": "패스워드 해싱",
+"pages": [
+[
+714,
+714,
+756,
+true
+],
+[
+726,
+726,
+768,
+true
+],
+[
+736,
+736,
+778,
+true
+]
+],
+"more": false
+},
+{
+"term": "PBS (programmable bootstrapping)",
+"sub": "프로그래머블 부트스트래핑",
+"pages": [
+[
+1401,
+1402,
+1443,
+true
+],
+[
+1405,
+1405,
+1447,
+true
+],
+[
+1437,
+1437,
+1479,
+false
+],
+[
+1451,
+1453,
+1493,
+false
+]
+],
+"more": true
+},
+{
+"term": "perfect secrecy",
+"sub": "완전 비밀성",
+"pages": [
+[
+287,
+287,
+329,
+true
+],
+[
+1305,
+1305,
+1347,
+false
+]
+],
+"more": false
+},
+{
+"term": "period",
+"sub": "주기",
+"pages": [
+[
+321,
+322,
+363,
+true
+],
+[
+1870,
+1870,
+1912,
+false
+]
+],
+"more": false
+},
+{
+"term": "permutation",
+"sub": "순열",
+"pages": [
+[
+162,
+162,
+204,
+false
+],
+[
+296,
+296,
+338,
+false
+],
+[
+390,
+390,
+432,
+true
+],
+[
+407,
+409,
+449,
+true
+]
+],
+"more": true
+},
+{
+"term": "PFS (perfect forward secrecy)",
+"sub": "완전 순방향 안전성",
+"pages": [
+[
+818,
+818,
+860,
+false
+]
+],
+"more": false
+},
+{
+"term": "PIR (private information retrieval)",
+"sub": "프라이빗 정보 검색",
+"pages": [
+[
+1402,
+1405,
+1444,
+false
+],
+[
+1495,
+1499,
+1537,
+false
+],
+[
+2019,
+2020,
+2061,
+true
+],
+[
+2028,
+2030,
+2070,
+true
+],
+[
+2038,
+2040,
+2080,
+true
+]
+],
+"more": true
+},
+{
+"term": "PKI (public key infrastructure)",
+"sub": "공개키 기반 구조",
+"pages": [
+[
+9,
+9,
+51,
+false
+],
+[
+22,
+22,
+64,
+false
+],
+[
+985,
+987,
+1027,
+true
+],
+[
+989,
+989,
+1031,
+true
+],
+[
+991,
+991,
+1033,
+true
+]
+],
+"more": true
+},
+{
+"term": "plaintext",
+"sub": "평문",
+"pages": [
+[
+17,
+18,
+59,
+true
+],
+[
+230,
+231,
+272,
+false
+],
+[
+344,
+345,
+386,
+false
+]
+],
+"more": true
+},
+{
+"term": "plaintext awareness",
+"sub": "평문 인식",
+"pages": [
+[
+776,
+776,
+818,
+true
+]
+],
+"more": false
+},
+{
+"term": "polyalphabetic",
+"sub": "교대 다표식",
+"pages": [
+[
+185,
+186,
+227,
+true
+]
+],
+"more": false
+},
+{
+"term": "polynomial commitment",
+"sub": "다항식 커밋먼트",
+"pages": [
+[
+1257,
+1257,
+1299,
+true
+],
+[
+1280,
+1280,
+1322,
+true
+]
+],
+"more": false
+},
+{
+"term": "post-compromise security",
+"sub": "후방 안전성",
+"pages": [
+[
+7,
+7,
+49,
+false
+],
+[
+709,
+709,
+751,
+false
+],
+[
+1038,
+1038,
+1080,
+true
+],
+[
+1133,
+1133,
+1175,
+false
+]
+],
+"more": false
+},
+{
+"term": "PQC (post-quantum cryptography)",
+"sub": "양자 내성 암호",
+"pages": [
+[
+5,
+6,
+47,
+false
+],
+[
+9,
+9,
+51,
+false
+],
+[
+1574,
+1574,
+1616,
+true
+],
+[
+1577,
+1577,
+1619,
+true
+]
+],
+"more": true
+},
+{
+"term": "preimage resistance",
+"sub": "역상 저항",
+"pages": [
+[
+561,
+561,
+603,
+true
+],
+[
+585,
+585,
+627,
+true
+]
+],
+"more": false
+},
+{
+"term": "PRF (pseudorandom function)",
+"sub": "의사난수 함수",
+"pages": [
+[
+22,
+22,
+64,
+false
+],
+[
+140,
+140,
+182,
+true
+],
+[
+150,
+150,
+192,
+true
+],
+[
+152,
+152,
+194,
+true
+],
+[
+334,
+334,
+376,
+false
+]
+],
+"more": true
+},
+{
+"term": "PRG (pseudorandom generator)",
+"sub": "의사난수 생성기",
+"pages": [
+[
+120,
+120,
+162,
+false
+],
+[
+133,
+133,
+175,
+true
+],
+[
+140,
+143,
+182,
+true
+],
+[
+147,
+149,
+189,
+true
+],
+[
+315,
+316,
+357,
+false
+]
+],
+"more": true
+},
+{
+"term": "primitive element",
+"sub": "원시원",
+"pages": [
+[
+83,
+83,
+125,
+true
+],
+[
+2149,
+2149,
+2191,
+false
+]
+],
+"more": false
+},
+{
+"term": "privacy amplification",
+"sub": "프라이버시 증폭",
+"pages": [
+[
+1999,
+1999,
+2041,
+true
+]
+],
+"more": false
+},
+{
+"term": "privacy-preserving machine learning",
+"sub": "프라이버시 보존 머신러닝",
+"pages": [
+[
+2067,
+2067,
+2109,
+true
+]
+],
+"more": false
+},
+{
+"term": "probabilistic encryption",
+"sub": "확률적 암호화",
+"pages": [
+[
+26,
+26,
+68,
+false
+],
+[
+156,
+156,
+198,
+true
+],
+[
+309,
+309,
+351,
+false
+]
+],
+"more": false
+},
+{
+"term": "proof of knowledge",
+"sub": "지식 증명",
+"pages": [
+[
+1207,
+1207,
+1249,
+true
+]
+],
+"more": false
+},
+{
+"term": "proof of work",
+"sub": "작업 증명",
+"pages": [
+[
+2075,
+2075,
+2117,
+false
+]
+],
+"more": false
+},
+{
+"term": "provable security",
+"sub": "증명 가능 안전성",
+"pages": [
+[
+157,
+157,
+199,
+true
+]
+],
+"more": false
+},
+{
+"term": "prover",
+"sub": "증명자",
+"pages": [
+[
+8,
+8,
+50,
+false
+],
+[
+1208,
+1208,
+1250,
+true
+]
+],
+"more": false
+},
+{
+"term": "PRP (pseudorandom permutation)",
+"sub": "의사난수 순열",
+"pages": [
+[
+22,
+22,
+64,
+false
+],
+[
+140,
+140,
+182,
+false
+],
+[
+389,
+393,
+431,
+true
+],
+[
+395,
+395,
+437,
+true
+],
+[
+397,
+397,
+439,
+true
+]
+],
+"more": true
+},
+{
+"term": "pseudorandomness",
+"sub": "유사 무작위성",
+"pages": [
+[
+263,
+263,
+305,
+false
+]
+],
+"more": false
+},
+{
+"term": "PSI (private set intersection)",
+"sub": "프라이빗 집합 교집합",
+"pages": [
+[
+268,
+270,
+310,
+false
+],
+[
+1518,
+1518,
+1560,
+false
+],
+[
+1522,
+1523,
+1564,
+false
+],
+[
+2019,
+2020,
+2061,
+true
+],
+[
+2031,
+2033,
+2073,
+true
+],
+[
+2035,
+2039,
+2077,
+true
+]
+],
+"more": false
+},
+{
+"term": "public key",
+"sub": "공개키",
+"pages": [
+[
+712,
+712,
+754,
+false
+],
+[
+821,
+821,
+863,
+false
+],
+[
+858,
+858,
+900,
+false
+],
+[
+1006,
+1006,
+1048,
+false
+],
+[
+1035,
+1035,
+1077,
+false
+]
+],
+"more": true
+}
+]
+},
+{
+"head": "Q",
+"entries": [
+{
+"term": "QKD (quantum key distribution)",
+"sub": "양자 키 분배",
+"pages": [
+[
+306,
+306,
+348,
+false
+],
+[
+1574,
+1574,
+1616,
+false
+],
+[
+1995,
+1998,
+2037,
+true
+],
+[
+2001,
+2005,
+2043,
+true
+],
+[
+2010,
+2017,
+2052,
+true
+],
+[
+2124,
+2124,
+2166,
+false
+]
+],
+"more": false
+},
+{
+"term": "quadratic residue",
+"sub": "이차잉여",
+"pages": [
+[
+38,
+38,
+80,
+true
+]
+],
+"more": false
+},
+{
+"term": "quantum computer",
+"sub": "양자 컴퓨터",
+"pages": [
+[
+1735,
+1735,
+1777,
+false
+]
+],
+"more": false
+},
+{
+"term": "qubit",
+"sub": "큐비트",
+"pages": [
+[
+1556,
+1556,
+1598,
+true
+],
+[
+1558,
+1558,
+1600,
+true
+]
+],
+"more": false
+}
+]
+},
+{
+"head": "R",
+"entries": [
+{
+"term": "rainbow table",
+"sub": "레인보우 테이블",
+"pages": [
+[
+565,
+565,
+607,
+false
+],
+[
+718,
+718,
+760,
+true
+]
+],
+"more": false
+},
+{
+"term": "random number",
+"sub": "난수",
+"pages": [
+[
+1865,
+1865,
+1907,
+true
+]
+],
+"more": false
+},
+{
+"term": "random oracle",
+"sub": "랜덤 오라클",
+"pages": [
+[
+156,
+156,
+198,
+true
+],
+[
+570,
+570,
+612,
+false
+],
+[
+585,
+586,
+627,
+false
+]
+],
+"more": false
+},
+{
+"term": "randomness beacon",
+"sub": "랜덤 비컨",
+"pages": [
+[
+2082,
+2082,
+2124,
+true
+]
+],
+"more": false
+},
+{
+"term": "randomness extractor",
+"sub": "무작위성 추출기",
+"pages": [
+[
+118,
+118,
+160,
+false
+],
+[
+693,
+693,
+735,
+true
+]
+],
+"more": false
+},
+{
+"term": "rate",
+"sub": "레이트",
+"pages": [
+[
+292,
+292,
+334,
+false
+],
+[
+351,
+352,
+393,
+false
+],
+[
+615,
+615,
+657,
+true
+],
+[
+626,
+628,
+668,
+true
+]
+],
+"more": true
+},
+{
+"term": "re-encryption check",
+"sub": "재암호화 검사",
+"pages": [
+[
+1532,
+1532,
+1574,
+false
+]
+],
+"more": false
+},
+{
+"term": "reflection attack",
+"sub": "반사 공격",
+"pages": [
+[
+696,
+696,
+738,
+false
+]
+],
+"more": false
+},
+{
+"term": "rejection sampling",
+"sub": "거부 샘플링",
+"pages": [
+[
+116,
+116,
+158,
+false
+],
+[
+625,
+625,
+667,
+false
+],
+[
+1379,
+1379,
+1421,
+false
+],
+[
+1635,
+1635,
+1677,
+true
+],
+[
+1706,
+1706,
+1748,
+false
+],
+[
+1845,
+1845,
+1887,
+false
+]
+],
+"more": false
+},
+{
+"term": "rekeying",
+"sub": "키 재설정",
+"pages": [
+[
+510,
+510,
+552,
+false
+]
+],
+"more": false
+},
+{
+"term": "related-key attack",
+"sub": "연관 키 공격",
+"pages": [
+[
+400,
+400,
+442,
+false
+],
+[
+550,
+550,
+592,
+true
+]
+],
+"more": false
+},
+{
+"term": "relinearization",
+"sub": "재선형화",
+"pages": [
+[
+1392,
+1392,
+1434,
+true
+]
+],
+"more": false
+},
+{
+"term": "remote attestation",
+"sub": "원격 증명",
+"pages": [
+[
+1891,
+1891,
+1933,
+true
+],
+[
+1909,
+1909,
+1951,
+true
+],
+[
+1917,
+1917,
+1959,
+true
+]
+],
+"more": false
+},
+{
+"term": "ring",
+"sub": "환",
+"pages": [
+[
+33,
+33,
+75,
+false
+],
+[
+55,
+55,
+97,
+true
+],
+[
+68,
+69,
+110,
+true
+],
+[
+72,
+72,
+114,
+true
+],
+[
+248,
+248,
+290,
+false
+]
+],
+"more": true
+},
+{
+"term": "Ring-LWE",
+"sub": "링 LWE",
+"pages": [
+[
+1579,
+1579,
+1621,
+true
+],
+[
+1593,
+1594,
+1635,
+true
+],
+[
+1604,
+1605,
+1646,
+true
+],
+[
+1642,
+1642,
+1684,
+false
+]
+],
+"more": false
+},
+{
+"term": "RNG (random number generator)",
+"sub": "난수 생성기",
+"pages": [
+[
+129,
+129,
+171,
+false
+],
+[
+468,
+468,
+510,
+false
+],
+[
+1841,
+1842,
+1883,
+true
+],
+[
+1844,
+1846,
+1886,
+true
+],
+[
+1855,
+1857,
+1897,
+true
+]
+],
+"more": true
+},
+{
+"term": "rotation",
+"sub": "회전",
+"pages": [
+[
+361,
+361,
+403,
+true
+],
+[
+363,
+363,
+405,
+true
+],
+[
+1170,
+1170,
+1212,
+false
+],
+[
+1265,
+1265,
+1307,
+false
+]
+],
+"more": true
+},
+{
+"term": "rotor",
+"sub": "회전자",
+"pages": [
+[
+202,
+202,
+244,
+false
+],
+[
+236,
+236,
+278,
+true
+],
+[
+238,
+238,
+280,
+true
+],
+[
+247,
+249,
+289,
+true
+],
+[
+251,
+251,
+293,
+true
+],
+[
+253,
+253,
+295,
+true
+]
+],
+"more": false
+},
+{
+"term": "round",
+"sub": "라운드",
+"pages": [
+[
+46,
+47,
+88,
+false
+],
+[
+142,
+143,
+184,
+false
+],
+[
+403,
+403,
+445,
+true
+],
+[
+407,
+407,
+449,
+true
+]
+],
+"more": true
+}
+]
+},
+{
+"head": "S",
+"entries": [
+{
+"term": "safe prime",
+"sub": "안전 소수",
+"pages": [
+[
+49,
+49,
+91,
+false
+],
+[
+60,
+60,
+102,
+false
+],
+[
+749,
+749,
+791,
+false
+],
+[
+816,
+816,
+858,
+true
+],
+[
+1214,
+1214,
+1256,
+false
+]
+],
+"more": false
+},
+{
+"term": "salt",
+"sub": "솔트",
+"pages": [
+[
+563,
+563,
+605,
+false
+],
+[
+574,
+575,
+616,
+false
+],
+[
+713,
+713,
+755,
+true
+],
+[
+715,
+715,
+757,
+true
+],
+[
+720,
+723,
+762,
+true
+]
+],
+"more": true
+},
+{
+"term": "sample extraction",
+"sub": "표본 추출",
+"pages": [
+[
+1452,
+1452,
+1494,
+true
+]
+],
+"more": false
+},
+{
+"term": "searchable encryption",
+"sub": "검색 가능 암호",
+"pages": [
+[
+1157,
+1157,
+1199,
+true
+],
+[
+1176,
+1176,
+1218,
+true
+]
+],
+"more": false
+},
+{
+"term": "secret sharing",
+"sub": "비밀 분산",
+"pages": [
+[
+1305,
+1305,
+1347,
+true
+],
+[
+1307,
+1307,
+1349,
+true
+],
+[
+1316,
+1317,
+1358,
+true
+],
+[
+1381,
+1381,
+1423,
+false
+],
+[
+1535,
+1535,
+1577,
+false
+]
+],
+"more": true
+},
+{
+"term": "secure element",
+"sub": "보안 칩",
+"pages": [
+[
+1882,
+1882,
+1924,
+false
+]
+],
+"more": false
+},
+{
+"term": "security parameter",
+"sub": "보안 매개변수",
+"pages": [
+[
+1097,
+1097,
+1139,
+false
+]
+],
+"more": false
+},
+{
+"term": "seed",
+"sub": "시드",
+"pages": [
+[
+113,
+113,
+155,
+false
+],
+[
+141,
+141,
+183,
+false
+],
+[
+1845,
+1846,
+1887,
+true
+],
+[
+1849,
+1849,
+1891,
+true
+],
+[
+1855,
+1856,
+1897,
+true
+]
+],
+"more": true
+},
+{
+"term": "session key",
+"sub": "세션 키",
+"pages": [
+[
+658,
+658,
+700,
+false
+]
+],
+"more": false
+},
+{
+"term": "share",
+"sub": "비밀 분산 조각",
+"pages": [
+[
+620,
+620,
+662,
+false
+],
+[
+947,
+948,
+989,
+false
+],
+[
+1305,
+1306,
+1347,
+true
+],
+[
+1308,
+1308,
+1350,
+true
+],
+[
+1313,
+1316,
+1355,
+true
+]
+],
+"more": true
+},
+{
+"term": "shared secret",
+"sub": "공유 비밀",
+"pages": [
+[
+706,
+706,
+748,
+false
+]
+],
+"more": false
+},
+{
+"term": "ShiftRows",
+"sub": "행 이동",
+"pages": [
+[
+297,
+297,
+339,
+false
+],
+[
+392,
+392,
+434,
+false
+],
+[
+437,
+439,
+479,
+true
+],
+[
+442,
+442,
+484,
+true
+],
+[
+445,
+448,
+487,
+true
+]
+],
+"more": true
+},
+{
+"term": "side channel",
+"sub": "부채널",
+"pages": [
+[
+955,
+956,
+997,
+true
+]
+],
+"more": false
+},
+{
+"term": "side-channel attack",
+"sub": "사이드채널 공격",
+"pages": [
+[
+982,
+982,
+1024,
+true
+]
+],
+"more": false
+},
+{
+"term": "sieving",
+"sub": "격자 체",
+"pages": [
+[
+807,
+807,
+849,
+false
+],
+[
+849,
+849,
+891,
+false
+],
+[
+1602,
+1602,
+1644,
+true
+],
+[
+1605,
+1605,
+1647,
+true
+]
+],
+"more": false
+},
+{
+"term": "signature",
+"sub": "서명",
+"pages": [
+[
+54,
+54,
+96,
+false
+],
+[
+612,
+612,
+654,
+false
+],
+[
+908,
+908,
+950,
+true
+],
+[
+912,
+912,
+954,
+true
+],
+[
+918,
+919,
+960,
+true
+]
+],
+"more": true
+},
+{
+"term": "slide attack",
+"sub": "슬라이드 공격",
+"pages": [
+[
+401,
+401,
+443,
+false
+],
+[
+550,
+550,
+592,
+true
+],
+[
+620,
+620,
+662,
+false
+]
+],
+"more": false
+},
+{
+"term": "SPN (substitution–permutation network)",
+"sub": "치환–순열 네트워크",
+"pages": [
+[
+219,
+219,
+261,
+false
+],
+[
+285,
+285,
+327,
+false
+],
+[
+389,
+389,
+431,
+true
+],
+[
+391,
+391,
+433,
+true
+],
+[
+393,
+397,
+435,
+true
+]
+],
+"more": true
+},
+{
+"term": "sponge construction",
+"sub": "스펀지 구조",
+"pages": [
+[
+613,
+613,
+655,
+true
+],
+[
+639,
+639,
+681,
+true
+]
+],
+"more": false
+},
+{
+"term": "square-and-multiply",
+"sub": "반복 제곱",
+"pages": [
+[
+34,
+34,
+76,
+true
+],
+[
+43,
+43,
+85,
+true
+],
+[
+60,
+60,
+102,
+false
+],
+[
+441,
+441,
+483,
+false
+],
+[
+746,
+746,
+788,
+false
+],
+[
+819,
+819,
+861,
+false
+]
+],
+"more": false
+},
+{
+"term": "squeeze",
+"sub": "압착",
+"pages": [
+[
+616,
+616,
+658,
+true
+],
+[
+626,
+629,
+668,
+true
+]
+],
+"more": false
+},
+{
+"term": "statistical distance",
+"sub": "통계적 거리",
+"pages": [
+[
+114,
+114,
+156,
+true
+]
+],
+"more": false
+},
+{
+"term": "Steckerbrett (plugboard)",
+"sub": "플러그보드",
+"pages": [
+[
+237,
+237,
+279,
+true
+],
+[
+253,
+254,
+295,
+true
+]
+],
+"more": false
+},
+{
+"term": "steganography",
+"sub": "스테가노그래피",
+"pages": [
+[
+5,
+5,
+47,
+true
+]
+],
+"more": false
+},
+{
+"term": "stream cipher",
+"sub": "스트림 암호",
+"pages": [
+[
+314,
+314,
+356,
+true
+],
+[
+360,
+360,
+402,
+false
+],
+[
+387,
+387,
+429,
+false
+]
+],
+"more": false
+},
+{
+"term": "SubBytes",
+"sub": "바이트 치환",
+"pages": [
+[
+179,
+179,
+221,
+false
+],
+[
+219,
+219,
+261,
+false
+],
+[
+437,
+437,
+479,
+true
+],
+[
+439,
+439,
+481,
+true
+],
+[
+441,
+442,
+483,
+true
+]
+],
+"more": true
+},
+{
+"term": "subgroup",
+"sub": "부분군",
+"pages": [
+[
+58,
+58,
+100,
+true
+],
+[
+61,
+63,
+103,
+true
+],
+[
+65,
+65,
+107,
+true
+],
+[
+749,
+749,
+791,
+false
+],
+[
+824,
+824,
+866,
+false
+]
+],
+"more": true
+},
+{
+"term": "substitution cipher",
+"sub": "치환 암호",
+"pages": [
+[
+161,
+161,
+203,
+true
+]
+],
+"more": false
+},
+{
+"term": "SVP (shortest vector problem)",
+"sub": "최단 벡터 문제",
+"pages": [
+[
+1467,
+1467,
+1509,
+false
+],
+[
+1471,
+1474,
+1513,
+false
+],
+[
+1579,
+1579,
+1621,
+true
+],
+[
+1582,
+1583,
+1624,
+true
+],
+[
+1593,
+1593,
+1635,
+true
+]
+],
+"more": true
+}
+]
+},
+{
+"head": "T",
+"entries": [
+{
+"term": "tag",
+"sub": "태그",
+"pages": [
+[
+493,
+493,
+535,
+false
+],
+[
+496,
+496,
+538,
+false
+],
+[
+681,
+683,
+723,
+true
+]
+],
+"more": true
+},
+{
+"term": "TEE (trusted execution environment)",
+"sub": "신뢰 실행 환경",
+"pages": [
+[
+1488,
+1488,
+1530,
+false
+],
+[
+1520,
+1520,
+1562,
+false
+],
+[
+1891,
+1894,
+1933,
+true
+],
+[
+1905,
+1907,
+1947,
+true
+],
+[
+1909,
+1918,
+1951,
+true
+]
+],
+"more": true
+},
+{
+"term": "test vector",
+"sub": "테스트 벡터",
+"pages": [
+[
+959,
+959,
+1001,
+false
+]
+],
+"more": false
+},
+{
+"term": "threat model",
+"sub": "위협 모델",
+"pages": [
+[
+11,
+11,
+53,
+true
+]
+],
+"more": false
+},
+{
+"term": "threshold cryptography",
+"sub": "임계 암호",
+"pages": [
+[
+1355,
+1356,
+1397,
+true
+]
+],
+"more": false
+},
+{
+"term": "TLS (Transport Layer Security)",
+"sub": "전송 계층 보안",
+"pages": [
+[
+5,
+5,
+47,
+false
+],
+[
+7,
+7,
+49,
+false
+],
+[
+1009,
+1017,
+1051,
+true
+],
+[
+1019,
+1023,
+1061,
+true
+],
+[
+1025,
+1027,
+1067,
+true
+]
+],
+"more": true
+},
+{
+"term": "token",
+"sub": "토큰",
+"pages": [
+[
+1184,
+1185,
+1226,
+true
+],
+[
+1188,
+1188,
+1230,
+true
+],
+[
+1201,
+1201,
+1243,
+true
+],
+[
+1884,
+1886,
+1926,
+false
+],
+[
+1890,
+1890,
+1932,
+false
+]
+],
+"more": true
+},
+{
+"term": "transparency log",
+"sub": "투명성 로그",
+"pages": [
+[
+2070,
+2070,
+2112,
+true
+]
+],
+"more": false
+},
+{
+"term": "transposition cipher",
+"sub": "전치 암호",
+"pages": [
+[
+208,
+208,
+250,
+true
+]
+],
+"more": false
+},
+{
+"term": "TreeKEM",
+"sub": "트리 기반 그룹 키",
+"pages": [
+[
+1133,
+1135,
+1175,
+true
+],
+[
+1137,
+1137,
+1179,
+true
+],
+[
+1139,
+1143,
+1181,
+true
+]
+],
+"more": true
+},
+{
+"term": "trust anchor",
+"sub": "신뢰 앵커",
+"pages": [
+[
+986,
+986,
+1028,
+true
+]
+],
+"more": false
+},
+{
+"term": "trusted setup",
+"sub": "신뢰 설정",
+"pages": [
+[
+1280,
+1280,
+1322,
+false
+]
+],
+"more": false
+}
+]
+},
+{
+"head": "U",
+"entries": [
+{
+"term": "unicity distance",
+"sub": "유일 해독 거리",
+"pages": [
+[
+18,
+18,
+60,
+false
+],
+[
+119,
+119,
+161,
+false
+],
+[
+171,
+171,
+213,
+false
+],
+[
+293,
+293,
+335,
+true
+]
+],
+"more": false
+},
+{
+"term": "uniform distribution",
+"sub": "균등 분포",
+"pages": [
+[
+106,
+106,
+148,
+true
+]
+],
+"more": false
+}
+]
+},
+{
+"head": "V",
+"entries": [
+{
+"term": "VDF (verifiable delay function)",
+"sub": "검증 가능 지연 함수",
+"pages": [
+[
+65,
+65,
+107,
+false
+],
+[
+2069,
+2071,
+2111,
+true
+],
+[
+2074,
+2076,
+2116,
+true
+],
+[
+2081,
+2081,
+2123,
+true
+],
+[
+2135,
+2135,
+2177,
+false
+]
+],
+"more": true
+},
+{
+"term": "verifier",
+"sub": "검증자",
+"pages": [
+[
+8,
+8,
+50,
+false
+],
+[
+918,
+918,
+960,
+false
+],
+[
+1208,
+1208,
+1250,
+true
+],
+[
+1211,
+1211,
+1253,
+true
+]
+],
+"more": true
+},
+{
+"term": "VSS (verifiable secret sharing)",
+"sub": "검증 가능 비밀 분산",
+"pages": [
+[
+1305,
+1305,
+1347,
+true
+],
+[
+1313,
+1314,
+1355,
+true
+],
+[
+1317,
+1318,
+1359,
+true
+],
+[
+1355,
+1355,
+1397,
+false
+],
+[
+1359,
+1360,
+1401,
+false
+]
+],
+"more": true
+}
+]
+},
+{
+"head": "W",
+"entries": [
+{
+"term": "Weil pairing",
+"sub": "바일 페어링",
+"pages": [
+[
+953,
+953,
+995,
+true
+],
+[
+1550,
+1550,
+1592,
+false
+]
+],
+"more": false
+},
+{
+"term": "whitening",
+"sub": "휘트닝",
+"pages": [
+[
+424,
+424,
+466,
+false
+]
+],
+"more": false
+},
+{
+"term": "witness",
+"sub": "증인",
+"pages": [
+[
+39,
+41,
+81,
+false
+],
+[
+136,
+136,
+178,
+false
+],
+[
+1208,
+1208,
+1250,
+true
+],
+[
+1226,
+1226,
+1268,
+true
+],
+[
+1229,
+1229,
+1271,
+true
+]
+],
+"more": true
+}
+]
+},
+{
+"head": "X",
+"entries": [
+{
+"term": "XOF (extendable-output function)",
+"sub": "확장 출력 함수",
+"pages": [
+[
+514,
+514,
+556,
+false
+],
+[
+613,
+613,
+655,
+true
+],
+[
+615,
+615,
+657,
+true
+],
+[
+617,
+617,
+659,
+true
+],
+[
+641,
+642,
+683,
+false
+]
+],
+"more": true
+},
+{
+"term": "XOR (exclusive OR)",
+"sub": "배타적 논리합",
+"pages": [
+[
+7,
+7,
+49,
+true
+],
+[
+16,
+16,
+58,
+true
+],
+[
+19,
+22,
+61,
+true
+],
+[
+56,
+58,
+98,
+false
+],
+[
+70,
+70,
+112,
+false
+]
+],
+"more": true
+}
+]
+},
+{
+"head": "Z",
+"entries": [
+{
+"term": "zero-knowledge proof",
+"sub": "영지식 증명",
+"pages": [
+[
+1229,
+1229,
+1271,
+true
+]
+],
+"more": false
+}
+]
+}
+]
+}

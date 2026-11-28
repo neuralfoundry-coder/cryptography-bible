@@ -28,7 +28,7 @@
 #figure(
   table(
     columns: (auto, 1fr, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*축*], [*구분*], [*예*],
     [공격자의 개입], [수동적(관찰만) / 능동적(장치 교란)], [타이밍·전력 분석 / 폴트 주입],
     [물리적 접근], [원격 / 근접 / 침습적], [네트워크 타이밍 / EM 프로브 / 칩 개봉],
@@ -85,7 +85,7 @@ for bit in d (MSB → LSB):
 #figure(
   table(
     columns: (auto, auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*연도*], [*이름*], [*누출 원인*],
     [1996], [코커], [RSA·DH 거듭제곱의 비밀 의존 연산량],
     [2003], [브럼리–보네], [OpenSSL RSA, 원격 LAN 타이밍],
@@ -178,7 +178,7 @@ leaky t = 445.1, subtle t = 1.3
 #figure(
   table(
     columns: (auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*구성 요소*], [*역할*],
     [`Choice`], [0 또는 1을 담은 `u8` 래퍼. `bool`로 바꾸는 것은 명시적 `into()`뿐이라, 실수로 `if`에 쓰기 어렵다],
     [`black_box` 장벽], [`Choice`를 만들 때 값을 최적화기가 추론할 수 없게 감싸 분기로의 변환을 막는다(휘발성 읽기 또는 `core::hint::black_box` 이용)],
@@ -199,7 +199,7 @@ leaky t = 445.1, subtle t = 1.3
 #figure(
   table(
     columns: (1fr, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*비상수시간 코드*], [*상수시간 대안*],
     [`if a == b { .. }` (비밀 비교)], [`a.ct_eq(&b)` 후 `Choice`로 마스크 연산],
     [`x = if c { a } else { b }`], [`u64::conditional_select(&b, &a, c)`],
@@ -293,7 +293,7 @@ AES의 소프트웨어 고속 구현은 SubBytes, ShiftRows, MixColumns를 미�
 #figure(
   table(
     columns: (auto, 1fr, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*기법*], [*방법*], [*조건과 해상도*],
     [Evict+Time], [피해자 실행 전에 특정 캐시 세트를 밀어내고 피해자의 전체 실행 시간 변화를 잰다], [피해자 실행을 촉발할 수 있어야 함. 거침],
     [Prime+Probe], [자기 데이터로 캐시 세트를 채운(prime) 뒤, 피해자 실행 후 다시 읽어(probe) 느려진 세트를 찾는다], [메모리 공유 불필요. 가상 머신 간에도 가능. 세트 단위],
@@ -379,7 +379,7 @@ $ p = gcd(s'^e - m, n) $
 #figure(
   table(
     columns: (auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*대응*], [*내용*],
     [결과 검증], [서명 후 검증, 암호화 후 복호화로 되돌려 보기],
     [중복 계산], [같은 연산을 두 번(또는 역연산으로) 하고 비교. 같은 오류가 두 번 날 확률을 낮게],
@@ -410,7 +410,7 @@ $ p = gcd(s'^e - m, n) $
 #figure(
   table(
     columns: (auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*도구*], [*방식*],
     [dudect], [이 장에서 구현한 고정 대 무작위 t-검정. 블랙박스, 플랫폼별 측정],
     [ctgrind / Valgrind memcheck], [비밀 메모리를 "초기화되지 않음"으로 표시해 그 값에 의존하는 분기·주소를 오류로 보고],
@@ -430,7 +430,7 @@ $ p = gcd(s'^e - m, n) $
 #figure(
   table(
     columns: (auto, auto, auto, auto),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*공격*], [*상수시간 코드*], [*마스킹·블라인딩*], [*격리·하드웨어*],
     [원격 타이밍], [막음], [보조], [—],
     [캐시 (Prime+Probe 등)], [막음], [보조], [보조],
@@ -451,7 +451,7 @@ $ p = gcd(s'^e - m, n) $
 #figure(
   table(
     columns: (auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*테스트*], [*확인 내용*],
     [`compare_agree`], [세 비교 함수가 같은 길이·다른 길이·빈 슬라이스에서 모두 `==`와 같은 답을 낸다],
     [`sbox_known_values`], [생성한 S-box가 FIPS 197의 값(0x00→0x63, 0x53→0xed 등)과 일치한다],

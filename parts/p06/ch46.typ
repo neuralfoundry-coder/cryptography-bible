@@ -32,7 +32,7 @@ $n$ 명의 그룹에서 각자 보낸 메시지를 나머지 $n - 1$ 명만 읽�
 
 #table(
   columns: (auto, 1fr, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*방식*], [*메시지 송신 비용*], [*멤버 추가·제거·키 갱신*], [*침해 후 안전성*],
   [쌍별 채널], [$O(n)$], [추가 $O(n)$ (새 쌍), 제거 $O(1)$], [있음(쌍별 래칫)],
   [센더 키], [$O(1)$], [제거 시 $O(n^2)$ 총량], [사실상 없음],
@@ -57,7 +57,7 @@ MLS는 프로토콜(RFC 9420)과 아키텍처(RFC 9750)로 나뉘어 문서화�
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*객체*], [*역할*],
   [KeyPackage], [사용자가 미리 DS에 올려 두는 "초대장 수신용" 묶음. HPKE 초기 공개키, 잎 노드 정보(서명키, 자격 증명), 지원 암호군, 서명. 일회용이다.],
   [Proposal], [그룹 변경 제안. Add, Update, Remove, PreSharedKey, ReInit, ExternalInit, GroupContextExtensions 등.],
@@ -166,7 +166,7 @@ C가 Commit에 UpdatePath를 담을 때 일어나는 일을 단계별로 보자.
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*테스트*], [*확인하는 성질*],
   [`everyone_agrees`], [8명이 차례로 커밋한 뒤 모두 같은 커밋 비밀을 가진다(정확성).],
   [`full_tree_commit_is_logarithmic`], [꽉 찬 8잎 트리에서 커밋 하나는 암호문 정확히 3개이고, 각 수신자는 정확히 1개를 연다.],
@@ -197,7 +197,7 @@ $ "epoch_secret" = "ExpandWithLabel"("Extract"("joiner_secret", "psk_secret"), "
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*유도 비밀*], [*용도*],
   [`sender_data_secret`], [메시지 헤더(송신자 인덱스, 세대 번호)를 암호화],
   [`encryption_secret`], [비밀 트리의 뿌리. 멤버별·메시지별 키를 만든다],
@@ -263,7 +263,7 @@ MLS는 표준화 과정에서 이례적으로 많은 형식 분석을 받았다.
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*사례*], [*내용*],
   [RCS 유니버설 프로필 3.0], [2025년 3월 GSMA가 RCS의 종단 간 암호화 방식으로 MLS를 채택. 안드로이드와 아이폰 사이의 암호화된 RCS 메시징의 기반.],
   [구글 메시지], [2023년 MLS 도입 계획을 발표하고 RFC 9420을 근거로 삼았다.],

@@ -65,7 +65,7 @@ PRF는 같은 게임에서 세계 1의 오라클이 *무작위 순열*이 아니
 
 #table(
   columns: (auto, auto, auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*블록 길이*], [*생일 한계 $2^(n/2)$ 블록*], [*데이터 양*], [*의미*],
   [64비트], [$2^32$], [32 GiB], [긴 세션에서 실제로 도달 가능 (Sweet32)],
   [128비트], [$2^64$], [256 EiB], [실무적으로 도달 불가. 다만 보수적으로 키당 $2^48$ 블록 정도로 제한하는 권고가 많다],
@@ -89,7 +89,7 @@ PRP 가정은 "공격자가 키를 찾을 수 없다"보다 훨씬 강하다. �
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*성질*], [*구성 요소*], [*예*],
   [혼돈], [S-박스, ARX 덧셈], [DES의 6→4비트 S-박스 8개, AES의 8비트 S-박스, ChaCha의 $2^32$ 덧셈],
   [확산], [비트 전치, MDS 행렬, 회전], [DES의 P-박스, AES의 ShiftRows·MixColumns, ChaCha의 회전],
@@ -129,7 +129,7 @@ PRP 가정은 "공격자가 키를 찾을 수 없다"보다 훨씬 강하다. �
 
 #table(
   columns: (auto, auto, auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*암호*], [*블록/키*], [*라운드*], [*비고*],
   [DES (1977)], [64 / 56], [16], [미국 연방 표준. 1998년 EFF Deep Crack이 56시간에 전수 조사],
   [3DES], [64 / 112 또는 168], [48], [DES 세 번(EDE). Sweet32 이후 퇴출],
@@ -237,7 +237,7 @@ $ "LAT"[alpha][beta] = |{x : alpha dot x = beta dot S(x)}| - 2^(m-1) $
 
 #table(
   columns: (auto, auto, auto, auto),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*S-박스*], [*크기*], [*최대 DDT (비자명)*], [*최대 LAT 편향 절댓값*],
   [하이스 토이], [4→4], [8 / 16], [6 / 16],
   [최적 4비트 (예: PRESENT)], [4→4], [4 / 16], [4 / 16],
@@ -303,7 +303,7 @@ TEA(1994)는 128비트 키를 32비트 넷으로 나눠 라운드마다 고정 �
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*키 스케줄 실패*], [*사례*], [*교훈*],
   [동일 라운드 키], [DES 약한 키 4개], [키 레지스터가 고정점을 갖지 않게],
   [라운드 대칭], [슬라이드 공격(라운드 수 무관)], [라운드 상수로 대칭 깨기],
@@ -379,7 +379,7 @@ AES가 선정된 지 25년이 지났다. 그 사이의 공격 결과를 정리�
 
 #table(
   columns: (auto, auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*공격*], [*연도*], [*결과*],
   [스퀘어(적분) 공격], [1997–], [6–7라운드 AES. Rijndael 설계자 스스로 제시],
   [불능 차분], [2000년대], [7라운드 AES-128],

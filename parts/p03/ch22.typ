@@ -23,7 +23,7 @@
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*복잡도*], [*뜻*],
   [데이터], [필요한 평문–암호문 쌍의 수. 공격자가 평문을 고를 수 있는가(선택 평문), 주어진 것만 쓰는가(알려진 평문)에 따라 현실성이 크게 다름],
   [시간], [암호화 한 번을 단위로 잰 계산량],
@@ -108,7 +108,7 @@ DDT의 성질 몇 가지를 기억하자. 각 행의 합은 $2^n$ 이고, $x$ �
 
 #table(
   columns: (auto, 1fr, auto),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*기법*], [*아이디어*], [*제안*],
   [절단 차분], [차분의 일부(어느 바이트가 0인가)만 추적], [Knudsen 1994],
   [고차 차분], [차분의 차분. 대수 차수가 낮으면 $d+1$ 차 차분이 0], [Lai 1994, Knudsen 1994],
@@ -173,7 +173,7 @@ $ U_(4,6) xor U_(4,8) xor U_(4,14) xor U_(4,16) xor P_5 xor P_7 xor P_8 = 0 $
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*항목*], [*차분 분석*], [*선형 분석*],
   [관찰 대상], [입력 쌍의 XOR 차분], [한 입력의 비트 마스크 패리티],
   [S-상자 표], [DDT, 확률 $"DDT"/2^n$], [LAT, 편향 $"LAT"/2^n$],
@@ -285,7 +285,7 @@ AES에서도 바이트 하나가 A인 256개 평문 집합은 3라운드 뒤 모
 
 #table(
   columns: (auto, auto, auto),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*암호*], [*시간 복잡도*], [*전수 조사 대비*],
   [AES-128], [$2^(126.1)$], [약 4배 빠름],
   [AES-192], [$2^(189.7)$], [약 4.8배 빠름],
@@ -301,7 +301,7 @@ AES에서도 바이트 하나가 A인 256개 평문 집합은 3라운드 뒤 모
 #figure(
   table(
     columns: (auto, auto, 1fr, auto),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*공격*], [*모델*], [*노리는 성질*], [*대표 결과*],
     [차분], [선택 평문], [S-상자 DDT의 치우침], [DES $2^(47)$ CP],
     [선형], [알려진 평문], [S-상자 LAT의 편향], [DES $2^(43)$ KP, 실험 성공],

@@ -36,7 +36,7 @@ $ c_t = m_t xor z_t, quad m_t = c_t xor z_t $
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*성질*], [*동기식*], [*자기 동기식*],
   [키스트림 결정 요인], [키, IV, 위치], [키, 직전 암호문],
   [비트 뒤집힘], [해당 비트만 오류], [$n$비트 동안 오류 확산],
@@ -83,7 +83,7 @@ $ c xor c' = (m xor z) xor (m' xor z) = m xor m' $
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*종류*], [*목표*], [*예*],
   [통계용 PRNG], [빠르고 분포가 고르게], [메르센 트위스터, xorshift, PCG, LFSR],
   [암호용 PRG / 스트림 암호], [판별 불가능, 다음 비트 예측 불가], [ChaCha20, AES-CTR, Trivium],
@@ -121,7 +121,7 @@ $ C(x) = 1 + c_1 x + c_2 x^2 + dots.c + c_L x^L $
 
 #table(
   columns: (auto, auto, auto, auto, auto, auto),
-  inset: 5pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 5pt, stroke: tbl-stroke, fill: tbl-fill,
   [*t*], [*상태 s3 s2 s1 s0*], [*출력*], [*t*], [*상태*], [*출력*],
   [0], [0 0 0 1], [1], [8], [0 1 0 1], [1],
   [1], [1 0 0 0], [0], [9], [1 0 1 0], [0],
@@ -147,7 +147,7 @@ $t = 15$에서 처음 상태로 돌아온다. 즉 0이 아닌 15개의 상태를
 
 #table(
   columns: (auto, 1fr, auto),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*L*], [*원시 다항식(예)*], [*주기*],
   [4], [$x^4 + x + 1$], [15],
   [16], [$x^16 + x^14 + x^13 + x^11 + 1$], [65535],
@@ -192,7 +192,7 @@ $ d = s_n xor sum_(i=1)^(L) c_i s_(n-i) $
 
 #table(
   columns: (auto, auto, auto, auto, 1fr),
-  inset: 5pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 5pt, stroke: tbl-stroke, fill: tbl-fill,
   [*n*], [*$s_n$*], [*d*], [*L*], [*C(x)와 해석*],
   [0], [1], [1], [1], [$1 + x$: 첫 1을 설명하려면 길이 1 필요],
   [1], [0], [1], [1], [$1$: "늘 0"인 길이 1 LFSR로 수정],
@@ -239,7 +239,7 @@ LFSR은 주기·균형·하드웨어 효율이라는 좋은 성질을 갖고 있
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*방법*], [*구조*], [*대표 예와 공격*],
   [비선형 결합 생성기], [LFSR 여러 개의 출력을 불 함수 $f$로 결합], [게페 생성기, 블루투스 E0 / 상관 공격],
   [비선형 필터 생성기], [LFSR 하나의 여러 칸을 $f$로 걸러 출력], [MIFARE Crypto-1, Hitag2 / 대수 공격],
@@ -302,7 +302,7 @@ GSM은 약 4.615ms마다 프레임이 바뀌므로 프레임 번호가 사실상
 
 #table(
   columns: (auto, auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*연도*], [*연구자*], [*내용*],
   [1997], [골리치], [레지스터 일부를 추측하고 선형 방정식을 푸는 추측–결정 공격. 약 $2^40$ 수준.],
   [2000], [비류코프·샤미르·와그너], [시간–메모리–데이터 절충. 2분 분량의 기지 평문과 대규모 사전 계산으로 PC에서 1초 안에 키 복원.],
@@ -324,7 +324,7 @@ GSM은 약 4.615ms마다 프레임이 바뀌므로 프레임 번호가 사실상
 
 #table(
   columns: (auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*프로파일*], [*최종 포트폴리오*],
   [1 (소프트웨어, 128비트 키)], [HC-128, Rabbit, Salsa20/12, SOSEMANUK],
   [2 (하드웨어, 80비트 키)], [Grain v1, MICKEY 2.0, Trivium],
@@ -370,7 +370,7 @@ LFSR 계열은 하드웨어에서 빛나지만, 32·64비트 CPU에서 비트를
 
 #table(
   columns: (auto, auto, auto, auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*암호*], [*키*], [*IV/논스*], [*상태*], [*현재 상태*],
   [A5/1], [64], [22], [64], [깨짐, 사용 금지],
   [E0], [128], [—], [132], [깨짐],

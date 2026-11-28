@@ -24,7 +24,7 @@
 #figure(
   table(
     columns: (auto, 1fr, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*방식*], [*원리*], [*예*],
     [대역 외 확인], [다른 채널로 공개키 지문을 직접 비교], [시그널 안전 번호, SSH 첫 접속 시 지문 확인],
     [최초 사용 시 신뢰(TOFU)], [처음 본 키를 기억하고 이후 바뀌면 경고], [SSH `known_hosts`],
@@ -77,7 +77,7 @@ TBSCertificate ::= SEQUENCE {
 #figure(
   table(
     columns: (auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*필드*], [*의미와 주의점*],
     [version], [v3(값 2). 확장을 쓰려면 v3여야 한다],
     [serialNumber], [발급자 안에서 유일한 양의 정수. CA/B 포럼 규정상 최소 64비트의 CSPRNG 출력을 포함해야 한다(2008년 MD5 충돌 공격의 교훈)],
@@ -95,7 +95,7 @@ TBSCertificate ::= SEQUENCE {
 #figure(
   table(
     columns: (auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*확장*], [*용도*],
     [basicConstraints], [`cA` 불리언과 `pathLenConstraint`. CA 인증서인지, 그 아래 중간 CA를 몇 단계까지 둘 수 있는지],
     [keyUsage], [`digitalSignature`, `keyEncipherment`, `keyCertSign`, `cRLSign` 등 키의 암호학적 용도],
@@ -176,7 +176,7 @@ RFC 5280 6장은 신뢰 앵커에서 말단까지 길이 $n$ 의 경로 $c_1, do
 #figure(
   table(
     columns: (auto, 1fr, auto),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*테스트*], [*상황*], [*기대 결과*],
     [`good_chain`], [정상 3단계 체인, 올바른 호스트 / 다른 호스트], [`Ok` / `Hostname`],
     [`untrusted_root`], [체인 자체는 올바르나 루트가 신뢰 저장소에 없음], [`UntrustedRoot`],
@@ -223,7 +223,7 @@ test result: ok. 7 passed; 0 failed; 0 ignored
 #figure(
   table(
     columns: (auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*시기*], [*변화*],
     [2012], [크롬이 온라인 폐지 확인을 기본적으로 끄고, 브라우저가 내려받는 축약 목록 CRLSets로 전환],
     [2020–], [모질라가 전체 폐지 정보를 블룸 필터 계열 자료구조로 압축해 배포하는 CRLite 개발·도입],
@@ -278,7 +278,7 @@ ACME의 핵심은 "신청자가 정말 이 도메인을 통제하는가"를 기�
 #figure(
   table(
     columns: (auto, 1fr, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*챌린지*], [*방법*], [*특징*],
     [`http-01`], [`http://도메인/.well-known/acme-challenge/토큰`에 키 인가 문자열을 게시], [가장 쉬움. 80번 포트 필요, 와일드카드 불가],
     [`dns-01`], [`_acme-challenge.도메인` TXT 레코드에 값 게시], [와일드카드 가능. DNS API 자격 증명 필요],
@@ -307,7 +307,7 @@ ACME의 핵심은 "신청자가 정말 이 도메인을 통제하는가"를 기�
 #figure(
   table(
     columns: (auto, auto, auto),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*발급 시점*], [*최대 유효기간*], [*도메인 검증 재사용 기간*],
     [2026년 3월 15일 이전], [398일], [398일],
     [2026년 3월 15일부터], [200일], [200일],
@@ -330,7 +330,7 @@ ACME의 핵심은 "신청자가 정말 이 도메인을 통제하는가"를 기�
 #figure(
   table(
     columns: (auto, auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*연도*], [*CA*], [*사유와 조치*],
     [2011], [디지노타], [침해, 위조 인증서 500여 장. 모든 브라우저가 즉시 제거, 파산],
     [2015–2016], [CNNIC, WoSign·StartCom], [무단 중간 CA 발급, 백데이팅 등. 단계적 불신],

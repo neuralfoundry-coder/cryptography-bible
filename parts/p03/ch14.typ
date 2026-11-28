@@ -23,7 +23,7 @@
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*연도*], [*사건*],
   [1987], [리베스트가 RC4 설계, RSA 데이터 시큐리티의 영업 비밀로 판매],
   [1994], [사이퍼펑크 메일링 리스트에 익명 유출],
@@ -78,7 +78,7 @@ loop:
 
 #table(
   columns: (auto, auto, auto, 1fr),
-  inset: 5pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 5pt, stroke: tbl-stroke, fill: tbl-fill,
   [*i*], [*K[i mod 3]*], [*j*], [*교환 뒤 S*],
   [0], [1], [1], [1 0 2 3 4 5 6 7],
   [1], [2], [3], [1 3 2 0 4 5 6 7],
@@ -94,7 +94,7 @@ KSA가 끝났는데도 순열의 앞쪽 $S[1..3] = (0, 1, 3)$은 처음 순서�
 
 #table(
   columns: (auto, auto, 1fr, auto),
-  inset: 5pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 5pt, stroke: tbl-stroke, fill: tbl-fill,
   [*i*], [*j*], [*교환 뒤 S*], [*출력 S[S[i]+S[j]]*],
   [1], [0], [0 2 1 3 7 5 6 4], [1],
   [2], [1], [0 1 2 3 7 5 6 4], [3],
@@ -216,7 +216,7 @@ WEP 프레임의 첫 평문 바이트는 LLC/SNAP 헤더의 `0xAA`로 고정되�
 
 #table(
   columns: (auto, auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*공격*], [*연도*], [*특징*],
   [FMS], [2001], [약한 IV 조건 하나, 첫 출력 바이트만 이용. 수백만 프레임 필요],
   [KoreK], [2004], [익명 해커가 포럼에 공개한 17가지 상관 관계. 필요한 프레임이 크게 줄어듦],
@@ -291,7 +291,7 @@ $ Pr[Z_2 = 0] approx frac(1, N) dot 1 + (1 - frac(1, N)) dot frac(1, N) approx f
 
 #table(
   columns: (auto, auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*편향*], [*발견*], [*내용*],
   [첫 바이트와 키의 상관], [로스 1995, 이후 다수], [첫 출력 바이트가 키 앞 바이트와 상관. 이것이 FMS·클라인 공격의 뿌리],
   [둘째 바이트 0], [만틴–샤미르 2001], [$Pr[z_2 = 0] approx 2 slash 256$],
@@ -341,7 +341,7 @@ $ lambda(mu) = sum_(k=0)^(255) N_(k xor mu) log p_(r,k) $
 
 #table(
   columns: (auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*영역*], [*조치*],
   [TLS], [RFC 7465 (2015.2): 모든 TLS 버전에서 RC4 금지. TLS 1.3은 AEAD만 허용],
   [브라우저], [크롬·파이어폭스·엣지·인터넷 익스플로러가 2016년 초 RC4 기본 비활성화],
@@ -372,7 +372,7 @@ RC4의 단순함을 살리면서 약점을 고치려는 시도도 있었다. 201
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*항목*], [*RC4*], [*ChaCha20-Poly1305*],
   [구조], [상태 기반 순열 셔플], [카운터 기반 ARX PRF],
   [IV/논스], [없음 (키에 섞어야 함)], [96비트 논스 (XChaCha는 192비트)],
@@ -389,7 +389,7 @@ RC4 금지 결정이 내려진 지 10년이 지났지만, 오래된 시스템에
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*위치*], [*확인 방법*], [*대응*],
   [TLS 서버], [testssl.sh, `nmap --script ssl-enum-ciphers`, `openssl s_client -cipher RC4`], [RC4 암호군 제거, TLS 1.2 이상 + AEAD만 허용],
   [임베디드·산업 장비], [펌웨어 명세, 패킷 캡처의 암호군 협상], [교체 또는 TLS 종단 프록시를 앞단에 둠],

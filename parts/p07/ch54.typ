@@ -31,7 +31,7 @@
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*모델*], [*공격자의 행동*], [*대표 프로토콜*],
   [준정직 (semi-honest, honest-but-curious)], [프로토콜은 그대로 따르되 본 것을 모두 기록해 분석], [야오 기본형, GMW 기본형, BGW],
   [악의적 (malicious, active)], [메시지를 임의로 조작, 중단, 입력 변경], [cut-and-choose 야오, 인증 가블링, SPDZ],
@@ -80,7 +80,7 @@ OT가 공개 키 암호 없이는 만들 수 없다는 것도 알려져 있다. 
 
 #table(
   columns: (auto, 1fr, auto),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*방식*], [*아이디어*], [*비용*],
   [기본 OT (Chou–Orlandi 등)], [디피–헬먼 형태의 공개 키 연산], [OT당 지수승 몇 번],
   [IKNP 확장], [$kappa$ 개 기본 OT를 역할을 바꿔 수행 + 행렬 전치 + 해시], [OT당 해시 몇 번, 통신 $O(kappa)$ 비트],
@@ -160,7 +160,7 @@ test result: ok. 7 passed; 0 failed; 0 ignored
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*항목*], [*이 장의 구현*], [*실전 (예: EMP-toolkit, MP-SPDZ)*],
   [XOR 게이트], [AND와 똑같이 표 4줄], [Free-XOR: 표 없음, 라벨 XOR],
   [AND 게이트], [표 4줄 (각 128비트)], [half-gates: 2줄],
@@ -175,7 +175,7 @@ test result: ok. 7 passed; 0 failed; 0 ignored
 
 #table(
   columns: (auto, auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*기법*], [*연도*], [*AND당 암호문*], [*XOR당*],
   [야오 원형], [1986], [4], [4],
   [Point-and-permute (BMR)], [1990], [4], [4],
@@ -209,7 +209,7 @@ MPC 연구에서 표준처럼 쓰이는 브리스톨 패션(Bristol Fashion) AES
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*대책*], [*아이디어*],
   [Cut-and-choose], [가블러가 회로 $s$ 개를 가블링, 평가자가 일부를 열어 검사하고 나머지를 평가해 다수결. 통계적 보안 $2^(-40)$ 에 회로 약 40개(린델 2013 등의 개선)],
   [입력 인코딩], [밥의 입력을 무작위 XOR 몫 여러 개로 인코딩해 선택적 실패가 정보를 흘리지 않게 함],
@@ -283,7 +283,7 @@ $ c + d b + e a + d e = a b + (x - a) b + (y - b) a + (x - a)(y - b) = x y $
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*방법*], [*설명*],
   [OT 기반 (MASCOT, 2016)], [교차항 $a_i b_j$ 를 OT 확장으로 계산. 대칭 암호 수준의 연산],
   [준동형 암호 기반 (SPDZ, Overdrive)], [가법 준동형 암호(BGV 등)로 $a_i b_j$ 의 암호문을 계산해 몫으로 변환],
@@ -309,7 +309,7 @@ $ chevron.double.l x chevron.double.r = ((x_1, ..., x_n), (m_1, ..., m_n)), quad
 
 #table(
   columns: (auto, auto, auto, auto),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*프로토콜*], [*표현*], [*공격자*], [*라운드*],
   [야오], [가블드 라벨], [2자, 준정직(기본)], [상수],
   [GMW], [XOR 몫], [부정직 다수, 준정직(기본)], [AND 깊이],
@@ -340,7 +340,7 @@ $ chevron.double.l x chevron.double.r = ((x_1, ..., x_n), (m_1, ..., m_n)), quad
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*함정*], [*결과*], [*대책*],
   [삼중쌍 재사용], [$d - d' = x - x'$ 노출], [삼중쌍 소비 추적, 사용 즉시 폐기],
   [라벨·전역 $Delta$ 재사용], [여러 회로 간 상관으로 입력 노출], [세션마다 새 라벨과 $Delta$],

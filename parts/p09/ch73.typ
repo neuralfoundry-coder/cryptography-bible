@@ -50,7 +50,7 @@
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*목적*], [*NaCl/libsodium 함수*], [*내부 알고리즘(사용자가 고르지 않음)*],
   [대칭 인증 암호], [`crypto_secretbox`], [XSalsa20 + Poly1305],
   [공개키 인증 암호], [`crypto_box`], [X25519 + XSalsa20-Poly1305],
@@ -80,7 +80,7 @@ libsodium은 프랭크 데니스(Frank Denis)가 NaCl을 이식성 좋게 다시
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*관점*], [*libsodium*], [*Tink*],
   [알고리즘 선택], [라이브러리가 고정], [승인된 템플릿 중 설정으로 선택],
   [키 회전], [사용자 책임], [키셋으로 내장],
@@ -95,7 +95,7 @@ libsodium은 프랭크 데니스(Frank Denis)가 NaCl을 이식성 좋게 다시
 
 #table(
   columns: (auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*번호*], [*원칙*], [*설명*],
   [P1], [안전한 기본값], [아무것도 설정하지 않았을 때 가장 안전하다. 위험한 동작은 명시적으로 켜야 한다.],
   [P2], [선택지 최소화], [사용자가 고를 수 있는 매개변수가 적을수록 틀릴 곳이 적다.],
@@ -139,7 +139,7 @@ OpenSSL의 전통적 API에는 위 문제가 모두 나타난다. 몇 가지 유
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*함정*], [*설명*],
   [반환값의 세 가지 의미], [옛 `EVP_VerifyFinal`·`DSA_verify` 등은 성공 1, 실패 0, *오류 -1* 을 돌려주었다. `if (verify(...))` 로 검사하면 -1(오류)이 참이 되어 통과한다. 2008년 CVE-2008-5077은 여러 호출부가 이 실수를 한 사례였다.],
   [기본 모드 ECB], [자바의 `Cipher.getInstance("AES")` 는 공급자에 따라 `AES/ECB/PKCS5Padding` 으로 해석된다. 이름만 보고는 알 수 없다.],
@@ -348,7 +348,7 @@ $ w = s^(-1), quad u_1 = z w, quad u_2 = r w, quad R = u_1 G + u_2 Q, quad x(R) 
 
 #table(
   columns: (auto, auto, 1fr, auto),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*연도*], [*사례*], [*근본 원인*], [*위반 원칙*],
   [2008], [데비안 OpenSSL], [엔트로피 입력 제거, 사용자 공간 RNG], [P6],
   [2008], [CVE-2008-5077], [검증 함수 반환값 -1 을 참으로 해석], [P4],
@@ -409,7 +409,7 @@ pub fn tag_eq(a: &[u8], b: &[u8]) -> bool {
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*특징*], [*설명과 예*],
   [키 핸들], [응용은 키 바이트가 아니라 *핸들*을 받는다. 클라우드 KMS, PKCS\#11, 애플 키체인의 `SecKey` 등. 키는 HSM 밖으로 나오지 않는다.],
   [봉투 암호화], [데이터 키(DEK)로 데이터를 암호화하고, DEK를 KMS의 키 암호화 키(KEK)로 감싼다. Tink의 `KmsEnvelopeAead`.],
@@ -438,7 +438,7 @@ pub fn tag_eq(a: &[u8], b: &[u8]) -> bool {
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*영역*], [*질문*],
   [선택], [사용자가 알고리즘·모드·매개변수를 고르는가? 그렇다면 그 선택지가 모두 안전한가?],
   [기본값], [옵션을 하나도 주지 않았을 때 결과가 안전한가?],

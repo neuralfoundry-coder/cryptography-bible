@@ -53,6 +53,7 @@
 ]
 
 #counter(page).update(1)
+#context [#metadata(here().page()) <body-start>]
 
 #part(1, [기초], [암호학을 읽는 데 필요한 언어: 정수론, 대수, 확률, 복잡도])
 #include "parts/p01/ch01.typ"
@@ -159,3 +160,4 @@
 #include "parts/p10/ch80.typ"
 
 #include "parts/appendix.typ"
+#include "parts/index.typ"

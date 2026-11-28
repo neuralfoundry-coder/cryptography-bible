@@ -42,7 +42,7 @@
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*규칙*], [*식과 암호학적 쓰임*],
   [여사건], [$Pr[not E] = 1 - Pr[E]$. "충돌이 *없을* 확률"을 계산해 1에서 빼는 생일 문제의 기본 기법.],
   [조건부 확률], [$Pr[A | B] = Pr[A and B] slash Pr[B]$. 완전 비밀성의 정의에 쓰인다.],
@@ -102,7 +102,7 @@ $ H approx frac(1, 2) dot 1 + frac(1, 2) (128 + 1) approx 65 "비트" $
 
 #table(
   columns: (1fr, auto, auto, auto),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*분포*], [$H$], [$H_2$], [$H_infinity$],
   [공정한 동전], [1], [1], [1],
   [${1/2, 1/4, 1/8, 1/8}$], [1.75], [1.54], [1],
@@ -169,7 +169,7 @@ $N = 365$를 넣으면 $1.177 sqrt(365) approx 22.5$, 즉 23명이다. 그림 5.
 #figure(
   table(
     columns: (auto, auto, auto, 1fr),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*대상*], [*크기 $N$*], [*$sqrt(N)$*], [*결과*],
     [MD5 출력], [$2^(128)$], [$2^(64)$], [구조적 약점으로 실제로는 훨씬 빨리 충돌. 2008년 위조 CA 인증서.],
     [SHA-1 출력], [$2^(160)$], [$2^(80)$], [2017년 SHAttered가 약 $2^(63)$ 계산으로 첫 실제 충돌을 공개.],
@@ -301,7 +301,7 @@ $ H(M) = H(M | C) <= H(M, K | C) = H(K | C) + H(M | K, C) = H(K | C) <= H(K). $
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*기법*], [*정보이론적 성질*],
   [OTP], [완전 비밀성. 외교 핫라인 등 특수 용도.],
   [샤미르 비밀 분산], [$t - 1$개 조각은 비밀에 대해 정보 0. 7부와 9부의 키 관리에서 사용.],
@@ -335,7 +335,7 @@ $ H(M) = H(M | C) <= H(M, K | C) = H(K | C) + H(M | K, C) = H(K | C) <= H(K). $
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*문서*], [*내용*],
   [SP 800-90A Rev. 1 (2015)], [DRBG 메커니즘: Hash\_DRBG, HMAC\_DRBG, CTR\_DRBG. 2014년 개정 초안에서 빠졌고 2015년 최종판에서 Dual\_EC\_DRBG가 삭제되었다.],
   [SP 800-90B (2018)], [엔트로피 원천: 최소 엔트로피 추정 방법, 반복 횟수 검사와 적응 비율 검사 같은 상시 건강 검사.],
@@ -436,7 +436,7 @@ test result: ok. 11 passed; 0 failed
 
 #table(
   columns: (auto, auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*연도*], [*사건*], [*원인과 교훈*],
   [1995], [넷스케이프 SSL], [이언 골드버그와 데이비드 와그너가 시드가 시각과 프로세스 ID뿐임을 밝혀 세션 키를 수십 초 만에 복원. 엔트로피 추정의 실패.],
   [2008], [Debian OpenSSL], [엔트로피 혼합 코드 삭제로 키 공간이 PID 32,768개로 축소. 코드 리뷰와 상류 프로젝트 소통의 중요성.],

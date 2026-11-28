@@ -39,7 +39,7 @@
 #figure(
   table(
     columns: (auto, auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*연도*], [*인물*], [*기여*],
     [약 1467], [알베르티], [암호 원판, 다표식 원리, 초암호화],
     [1518], [트리테미우스], [타불라 렉타, 글자마다 행을 바꾸는 진행 키],
@@ -91,7 +91,7 @@ $ & "평문" & quad & A T T A C K A T D A W N \
 
 #table(
   columns: (auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*변형*], [*암호화 식*], [*특징*],
   [비즈네르], [$c = m + k$], [표준형],
   [보퍼트(Beaufort)], [$c = k - m$], [대합: 암호화와 복호화가 같은 연산. 영국 해군 제독 프랜시스 보퍼트의 이름이 붙었다.],
@@ -245,7 +245,7 @@ $ k_j = arg min_(s in ZZ_26) chi^2("열"_j - s). $
 
 #table(
   columns: (auto, 1fr, auto),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*단계*], [*방법*], [*실습 결과*],
   [1. 암호 종류 판별], [전체 IC 측정. 0.066이면 단일 치환, 0.04대면 다표식], [0.0466],
   [2. 키 길이 대략 추정], [프리드먼 공식], [3.37],
@@ -330,7 +330,7 @@ L=10 평균 IC 0.0467
 
 #table(
   columns: (auto, auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*장치*], [*시대*], [*주기(대략)*], [*약점*],
   [비즈네르(손)], [16–19세기], [키 길이 $L$], [카시스키, IC],
   [제퍼슨/M-94], [1795 / 1922], [원판 수 25–36], [원판 순서 재사용, 통계 공격],

@@ -30,7 +30,7 @@
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*부*], [*핵심 질문*], [*남긴 한 문장*],
   [1 기초], [암호를 말하는 언어는 무엇인가], [안전성은 "공격자가 할 수 있는 일"을 정의하는 데서 시작한다],
   [2 고전 암호], [사람은 어떻게 암호를 깨 왔는가], [비밀은 알고리즘이 아니라 키에 있어야 한다(케르크호프스)],
@@ -50,7 +50,7 @@
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*장*], [*핵심 질문*], [*남긴 한 문장*],
   [56A CKKS 심화], [근사 산술에서 정밀도를 어떻게 지키는가], [재스케일링은 척도의 지수적 증가를 법의 선형 소모로 바꾼다. 레벨은 예산이고, 부트스트래핑은 그 예산을 다시 채우는 비싼 연산이다],
   [56B TFHE], [잡음을 줄이면서 동시에 임의 함수를 계산할 수 있는가], [프로그래머블 부트스트래핑(PBS)에서 블라인드 회전은 테스트 다항식에 구운 룩업 테이블을 읽는다. 잡음 초기화와 함수 평가가 한 번에 일어난다],
@@ -65,7 +65,7 @@
 #figure(
   table(
     columns: (auto, 1fr),
-    inset: 5pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 5pt, stroke: tbl-stroke, fill: tbl-fill,
     [*연도*], [*사건 (관련 장)*],
     [1976], [디피–헬먼 「New Directions」, 공개키 암호의 탄생 (30·33장)],
     [1977], [RSA 발표, DES 연방 표준 (17·31장)],
@@ -136,7 +136,7 @@ MD5와 SHA-1은 충돌했고, RSA와 ECC는 쇼어 알고리즘 앞에 수명이
 #figure(
   table(
     columns: (auto, auto, 1fr, auto, auto),
-    inset: 5pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 5pt, stroke: tbl-stroke, fill: tbl-fill,
     [*사고*], [*연도*], [*무엇이 잘못되었나*], [*원칙*], [*장*],
     [WEP], [2001], [RC4 키에 짧은 IV를 이어 붙여 관련 키 약점을 그대로 노출], [3·4], [14],
     [데비안 OpenSSL], [2006–08], [경고를 없애려 엔트로피 입력 줄을 지워 키 공간이 약 3만 개로 줄어듦], [5], [69],
@@ -162,7 +162,7 @@ MD5와 SHA-1은 충돌했고, RSA와 ECC는 쇼어 알고리즘 앞에 수명이
 #figure(
   table(
     columns: (auto, 1fr, 1fr),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*문제*], [*왜 중요한가*], [*현재 상태*],
     [일방향 함수는 존재하는가], [대칭 암호, 해시, 서명, PRG 등 거의 모든 암호의 최소 가정], [미해결. 존재하면 $"P" != "NP"$ 이지만 역은 알려져 있지 않다],
     [$"P" "vs" "NP"$], [$"P" = "NP"$ 이면 계산적 암호는 사실상 불가능], [밀레니엄 문제. 미해결],
@@ -204,7 +204,7 @@ MD5와 SHA-1은 충돌했고, RSA와 ECC는 쇼어 알고리즘 앞에 수명이
 #figure(
   table(
     columns: (auto, 1fr, 1fr, 1fr),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*기술*], [*2026년의 위치*], [*남은 벽*], [*관련 장*],
     [영지식 증명], [롤업·신원 증명에서 상용 배포], [증명 시간, 회로 제약 누락 버그, 양자 내성], [49–52·74·76],
     [MPC·임계 암호], [지갑·키 관리(임계 서명)에서 상용], [통신량, 악의적 참여자 모델의 비용], [53–55],
@@ -243,7 +243,7 @@ MD5와 SHA-1은 충돌했고, RSA와 ECC는 쇼어 알고리즘 앞에 수명이
 #figure(
   table(
     columns: (auto, 1fr, auto),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*시점*], [*내용*], [*관련 장*],
     [2026년 3월], [CA/브라우저 포럼 SC-081: 공개 TLS 인증서 최대 유효 기간 398일 → 200일], [40],
     [2026년 8월], [EU AI법 제50조(AI 생성물 표시 의무) 적용. 일부 표시 의무에는 짧은 유예], [77],
@@ -269,7 +269,7 @@ MD5와 SHA-1은 충돌했고, RSA와 ECC는 쇼어 알고리즘 앞에 수명이
 
 #table(
     columns: (auto, 1fr, 1fr, auto),
-    inset: 5pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 5pt, stroke: tbl-stroke, fill: tbl-fill,
     [*하고 싶은 일*], [*기본 선택*], [*피할 것*], [*장*],
     [데이터 암호화], [AEAD(AES-GCM, ChaCha20-Poly1305). 논스가 걱정되면 XChaCha20이나 AES-GCM-SIV], [ECB, 인증 없는 CBC·CTR, 고정 논스], [19·20],
     [파일·백업 암호화], [age, 봉투 암호화 + KMS], [직접 만든 파일 형식], [47·70],
@@ -309,7 +309,7 @@ MD5와 SHA-1은 충돌했고, RSA와 ECC는 쇼어 알고리즘 앞에 수명이
 
 #table(
   columns: (auto, 1fr, auto),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*설계 선택*], [*이유*], [*관련 장*],
   [메시지마다 새 임시 키], [송신자 익명성, 그리고 메시지마다 다른 AEAD 키], [33·35장],
   [고정 논스 0], [키가 일회용이므로 (키, 논스) 쌍이 반복되지 않는다. 논스 관리 실수를 원천 제거], [20장],
@@ -393,7 +393,7 @@ test result: ok. 5 passed; 0 failed; 0 ignored
 
 #table(
   columns: (auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*습관*], [*방법*],
   [표준 문서를 읽는다], [RFC와 FIPS는 생각보다 읽기 쉽다. 테스트 벡터 부록부터 시작한다],
   [직접 구현하되 출시하지 않는다], [학습용 구현은 이해를 주고, 실전에는 검증된 라이브러리를 쓴다(이 책 전체의 원칙)],

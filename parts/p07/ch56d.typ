@@ -27,7 +27,7 @@ FHE를 처음 쓰는 개발자는 보통 다음 순서로 좌절한다. 먼저 *
 #figure(
   table(
     columns: (auto, 1fr, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*관점*], [*평문 프로그래밍*], [*FHE 프로그래밍*],
     [분기], [`if`/`else` 로 한쪽만 실행], [양쪽을 모두 계산하고 선택 비트로 섞는다: $b x + (1 - b) y$],
     [반복], [데이터에 따라 횟수가 달라짐], [최악의 경우에 맞춘 고정 횟수(데이터 의존 종료 불가)],
@@ -49,7 +49,7 @@ FHE를 처음 쓰는 개발자는 보통 다음 순서로 좌절한다. 먼저 *
   set text(size: 8.5pt)
   table(
     columns: (1.1fr, 1.6fr, 1.3fr, 1.4fr, 1.8fr),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*라이브러리*], [*지원 스킴*], [*언어*], [*라이선스*], [*관리 주체·상태*],
     [OpenFHE], [BGV, BFV, CKKS, FHEW, TFHE(+스킴 전환)], [C++ (Python·Rust 바인딩)], [BSD 2-Clause], [PALISADE 후속, 듀얼리티 주도 커뮤니티 · 활발],
     [Microsoft SEAL], [BFV, BGV, CKKS], [C++ (.NET 래퍼)], [MIT], [마이크로소프트 리서치 · 4.x 계열, 2025년 이후 갱신 드묾],
@@ -290,7 +290,7 @@ FPGA는 GPU보다 맞춤형 데이터 경로를 만들 수 있고 ASIC보다 빨
 #figure(
   table(
     columns: (auto, 1fr, auto, 1fr),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*설계*], [*서버 계산*], [*깊이*], [*비고*],
     [A], [$w dot x + b$ 만 (평문 가중치)], [0], [클라이언트가 복호 후 시그모이드. 가장 빠름, 점수(logit)가 클라이언트에 드러남],
     [B], [$w dot x + b$ 후 3차 다항식 근사 시그모이드], [2], [CKKS. 범위 밖 입력에서 근사 오차 큼],

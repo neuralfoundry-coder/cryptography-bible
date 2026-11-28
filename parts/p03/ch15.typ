@@ -27,7 +27,7 @@ ChaCha20은 이 두 문제를 모두 피한다. 모든 연산이 CPU의 기본 3
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*항목*], [*AES-128/256 (CTR)*], [*ChaCha20*],
   [기본 연산], [S-박스, $"GF"(2^8)$ 곱셈, 바이트 치환], [32비트 덧셈, 회전, XOR],
   [블록/상태 크기], [128비트 블록], [512비트 상태, 64바이트 키스트림 블록],
@@ -62,7 +62,7 @@ $ (a + b)_1 = a_1 xor b_1 xor a_0 b_0 $
 
 #table(
   columns: (1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*장점*], [*대가*],
   [모든 CPU에 있는 명령어. 표가 없어 메모리와 캐시를 쓰지 않는다.], [비선형 성분이 약해 라운드를 많이 돌려야 한다.],
   [데이터 의존 분기·메모리 접근이 없어 상수 시간이 자연스럽다.], [차분·선형 특성의 확률을 *증명*하기 어렵다. AES의 와이드 트레일 같은 깔끔한 하한이 없다.],
@@ -138,7 +138,7 @@ RFC 8439는 쿼터라운드 하나만 떼어 검증하는 벡터를 준다. 입�
 
 #table(
   columns: (auto, 1fr, auto),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*단계*], [*연산*], [*결과*],
   [1], [$a <- a plus.square b = "0x11111111" + "0x01020304"$], [$a = "0x12131415"$],
   [2], [$d <- d xor a = "0x01234567" xor "0x12131415"$], [$d = "0x13305172"$],
@@ -158,7 +158,7 @@ RFC 8439는 쿼터라운드 하나만 떼어 검증하는 벡터를 준다. 입�
 
 #table(
   columns: (1fr, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*열 라운드*], [*대각 라운드*],
   [QR(0, 4, 8, 12)], [QR(0, 5, 10, 15)],
   [QR(1, 5, 9, 13)], [QR(1, 6, 11, 12)],
@@ -181,7 +181,7 @@ RFC 8439는 쿼터라운드 하나만 떼어 검증하는 벡터를 준다. 입�
 
 #table(
   columns: (auto, auto, auto, auto),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*변종*], [*논스*], [*카운터*], [*논스당 최대 데이터*],
   [Salsa20 / 원래 ChaCha20], [64비트], [64비트], [$2^70$ 바이트],
   [ChaCha20 (RFC 8439)], [96비트], [32비트], [$2^38$ 바이트 = 256 GiB],
@@ -210,7 +210,7 @@ ChaCha20의 각 블록은 *카운터 값만 다른* 독립 계산이다. 따라�
 
 #table(
   columns: (auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*라운드 수*], [*상황 (공개 문헌 기준)*],
   [ChaCha 3–4], [실제로 구별 가능, 교육용 공격 대상],
   [ChaCha 6], [전수 조사보다 훨씬 빠른 키 복구 공격이 있으나 실용 수준은 아니다],
@@ -325,7 +325,7 @@ $ Pr["충돌"] approx frac(q^2, 2^(b+1)) $
 
 #table(
   columns: (auto, auto, auto),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*논스 길이*], [*충돌 확률 $2^(-32)$ 한계의 메시지 수*], [*판단*],
   [64비트 (원래 Salsa20/ChaCha)], [약 $2^(16.5) approx 9.2 times 10^4$], [무작위 논스 사용 불가],
   [96비트 (RFC 8439)], [약 $2^(32.5) approx 6 times 10^9$], [대규모 서비스에서는 빠듯함],
@@ -393,7 +393,7 @@ SHA-3 공모전 결선 후보였던 BLAKE(2008)는 ChaCha 쿼터라운드에 메
 
 #table(
   columns: (auto, auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*시스템*], [*변종*], [*용도*],
   [TLS 1.3, QUIC], [ChaCha20-Poly1305], [레코드/패킷 암호화, QUIC 헤더 보호],
   [OpenSSH], [chacha20-poly1305\@openssh.com], [원래 ChaCha(64비트 논스) 두 인스턴스 사용],
@@ -436,7 +436,7 @@ ChaCha20의 출력은 훌륭한 난수처럼 보이므로, 개발자는 종종 �
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*함정*], [*증상*], [*대책*],
   [논스 재사용], [$c_1 xor c_2 = m_1 xor m_2$, Poly1305 위조], [카운터 논스, XChaCha20, 오용 저항 AEAD],
   [무작위 96비트 논스 남용], [$2^32$ 메시지 근처 충돌], [키 회전, XChaCha20],

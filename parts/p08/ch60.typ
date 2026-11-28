@@ -45,7 +45,7 @@ ML-KEM은 모든 매개변수 집합에서 다항식 차수 $n = 256$ 과 법 $q
 #figure(
   table(
     columns: (auto, auto, auto, auto, auto, auto, auto, auto),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*집합*], [$k$], [$eta_1$], [$eta_2$], [$(d_u, d_v)$], [*ek*], [*dk*], [*c*],
     [ML-KEM-512], [2], [3], [2], [(10, 4)], [800], [1632], [768],
     [ML-KEM-768], [3], [2], [2], [(10, 4)], [1184], [2400], [1088],
@@ -213,7 +213,7 @@ ML-KEM은 아직 젊다. 59장에서 본 것처럼 격자 문제의 난도는 �
 
 #table(
   columns: (auto, 1fr, auto),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*프로토콜/제품*], [*방식*], [*시기*],
   [TLS 1.3 (크롬, 파이어폭스, 클라우드플레어 등)], [X25519MLKEM768 (코드포인트 0x11EC)], [2024년 말부터 기본],
   [OpenSSH], [`mlkem768x25519-sha256`], [10.0(2025)에서 기본 키 교환],

@@ -21,7 +21,7 @@ TLS(41장)는 *양쪽이 동시에 온라인*인 상황을 전제한다. 클라�
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*요구*], [*의미*],
   [종단간 기밀성], [중계 서버(시그널 서버, 왓츠앱 서버)조차 내용을 읽지 못한다.],
   [비동기성], [상대가 오프라인이어도 첫 메시지를 보낼 수 있다.],
@@ -137,7 +137,7 @@ X3DH로 공유 비밀 SK를 얻었다. 이제 메시지를 주고받아야 한�
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*탈취된 것*], [*과거 메시지*], [*미래 메시지*],
   [메시지 키 $"MK"_i$ 하나], [그 메시지만 노출], [영향 없음],
   [송신 체인 키 $"CK"$], [안전(단방향 HMAC)], [다음 DH 래칫 전까지 노출],
@@ -255,7 +255,7 @@ SPQR의 해법은 KEM 교환을 *드물게*, 그리고 *조각내어* 하는 것
 
 #table(
   columns: (auto, 1fr, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*단계*], [*고전 안전성*], [*양자 공격자: 수집 후 해독*], [*양자 공격자: 탈취 후 회복*],
   [X3DH + 더블 래칫], [O], [X], [X],
   [PQXDH + 더블 래칫 (2023)], [O], [O(초기 키)], [X],

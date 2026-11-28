@@ -63,7 +63,7 @@ PAKE는 서버가 무엇을 저장하느냐에 따라 두 종류로 나뉜다.
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*항목*], [*균형형*], [*증강형*],
   [저장하는 것], [$w$ 또는 그 해시], [검증자(공개키형 값)],
   [서버 침해 시], [즉시 사칭 가능], [사전 공격 필요],
@@ -183,7 +183,7 @@ $G_w$ 는 해시-투-커브(RFC 9380)의 출력이라 그 이산로그를 아무
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*항목*], [*SPAKE2*], [*CPace*],
   [비밀번호가 들어가는 곳], [공개값의 가림 $w M$], [생성원 $G_w$],
   [신뢰 설정], [고정점 $M, N$ 필요], [없음(해시-투-커브)],
@@ -241,7 +241,7 @@ RFC 9807에는 실제 배치를 위한 장치들이 들어 있다.
 
 #table(
   columns: (auto, 1fr, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*공격 상황*], [*비밀번호 over TLS*], [*SRP-6a*], [*OPAQUE*],
   [서버가 로그인 중 평문을 봄], [예], [아니오], [아니오],
   [서버 DB 유출 → 사칭], [아니오(해시)], [아니오], [아니오],
@@ -298,7 +298,7 @@ PAKE는 생각보다 많은 곳에서 조용히 쓰이고 있다.
 
 #table(
   columns: (auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*시스템*], [*PAKE*], [*용도*],
   [WPA3-Personal], [SAE(Dragonfly)], [와이파이 비밀번호로 세션 키 합의, 오프라인 사전 공격 방지],
   [매터(Matter)], [SPAKE2+], [스마트홈 기기 최초 설치],

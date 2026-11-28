@@ -23,7 +23,7 @@
 
 #table(
   columns: (auto, 1fr, auto, auto),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*분류*], [*알고리즘*], [*시간*], [*메모리*],
   [일반(generic)], [전수 탐색], [$cal(O)(n)$], [$cal(O)(1)$],
   [일반], [아기걸음-거인걸음], [$cal(O)(sqrt(n))$], [$cal(O)(sqrt(n))$],
@@ -70,8 +70,8 @@ $ x = i m + j, quad 0 <= i, j < m $
 $2^x equiv 22 (mod 29)$ 를 풀어 보자. 2는 $ZZ_(29)^*$ 의 생성원이고 $n = 28$, $m = 6$ 이다.
 
 #table(
-  columns: 7, inset: 6pt, stroke: 0.5pt + gray, align: center,
-  fill: (_, y) => if y == 0 { soft },
+  columns: 7, inset: 6pt, stroke: tbl-stroke, align: center,
+  fill: tbl-fill,
   [$j$], [0], [1], [2], [3], [4], [5],
   [$2^j mod 29$], [1], [2], [4], [8], [16], [3],
 )
@@ -246,7 +246,7 @@ $u = ln(10^7) / ln 60 approx 3.9$ 이므로 $u^(-u)$ 근사로는 매끄러울 �
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*공격 경로*], [*비용*], [*설계 조건*],
   [전수 탐색·BSGS·로 (부분군)], [$approx sqrt(q)$], [$q >= 2^(2 lambda)$],
   [폴리그–헬먼], [$approx sqrt("가장 큰 소인수")$], [위수가 큰 소수 $q$, 부분군 검사],
@@ -345,7 +345,7 @@ ElGamal은 1985년 논문에서 서명 방식도 함께 제안했다. 서명은 
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*함정*], [*결과*], [*대책*],
   [$ZZ_p^*$ 전체 사용], [평문의 이차잉여 여부 누출, IND-CPA 실패], [소수 위수 부분군, 메시지 인코딩],
   [부분군 밖 메시지], [$m^q$ 등으로 정보 누출], [$G$ 로 사상하는 인코딩 또는 KEM/DEM],

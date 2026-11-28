@@ -49,7 +49,7 @@ SUF-CMA가 왜 필요한가? 서명의 *가변성*(malleability) 때문이다. �
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*공격 목표*], [*의미*], [*비고*],
   [전체 파괴(total break)], [비밀키 복구], [논스 재사용 공격이 이 수준],
   [보편적 위조(universal)], [임의의 주어진 메시지에 서명], [교과서 RSA에서 선택 메시지로 가능],
@@ -155,7 +155,7 @@ ECDSA의 안전성은 논스 $k$ 에 다음 세 조건을 요구한다. 어느 �
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*계약*], [*깨지면*], [*실제 사례*],
   [*유일성*: 같은 $k$ 를 두 번 쓰지 않는다], [서명 두 개로 $d$ 를 대수적으로 복구], [PS3(2010), 안드로이드 비트코인 지갑(2013)],
   [*비밀성*: $k$ 가 새지 않는다], [서명 하나와 $k$ 로 $d = (s k - z) slash r$], [부채널, 디버그 로그],
@@ -270,7 +270,7 @@ EdDSA는 번스타인(Bernstein), 다이프(Duif), 랑에(Lange), 슈바베(Schw
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*문제*], [*ECDSA*], [*Ed25519*],
   [논스], [서명 때마다 난수 필요], [비밀 prefix와 메시지의 해시로 결정적 생성],
   [서명식], [$k^(-1)$ 필요, 비선형], [슈노르형 $S = r + k a$, 선형],
@@ -368,7 +368,7 @@ DigestInfo는 해시 알고리즘 식별자(ASN.1 OID)와 해시값을 DER로 �
 
 #table(
   columns: (auto, auto, auto, auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*체계*], [*공개키*], [*서명*], [*결정적*], [*비고*],
   [RSA-2048 PSS], [256B], [256B], [아니오(솔트)], [검증 매우 빠름, 서명 느림. 레거시·HSM],
   [RSA-2048 v1.5], [256B], [256B], [예], [인증서 생태계의 기본. 검증 구현 주의],

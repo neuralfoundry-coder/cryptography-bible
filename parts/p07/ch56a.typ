@@ -35,7 +35,7 @@
 #figure(
   table(
     columns: (auto, 1fr),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*기호*], [*뜻*],
     [$N$], [환 차수(2의 거듭제곱). 실전 $2^(15)$–$2^(16)$, 실습 $32$],
     [$R = ZZ[X]\/(X^N + 1)$, $R_q = R\/q R$], [정수 계수 다항식 환과 그 법 $q$ 축소],
@@ -113,7 +113,7 @@ $ c_0 + c_1 s = Delta_c dot m + e mod Q_l, quad norm(e)_oo^"can" <= B_c. $
 #figure(
   table(
     columns: (auto, 1fr, 1fr),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*연산*], [*새 위상*], [*오차 상한*],
     [덧셈 $c + c'$], [$Delta(m + m') + (e + e')$], [$B + B'$],
     [상수 곱 $a dot c$ (정수 $a$)], [$Delta a m + a e$], [$|a| B$],
@@ -180,7 +180,7 @@ $L$ 을 정하는 것은 회로의 *곱셈 깊이*(multiplicative depth)다. 덧
 #figure(
   table(
     columns: (auto, auto, auto),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*연산*], [*레벨 소모*], [*비고*],
     [암호문 + 암호문, 회전, 켤레], [0], [회전·켤레는 키 스위칭 비용이 큼],
     [정수 상수 곱], [0], [오차도 같은 배수로 커짐],
@@ -246,7 +246,7 @@ $g_j$ 가 법 $q_i$ 에서 $delta_(i j)$ 라는 사실은 구현을 아주 간�
 #figure(
   table(
     columns: (auto, 1fr, 1fr, 1fr),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*dnum*], [*자리 크기*], [*$P$ 의 크기*], [*장단점*],
     [$L+1$ (최대)], [소수 하나], [소수 하나 이상], [$P$ 가 작아 보안 예산에 유리. 키·연산이 큼],
     [중간], [소수 $alpha$ 개], [$approx q^alpha$], [실전 표준. 보통 2–5 정도],
@@ -366,7 +366,7 @@ $ q_0/(2 pi) (x - sin x) approx q_0/(2 pi) dot x^3 / 6, quad x = 2 pi epsilon \/
 #figure(
   table(
     columns: (auto, 1fr),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*요소*], [*정밀도·비용에 미치는 영향*],
     [$Delta |m| \/ q_0$], [작을수록 사인 근사가 정확. 대신 $q_0$ 가 커져 법 예산 소모],
     [$K$ (키 희소성)], [작을수록 사인 근사 정의역이 좁아 차수·레벨 감소],
@@ -388,7 +388,7 @@ $ q_0/(2 pi) (x - sin x) approx q_0/(2 pi) dot x^3 / 6, quad x = 2 pi epsilon \/
 #figure(
   table(
     columns: (auto, auto, auto, auto, auto, auto),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*$N$*], [$2^(10)$], [$2^(11)$], [$2^(12)$], [$2^(13)$], [$2^(14)$],
     [*최대 $log_2 Q P$*], [27], [54], [109], [218], [438],
   ),
@@ -444,7 +444,7 @@ $ q_0/(2 pi) (x - sin x) approx q_0/(2 pi) dot x^3 / 6, quad x = 2 pi epsilon \/
 #figure(
   table(
     columns: (auto, 1fr, auto),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*테스트*], [*내용*], [*허용 오차*],
     [`fft_matches_naive_and_roundtrips`], [특수 FFT = 정의대로의 변환, 왕복], [$10^(-12)$],
     [`encrypt_decrypt_add`], [암호화·복호·덧셈], [$10^(-9)$],

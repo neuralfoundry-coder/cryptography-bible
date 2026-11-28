@@ -21,7 +21,7 @@
 
 #table(
   columns: (auto, 1fr, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*수단*], [*무엇을 증명하나*], [*서버가 저장하는 것*], [*대표 약점*],
   [비밀번호], [공유 비밀을 안다], [솔트 해시(29장)], [피싱, 재사용, 크리덴셜 스터핑],
   [TOTP/SMS OTP], [기기나 번호를 가졌다(지금 이 순간)], [공유 비밀(TOTP) / 번호], [실시간 피싱 중계, SIM 스와핑],
@@ -38,7 +38,7 @@ JWT(JSON Web Token, RFC 7519)는 *클레임*(claim)의 집합을 JSON으로 쓰�
 
 #table(
   columns: (auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*RFC*], [*이름*], [*역할*],
   [7515], [JWS], [JSON 데이터에 대한 서명·MAC 형식(Compact, JSON 직렬화)],
   [7516], [JWE], [JSON 데이터에 대한 암호화 형식(키 관리 + 내용 암호화)],
@@ -69,7 +69,7 @@ JWS는 *서명*이지 *암호화*가 아니다. 페이로드는 base64url로 인
 
 #table(
   columns: (auto, 1fr, auto),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*alg*], [*의미*], [*평가*],
   [`HS256`], [HMAC-SHA-256(27장). 발급자와 검증자가 같은 비밀을 공유], [단일 서비스 안에서는 좋음],
   [`RS256`], [RSASSA-PKCS1-v1\_5 + SHA-256(31장)], [널리 쓰이나 키·서명이 큼],
@@ -120,7 +120,7 @@ test result: ok. 3 passed; 0 failed; 0 ignored
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*공격*], [*원리*], [*대책*],
   [`alg: none`], [서명 없는 토큰 수락], [허용 알고리즘 목록 고정],
   [RS→HS 키 혼동], [공개키를 HMAC 비밀로 사용], [키 타입별로 알고리즘 고정],
@@ -171,7 +171,7 @@ JWE에도 알고리즘 선택이 공격 표면이 된 역사가 있다.
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*속성·기법*], [*효과*],
   [`Secure`], [HTTPS에서만 전송. 평문 HTTP 도청 방지],
   [`HttpOnly`], [자바스크립트에서 읽을 수 없음. XSS로 쿠키를 *빼내는* 것을 막음(요청을 *보내는* 것은 못 막음)],
@@ -189,7 +189,7 @@ JSON은 사람이 읽기 좋지만, 이진 데이터를 base64로 부풀려야 �
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*항목*], [*JOSE*], [*COSE*],
   [인코딩], [JSON + base64url], [CBOR(이진)],
   [알고리즘 식별자], [문자열(`"ES256"`)], [정수(`-7` = ES256, `-8` = EdDSA, `-257` = RS256)],
@@ -285,7 +285,7 @@ OAuth의 보안 역사는 각 흐름의 *토큰 전달 경로*를 하나씩 좁�
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*함정*], [*공격*], [*대책*],
   [암시적 흐름], [URL 조각으로 액세스 토큰 직접 전달 → 기록·리퍼러로 유출], [폐기. 코드 흐름 + PKCE],
   [리다이렉트 URI 느슨한 매칭], [`https://app.example.evil` 이나 오픈 리다이렉트로 코드 유출], [정확한 문자열 일치],

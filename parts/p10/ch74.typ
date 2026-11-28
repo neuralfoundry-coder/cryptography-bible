@@ -22,7 +22,7 @@
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*부품*], [*역할*], [*비트코인/이더리움의 선택*],
   [해시 체인], [각 블록 헤더가 이전 블록 헤더의 해시를 담아, 과거를 바꾸면 이후 모든 해시가 바뀐다.], [SHA-256 두 번(SHA256d) / Keccak-256],
   [머클 트리], [블록 안 거래 목록을 32바이트 뿌리 하나로 요약하고, 개별 거래의 포함을 짧게 증명한다.], [이진 머클 트리 / 머클 패트리샤 트라이],
@@ -85,7 +85,7 @@ $d_4$ (인덱스 $m = 4$, $n = 5$)의 증명은 왼쪽 부분 트리 뿌리 $A =
 
 #table(
   columns: (auto, auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*단계*], [$f$], [$s n$], [*동작*],
   [시작], [4], [4], [$r = ell_4$],
   [증명 $A$], [4], [4], [$f = s n$ 이므로 오른쪽 자식. $r = "node"(A, r)$. $f$ 가 짝수라 while 루프로 $f, s n$ 을 0, 0 까지 시프트],
@@ -172,7 +172,7 @@ $ e = H_"challenge"(R_x || P_x || m), quad s = k + e d mod n $
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*성질*], [*ECDSA (secp256k1)*], [*BIP-340 슈노어*],
   [서명 크기], [DER 70–72바이트 (비트코인)], [고정 64바이트],
   [공개키], [33바이트 압축], [32바이트 ($x$ 전용)],
@@ -262,7 +262,7 @@ test tests::stealth ... ok
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*항목*], [*낙관적 롤업*], [*영지식 롤업*],
   [정당성 보장], [사기 증명(이의 제기)], [유효성 증명(SNARK/STARK)],
   [안전성 가정], [정직한 검증자 1명 + 검열 저항], [증명 시스템의 건전성(+ 신뢰 설정)],
@@ -307,7 +307,7 @@ $ k_i = I_L + k_"par" mod n, quad c_i = I_R $
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*비교*], [*HD 지갑 (BIP-32)*], [*스텔스 주소*],
   [새 주소를 만드는 쪽], [수신자(또는 확장 공개키 보유자)], [송신자],
   [사전 공유], [확장 공개키(감시 서버에)], [메타 주소(공개)],
@@ -328,7 +328,7 @@ $ k_i = I_L + k_"par" mod n, quad c_i = I_R $
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*고려 사항*], [*설명*],
   [진행 자유(progress-free)], [각 시도가 독립이어야 작은 채굴자도 해시율에 비례해 보상을 받는다. 순차 계산을 요구하는 퍼즐은 가장 빠른 채굴자가 항상 이긴다.],
   [길이 확장], [SHA-256을 두 번 적용하는 SHA256d는 메르클–담고르 구조의 길이 확장 성질을 차단하려는 설계로 흔히 설명된다.],
@@ -344,7 +344,7 @@ $ k_i = I_L + k_"par" mod n, quad c_i = I_R $
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*주제*], [*요점*],
   [계층적 결정 지갑 (BIP-32)], [시드 하나에서 HMAC-SHA512로 키 트리를 유도한다. 비강화 유도는 확장 공개키로 자식 공개키를 만들 수 있지만, 자식 개인키 하나와 부모 확장 공개키가 새면 부모 개인키가 노출된다.],
   [니모닉 (BIP-39)], [엔트로피를 단어 12–24개로 표현하고 PBKDF2-HMAC-SHA512(2048회)로 시드를 만든다. 사람이 적어 보관하는 백업 형식이다.],

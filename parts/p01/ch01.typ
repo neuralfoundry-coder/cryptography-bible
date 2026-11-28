@@ -34,7 +34,7 @@
 #figure(
   table(
     columns: (auto, 1fr, auto, auto),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*개념*], [*하는 일*], [*키*], [*되돌리기*],
     [부호화 (encoding)], [데이터를 다른 표현으로 바꾼다. 예: Base64, UTF-8, URL 인코딩], [없음], [누구나],
     [해싱 (hashing)], [임의 길이 입력을 고정 길이 지문으로 줄인다. 예: SHA-256], [없음], [불가능해야 함],
@@ -74,7 +74,7 @@
 #figure(
   table(
     columns: (auto, 1fr, auto),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*목표*], [*질문*], [*대표 도구*],
     [기밀성 (Confidentiality)], [허락받지 않은 사람이 내용을 읽을 수 없는가?], [AES, ChaCha20],
     [무결성 (Integrity)], [전송 중에 내용이 바뀌지 않았는가?], [SHA-256, HMAC],
@@ -94,7 +94,7 @@
 
 #table(
   columns: (auto, auto, auto, auto, auto),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft }, align: center,
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill, align: center,
   [*도구*], [*기밀성*], [*무결성*], [*인증*], [*부인 방지*],
   [암호화(비인증)], [O], [X], [X], [X],
   [해시], [X], [△ (안전한 채널로 해시값을 받을 때만)], [X], [X],
@@ -146,7 +146,7 @@ $sans("Enc")$에 화살표 $<-$를 쓰고 $sans("Dec")$에는 $:=$를 쓴 것에
 #figure(
   table(
     columns: (auto, 1fr, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [], [*대칭키*], [*공개키(비대칭)*],
     [키], [양쪽이 같은 비밀 키], [공개키·개인키 쌍],
     [속도], [매우 빠름 (AES-NI로 수 GB/s)], [수백–수천 배 느림],
@@ -207,7 +207,7 @@ $sans("Enc")$에 화살표 $<-$를 쓰고 $sans("Dec")$에는 $:=$를 쓴 것에
 #figure(
   table(
     columns: (auto, auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*비공개 알고리즘*], [*공개·해독 시기*], [*결과*],
     [A5/1, A5/2 (GSM)], [1994 유출, 1999 역공학], [A5/2는 실시간 해독, A5/1은 레인보우 테이블로 실용적 공격],
     [CSS (DVD)], [1999], [DeCSS 공개 직후 40비트 키 전수 조사 가능 확인],
@@ -246,7 +246,7 @@ $sans("Enc")$에 화살표 $<-$를 쓰고 $sans("Dec")$에는 $:=$를 쓴 것에
 #figure(
   table(
     columns: (auto, auto, auto, auto, 1fr),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft }, align: center,
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill, align: center,
     [*보안 수준*], [*대칭키*], [*RSA/DH 모듈러스*], [*타원곡선*], [*비고*],
     [80비트], [2TDEA(폐기)], [1024], [160], [더 이상 허용되지 않음],
     [112비트], [3TDEA(폐기)], [2048], [224], [현재 최소선, 2030년 이후 퇴출 예정],
@@ -292,7 +292,7 @@ $O_i$는 관측된 글자 수, $E_i = n dot p_i$는 기대 글자 수다. $chi^2
 #figure(
   table(
     columns: 13,
-    inset: 4pt, stroke: 0.5pt + gray, align: center, fill: (_, y) => if y == 0 { soft },
+    inset: 4pt, stroke: tbl-stroke, align: center, fill: tbl-fill,
     [a], [b], [c], [d], [e], [f], [g], [h], [i], [j], [k], [l], [m],
     [8.2], [1.5], [2.8], [4.3], [12.7], [2.2], [2.0], [6.1], [7.0], [0.15], [0.77], [4.0], [2.4],
     [n], [o], [p], [q], [r], [s], [t], [u], [v], [w], [x], [y], [z],
@@ -358,7 +358,7 @@ OTP가 완전 비밀성을 갖는 이유는 짧게 보일 수 있다. 어떤 평
 #figure(
   table(
     columns: (auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*조건*], [*어기면 생기는 일*],
     [키 길이 $>=$ 메시지 길이], [섀넌 정리에 의해 완전 비밀성이 불가능해진다. 키를 반복하면 사실상 비즈네르 암호가 된다.],
     [키는 균등 난수], [편향된 키는 평문 정보를 흘린다. 사람이 "무작위로" 친 키는 결코 무작위가 아니다.],
@@ -396,7 +396,7 @@ OTP가 완전 비밀성을 갖는 이유는 짧게 보일 수 있다. 어떤 평
 #figure(
   table(
     columns: (auto, auto, 1fr, auto),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*사건*], [*연도*], [*무엇이 잘못됐나*], [*층*],
     [데비안 OpenSSL], [2006–2008], [코드 정리 중 엔트로피 입력이 지워져 키가 약 32768가지(프로세스 ID)로 줄었다], [난수],
     [PS3 서명 키 유출], [2010], [ECDSA 서명마다 새로 골라야 할 난수 $k$를 고정값으로 써 개인키가 계산됐다], [구현],
@@ -427,7 +427,7 @@ OTP가 완전 비밀성을 갖는 이유는 짧게 보일 수 있다. 어떤 평
 #figure(
   table(
     columns: (auto, auto, 1fr),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*부*], [*주제*], [*이런 질문에 답한다*],
     [1], [기초 수학], [모듈러 역원은 어떻게 구하나? 유한체란? 안전성을 어떻게 증명하나?],
     [2], [고전 암호], [에니그마는 어떻게 깨졌나? 섀넌은 무엇을 증명했나?],

@@ -24,7 +24,7 @@
 
 #table(
   columns: (auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*형용사*], [*뜻*],
   [투명(Transparent)], [공개 매개변수가 공개 무작위성(해시 함수 하나)뿐이다. 신뢰 설정 의식과 독성 폐기물이 없다.],
   [확장 가능(Scalable)], [계산 길이 $T$ 에 대해 증명 시간은 준선형 $O(T log T)$, 검증 시간은 폴리로그 $O(log^2 T)$ 이다.],
@@ -104,7 +104,7 @@ $ f_1 (x^2) = frac(f(x) + f(-x), 2) + beta dot frac(f(x) - f(-x), 2x). $
 
 #table(
   columns: (auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*항목*], [*비용*],
   [증명자], [평가 $O(n log n)$ (NTT) + 해시 $O(n)$],
   [증명 크기], [머클 루트 $k$ 개 + 질의 $s$ 개 × 층 $k$ 개 × 경로 $O(log n)$ 해시 = $O(s log^2 n)$],
@@ -128,7 +128,7 @@ $FF_(17)$ 에서 $2^(-1) = 9$ 이므로 첫 항은 $23 dot 9 = 207 equiv 3$, 둘
 
 #table(
   columns: (auto, auto, auto, auto, auto),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*질의 $x$*], [$f_0 (x)$], [$f_0 (-x)$], [*접은 값*], [*판정*],
   [1], [8], [15], [13], [통과],
   [2], [13], [10], [13], [통과],
@@ -156,7 +156,7 @@ FRI는 페어링 친화 곡선이 필요 없으므로 체를 자유롭게 고를
 
 #table(
   columns: (auto, auto, auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*체*], [*소수*], [*2-adicity*], [*쓰임새*],
   [Goldilocks], [$2^(64) - 2^(32) + 1$], [32], [Plonky2, 이 장의 실습],
   [BabyBear], [$2^(31) - 2^(27) + 1$], [27], [RISC Zero, SP1, Plonky3],
@@ -178,7 +178,7 @@ STARK가 증명하는 대상은 *실행 추적*(execution trace)이다. 행 $T$ 
 
 #table(
   columns: (auto, auto, auto),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*행*], [$a$], [$b$],
   [0], [1], [1],
   [1], [1], [2],
@@ -225,7 +225,7 @@ $ Q(X) = frac(C(X) (X - omega^(T-1)), X^T - 1) $
 
 #table(
   columns: (auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*파일*], [*역할*],
   [`field.rs`], [Goldilocks 체 연산, 부분군 위 평가],
   [`merkle.rs`], [SHA-256 머클 트리, 인증 경로],
@@ -279,7 +279,7 @@ test result: ok. 5 passed; 0 failed; 0 ignored
 
 #table(
   columns: (auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*빠진 것*], [*실전에서는*],
   [확장체 도전값], [작은 체 위에서는 $beta$ 를 확장체에서 뽑는다],
   [코셋 영역], [추적 영역과 겹치지 않는 $g D$ 에서 LDE],
@@ -312,7 +312,7 @@ test result: ok. 5 passed; 0 failed; 0 ignored
 
 #table(
   columns: (auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*프로젝트*], [*현황 (2026년 말 기준 공개 자료)*],
   [RISC Zero (R0VM)], [RISC-V zkVM. 2025년 R0VM 2.0을 내며 사용자 메모리를 3 GB로 늘렸고(이전의 15배), 이더리움 블록 증명 시간이 크게 단축되었다고 발표했다. 같은 해 탈중앙 증명 시장 Boundless를 Base에서 메인넷 베타(7월)를 거쳐 9월 메인넷으로 출시했다.],
   [SP1 (Succinct)], [RISC-V zkVM. 2025년 5월 SP1 Hypercube를 발표해, 내부 시험에서 이더리움 메인넷 블록 1만 개 가운데 93%를 RTX 4090 GPU 약 200대로 평균 약 10.3초에 증명했다고 밝혔다. 이후 메인넷에 배포했고, 블록의 99.7%를 RTX 5090 16대로 12초 안에 증명했다고 발표했다(표본 블록 954개 기준, 자체 측정).],

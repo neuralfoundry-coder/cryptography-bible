@@ -28,7 +28,7 @@
 
 #table(
   columns: (auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*연도*], [*모델*], [*특징*],
   [1923], [상용 에니그마], [타자기형 출력, 이후 램프판으로 바뀜. 플러그보드 없음],
   [1926], [해군 Funkschlüssel C], [해군 최초 채택],
@@ -52,7 +52,7 @@
 
 #table(
   columns: (auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*부품*], [*독일어*], [*역할*],
   [자판], [Tastatur], [평문 글자 입력. 누르는 순간 회전자가 먼저 돈다],
   [플러그보드], [Steckerbrett], [케이블로 글자 쌍을 맞바꾼다. 보통 10쌍(나머지 6글자는 그대로)],
@@ -68,7 +68,7 @@
 
 #table(
   columns: (auto, auto, auto),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*회전자*], [*배선 (A..Z의 출력)*], [*노치(창 글자)*],
   [I], [`EKMFLGDQVZNTOWYHXUSPAIBRCJ`], [Q],
   [II], [`AJDKSIRUXBLHWTMCQGZNPYFVOE`], [E],
@@ -108,7 +108,7 @@ $ R_(p, r)(x) = R(x + s) - s mod 26 $
 
 #table(
   columns: (auto, auto, auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*단계*], [*부품*], [*출력*], [*계산*],
   [1], [회전자 III (오프셋 1)], [C], [$A + 1 = B$, III의 B는 D, $D - 1 = C$],
   [2], [회전자 II (오프셋 0)], [D], [II의 C는 D],
@@ -153,7 +153,7 @@ $ E_i = S^(-1) R_i^(-1) M_i^(-1) L_i^(-1) U L_i M_i R_i S $
 
 #table(
   columns: (auto, auto, auto),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*요소*], [*경우의 수*], [*비고*],
   [회전자 순서 (Walzenlage)], [$5 times 4 times 3 = 60$], [1938년 12월 이전엔 $3! = 6$],
   [시작 위치 (Grundstellung)], [$26^3 = 17576$], [],
@@ -272,7 +272,7 @@ $ S(E) = E'_8 E'_3 E'_2 S(E) $
 
 #table(
   columns: (auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*방법*], [*시기*], [*이용한 약점*],
   [배선 재구성(리예프스키)], [1932], [순열 방정식, 첩보로 얻은 키 목록],
   [특성 카드 목록], [1934–1937], [지시자 이중 입력, 사이클 구조의 플러그보드 독립성],
@@ -293,7 +293,7 @@ $ S(E) = E'_8 E'_3 E'_2 S(E) $
 
 #table(
   columns: (auto, auto, 1fr, auto),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*기계*], [*국가*], [*구조상 특징*], [*전시 해독*],
   [에니그마 I/M3], [독일], [회전자 3개, 반사판, 플러그보드, 규칙적 스테핑], [대규모 해독],
   [에니그마 M4], [독일 해군], [4번째 얇은 회전자(스테핑 없음)], [1942년 말부터 해독],

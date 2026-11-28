@@ -24,7 +24,7 @@
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [], [*Fiat–Shamir with aborts*], [*해시 후 서명 (GPV)*],
   [발상], [식별 프로토콜(Σ-프로토콜)을 피아트–샤미르 변환. 슈노어 서명의 격자판], [메시지 해시를 격자 점 근처 목표로 보고, 트랩도어로 가까운 *짧은 벡터*를 샘플링],
   [비밀 누출 방지], [거부 샘플링: 분포가 비밀과 무관할 때만 출력], [가우스 분포 샘플링: 출력 분포가 트랩도어와 무관],
@@ -113,7 +113,7 @@ FIPS 204는 세 매개변수 집합을 정의한다. 숫자 44, 65, 87은 행렬
 #figure(
   table(
     columns: (auto, auto, auto, auto),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     align: (left, center, center, center),
     [*매개변수*], [*ML-DSA-44*], [*ML-DSA-65*], [*ML-DSA-87*],
     [NIST 보안 범주], [2], [3], [5],
@@ -254,7 +254,7 @@ ML-DSA의 비용은 대부분 세 곳에서 나온다. SHAKE로 행렬 $A$ 를 �
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*관점*], [*내용*],
   [속도 경향], [최적화된 구현에서 ML-DSA 검증은 RSA 검증보다는 느리지만 ECDSA 검증과 비슷하거나 빠른 수준이고, 서명도 ECDSA와 같은 자릿수다. 크기가 문제지 속도는 대개 문제가 아니다.],
   [메모리], [행렬 $A$ 를 미리 펼쳐 두면 빠르지만 수십 KB가 든다. 임베디드 구현은 $A$ 의 원소를 필요할 때마다 다시 생성해 스택 사용을 줄인다.],
@@ -292,7 +292,7 @@ Falcon은 환 $ZZ_q [X] slash (X^n + 1)$, $q = 12289$, $n in {512, 1024}$ 위에
 
 #table(
   columns: (auto, auto, auto, auto),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   align: (left, center, center, left),
   [*매개변수*], [*FN-DSA-512*], [*FN-DSA-1024*], [*비고*],
   [$n$], [512], [1024], [환의 차수],
@@ -325,7 +325,7 @@ NIST는 FIPS 203, 204, 205를 2024년 8월에 함께 출판했지만 Falcon 기�
 #figure(
   table(
     columns: (auto, auto, auto, auto, 1fr),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     align: (left, right, right, center, left),
     [*방식*], [*공개키*], [*서명*], [*양자 내성*], [*기반 가정 / 특징*],
     [Ed25519], [32], [64], [아니오], [타원곡선 이산로그],

@@ -31,7 +31,7 @@
 
 #table(
   columns: (auto, 1fr, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*항목*], [*SSH-2*], [*IPsec (IKEv2+ESP)*], [*QUIC*],
   [계층], [TCP 위 응용 계층], [IP 계층(커널)], [UDP 위 전송 계층],
   [키 교환], [자체 KEX (DH, ECDH, 하이브리드 KEM)], [IKEv2 (UDP 500/4500)], [TLS 1.3 핸드셰이크 내장],
@@ -166,7 +166,7 @@ AllowAgentForwarding no
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*범주*], [*권장*], [*피할 것*],
   [키 교환], [`mlkem768x25519-sha256`, `sntrup761x25519-sha512`, `curve25519-sha256`], [`diffie-hellman-group1-sha1`, `group14-sha1`, 작은 group-exchange],
   [호스트 키], [Ed25519, `rsa-sha2-*`(3072비트 이상)], [`ssh-rsa`(SHA-1 서명), DSA],
@@ -188,7 +188,7 @@ FIDO 보안 키 기반 사용자 키(`ecdsa-sk`, `ed25519-sk`, OpenSSH 8.2부터
 #figure(
   table(
     columns: (auto, auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*버전*], [*시기*], [*변화*],
     [8.5], [2021년 3월], [`sntrup761x25519-sha512@openssh.com` 추가(실험적)],
     [9.0], [2022년 4월], [sntrup761x25519 를 기본 키 교환으로 채택],
@@ -325,7 +325,7 @@ TLS 1.3 세션 재개로 QUIC 클라이언트는 첫 비행에 0-RTT 데이터�
 #figure(
   table(
     columns: (auto, 1fr, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*상황*], [*권장*], [*이유*],
     [서버 관리, 파일 전송], [SSH (OpenSSH 10 이상)], [사용자 인증·채널 다중화가 내장, 하이브리드 PQ 기본],
     [소수 장치 간 사설망, 원격 근무 VPN], [WireGuard], [설정이 단순, 공격 면이 작음, 빠름],
@@ -344,7 +344,7 @@ MASQUE는 IETF가 HTTP/3 위에서 UDP와 IP 패킷을 프록시하기 위해 �
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*교훈*], [*실패 사례*], [*올바른 설계*],
   [전사를 전부 인증하라], [SSH Terrapin(끼워 넣은 메시지가 해시 밖)], [TLS 1.3 전사 해시, Noise의 $h$, SSH strict kex],
   [순서 번호는 키마다 새로], [SSH의 연속 번호], [TLS 1.3, QUIC, Noise, strict kex 재설정],

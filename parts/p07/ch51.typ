@@ -49,7 +49,7 @@
 
 #table(
   columns: (auto, auto, auto, auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*체계*], [*가정*], [*설정*], [*증명 크기*], [*비고*],
   [KZG (2010)], [페어링, $q$-SDH], [신뢰 SRS], [군 원소 1개], [검증 페어링 2회. PLONK, EIP-4844],
   [IPA / Bulletproofs (2016–18)], [이산로그], [투명], [$O(log d)$], [검증 $O(d)$. Halo 2(Zcash)],
@@ -107,7 +107,7 @@ $ p(s) - y = 55 - 38 = 17, quad q(s)(s - z) = 44 dot 7 = 308 equiv 17 quad (mod 
 
 #table(
   columns: (auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*항목*], [*비용*],
   [SRS], [$GG_1$ 원소 $d + 1$ 개 + $GG_2$ 원소 2개],
   [커밋], [$GG_1$ 다중 스칼라 곱(MSM) 크기 $d$ — 증명자의 주요 비용],
@@ -168,7 +168,7 @@ $ q_(L,i) a_i + q_(R,i) b_i + q_(O,i) c_i + q_(M,i) a_i b_i + q_(C,i) = 0. $
 
 #table(
   columns: (auto, auto, auto, auto, auto, auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*게이트*], [$q_L$], [$q_R$], [$q_O$], [$q_M$], [$q_C$], [*의미*],
   [덧셈], [1], [1], [$-1$], [0], [0], [$a + b = c$],
   [곱셈], [0], [0], [$-1$], [1], [0], [$a b = c$],
@@ -186,7 +186,7 @@ $"PI"(X)$ 는 공개 입력을 넣는 다항식이다. 영 검사로 $G(X) = t(X
 
 #table(
   columns: (auto, auto, auto, auto, auto),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*행*], [*종류*], [$a$], [$b$], [$c$],
   [0], [곱셈], [$x = 3$], [$x = 3$], [$t = 9$],
   [1], [덧셈], [$t = 9$], [$x = 3$], [$y = 12$],
@@ -224,7 +224,7 @@ PLONK 증명자는 다섯 라운드를 돈다(피아트–샤미르로 비대화
 
 #table(
   columns: (auto, auto, auto, auto),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*항목*], [*Groth16*], [*PLONK (KZG)*], [*비고*],
   [설정], [회로별 신뢰], [범용·갱신 가능], [PLONK은 SRS 하나로 모든 회로],
   [증명 크기], [군 원소 3개], [군 원소 9 + 스칼라 6], [BLS12-381에서 192바이트 대 약 0.6 KB],
@@ -260,7 +260,7 @@ $ sum_(i=1)^m frac(1, alpha - f_i) = sum_(j=1)^N frac(m_j, alpha - t_j) $
 
 #table(
   columns: (auto, auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*인수*], [*발표*], [*특징*],
   [Plookup], [2020], [정렬 + 대곱. 표 크기에 비례하는 비용],
   [Caulk / cq], [2022], [KZG 위에서 표 크기와 무관한(전처리 후) 증명자 비용],
@@ -299,7 +299,7 @@ $ T = (A z_1) circle.small (B z_2) + (A z_2) circle.small (B z_1) - u_1 (C z_2) 
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*방식*], [*단계마다 하는 일*], [*대표*],
   [완전 재귀], [이전 증명의 전체 검증기를 회로로 실행], [Plonky2, zkVM 재귀 계층],
   [누적], [검증의 싼 부분만 실행, 비싼 부분은 누적기로 미룸], [Halo, Halo 2],

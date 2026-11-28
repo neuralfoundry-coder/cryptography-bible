@@ -31,7 +31,7 @@ AES는 훌륭한 암호다. 그런데 서버와 스마트폰이 아니라 다음
 
 #table(
   columns: (auto, 1fr, auto),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*지표*], [*뜻*], [*중요한 곳*],
   [면적 (GE)], [하드웨어 구현에 드는 NAND2 게이트 환산 개수], [RFID, 스마트카드, ASIC],
   [전력·에너지], [순간 전력(µW)과 비트당 에너지(pJ/bit)], [수동형 태그, 배터리 센서],
@@ -61,7 +61,7 @@ NIST는 2013년부터 경량 암호 표준화 필요성을 검토했고, 2017년
 
 #table(
   columns: (auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*시기*], [*단계*], [*내용*],
   [2018년 8월], [공모 시작], [제출 마감 2019년 2월, 57개 제출],
   [2019년 4월], [1라운드], [56개 후보 공개],
@@ -76,7 +76,7 @@ NIST는 2013년부터 경량 암호 표준화 필요성을 검토했고, 2017년
 
 #table(
   columns: (auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*후보*], [*기반*], [*특징*],
   [Ascon], [320비트 순열, 듀플렉스], [CAESAR 경량 부문 1순위, AEAD+해시],
   [Elephant], [순열 + 암호화-후-MAC], [병렬화 가능, 논스 기반],
@@ -152,7 +152,7 @@ NIST는 원래의 Ascon v1.2를 그대로 채택하지 않고 몇 가지를 손�
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*항목*], [*SP 800-232 (2025)*],
   [AEAD], [Ascon-AEAD128 하나만 표준화. 원래의 Ascon-128a(rate 128, $p^8$)를 바탕으로 함],
   [바이트 순서], [워드를 *리틀엔디언*으로 읽도록 변경(v1.2는 빅엔디언). 대부분의 MCU가 리틀엔디언이라 구현이 단순해짐],
@@ -283,7 +283,7 @@ $ x' = y xor f(x) xor k_i, quad y' = x, quad f(x) = ((x <<< 1) and (x <<< 8)) xo
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*관점*], [*SPN (PRESENT, GIFT)*], [*ARX (SPECK, ChaCha)*],
   [비선형 부품], [작은 S-상자], [모듈러 덧셈],
   [하드웨어], [매우 작음(순열이 배선)], [덧셈기 캐리 체인이 길어 지연 큼],
@@ -336,7 +336,7 @@ eSTREAM(2004–2008) 하드웨어 부문의 *Grain*과 *Trivium*은 경량 암�
 
 #table(
   columns: (auto, 1fr, auto),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*표준*], [*내용*], [*비고*],
   [NIST SP 800-232 (2025)], [Ascon-AEAD128, Hash256, XOF128, CXOF128], [미국 연방 표준],
   [ISO/IEC 29192-2], [경량 블록 암호: PRESENT, CLEFIA, LEA 등], [SIMON/SPECK 제외],
@@ -382,7 +382,7 @@ IoT 메시지는 짧다. 센서 값 하나는 수 바이트다. 이때 성능을
 #figure(
   table(
     columns: (auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*상황*], [*권장*],
     [MCU에 AES 가속기 있음], [AES-CCM / AES-GCM (표준 프로토콜과 호환)],
     [가속기 없는 MCU, AEAD+해시 필요], [Ascon-AEAD128 + Ascon-Hash256],

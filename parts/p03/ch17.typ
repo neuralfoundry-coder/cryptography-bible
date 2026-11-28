@@ -33,7 +33,7 @@ DES의 매개변수는 다음과 같다.
 #figure(
   table(
     columns: (auto, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*항목*], [*값*],
     [블록 길이], [64비트],
     [키 길이], [64비트 입력, 그중 8비트는 패리티 → *실효 56비트*],
@@ -123,7 +123,7 @@ DES의 S-박스는 4행 16열 표다. 6비트 입력 $b_1 b_2 b_3 b_4 b_5 b_6$�
 
 #table(
   columns: (auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*기준*], [*의미*],
   [S-1], [입력 6비트, 출력 4비트.],
   [S-2], [어떤 출력 비트도 입력 비트의 선형(아핀) 함수에 너무 가깝지 않다.],
@@ -143,7 +143,7 @@ S-7이 바로 *차분 균일성*(differential uniformity)이다. 가장 그럴�
 #figure(
   table(
     columns: (auto, auto, 1fr),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*단계*], [*값(16진)*], [*설명*],
     [평문], [`0123456789ABCDEF`], [64비트 입력],
     [IP 후], [`CC00CCFF F0AAF0AA`], [$L_0$ = 앞 32비트, $R_0$ = 뒤 32비트],
@@ -209,7 +209,7 @@ $ P[i_1] xor dots.c xor C[j_1] xor dots.c = K[k_1] xor dots.c $
 #figure(
   table(
     columns: (1.3fr, auto, auto, 1fr),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*공격*], [*데이터*], [*연산*], [*비고*],
     [전수조사], [평문 1–2쌍], [$2^56$], [보수 성질로 $2^55$],
     [차분 공격], [선택 평문 $2^47$], [$2^37$], [S-박스가 이 공격을 염두에 둠],
@@ -228,7 +228,7 @@ $ P[i_1] xor dots.c xor C[j_1] xor dots.c = K[k_1] xor dots.c $
 #figure(
   table(
     columns: (auto, 1fr, auto),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*연도*], [*주체와 방법*], [*소요 시간*],
     [1997], [DESCHALL: 인터넷 자원봉사자 수만 대의 PC 분산 계산], [96일],
     [1998 초], [distributed.net(DES II-1): 분산 계산], [39일],
@@ -281,7 +281,7 @@ $ C = E_(K_3)(D_(K_2)(E_(K_1)(P))), quad P = D_(K_1)(E_(K_2)(D_(K_3)(C))) $
 #figure(
   table(
     columns: (auto, 1fr, auto, auto),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*키 옵션*], [*키 관계*], [*키 길이*], [*MITM 후 강도*],
     [옵션 1 (3TDEA)], [$K_1, K_2, K_3$ 모두 독립], [168비트], [약 112비트],
     [옵션 2 (2TDEA)], [$K_1 = K_3 != K_2$], [112비트], [약 80비트 이하(기지 평문 다수일 때)],

@@ -25,7 +25,7 @@
 
 #table(
   columns: (auto, 1fr, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*구성*], [*보장*], [*가정*], [*대표 사례*],
   [타임락 퍼즐], [$T$ 단계 순차 계산 전에는 비밀을 모름], [반복 제곱의 순차성, 인수분해 어려움], [RSW 1996, LCS35],
   [VDF], [출력이 $T$ 단계 후에야 나오고, 빠르게 검증됨], [순차성 + 군의 위수 비밀], [이더리움 연구, 치아(Chia)의 시간 증명],
@@ -128,7 +128,7 @@ $ x' = x^r mu, quad y' = mu^r y, quad T' = T slash 2 $
 #figure(
   table(
     columns: (auto, 1fr, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*항목*], [*웨솔로프스키*], [*피에트르자크*],
     [증명 크기], [군 원소 1개], [군 원소 $log_2 T$ 개],
     [검증 비용], [$lambda$ 비트 지수 거듭제곱 2번 + 해시-투-소수], [$log_2 T$ 번의 짧은 지수 거듭제곱],
@@ -179,7 +179,7 @@ VDF의 안전성은 "공격자의 한 번 제곱이 정직한 평가자보다 �
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*요구 성질*], [*의미*],
   [예측 불가능성], [라운드 $r$ 의 값은 그 시각 전에는 아무도 모른다.],
   [편향 불가능성], [어떤 참여자도 결과를 자기에게 유리한 쪽으로 기울일 수 없다.],
@@ -227,7 +227,7 @@ drand는 3초 주기의 언체인드 네트워크 *quicknet*을 2023년 8월 23�
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*항목*], [*RSW 퍼즐*], [*tlock (비컨 기반)*],
   [신뢰], [출제자가 $p, q$ 를 버렸다고 믿음], [비컨 노드 $t$ 개 미만이 담합한다고 믿음],
   [여는 비용], [$T$ 번 순차 제곱(계속 계산)], [비컨 서명이 나오면 페어링 연산 몇 번],
@@ -324,7 +324,7 @@ CT의 아이디어는 인증서 밖으로 퍼졌다. 핵심 질문은 같다. "�
 #figure(
   table(
     columns: (auto, 1fr, 1fr, 1fr),
-    inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
     [*시스템*], [*기록 대상*], [*자료구조*], [*감시자*],
     [CT (RFC 6962/9162)], [TLS 인증서], [추가 전용 머클 트리], [도메인 소유자, 모니터, 브라우저],
     [키 투명성], [사용자 → 공개키], [VRF 머클 접두 트리 + 로그], [사용자 기기 각자, 감사자],

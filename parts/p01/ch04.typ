@@ -54,7 +54,7 @@
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*방법*], [*확장 유클리드*], [*페르마 소정리*],
   [식], [$a s + p t = 1$에서 $s$], [$a^(-1) = a^(p-2)$],
   [비용], [$O(log p)$ 나눗셈 단계], [$O(log p)$ 곱셈 (약 $1.5 log_2 p$회)],
@@ -101,7 +101,7 @@ $FF_2$ 위의 2차 다항식 중 근이 없는 것은 $x^2 + x + 1$ 하나뿐이
 
 #table(
   columns: 5,
-  inset: 7pt, stroke: 0.5pt + gray, fill: (x, y) => if y == 0 or x == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: (x, y) => if y == 0 or x == 0 { soft },
   [$times$], [$0$], [$1$], [$alpha$], [$alpha + 1$],
   [$0$], [$0$], [$0$], [$0$], [$0$],
   [$1$], [$0$], [$1$], [$alpha$], [$alpha + 1$],
@@ -138,7 +138,7 @@ AES는 바이트를 $"GF"(2^8) = FF_2 [x] slash (x^8 + x^4 + x^3 + x + 1)$의 �
 
 #table(
   columns: (auto, auto, auto),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*계산*], [*값*], [*설명*],
   [`57` $dot x$], [`ae`], [최상위 비트 0, 그냥 시프트],
   [`57` $dot x^2$], [`47`], [`ae`의 최상위 비트 1 → `5c` $xor$ `1b`],
@@ -218,7 +218,7 @@ XTS 모드는 같은 체를 쓰지만 *반대* 비트 순서(리틀 엔디언, �
 
 #table(
   columns: (auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*체*], [*법 다항식*], [*사용처*],
   [$"GF"(2^8)$], [$x^8 + x^4 + x^3 + x + 1$ (`0x11b`)], [AES S-박스, MixColumns],
   [$"GF"(2^8)$], [$x^8 + x^4 + x^3 + x^2 + 1$ (`0x11d`)], [리드–솔로몬, QR 코드, RAID-6],
@@ -286,7 +286,7 @@ NTT를 쓰려면 $q - 1$이 큰 2의 거듭제곱으로 나누어떨어져야 �
 
 #table(
   columns: (auto, auto, auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*체계*], [*$q$*], [*$q - 1$*], [*NTT 형태*],
   [ML-KEM (FIPS 203)], [3329], [$2^8 dot 13$], [원시 256제곱근 $zeta = 17$. 7단계, 2차 인수 128개로 쪼갠다(불완전 NTT)],
   [ML-DSA (FIPS 204)], [8380417], [$2^13 dot 3 dot 11 dot 31$], [원시 512제곱근 $zeta = 1753$. 1차 인수 256개로 완전히 쪼갠다],
@@ -315,7 +315,7 @@ test result: ok. 13 passed; 0 failed
 
 #table(
   columns: (auto, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*크레이트*], [*다루는 체와 특징*],
   [`crypto-bigint`], [상수 시간 다배정도 정수, 몽고메리 형식 `MontyForm`, const 제네릭 법],
   [`ff`, `primefield`], [소수체 트레이트와 매크로로 생성되는 몽고메리 표현 필드 타입],

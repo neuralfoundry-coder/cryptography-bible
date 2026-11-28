@@ -25,7 +25,7 @@ AES는 DES와 전혀 다른 철학으로 만들어졌다. 파이스텔 구조 �
 #figure(
   table(
     columns: (auto, auto, auto, auto),
-    inset: 7pt, stroke: 0.5pt + gray, align: center, fill: (_, y) => if y == 0 { soft },
+    inset: 7pt, stroke: tbl-stroke, align: center, fill: tbl-fill,
     [], [*AES-128*], [*AES-192*], [*AES-256*],
     [키 길이 (비트)], [128], [192], [256],
     [키 워드 수 $N_k$], [4], [6], [8],
@@ -57,7 +57,7 @@ $ s_(r, c) = "in"_(r + 4c), quad 0 <= r, c < 4 $
 
 #table(
   columns: (auto, auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*변환*], [*단위*], [*역할*],
   [SubBytes], [바이트 하나], [비선형 치환(혼돈). $"GF"(2^8)$ 역원 + 아핀 변환.],
   [ShiftRows], [행], [$r$행을 왼쪽으로 $r$칸 순환(열 사이 확산).],
@@ -95,7 +95,7 @@ $ "xtime"(b) = cases((b << 1) quad & "if" b_7 = 0, (b << 1) xor "0x1b" quad & "i
 #figure(
   table(
     columns: (auto, auto, auto),
-    inset: 6pt, stroke: 0.5pt + gray, align: center, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, align: center, fill: tbl-fill,
     [*거듭*], [*값*], [*계산*],
     [`{57}·{01}`], [`57`], [],
     [`{57}·{02}`], [`ae`], [`57 << 1`, 최상위 비트 0],
@@ -241,7 +241,7 @@ FIPS 197 부록 B의 벡터(평문 `3243f6a8 885a308d 313198a2 e0370734`, 키 `2
 #figure(
   table(
     columns: (auto, 1fr),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*단계*], [*상태(16진, 열 우선)*],
     [평문 $xor K_0$], [`193de3be a0f4e22b 9ac68d2a e9f84808`],
     [SubBytes], [`d42711ae e0bf98f1 b8b45de5 1e415230`],
@@ -290,7 +290,7 @@ AES는 20년 넘게 집중 분석을 받았다. 결론부터 말하면 *전체 �
 #figure(
   table(
     columns: (1.3fr, auto, 1.2fr),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*공격*], [*대상*], [*결과*],
     [스퀘어(적분) 공격, 1997], [축소 라운드], [6라운드 AES-128. 설계자 스스로 제시.],
     [불가능 차분, 중간 일치 등], [축소 라운드], [AES-128 7라운드 수준까지.],
@@ -331,7 +331,7 @@ $ "col"_j = T_0[s_(0,j)] xor T_1[s_(1,j+1)] xor T_2[s_(2,j+2)] xor T_3[s_(3,j+3)
 #figure(
   table(
     columns: (auto, 1fr),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*명령*], [*동작*],
     [`AESENC`], [정규 라운드 하나: ShiftRows, SubBytes, MixColumns, AddRoundKey],
     [`AESENCLAST`], [마지막 라운드(MixColumns 없음)],
@@ -354,7 +354,7 @@ AES-NI는 상수 시간이고, 한 라운드의 지연이 몇 사이클에 불�
 
 #table(
   columns: (auto, 1fr),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*파일*], [*내용*],
   [`field.rs`], [xtime, 곱셈, 역원, S-박스를 `const fn`으로 컴파일 시간에 생성],
   [`key.rs`], [AES-128/192/256 공통 키 확장],

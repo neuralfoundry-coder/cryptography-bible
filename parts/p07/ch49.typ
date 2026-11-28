@@ -76,7 +76,7 @@ GMR 논문은 두 특징을 모두 느슨하게 했다. 증명을 정적인 문�
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*성질*], [*누구에 대한 보장인가*], [*증명 기법*],
   [완전성], [정직한 증명자: 참이면 통과한다], [프로토콜 대입 계산],
   [건전성], [검증자: 거짓 명제에 속지 않는다], [확률 상계, 추출기],
@@ -146,7 +146,7 @@ $ x = frac(s - s', c - c') mod q $
 
 #table(
   columns: (auto, 1fr, auto),
-  inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
   [*단계*], [*계산*], [*값*],
   [커밋], [$r = 5$, $t = 4^5 mod 23$], [$t = 12$],
   [도전], [검증자가 고름], [$c = 7$],
@@ -207,7 +207,7 @@ DLEQ 증명은 어디에나 있다. 검증 가능한 무작위 함수(VRF, RFC 9
 
 #table(
   columns: (auto, 1fr, auto),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*프로토콜*], [*증명하는 관계*], [*대표 응용*],
   [슈노르], [$y = g^x$ 의 $x$ 를 안다], [식별, 슈노르/EdDSA 서명, BIP-340],
   [오카모토], [$y = g^a h^b$ 의 $(a, b)$ 를 안다], [페데르센 커밋 열기],
@@ -291,7 +291,7 @@ test result: ok. 10 passed; 0 failed
 
 #table(
   columns: (auto, 1fr, 1fr),
-  inset: 7pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+  inset: 7pt, stroke: tbl-stroke, fill: tbl-fill,
   [*실수*], [*결과*], [*대책*],
   [커밋 난수 재사용], [두 기록에서 비밀키 추출], [결정적 난수(RFC 6979, EdDSA) + 추가 난수],
   [난수 몇 비트 편향], [격자 공격으로 키 복구], [균등 샘플링, 거부 샘플링],
@@ -317,7 +317,7 @@ test result: ok. 10 passed; 0 failed
 #figure(
   table(
     columns: (auto, auto, auto, auto, auto),
-    inset: 6pt, stroke: 0.5pt + gray, fill: (_, y) => if y == 0 { soft },
+    inset: 6pt, stroke: tbl-stroke, fill: tbl-fill,
     [*체계*], [*증명 크기*], [*검증*], [*설정*], [*가정*],
     [슈노르 NIZK], [군 원소 1 + 스칼라 1], [지수승 2번], [없음], [이산로그 + RO],
     [GMW 3색], [매우 큼], [느림], [없음], [일방향 함수],
