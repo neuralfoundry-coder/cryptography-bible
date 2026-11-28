@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" font-family="Pretendard, sans-serif">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#1f4e79"/></marker></defs>
+  <rect x="0" y="0" width="800" height="300" fill="#ffffff"/>
+  <text x="400" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f4e79">의존성 하나가 배포되기까지 거치는 검문소</text>
+  <g font-size="14" text-anchor="middle">
+    <rect x="20" y="60" width="120" height="70" rx="8" fill="#eef3f8" stroke="#1f4e79"/>
+    <text x="80" y="90" font-weight="bold" fill="#1f4e79">새 의존성</text>
+    <text x="80" y="112" font-size="12" fill="#333">Cargo.toml 변경</text>
+    <rect x="175" y="60" width="130" height="70" rx="8" fill="#eef3f8" stroke="#6c3483"/>
+    <text x="240" y="90" font-weight="bold" fill="#6c3483">cargo-vet</text>
+    <text x="240" y="112" font-size="12" fill="#333">누가 읽어 보았나?</text>
+    <rect x="340" y="60" width="130" height="70" rx="8" fill="#eef3f8" stroke="#9a7d0a"/>
+    <text x="405" y="90" font-weight="bold" fill="#9a7d0a">cargo-deny</text>
+    <text x="405" y="112" font-size="12" fill="#333">라이선스·출처·금지</text>
+    <rect x="505" y="60" width="130" height="70" rx="8" fill="#eef3f8" stroke="#c0392b"/>
+    <text x="570" y="90" font-weight="bold" fill="#c0392b">cargo-audit</text>
+    <text x="570" y="112" font-size="12" fill="#333">알려진 권고?</text>
+    <rect x="670" y="60" width="115" height="70" rx="8" fill="#e8f5ec" stroke="#1e8449"/>
+    <text x="727" y="90" font-weight="bold" fill="#1e8449">빌드·배포</text>
+    <text x="727" y="112" font-size="12" fill="#333">cargo auditable</text>
+  </g>
+  <g stroke="#1f4e79" stroke-width="2" marker-end="url(#a)">
+    <line x1="140" y1="95" x2="172" y2="95"/><line x1="305" y1="95" x2="337" y2="95"/>
+    <line x1="470" y1="95" x2="502" y2="95"/><line x1="635" y1="95" x2="667" y2="95"/>
+  </g>
+  <text x="405" y="160" text-anchor="middle" font-size="13" fill="#555">PR마다 실행 (코드가 바뀔 때)</text>
+  <path d="M727,130 L727,215 L570,215 L570,135" fill="none" stroke="#c0392b" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+  <text x="648" y="238" text-anchor="middle" font-size="13" fill="#c0392b">매일 재검사: cargo audit bin (코드가 그대로여도)</text>
+  <rect x="20" y="190" width="430" height="90" rx="8" fill="#ffffff" stroke="#999"/>
+  <text x="35" y="215" font-size="13" fill="#333">RustSec 권고 DB가 새 권고를 내면</text>
+  <text x="35" y="238" font-size="13" fill="#333">이미 배포된 바이너리에 내장된 의존성 목록과 대조해</text>
+  <text x="35" y="261" font-size="13" fill="#333">재배포가 필요한 서비스를 찾는다.</text>
+</svg>

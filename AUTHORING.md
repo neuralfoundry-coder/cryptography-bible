@@ -38,3 +38,8 @@
 - Typst 수식 안 한글은 `"한글"` 따옴표 문자열로 쓴다. 없는 기호 이름(boxplus 등)은 컴파일 오류 → `plus.square` 등 확인.
 - 예제 실행(`examples/`)이 필요하면 `CARGO_TARGET_DIR=/Volumes/BuildSpace/out/crypto-book-target cargo run --example x` (crate 폴더에서).
 - 확인 안 된 수치·사건은 넣지 않는다. 고친 뒤 PNG로 렌더해 도식을 눈으로 확인하면 좋다.
+
+## 보충 장 (56A–56D 등)
+- 파일 전체를 `#supplement-chapter("56A", 56)[ ... ]` 로 감싼다(첫 줄 import 다음). 안의 `= 제목`이 "CHAPTER 56A"가 되고 절·그림은 56A.1 식으로 번호가 붙는다.
+- 도식 폴더 `figures/ch56a/`, crate `code/crates/ch56a-xxx/` 처럼 소문자 접미사.
+- 미리보기도 동일: `./scripts/preview.sh parts/p07/ch56a.typ`.

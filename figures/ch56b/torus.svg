@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 385" font-family="Pretendard, sans-serif" font-size="13"><rect width="720" height="385" fill="#fff"/>
+<text x="360" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">토러스 위의 메시지 부호화 (p = 4, 패딩 비트 1개)</text>
+<circle cx="200" cy="185" r="120" fill="none" stroke="#1f4e79" stroke-width="2"/>
+<path d="M200,185 L310.9,230.9 A120,120 0 0 0 310.9,139.1 Z" fill="#1f4e79" fill-opacity="0.25" stroke="#fff"/>
+<circle cx="320.0" cy="185.0" r="5" fill="#1f4e79"/>
+<text x="348.0" y="190.0" text-anchor="middle" fill="#1f4e79">0</text>
+<text x="285.0" y="190.0" text-anchor="middle" font-weight="bold" fill="#1f4e79">0</text>
+<path d="M200,185 L310.9,139.1 A120,120 0 0 0 245.9,74.1 Z" fill="#1e8449" fill-opacity="0.25" stroke="#fff"/>
+<circle cx="284.9" cy="100.1" r="5" fill="#1e8449"/>
+<text x="304.7" y="85.3" text-anchor="middle" fill="#1e8449">1/8</text>
+<text x="260.1" y="129.9" text-anchor="middle" font-weight="bold" fill="#1e8449">1</text>
+<path d="M200,185 L245.9,74.1 A120,120 0 0 0 154.1,74.1 Z" fill="#9a7d0a" fill-opacity="0.25" stroke="#fff"/>
+<circle cx="200.0" cy="65.0" r="5" fill="#9a7d0a"/>
+<text x="200.0" y="42.0" text-anchor="middle" fill="#9a7d0a">1/4</text>
+<text x="200.0" y="105.0" text-anchor="middle" font-weight="bold" fill="#9a7d0a">2</text>
+<path d="M200,185 L154.1,74.1 A120,120 0 0 0 89.1,139.1 Z" fill="#6c3483" fill-opacity="0.25" stroke="#fff"/>
+<circle cx="115.1" cy="100.1" r="5" fill="#6c3483"/>
+<text x="95.3" y="85.3" text-anchor="middle" fill="#6c3483">3/8</text>
+<text x="139.9" y="129.9" text-anchor="middle" font-weight="bold" fill="#6c3483">3</text>
+<path d="M200,185 L89.1,139.1 A120,120 0 0 0 89.1,230.9 Z" fill="#cccccc" fill-opacity="0.15" stroke="#fff"/>
+<circle cx="80.0" cy="185.0" r="5" fill="#999"/>
+<text x="52.0" y="190.0" text-anchor="middle" fill="#999">1/2</text>
+<path d="M200,185 L89.1,230.9 A120,120 0 0 0 154.1,295.9 Z" fill="#cccccc" fill-opacity="0.15" stroke="#fff"/>
+<circle cx="115.1" cy="269.9" r="5" fill="#999"/>
+<text x="95.3" y="294.7" text-anchor="middle" fill="#999">5/8</text>
+<path d="M200,185 L154.1,295.9 A120,120 0 0 0 245.9,295.9 Z" fill="#cccccc" fill-opacity="0.15" stroke="#fff"/>
+<circle cx="200.0" cy="305.0" r="5" fill="#999"/>
+<text x="200.0" y="338.0" text-anchor="middle" fill="#999">3/4</text>
+<path d="M200,185 L245.9,295.9 A120,120 0 0 0 310.9,230.9 Z" fill="#cccccc" fill-opacity="0.15" stroke="#fff"/>
+<circle cx="284.9" cy="269.9" r="5" fill="#999"/>
+<text x="304.7" y="294.7" text-anchor="middle" fill="#999">7/8</text>
+<text x="200" y="190" text-anchor="middle" fill="#555">T = R/Z</text>
+<text x="200" y="372" text-anchor="middle" fill="#c0392b">아래 반원(회색)은 패딩: 쓰지 않는다</text>
+<text x="400" y="70" font-weight="bold" fill="#1f4e79">u32 로 본 위상 b - &lt;a,s&gt; = Δ·m + e</text>
+<rect x="400" y="90" width="40" height="40" fill="#c0392b" fill-opacity="0.2" stroke="#c0392b"/><text x="420.0" y="115" text-anchor="middle" fill="#c0392b">패딩</text>
+<rect x="440" y="90" width="80" height="40" fill="#1e8449" fill-opacity="0.2" stroke="#1e8449"/><text x="480.0" y="115" text-anchor="middle" fill="#1e8449">메시지 m</text>
+<rect x="520" y="90" width="180" height="40" fill="#9a7d0a" fill-opacity="0.2" stroke="#9a7d0a"/><text x="610.0" y="115" text-anchor="middle" fill="#9a7d0a">잡음 e (하위 비트)</text>
+<text x="400" y="150" font-size="11" fill="#555">비트 31</text><text x="700" y="150" text-anchor="end" font-size="11" fill="#555">비트 0</text>
+<text x="400" y="190" fill="#333">Δ = 2^32 / (2p) = 2^29 (p = 4)</text>
+<text x="400" y="214" fill="#333">복호: 위상을 가장 가까운 Δ 의 배수로 반올림</text>
+<text x="400" y="238" fill="#333">|e| &lt; Δ/2 이면 정확히 복호된다</text>
+<text x="400" y="262" fill="#333">패딩 비트 덕분에 음순환 부호 반전이</text>
+<text x="400" y="286" fill="#333">메시지를 망가뜨리지 않는다(56B.6절)</text>
+</svg>

@@ -667,7 +667,7 @@
 
 = 부록 C: 용어집 (한·영)
 
-본문에 나오는 주요 용어를 가나다순으로 모았다. 마지막 열은 그 용어가 처음 정의되거나 본격적으로 다뤄지는 장 번호다. 같은 개념에 여러 번역어가 쓰이는 경우 이 책이 택한 말을 표제어로 삼고, 다른 말은 뜻풀이에 적었다.
+본문에 나오는 주요 용어를 가나다순으로 모았다(로마자로 시작하는 약어는 끝의 A–Z 묶음에 있다). 마지막 열은 그 용어가 처음 정의되거나 본격적으로 다뤄지는 장 번호다. 같은 개념에 여러 번역어가 쓰이는 경우 이 책이 택한 말을 표제어로 삼고, 다른 말은 뜻풀이에 적었다.
 
 #let gloss = (
   ("가블드 회로", "garbled circuit", 54, "논리 회로를 암호화해 입력을 숨긴 채 평가하게 하는 2자 계산 기법"),
@@ -758,7 +758,33 @@
   ("부분군 위수", "subgroup order", 33, "부분군 원소의 개수"),
   ("부인 방지", "non-repudiation", 1, "서명자가 나중에 서명을 부인할 수 없게 하는 성질"),
   ("부채널", "side channel", 39, "시간·전력·전자파 같은 의도치 않은 정보 누출 경로"),
-  ("부트스트래핑", "bootstrapping", 56, "동형 암호에서 잡음을 줄여 연산 횟수를 늘리는 절차"),
+  ("CKKS", "Cheon–Kim–Kim–Song scheme", 56, "복소수·실수 벡터를 근사 산술로 계산하는 RLWE 동형 암호(자세히는 56A장)"),
+  ("TFHE", "Torus FHE", 56, "토러스 위 LWE로 비트·작은 정수를 암호화하고 빠른 부트스트래핑을 하는 동형 암호(자세히는 56B장)"),
+  ("BFV·BGV", "Brakerski/Fan–Vercauteren, Brakerski–Gentry–Vaikuntanathan", 56, "정수 평문을 정확히 계산하는 RLWE 동형 암호"),
+  ("재스케일링", "rescaling", 56, "CKKS에서 곱셈 뒤 척도를 소수 하나로 나눠 되돌리고 레벨 하나를 쓰는 연산(56A장)"),
+  ("모듈러스 사슬", "modulus chain", "56A", "CKKS·BGV에서 레벨마다 하나씩 떼어 내는 소수들의 곱 Q_L > … > Q_0"),
+  ("레벨", "level", 56, "레벨 동형 암호에서 남은 곱셈 깊이. 재스케일·법 전환마다 하나씩 줄어든다"),
+  ("정준 임베딩", "canonical embedding", "56A", "다항식을 원분 다항식 근에서의 값 벡터로 보는 사상. CKKS 인코딩의 기초"),
+  ("슬롯 회전", "slot rotation", 56, "갈루아 자기동형 X → X^5^k 로 암호화된 슬롯을 순환 이동하는 연산(56A장)"),
+  ("갈루아 자기동형", "Galois automorphism", 56, "X → X^k (k 홀수) 꼴의 환 자기동형. 회전과 켤레를 만든다"),
+  ("키 스위칭", "key switching", "56A", "한 비밀키의 암호문을 다른 비밀키의 암호문으로 바꾸는 연산. 재선형화·회전의 핵심"),
+  ("재선형화", "relinearization", 56, "곱셈으로 늘어난 암호문 성분을 원래 크기로 줄이는 키 스위칭"),
+  ("RNS 표현", "residue number system", 2, "큰 법을 작은 소수들의 나머지로 쪼개 표현(중국인의 나머지 정리). RNS-CKKS는 56A장"),
+  ("GLWE·GGSW", "general LWE / general GSW", 56, "다항식 LWE 암호문(누산기)과 작은 정수를 가젯 행렬로 암호화한 암호문(부트스트래핑 키). 56B장"),
+  ("가젯 분해", "gadget decomposition", "56A", "큰 계수를 작은 자릿수로 쪼개 곱셈 잡음 증가를 억제하는 기법"),
+  ("외부곱", "external product", 56, "GGSW × GLWE 곱. 잡음이 더해지기만 하는 TFHE의 기본 연산(56B장)"),
+  ("CMux", "controlled multiplexer", 56, "암호화된 비트로 두 암호문 중 하나를 고르는 외부곱 기반 게이트"),
+  ("프로그래머블 부트스트래핑", "programmable bootstrapping (PBS)", 56, "TFHE에서 잡음 초기화와 동시에 룩업 테이블 함수를 계산하는 부트스트래핑(56B장)"),
+  ("블라인드 회전", "blind rotation", 56, "암호화된 위상만큼 테스트 다항식을 회전하는 PBS의 핵심 단계(CMux n번, 56B장)"),
+  ("테스트 다항식", "test polynomial", 56, "PBS에서 룩업 테이블 값을 계수에 구워 넣은 다항식"),
+  ("표본 추출", "sample extraction", "56B", "GLWE 암호문의 한 계수를 LWE 암호문으로 꺼내는 연산"),
+  ("IND-CPA^D", "IND-CPA with decryption oracle", 56, "공격자가 정직한 연산 결과의 복호 값도 보는 동형 암호 안전성 정의. CKKS 키 복구 공격의 기준(56C장)"),
+  ("잡음 홍수", "noise flooding / smudging", "56C", "복호 결과 공개 전 큰 잡음을 더해 위상 속 비밀 정보를 가리는 대책"),
+  ("희소 비밀", "sparse secret", "56A", "0이 아닌 계수가 적은 비밀키. 부트스트래핑을 빠르게 하지만 하이브리드 공격에 약하다(56C장)"),
+  ("순환 보안", "circular security", 56, "자기 비밀키를 자기 공개키로 암호화해도 안전하다는 가정. 부트스트래핑 키의 근거(56C장)"),
+  ("회로 프라이버시", "circuit privacy", 56, "결과 암호문이 계산한 회로에 대해 아무것도 드러내지 않는 성질"),
+  ("lattice-estimator", "lattice estimator", "56C", "LWE 매개변수에 대한 격자 공격 비용을 추정하는 공개 도구"),
+  ("부트스트래핑", "bootstrapping", 56, "암호문 상태로 복호 회로를 평가해 잡음을 줄이고(CKKS는 레벨을 되살리고) 연산 횟수를 늘리는 절차. CKKS는 56A장, TFHE는 56B장"),
   ("부호 기반 암호", "code-based cryptography", 63, "오류 정정 부호 복호의 어려움에 기댄 암호"),
   ("분산 키 생성", "distributed key generation (DKG)", 55, "누구도 전체 키를 모르게 키를 함께 만드는 프로토콜"),
   ("블라이헨바허 공격", "Bleichenbacher's attack", 32, "PKCS#1 v1.5 패딩 오라클로 RSA 평문을 복원하는 공격"),
@@ -1101,10 +1127,10 @@
 #{
   set text(9pt)
   set par(justify: false, first-line-indent: 0pt)
-  for g in ("ㄱ","ㄴ","ㄷ","ㄹ","ㅁ","ㅂ","ㅅ","ㅇ","ㅈ","ㅊ","ㅋ","ㅌ","ㅍ","ㅎ") {
+  for g in ("ㄱ","ㄴ","ㄷ","ㄹ","ㅁ","ㅂ","ㅅ","ㅇ","ㅈ","ㅊ","ㅋ","ㅌ","ㅍ","ㅎ","기타") {
     let es = sorted-gloss.filter(e => initial(e.at(0)) == g)
     if es.len() > 0 {
-      block(above: 1.2em, below: 0.5em, text(12pt, weight: "bold", fill: accent, g))
+      block(above: 1.2em, below: 0.5em, text(12pt, weight: "bold", fill: accent, if g == "기타" [A–Z] else { g }))
       table(
         columns: (30mm, 38mm, 1fr, 8mm), inset: (x: 4pt, y: 4.5pt),
         stroke: (x, y) => (bottom: 0.3pt + gray.lighten(30%)),
@@ -1164,18 +1190,18 @@
   [2013], [스노든 문서 공개, Dual_EC_DRBG 백도어 의혹. 시그널(TextSecure) 래칫 프로토콜],
   [2014], [하트블리드(OpenSSL). POODLE],
   [2015], [SHA-3 표준(FIPS 202). 로그잼. RC4 금지(RFC 7465). Argon2, 패스워드 해싱 공모 우승. ChaCha20-Poly1305(RFC 7539)],
-  [2016], [X25519·X448(RFC 7748). NIST PQC 공모 시작. Groth16. Sweet32],
-  [2017], [SHAttered — 최초의 실제 SHA-1 충돌. Ed25519/Ed448(RFC 8032). ROCA. KRACK],
-  [2018], [TLS 1.3 (RFC 8446). 스펙터·멜트다운],
+  [2016], [X25519·X448(RFC 7748). NIST PQC 공모 시작. Groth16. Sweet32. TFHE 발표],
+  [2017], [SHAttered — 최초의 실제 SHA-1 충돌. Ed25519/Ed448(RFC 8032). ROCA. KRACK. CKKS 근사 동형 암호 발표],
+  [2018], [TLS 1.3 (RFC 8446). 스펙터·멜트다운. 동형 암호 표준(HomomorphicEncryption.org) 권장 매개변수 표],
   [2019], [PLONK 발표],
   [2020], [BLAKE3 발표. SHA-1 선택 접두사 충돌(Shambles)],
-  [2021], [QUIC(RFC 9000/9001). TLS 1.0/1.1 공식 폐기(RFC 8996). Argon2(RFC 9106)],
+  [2021], [QUIC(RFC 9000/9001). TLS 1.0/1.1 공식 폐기(RFC 8996). Argon2(RFC 9106). 리–미치안초의 CKKS 키 복구 공격과 IND-CPA#super[D] 정의],
   era[양자 이후로의 이행 (8부)],
   [2022], [NIST, CRYSTALS-Kyber·Dilithium·Falcon·SPHINCS+ 선정. SIKE(SIDH) 고전 공격으로 붕괴. NSA CNSA 2.0 발표],
   [2023], [MLS(RFC 9420). NIST, 경량 암호로 Ascon 선정. 시그널 PQXDH 도입],
-  [2024], [FIPS 203(ML-KEM)·204(ML-DSA)·205(SLH-DSA) 발표(8월). 주요 브라우저 X25519MLKEM768 하이브리드 키 교환 기본 활성화. NIST IR 8547 초안: 양자 취약 알고리즘 단계적 폐기 일정],
-  [2025], [NIST, 부호 기반 KEM HQC를 추가 표준 후보로 선정(3월). Ascon 표준(SP 800-232, 8월)],
-  [2026], [NIST IR 8547 최종판(10월). FN-DSA(FIPS 206) 등 추가 PQ 표준화와 하이브리드 배치 확대가 진행 중],
+  [2024], [FIPS 203(ML-KEM)·204(ML-DSA)·205(SLH-DSA) 발표(8월). 주요 브라우저 X25519MLKEM768 하이브리드 키 교환 기본 활성화. NIST IR 8547 초안: 양자 취약 알고리즘 단계적 폐기 일정. 애플, iOS 18 Live Caller ID Lookup에 BFV 기반 PIR 배포],
+  [2025], [NIST, 부호 기반 KEM HQC를 추가 표준 후보로 선정(3월). Ascon 표준(SP 800-232, 8월). KpqC 최종 선정(1월). CA/B 포럼, TLS 인증서 수명 단계적 단축 의결(SC-081, 4월). EU PQC 조정 이행 로드맵(6월)],
+  [2026], [NIST IR 8547 최종판(10월). TLS 인증서 최대 200일(3월). EU AI법 제50조 적용(8월). FN-DSA(FIPS 206) 등 추가 PQ 표준화와 하이브리드 배치 확대가 진행 중],
 ), caption: [암호 알고리즘·표준·사건 연표])
 
 == 보안 수준과 수명
@@ -1295,6 +1321,23 @@
   [JWT], fine, [`alg` 고정(허용 목록), `none` 거부, EdDSA/ES256 선호],
 ), caption: [프로토콜 권장 표])
 
+=== 동형 암호
+
+동형 암호는 아직 "알고리즘 하나를 고르면 끝"인 분야가 아니다. 아래 표는 매개변수와 운용 정책의 기본선이며, 구체적 수치는 56C장의 HE 표준 표와 lattice-estimator로 다시 확인한다.
+
+#figure(tbl((auto, auto, 1fr),
+  ..th[항목][판정][권장 매개변수·조건],
+  [BFV / BGV], ok, [정수 평문의 정확한 계산(PIR, 집계, 비교 전 단계). HE 표준 표의 128비트 행 이상 (56·56D장)],
+  [CKKS], ok, [실수 벡터·ML 추론. 척도와 레벨 예산을 설계하고, 복호 결과를 다른 주체에 공개할 때는 잡음 홍수 필수 (56A·56C장)],
+  [TFHE (PBS)], ok, [비교·분기·룩업이 많은 연산. 라이브러리 기본 매개변수(오류 확률 약 $2^(-128)$ 목표) 유지 (56B장)],
+  [HE 표준(2018) 매개변수], ok, [삼진 비밀, $sigma approx 3.2$. 예: 128비트에서 $N = 2^(15)$ 이면 $log_2 q <= 881$],
+  [희소 비밀키], legacy, [부트스트래핑 직전 전환 등 제한된 용도만. 하이브리드 공격 비용을 따로 추정 (56C장)],
+  [CKKS 복호 결과의 원본 공개], no, [IND-CPA#super[D] 키 복구 공격 (56C장)],
+  [평균 경우 잡음 추정에 맞춘 홍수 크기], no, [최악 경우 잡음 상한에 맞춰야 한다 (56C장)],
+  [임계·다중 키 FHE의 부분 복호], fine, [부분 복호마다 스머징(잡음 홍수) 필수],
+  [라이브러리], fine, [OpenFHE, SEAL, Lattigo, HElib, tfhe-rs, Concrete 중 스킴·언어·라이선스로 선택. 학습용 구현은 실전 금지 (56D장)],
+), caption: [동형 암호 권장 표])
+
 === 이행 일정 요약
 
 #figure(tbl((auto, 1fr),
@@ -1302,6 +1345,9 @@
   [NSA CNSA 2.0 (2022, 2024 갱신)], [소프트웨어·펌웨어 서명과 웹·클라우드 서비스부터 PQ 우선 전환, 국가 안보 시스템 전반은 2030년대 초반까지 전환, 2035년 완료 목표],
   [NIST IR 8547 (2024 초안, 2026 최종)], [RSA·ECC 등 양자 취약 공개키 알고리즘은 2030년 이후 폐기 예정(deprecated), 2035년 이후 불허(disallowed)],
   [NIST SHA-1 퇴출 (2022 발표)], [2030년 12월 31일까지 SHA-1 사용 중단],
+  [EU 조정 이행 로드맵 (2025)], [2026년 말까지 회원국 전환 착수·국가 계획, 2030년까지 고위험 시스템, 2035년까지 나머지 시스템 전환],
+  [한국 (과기정통부·국정원)], [KpqC 선정(2025), 분야별 시범 전환, KCMVP PQC 도입 준비, 2035년 국가 암호 체계 전환 목표],
+  [CA/B 포럼 SC-081 (2025)], [공개 TLS 인증서 최대 유효 기간 200일(2026.3) → 100일(2027.3) → 47일(2029.3)],
   [IETF], [TLS·SSH·IKEv2·HPKE·X.509에 하이브리드 및 순수 PQ 방식 표준화 진행],
 ), caption: [양자 이후 이행 일정])
 

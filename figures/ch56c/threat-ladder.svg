@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" font-family="Pretendard, sans-serif">
+<rect width="800" height="380" fill="white"/>
+<text x="400" y="26" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f4e79">FHE 위협 모형의 사다리와 대응</text>
+<g font-size="14">
+<rect x="40" y="290" width="440" height="56" fill="#eef3f8" stroke="#1f4e79"/><text x="56" y="315" font-weight="bold">1. 수동 서버, 출력 비공개 — IND-CPA</text><text x="56" y="335" font-size="13">표준 매개변수(HE 표준·lattice-estimator)</text>
+<rect x="80" y="226" width="440" height="56" fill="#fdf2e9" stroke="#9a7d0a"/><text x="96" y="251" font-weight="bold">2. 복호 결과 공유 — IND-CPA^D</text><text x="96" y="271" font-size="13">잡음 홍수, 엄밀한 정확성(실패 확률 ≤ 2^−κ)</text>
+<rect x="120" y="162" width="440" height="56" fill="#f4ecf7" stroke="#6c3483"/><text x="136" y="187" font-weight="bold">3. 회로 은닉 — 회로 프라이버시</text><text x="136" y="207" font-size="13">결과 암호문 홍수·재무작위화·부트스트래핑</text>
+<rect x="160" y="98" width="440" height="56" fill="#fdecea" stroke="#c0392b"/><text x="176" y="123" font-weight="bold">4. 악의적 서버 — 무결성·반응 공격</text><text x="176" y="143" font-size="13">검증 가능 FHE(SNARK), 키 교체, 복호 결과 검사</text>
+<rect x="200" y="40" width="440" height="50" fill="#f2f2f2" stroke="#555"/><text x="216" y="62" font-weight="bold">5. 구현 — 사이드채널·오류 주입</text><text x="216" y="80" font-size="13">상수 시간 샘플러, 마스킹, 하드웨어 격리</text>
+</g>
+<line x1="700" y1="340" x2="700" y2="50" stroke="#c0392b" stroke-width="3" marker-end="url(#h)"/>
+<defs><marker id="h" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker></defs>
+<text x="715" y="200" font-size="14" fill="#c0392b" transform="rotate(90 715 200)" text-anchor="middle">공격자 능력 증가</text>
+</svg>

@@ -40,7 +40,7 @@ TLS(Transport Layer Security)는 넷스케이프의 SSL 2.0(1995)과 3.0(1996)�
   caption: [TLS 1.2 와 TLS 1.3 의 주요 차이. TLS 1.3 은 대부분 "제거"로 안전해졌다.],
 )
 
-표의 오른쪽 열을 읽으면 TLS 1.3이 *더한 것*보다 *뺀 것*이 훨씬 많다는 사실이 보인다. 정적 RSA 키 교환이 사라졌다는 것은 서버의 장기 개인키가 훗날 유출되어도 과거 트래픽을 풀 수 없다는 뜻이다(전방향 안전성, forward secrecy). CBC 모드와 MAC-then-Encrypt가 사라졌으니 패딩 오라클과 Lucky Thirteen 계열 공격은 원천적으로 불가능하다(20장). 압축이 사라졌으니 CRIME이 없고, 재협상이 사라졌으니 2009년 재협상 공격과 2014년 삼중 핸드셰이크(Triple Handshake) 공격의 무대가 없다.
+표의 오른쪽 열을 읽으면 TLS 1.3이 *더한 것*보다 *뺀 것*이 훨씬 많다는 사실이 보인다. 정적 RSA 키 교환이 사라졌다는 것은 서버의 장기 개인키가 훗날 유출되어도 과거 트래픽을 풀 수 없다는 뜻이다(전방향 안전성, forward secrecy). CBC 모드와 MAC-then-Encrypt가 사라졌으니 패딩 오라클과 Lucky Thirteen 계열 공격은 원천적으로 불가능하다(19·20장). 압축이 사라졌으니 CRIME이 없고, 재협상이 사라졌으니 2009년 재협상 공격과 2014년 삼중 핸드셰이크(Triple Handshake) 공격의 무대가 없다.
 
 === 협상의 무결성
 
@@ -117,7 +117,7 @@ TLS 1.3의 키 스케줄(key schedule)은 크라프치크(Krawczyk)의 HKDF(28�
 + *Handshake Secret* $= "Extract"("Derive-Secret"("Early", "derived", ""), "(EC)DHE")$. ECDHE 공유 비밀이 들어오는 자리다. 여기서 `c hs traffic`, `s hs traffic` 이 CH..SH 전사로 유도된다.
 + *Master Secret* $= "Extract"("Derive-Secret"("HS", "derived", ""), 0)$. 새 재료는 없지만 단계 분리를 위해 한 번 더 추출한다. 여기서 응용 트래픽 비밀(`c ap traffic`, `s ap traffic`), 내보내기 비밀(`exp master`), 재개 비밀(`res master`)이 나온다.
 
-"derived" 단계는 이상해 보인다. 왜 직전 비밀을 그대로 솔트로 쓰지 않고 한 번 더 Expand 하는가? 이는 증명의 깔끔함을 위한 것이다. 한 비밀이 "솔트로 쓰이는 값"과 "트래픽 비밀을 유도하는 키"의 두 역할을 동시에 하지 않도록 분리한다. TLS 1.3은 표준화 *전에* 여러 연구 팀이 형식 분석을 했다는 점에서 이전 버전과 다르다. 두스킨(Dowling), 피슐린(Fischlin), 귄터(Günther), 스테빌라(Stebila)의 계산적 증명, Tamarin 을 이용한 크레머스(Cremers) 팀의 기호적 분석, miTLS/Project Everest 의 검증된 구현이 초안 설계에 직접 피드백을 주었다.
+"derived" 단계는 이상해 보인다. 왜 직전 비밀을 그대로 솔트로 쓰지 않고 한 번 더 Expand 하는가? 이는 증명의 깔끔함을 위한 것이다. 한 비밀이 "솔트로 쓰이는 값"과 "트래픽 비밀을 유도하는 키"의 두 역할을 동시에 하지 않도록 분리한다. TLS 1.3은 표준화 *전에* 여러 연구 팀이 형식 분석을 했다는 점에서 이전 버전과 다르다. 다울링(Dowling), 피슐린(Fischlin), 귄터(Günther), 스테빌라(Stebila)의 계산적 증명, Tamarin 을 이용한 크레머스(Cremers) 팀의 기호적 분석, miTLS/Project Everest 의 검증된 구현이 초안 설계에 직접 피드백을 주었다.
 
 #theorem("키 스케줄의 안전성 직관")[
   HKDF-Extract 가 (PSK 또는 ECDHE 중 *적어도 하나*가 공격자에게 비밀이면) 랜덤 추출기, HKDF-Expand 가 PRF 로 동작한다고 가정하자. 그러면 각 트래픽 비밀은 공격자에게 균등 난수와 구별되지 않으며, 서로 다른 라벨·전사에서 나온 비밀들은 서로 독립이다. 전사 해시가 충돌 저항이면, 서로 다른 핸드셰이크의 키는 서로 무관하다.
@@ -303,7 +303,7 @@ TLS 1.3은 인증서까지 암호화했지만 ClientHello 는 여전히 평문�
 - *ClientHelloOuter*: 평문. SNI에는 CDN 의 공개 이름(예: `cloudflare-ech.com`)을 적는다.
 - *ClientHelloInner*: 진짜 SNI와 ALPN 등을 담고, HPKE(RFC 9180)로 암호화되어 Outer 의 `encrypted_client_hello` 확장에 들어간다.
 
-클라이언트는 서버의 HPKE 공개키(ECHConfig)를 DNS의 HTTPS 리소스 레코드(RFC 9460)에서 얻는다. DNS 질의 자체가 노출되면 의미가 없으므로 ECH는 DoH(DNS over HTTPS) 같은 암호화 DNS 와 함께 써야 한다. 앞단 서버(client-facing server)는 Inner 를 복호화해 실제 백엔드로 넘긴다. 복호화에 실패하거나 클라이언트의 설정이 낡았으면, 서버는 Outer 로 공개 이름에 대한 핸드셰이크를 끝내면서 새 ECHConfig 를 돌려주고, 클라이언트는 재시도한다.
+클라이언트는 서버의 HPKE 공개키(ECHConfig)를 DNS의 HTTPS 리소스 레코드(RFC 9460, ECH 용 키는 RFC 9848)에서 얻는다. DNS 질의 자체가 노출되면 의미가 없으므로 ECH는 DoH(DNS over HTTPS) 같은 암호화 DNS 와 함께 써야 한다. 앞단 서버(client-facing server)는 Inner 를 복호화해 실제 백엔드로 넘긴다. 복호화에 실패하거나 클라이언트의 설정이 낡았으면, 서버는 Outer 로 공개 이름에 대한 핸드셰이크를 끝내면서 새 ECHConfig 를 돌려주고, 클라이언트는 재시도한다.
 
 ECH 는 GREASE 와도 짝을 이룬다. ECH 를 쓰지 않는 클라이언트도 가짜 ECH 확장을 보내면, 관찰자는 누가 진짜 ECH를 쓰는지 구별할 수 없다. 파이어폭스와 크롬은 2023년경부터 ECH를 지원하기 시작했고, ECH 초안은 2026년 RFC 9849로 발행되었다. 다만 ECH를 차단하는 국가도 있다. 러시아는 2024년 말 클라우드플레어의 ECH 연결을 차단한 것으로 보도되었다. 기술이 아무리 좋아도 "숨기는 사람들이 충분히 많아야" 효과가 있다는, 익명성 기술의 오래된 교훈이다.
 

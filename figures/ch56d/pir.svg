@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" font-family="Pretendard, sans-serif" font-size="14">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#1f4e79"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#1e8449"/></marker></defs>
+<rect width="800" height="440" fill="#fff"/>
+<text x="400" y="28" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f4e79">Live Caller ID Lookup형 PIR 흐름</text>
+<g stroke-width="1.6">
+<rect x="30" y="50" width="150" height="40" rx="6" fill="#eef3f8" stroke="#1f4e79"/>
+<rect x="260" y="50" width="150" height="40" rx="6" fill="#f3eaf7" stroke="#6c3483"/>
+<rect x="600" y="50" width="170" height="40" rx="6" fill="#e8f5ec" stroke="#1e8449"/>
+</g>
+<text x="105" y="75" text-anchor="middle">iPhone (비밀키 s)</text>
+<text x="335" y="75" text-anchor="middle">OHTTP 중계</text>
+<text x="685" y="75" text-anchor="middle">PIR 서버 (DB)</text>
+<g stroke="#999" stroke-dasharray="4 4"><line x1="105" y1="90" x2="105" y2="420"/><line x1="335" y1="90" x2="335" y2="420"/><line x1="685" y1="90" x2="685" y2="420"/></g>
+<rect x="20" y="104" width="170" height="54" rx="4" fill="#fff" stroke="#1f4e79"/>
+<text x="30" y="124" font-size="12">번호 → 해시 → 샤드 선택</text>
+<text x="30" y="144" font-size="12">원-핫 질의를 BFV 암호화</text>
+<g stroke="#1f4e79" stroke-width="1.6" marker-end="url(#a)" fill="none">
+<line x1="105" y1="186" x2="680" y2="186"/>
+</g>
+<text x="400" y="178" text-anchor="middle" font-size="13">Enc(원-핫), 평가 키(또는 키 ID), Privacy Pass 토큰</text>
+<text x="335" y="206" text-anchor="middle" font-size="12" fill="#6c3483">IP 주소는 중계가, 내용은 서버만 (둘 다 일부만 봄)</text>
+<rect x="590" y="222" width="190" height="90" rx="4" fill="#fff" stroke="#1e8449"/>
+<text x="600" y="242" font-size="12">각 행: mul_plain(질의, 행)</text>
+<text x="600" y="262" font-size="12">회전-덧셈으로 슬롯 합</text>
+<text x="600" y="282" font-size="12">어떤 칸이 1인지 모름</text>
+<text x="600" y="302" font-size="12">응답 = 암호문 몇 개</text>
+<g stroke="#1e8449" stroke-width="1.6" marker-end="url(#b)" fill="none">
+<line x1="685" y1="336" x2="110" y2="336"/>
+</g>
+<text x="400" y="328" text-anchor="middle" font-size="13">Enc(DB[i]) — 서버는 i 도, 결과도 모른다</text>
+<rect x="20" y="352" width="170" height="54" rx="4" fill="#fff" stroke="#1f4e79"/>
+<text x="30" y="372" font-size="12">복호 → 발신자 이름·</text>
+<text x="30" y="392" font-size="12">스팸 여부 표시</text>
+</svg>

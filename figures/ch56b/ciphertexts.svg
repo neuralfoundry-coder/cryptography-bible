@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" font-family="Pretendard, sans-serif" font-size="13"><rect width="720" height="330" fill="#fff"/>
+<text x="360" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">TFHE 의 세 가지 암호문과 외부곱</text>
+<rect x="20" y="50" width="210" height="110" fill="#1f4e79" fill-opacity="0.1" stroke="#1f4e79" stroke-width="2"/>
+<text x="125" y="75" text-anchor="middle" font-weight="bold" fill="#1f4e79">LWE</text>
+<text x="125" y="100" text-anchor="middle">(a1..an, b)</text>
+<text x="125" y="120" text-anchor="middle">n+1 개 토러스 원소</text>
+<text x="125" y="140" text-anchor="middle">스칼라 메시지 μ</text>
+<rect x="255" y="50" width="210" height="110" fill="#1e8449" fill-opacity="0.1" stroke="#1e8449" stroke-width="2"/>
+<text x="360" y="75" text-anchor="middle" font-weight="bold" fill="#1e8449">GLWE</text>
+<text x="360" y="100" text-anchor="middle">(A1..Ak, B)</text>
+<text x="360" y="120" text-anchor="middle">k+1 개 다항식 (N 계수)</text>
+<text x="360" y="140" text-anchor="middle">다항식 메시지 M(X)</text>
+<rect x="490" y="50" width="210" height="110" fill="#6c3483" fill-opacity="0.1" stroke="#6c3483" stroke-width="2"/>
+<text x="595" y="75" text-anchor="middle" font-weight="bold" fill="#6c3483">GGSW</text>
+<text x="595" y="100" text-anchor="middle">(k+1)·ℓ 개 GLWE 행</text>
+<text x="595" y="120" text-anchor="middle">가젯 g = (1/B, …, 1/B^ℓ)</text>
+<text x="595" y="140" text-anchor="middle">작은 정수 μ (키 비트)</text>
+<text x="242" y="110" text-anchor="middle" font-size="10" fill="#555">N=1</text><text x="477" y="110" text-anchor="middle" font-size="10" fill="#555">쌓기</text>
+<rect x="20" y="200" width="150" height="60" fill="#e9f7ef" stroke="#1e8449"/><text x="95" y="225" text-anchor="middle">GLWE(M)</text><text x="95" y="245" text-anchor="middle" font-size="11">큰 토러스 계수</text>
+<rect x="210" y="200" width="150" height="60" fill="#fdf2e9" stroke="#9a7d0a"/><text x="285" y="225" text-anchor="middle">가젯 분해</text><text x="285" y="245" text-anchor="middle" font-size="11">|자릿수| ≤ B/2 인 (k+1)ℓ 개</text>
+<rect x="400" y="200" width="150" height="60" fill="#f4ecf7" stroke="#6c3483"/><text x="475" y="225" text-anchor="middle">내적 with GGSW(μ)</text><text x="475" y="245" text-anchor="middle" font-size="11">작은 수 × 암호문</text>
+<rect x="590" y="200" width="110" height="60" fill="#eef3f8" stroke="#1f4e79"/><text x="645" y="225" text-anchor="middle">GLWE(μ·M)</text><text x="645" y="245" text-anchor="middle" font-size="11">잡음 가산적 증가</text>
+<line x1="172" y1="230" x2="206" y2="230" stroke="#1f4e79" stroke-width="2"/><path d="M208,230 l-8,-4 v8z" fill="#1f4e79"/>
+<line x1="362" y1="230" x2="396" y2="230" stroke="#1f4e79" stroke-width="2"/><path d="M398,230 l-8,-4 v8z" fill="#1f4e79"/>
+<line x1="552" y1="230" x2="586" y2="230" stroke="#1f4e79" stroke-width="2"/><path d="M588,230 l-8,-4 v8z" fill="#1f4e79"/>
+<text x="360" y="295" text-anchor="middle" fill="#c0392b">핵심: 큰 수를 작은 자릿수로 쪼갠 뒤 곱하므로 잡음이 곱해지지 않고 더해진다</text>
+</svg>

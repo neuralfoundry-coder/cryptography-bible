@@ -61,6 +61,10 @@
 7	54	다자간 계산(MPC): 가블드 회로, OT, GMW, SPDZ
 7	55	임계 암호: FROST, 임계 ECDSA, 분산 키 생성
 7	56	동형 암호: 부분 동형(Paillier), BFV/BGV, CKKS, TFHE, 부트스트래핑
+7	56A	CKKS 심화: 근사 산술, 재스케일링, 정밀도 관리, 부트스트래핑, 슬롯 회전과 SIMD 연산
+7	56B	TFHE와 프로그래머블 부트스트래핑: LWE/GLWE/GGSW, 외부곱, 블라인드 회전, 룩업 테이블 평가, tfhe-rs
+7	56C	동형 암호의 보안: 매개변수 선정(HE 표준·lattice-estimator), IND-CPA^D와 CKKS 키 복구 공격, 순환 보안, 검증 가능 FHE
+7	56D	FHE 실전: OpenFHE·Lattigo·SEAL·tfhe-rs·Concrete, FHE 컴파일러(HEIR), 하드웨어 가속, 프라이빗 ML·PIR·투표 응용과 사례
 7	57	함수 암호, 신원 기반 암호(IBE), 속성 기반 암호(ABE), 난독화(iO)
 8	8	양자 이후 암호	양자 컴퓨터가 온 뒤에도 살아남을 암호
 8	58	양자 컴퓨팅과 암호 위협: 큐비트, 쇼어, 그로버, 자원 추정, Q-Day

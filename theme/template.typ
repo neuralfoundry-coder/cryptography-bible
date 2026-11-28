@@ -3,6 +3,10 @@
 #let accent2 = rgb("#c0392b")
 #let soft = rgb("#eef3f8")
 
+// 보충 장(56A 등)을 위한 장 표시 이름. none 이면 일반 번호.
+#let chap-label = state("chap-label", none)
+#let chap-num() = { let l = chap-label.get(); if l != none { l } else { str(counter(heading).get().first()) } }
+
 #let body-font = ("Pretendard", "Apple SD Gothic Neo")
 #let code-font = ("Menlo", "Apple SD Gothic Neo")
 
@@ -35,7 +39,7 @@
     pagebreak(weak: true, to: "odd")
     block(above: 30mm, below: 14mm, width: 100%)[
       #set par(first-line-indent: 0pt)
-      #if it.numbering != none [#text(11pt, fill: accent, weight: "bold")[CHAPTER #counter(heading).display("1")] \ ]
+      #if it.numbering != none [#text(11pt, fill: accent, weight: "bold")[CHAPTER #context chap-num()] \ ]
       #text(24pt, weight: "bold", it.body)
       #v(-4pt)
       #line(length: 100%, stroke: 1.2pt + accent)
@@ -47,7 +51,7 @@
   show raw.where(block: true): it => block(
     fill: rgb("#f6f8fa"), stroke: (left: 2.5pt + accent), inset: (x: 9pt, y: 8pt),
     radius: 2pt, width: 100%, breakable: true, it)
-  set figure(gap: 8pt, numbering: (..n) => numbering("1.1", counter(heading).get().first(), ..n))
+  set figure(gap: 8pt, numbering: (..n) => context { chap-num() + "." + n.pos().map(str).join(".") })
   show heading.where(level: 1): it => { counter(figure.where(kind: image)).update(0); counter(figure.where(kind: table)).update(0); counter(figure.where(kind: raw)).update(0); it }
   show figure.caption: set text(9pt, fill: gray.darken(40%))
   body
@@ -92,3 +96,19 @@
   == 연습문제
   #enum(numbering: "1.", ..items.pos())
 ]
+
+// 보충 장: #supplement-chapter("56A")[= 제목 ...본문...]
+// 앞 장 번호를 유지한 채 "56A", "56A.1" 형식으로 번호를 매기고, 끝나면 카운터를 되돌린다.
+#let supplement-chapter(label, base, body) = {
+  chap-label.update(label)
+  counter(heading).update(base - 1)
+  {
+    set heading(numbering: (..n) => {
+      let v = n.pos()
+      if v.len() == 1 { label } else { label + "." + v.slice(1).map(str).join(".") }
+    })
+    body
+  }
+  chap-label.update(none)
+  counter(heading).update(base)
+}

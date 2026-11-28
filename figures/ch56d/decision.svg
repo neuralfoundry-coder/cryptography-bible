@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="Pretendard, sans-serif" font-size="14">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#1f4e79"/></marker></defs>
+<rect width="800" height="560" fill="#ffffff"/>
+<text x="400" y="28" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f4e79">FHE 설계 의사결정 흐름</text>
+<g stroke="#1f4e79" stroke-width="1.6" fill="#eef3f8">
+<rect x="290" y="48" width="220" height="44" rx="8"/>
+<polygon points="400,118 560,158 400,198 240,158"/>
+<polygon points="200,228 340,264 200,300 60,264"/>
+<polygon points="600,228 740,264 600,300 460,264"/>
+</g>
+<text x="400" y="76" text-anchor="middle">무엇을 계산하는가?</text>
+<text x="400" y="154" text-anchor="middle">위협 모델이 허용하는가?</text>
+<text x="400" y="172" text-anchor="middle" font-size="12" fill="#555">(MPC·TEE·차분 프라이버시와 비교)</text>
+<text x="200" y="260" text-anchor="middle">산술 위주?</text>
+<text x="200" y="278" text-anchor="middle" font-size="12" fill="#555">(덧셈·곱셈, 벡터)</text>
+<text x="600" y="260" text-anchor="middle">비교·분기·룩업?</text>
+<text x="600" y="278" text-anchor="middle" font-size="12" fill="#555">(비선형, 비트 단위)</text>
+<g stroke="#1f4e79" stroke-width="1.6" fill="none" marker-end="url(#a)">
+<line x1="400" y1="92" x2="400" y2="116"/>
+<path d="M300,180 L200,226"/>
+<path d="M500,180 L600,226"/>
+<path d="M120,284 L100,340"/>
+<path d="M280,284 L300,340"/>
+<path d="M600,300 L600,340"/>
+<path d="M460,264 L360,264"/>
+</g>
+<text x="140" y="196" fill="#1e8449">수치·통계·ML</text>
+<text x="575" y="196" fill="#9a7d0a">논리·DB 질의</text>
+<text x="80" y="318" font-size="12">정확한 정수</text>
+<text x="292" y="318" font-size="12">실수 근사</text>
+<text x="368" y="256" font-size="12" fill="#6c3483">스킴 전환</text>
+<g stroke-width="1.6">
+<rect x="20" y="342" width="170" height="70" rx="8" fill="#e8f5ec" stroke="#1e8449"/>
+<rect x="215" y="342" width="170" height="70" rx="8" fill="#e8f5ec" stroke="#1e8449"/>
+<rect x="500" y="342" width="200" height="70" rx="8" fill="#fbf5e0" stroke="#9a7d0a"/>
+</g>
+<text x="105" y="368" text-anchor="middle" font-weight="bold">BFV / BGV</text>
+<text x="105" y="388" text-anchor="middle" font-size="12">PIR, 집계, 투표</text>
+<text x="105" y="404" text-anchor="middle" font-size="12">SEAL · OpenFHE · Swift HE</text>
+<text x="300" y="368" text-anchor="middle" font-weight="bold">CKKS</text>
+<text x="300" y="388" text-anchor="middle" font-size="12">회귀, 신경망 추론</text>
+<text x="300" y="404" text-anchor="middle" font-size="12">OpenFHE · Lattigo · HEaaN</text>
+<text x="600" y="368" text-anchor="middle" font-weight="bold">TFHE / FHEW</text>
+<text x="600" y="388" text-anchor="middle" font-size="12">비교, 활성화 함수, 스마트 계약</text>
+<text x="600" y="404" text-anchor="middle" font-size="12">tfhe-rs · Concrete · OpenFHE</text>
+<rect x="60" y="440" width="680" height="100" rx="8" fill="#ffffff" stroke="#c0392b" stroke-width="1.6"/>
+<text x="400" y="464" text-anchor="middle" font-weight="bold" fill="#c0392b">공통 점검 단계</text>
+<text x="80" y="488">1. 곱셈 깊이 측정 → 깊이 최소화(트리 평가, 근사 다항식 차수 조정)</text>
+<text x="80" y="508">2. 배치·회전 배치 설계 → 매개변수(N, log q, t)를 HE 표준 표로 검증</text>
+<text x="80" y="528">3. 키 관리(복호 주체, 임계 복호), 결과 공개 정책(IND-CPA-D), 무결성</text>
+</svg>

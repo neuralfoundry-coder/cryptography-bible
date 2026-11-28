@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" font-family="Pretendard, sans-serif">
+<rect width="800" height="360" fill="white"/>
+<g font-size="15" font-weight="bold" fill="#1f4e79" text-anchor="middle"><text x="200" y="28">교과서 CKKS 복호</text><text x="600" y="28">잡음 홍수 적용 복호</text></g>
+<!-- left: narrow spike -->
+<line x1="40" y1="280" x2="360" y2="280" stroke="#333"/>
+<path d="M150,280 C185,280 190,90 200,90 C210,90 215,280 250,280" fill="#c0392b" fill-opacity="0.25" stroke="#c0392b" stroke-width="2"/>
+<line x1="200" y1="60" x2="200" y2="290" stroke="#1f4e79" stroke-dasharray="4 3"/>
+<text x="200" y="305" font-size="13" text-anchor="middle">Δm</text>
+<text x="270" y="130" font-size="13" fill="#c0392b">e (σ≈3.2)</text>
+<text x="200" y="330" font-size="13" text-anchor="middle">출력 → e 가 정확히 결정됨</text>
+<text x="200" y="350" font-size="13" text-anchor="middle" fill="#c0392b">e 는 s 의 선형 함수 → 키 유출</text>
+<!-- right: wide -->
+<line x1="440" y1="280" x2="760" y2="280" stroke="#333"/>
+<path d="M460,280 C540,280 560,170 600,170 C640,170 660,280 740,280" fill="#1e8449" fill-opacity="0.2" stroke="#1e8449" stroke-width="2"/>
+<path d="M590,280 C597,280 598,240 600,240 C602,240 603,280 610,280" fill="#c0392b" fill-opacity="0.4" stroke="#c0392b"/>
+<line x1="600" y1="60" x2="600" y2="290" stroke="#1f4e79" stroke-dasharray="4 3"/>
+<text x="600" y="305" font-size="13" text-anchor="middle">Δm</text>
+<text x="660" y="160" font-size="13" fill="#1e8449">e + e_flood (σ_f ≫ |e|)</text>
+<text x="600" y="330" font-size="13" text-anchor="middle">출력 분포가 e 와 통계적으로 거의 무관</text>
+<text x="600" y="350" font-size="13" text-anchor="middle" fill="#1e8449">대가: 정밀도 log₂(σ_f) 비트 손실</text>
+<line x1="400" y1="50" x2="400" y2="340" stroke="#ccc"/>
+</svg>

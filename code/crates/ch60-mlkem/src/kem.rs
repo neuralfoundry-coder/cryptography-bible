@@ -28,8 +28,9 @@ pub fn decaps(dk: &[u8], c: &[u8]) -> [u8; 32] {
     let mut x = m2.to_vec();
     x.extend_from_slice(hek);
     let (k2, r2) = g(&x);
-    let k_bar = j(z, c); // 거부용 의사난수 키
-                         // 재암호화 검사. 학습용! 실전은 상수 시간 비교·선택
+    // 거부용 의사난수 키
+    let k_bar = j(z, c);
+    // 재암호화 검사. 학습용! 실전은 상수 시간 비교·선택
     let c2 = kpke::encrypt(ek, &m2, &r2);
     if c2 == c {
         k2

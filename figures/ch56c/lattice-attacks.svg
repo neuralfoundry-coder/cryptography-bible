@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Pretendard, sans-serif">
+<rect width="800" height="400" fill="white"/>
+<text x="400" y="26" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f4e79">RLWE 인스턴스 (a, b = a·s + e mod q) 를 공격하는 세 갈래</text>
+<g font-size="14">
+<rect x="20" y="50" width="240" height="250" rx="8" fill="#eef3f8" stroke="#1f4e79"/>
+<text x="140" y="78" text-anchor="middle" font-weight="bold" fill="#1f4e79">원초적(primal)</text>
+<text x="34" y="108">• 임베딩 격자에 숨은</text><text x="46" y="128">짧은 벡터 (ν s, e, 1)</text>
+<text x="34" y="156">• BKZ-β 로 uSVP 풀기</text>
+<text x="34" y="184">• 조건: σ√β ≤ δ^(2β−d)·Vol^(1/d)</text>
+<text x="34" y="212">• 변형: BDD(복호) 공격</text>
+<text x="34" y="240">• 대부분의 HE 매개변수에서</text><text x="46" y="260">가장 싼 공격</text>
+<rect x="280" y="50" width="240" height="250" rx="8" fill="#f4ecf7" stroke="#6c3483"/>
+<text x="400" y="78" text-anchor="middle" font-weight="bold" fill="#6c3483">쌍대(dual)</text>
+<text x="294" y="108">• v·A ≡ 0 (mod q) 인</text><text x="306" y="128">짧은 v 를 찾는다(SIS)</text>
+<text x="294" y="156">• ⟨v, b⟩ = ⟨v, e⟩ 가 작으면</text><text x="306" y="176">LWE, 아니면 균등</text>
+<text x="294" y="204">• 구별 이점 ≈ exp(−π(‖v‖α)²)</text>
+<text x="294" y="232">• 최근 FFT·모듈 전환 결합,</text><text x="306" y="252">독립 가정 논쟁</text>
+<rect x="540" y="50" width="240" height="250" rx="8" fill="#fdf2e9" stroke="#9a7d0a"/>
+<text x="660" y="78" text-anchor="middle" font-weight="bold" fill="#9a7d0a">하이브리드(hybrid)</text>
+<text x="554" y="108">• 비밀 좌표 일부(k개)는</text><text x="566" y="128">추측·만남-중간 탐색</text>
+<text x="554" y="156">• 나머지 n−k 차원은</text><text x="566" y="176">격자 축소</text>
+<text x="554" y="204">• 비밀이 희소할수록</text><text x="566" y="224">추측 공간이 급감</text>
+<text x="554" y="252" fill="#c0392b">• 희소 비밀(h=64 등)의 천적</text>
+</g>
+<rect x="120" y="320" width="560" height="60" rx="8" fill="#fff" stroke="#1e8449" stroke-width="2"/>
+<text x="400" y="345" font-size="14" text-anchor="middle" fill="#1e8449" font-weight="bold">lattice-estimator: 각 공격의 β 와 비용 모형을 계산해 최솟값을 보고</text>
+<text x="400" y="367" font-size="13" text-anchor="middle">비용 모형(Core-SVP 0.292β, BKZ.sieve 0.292β+16.4+log₂8d 등)에 따라 수치가 달라진다</text>
+<line x1="140" y1="300" x2="300" y2="320" stroke="#1e8449"/><line x1="400" y1="300" x2="400" y2="320" stroke="#1e8449"/><line x1="660" y1="300" x2="500" y2="320" stroke="#1e8449"/>
+</svg>

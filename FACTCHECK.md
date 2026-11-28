@@ -32,3 +32,10 @@
 - ch71/72: TPM PCR 배정, SGX 클라이언트 제거 경위, TEE 공격 연도 목록, 와이체프루프 산 높이, fiat-crypto 사용처
 - ch79/80: SEED/ARIA/HIGHT/LEA 연도·국제표준, KCMVP 범주 목록, 바세나르 기준·2024–25 변경, 애플 영국 ADP 철회 2025-02
 - ch69/70: Dual_EC 연표, Heninger 0.5%/0.03%, vDSO getrandom 연도, FIPS 140-2 역사목록 2026-09, Clulow 2003
+
+# 2차 검수 후 남은 미확인 항목
+- ch24: SHA-0 2004 충돌 비용 ~2^51(Joux 외), SP 800-131A SHA-1 서명 2013까지 허용
+- ch23: AWS 서명 v1 공격 2008(Percival) 연도
+- ch09: 페엥뱅 독일어 원문, ch10: 해군 회전자 VI–VIII 연도, ch11: 워커 1967 말
+- ch18: Blömer–Seifert 2003 대체 인용, ch20: 리눅스 vmgenid 5.18
+- ch56B: FHEW/TFHE 성능 수치(13ms 등), tfhe-rs API 이름·기본값, 참고문헌 서지, tfhe 1.8 vs changelog 1.7

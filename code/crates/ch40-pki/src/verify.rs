@@ -36,8 +36,9 @@ pub fn verify_chain(
         if !c.validity().is_valid_at(now) {
             return Err(PathError::Expired(i));
         }
-        let issuer = certs.get(i + 1).unwrap_or(c); // 루트는 자기 서명
-                                                    // 3. 이름 연결: issuer(i) == subject(i+1)
+        // 루트는 자기 서명
+        let issuer = certs.get(i + 1).unwrap_or(c);
+        // 3. 이름 연결: issuer(i) == subject(i+1)
         if c.issuer() != issuer.subject() {
             return Err(PathError::NameMismatch(i));
         }

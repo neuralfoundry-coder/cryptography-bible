@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Pretendard, sans-serif">
+<rect width="760" height="400" fill="white"/>
+<text x="200" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">X^16+1 의 근: 원시 16제곱근 w^k (k 홀수)</text>
+<line x1="40" y1="210" x2="360" y2="210" stroke="#999"/><line x1="200" y1="50" x2="200" y2="370" stroke="#999"/>
+<circle cx="200" cy="210" r="140" fill="none" stroke="#1f4e79" stroke-width="1.5"/>
+<circle cx="329.3" cy="156.4" r="9" fill="#c0392b"/>
+<text x="357.1" y="149.9" text-anchor="middle" font-size="13" fill="#c0392b">w^1 (슬롯 0)</text>
+<circle cx="253.6" cy="80.7" r="9" fill="white" stroke="#1e8449" stroke-width="2.5"/>
+<text x="265.1" y="57.9" text-anchor="middle" font-size="13" fill="#1e8449">w^3</text>
+<circle cx="146.4" cy="80.7" r="9" fill="#c0392b"/>
+<text x="134.9" y="57.9" text-anchor="middle" font-size="13" fill="#c0392b">w^5 (슬롯 1)</text>
+<circle cx="70.7" cy="156.4" r="9" fill="white" stroke="#1e8449" stroke-width="2.5"/>
+<text x="42.9" y="149.9" text-anchor="middle" font-size="13" fill="#1e8449">w^7</text>
+<circle cx="70.7" cy="263.6" r="9" fill="#c0392b"/>
+<text x="42.9" y="280.1" text-anchor="middle" font-size="13" fill="#c0392b">w^9 (슬롯 2)</text>
+<circle cx="146.4" cy="339.3" r="9" fill="white" stroke="#1e8449" stroke-width="2.5"/>
+<text x="134.9" y="372.1" text-anchor="middle" font-size="13" fill="#1e8449">w^11</text>
+<circle cx="253.6" cy="339.3" r="9" fill="#c0392b"/>
+<text x="265.1" y="372.1" text-anchor="middle" font-size="13" fill="#c0392b">w^13 (슬롯 3)</text>
+<circle cx="329.3" cy="263.6" r="9" fill="white" stroke="#1e8449" stroke-width="2.5"/>
+<text x="357.1" y="280.1" text-anchor="middle" font-size="13" fill="#1e8449">w^15</text>
+<rect x="400" y="60" width="340" height="300" rx="8" fill="#eef3f8"/>
+<text x="420" y="92" font-size="15" font-weight="bold" fill="#1f4e79">N = 8 일 때</text>
+<circle cx="430" cy="122" r="8" fill="#c0392b"/><text x="448" y="127" font-size="13">5의 거듭제곱 궤도 5^j mod 16</text>
+<text x="448" y="147" font-size="13">= 1, 5, 9, 13 : 슬롯 N/2 = 4 개</text>
+<circle cx="430" cy="177" r="8" fill="white" stroke="#1e8449" stroke-width="2.5"/><text x="448" y="182" font-size="13">켤레 -5^j mod 16 = 15, 11, 7, 3</text>
+<text x="448" y="202" font-size="13">실계수이므로 값이 슬롯의 켤레로 정해짐</text>
+<text x="420" y="240" font-size="13" fill="#6c3483">X -> X^5 : 슬롯 j 의 값이 j+1 로 이동</text>
+<text x="420" y="262" font-size="13" fill="#6c3483">(왼쪽 회전, 길이 N/2 순환)</text>
+<text x="420" y="292" font-size="13" fill="#6c3483">X -> X^15 = X^(-1) : 모든 슬롯 켤레</text>
+<text x="420" y="330" font-size="13" fill="#333">디코딩 = 빨간 점에서 m(X) 평가</text>
+<text x="420" y="350" font-size="13" fill="#333">인코딩 = 그 역(특수 IFFT) 후 Delta 배, 반올림</text>
+</svg>

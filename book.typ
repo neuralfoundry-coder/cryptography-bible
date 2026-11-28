@@ -123,6 +123,10 @@
 #include "parts/p07/ch54.typ"
 #include "parts/p07/ch55.typ"
 #include "parts/p07/ch56.typ"
+#include "parts/p07/ch56a.typ"
+#include "parts/p07/ch56b.typ"
+#include "parts/p07/ch56c.typ"
+#include "parts/p07/ch56d.typ"
 #include "parts/p07/ch57.typ"
 
 #part(8, [양자 이후 암호], [양자 컴퓨터가 온 뒤에도 살아남을 암호])

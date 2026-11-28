@@ -1,0 +1,13 @@
+[package]
+name = "ch56b-tfhe"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[dependencies]
+rand = "0.8"
+
+# 블라인드 회전은 디버그 빌드에서 느리므로 테스트도 최적화한다.
+[profile.test]
+opt-level = 3

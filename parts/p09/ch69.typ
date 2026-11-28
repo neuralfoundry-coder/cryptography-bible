@@ -97,7 +97,7 @@ NIST SP 800-90B(2018)는 엔트로피 원천(entropy source) 자체를 다룬다
   [*문서*], [*다루는 것*],
   [SP 800-90A Rev.1 (2015)], [결정적 난수 비트 생성기(DRBG): Hash\_DRBG, HMAC\_DRBG, CTR\_DRBG. Dual\_EC\_DRBG 는 이 개정판에서 삭제],
   [SP 800-90B (2018)], [엔트로피 원천: 최소 엔트로피 추정, 건강 검사],
-  [SP 800-90C], [원천과 DRBG 를 묶어 완전한 난수 비트 생성기(RBG)를 만드는 구성 방식],
+  [SP 800-90C (2025)], [원천과 DRBG 를 묶어 완전한 난수 비트 생성기(RBG)를 만드는 구성 방식],
   [FIPS 140-3], [암호 모듈 인증. 승인된 RBG 사용을 요구],
 )
 
@@ -129,7 +129,7 @@ ssize_t getrandom(void *buf, size_t buflen, unsigned int flags);
 
 `flags = 0` 으로 부르면 *생성기가 처음 시드될 때까지만* 차단하고, 그 뒤로는 절대 차단하지 않는다. 바로 우리가 원하는 동작이다. 파일 디스크립터를 열 필요가 없으므로 `chroot` 안이나 디스크립터가 고갈된 상황에서도 동작하고, `/dev` 가 마운트되지 않은 컨테이너에서도 쓸 수 있다.
 
-이후 제이슨 도넨펠드(Jason A. Donenfeld)가 유지보수를 맡으면서 리눅스 RNG 는 크게 정리되었다. 해시는 SHA-1 에서 BLAKE2s 로 바뀌었고, 출력 생성기는 ChaCha20 기반이며, `/dev/random` 은 초기 시드 이후 더 이상 차단하지 않아 사실상 `/dev/urandom` 과 같아졌다. 엔트로피 추정치는 이제 "처음 시드되었는가"를 판단하는 데만 쓰인다. 2024년 무렵에는 시스템 호출 비용 없이 빠르게 난수를 받을 수 있도록 vDSO 를 통한 `getrandom` 도 들어갔다.
+이후 제이슨 도넨펠드(Jason A. Donenfeld)가 유지보수를 맡으면서 리눅스 RNG 는 크게 정리되었다. 해시는 SHA-1 에서 BLAKE2s 로 바뀌었고, 출력 생성기는 ChaCha20 기반이며, `/dev/random` 은 초기 시드 이후 더 이상 차단하지 않아 사실상 `/dev/urandom` 과 같아졌다. 엔트로피 추정치는 이제 "처음 시드되었는가"를 판단하는 데만 쓰인다. 2024년 리눅스 6.11 에는 시스템 호출 비용 없이 빠르게 난수를 받을 수 있도록 vDSO 를 통한 `getrandom` 도 들어갔고(처음에는 x86-64 만, 6.12 에서 여러 아키텍처로 확대), glibc 2.41 이 이를 쓴다.
 
 === 다른 운영체제
 
@@ -450,6 +450,7 @@ PS3 는 극단적인 경우지만, 논스가 *완전히 같지 않고 조금 치
 
 - E. Barker, J. Kelsey, _NIST SP 800-90A Rev.1: Recommendation for Random Number Generation Using Deterministic Random Bit Generators_, 2015.
 - M. S. Turan 외, _NIST SP 800-90B: Recommendation for the Entropy Sources Used for Random Bit Generation_, 2018.
+- E. Barker 외, _NIST SP 800-90C: Recommendation for Random Bit Generator Constructions_, 2025.
 - NIST CAVP, "Random Number Generators — DRBG Test Vectors" (`drbgtestvectors.zip`).
 - N. Heninger, Z. Durumeric, E. Wustrow, J. A. Halderman, "Mining Your Ps and Qs: Detection of Widespread Weak Keys in Network Devices", USENIX Security 2012.
 - S. Checkoway 외, "On the Practical Exploitability of Dual EC in TLS Implementations", USENIX Security 2014.

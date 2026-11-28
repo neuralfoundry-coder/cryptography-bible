@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Pretendard, sans-serif" font-size="14">
+<rect width="800" height="400" fill="#fff"/>
+<text x="400" y="26" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f4e79">같은 곱셈 7번, 다른 깊이: Horner 대 거듭제곱 트리</text>
+<text x="200" y="56" text-anchor="middle" font-weight="bold" fill="#c0392b">Horner: 깊이 7</text>
+<g font-size="12" stroke-width="1.4">
+<rect x="60" y="70" width="90" height="26" rx="4" fill="#fdecea" stroke="#c0392b"/><text x="105" y="88" text-anchor="middle">c8·x + c7</text>
+<rect x="60" y="104" width="90" height="26" rx="4" fill="#fdecea" stroke="#c0392b"/><text x="105" y="122" text-anchor="middle">×x 깊이1</text>
+<rect x="60" y="138" width="90" height="26" rx="4" fill="#fdecea" stroke="#c0392b"/><text x="105" y="156" text-anchor="middle">×x 깊이2</text>
+<rect x="60" y="172" width="90" height="26" rx="4" fill="#fdecea" stroke="#c0392b"/><text x="105" y="190" text-anchor="middle">×x 깊이3</text>
+<rect x="60" y="206" width="90" height="26" rx="4" fill="#fdecea" stroke="#c0392b"/><text x="105" y="224" text-anchor="middle">×x 깊이4</text>
+<rect x="60" y="240" width="90" height="26" rx="4" fill="#fdecea" stroke="#c0392b"/><text x="105" y="258" text-anchor="middle">×x 깊이5</text>
+<rect x="60" y="274" width="90" height="26" rx="4" fill="#fdecea" stroke="#c0392b"/><text x="105" y="292" text-anchor="middle">×x 깊이6</text>
+<rect x="60" y="308" width="90" height="26" rx="4" fill="#fdecea" stroke="#c0392b"/><text x="105" y="326" text-anchor="middle">×x 깊이7</text>
+</g>
+<text x="170" y="200" font-size="13">각 단계가 직전</text>
+<text x="170" y="218" font-size="13">결과를 기다린다</text>
+<text x="170" y="326" font-size="13" fill="#c0392b">잡음 예산 0 → 복호 실패</text>
+<line x1="400" y1="50" x2="400" y2="360" stroke="#ccc"/>
+<text x="600" y="56" text-anchor="middle" font-weight="bold" fill="#1e8449">거듭제곱 트리: 깊이 3</text>
+<g font-size="12" stroke-width="1.4" fill="#e8f5ec" stroke="#1e8449">
+<rect x="570" y="70" width="60" height="26" rx="4"/>
+<rect x="440" y="130" width="60" height="26" rx="4"/><rect x="520" y="130" width="60" height="26" rx="4"/>
+<rect x="440" y="200" width="60" height="26" rx="4"/><rect x="520" y="200" width="60" height="26" rx="4"/><rect x="600" y="200" width="60" height="26" rx="4"/><rect x="680" y="200" width="60" height="26" rx="4"/>
+<rect x="600" y="270" width="60" height="26" rx="4"/>
+</g>
+<g font-size="12" text-anchor="middle">
+<text x="600" y="88">x (깊이0)</text>
+<text x="470" y="148">x²</text><text x="550" y="148">x³</text>
+<text x="470" y="218">x⁴</text><text x="550" y="218">x⁵</text><text x="630" y="218">x⁶</text><text x="710" y="218">x⁷</text>
+<text x="630" y="288">x⁸</text>
+</g>
+<text x="760" y="148" text-anchor="end" font-size="12">깊이 1–2</text>
+<text x="760" y="248" text-anchor="end" font-size="12">깊이 2–3</text>
+<text x="690" y="288" font-size="12">깊이 3</text>
+<g stroke="#1e8449" stroke-width="1" fill="none">
+<line x1="600" y1="96" x2="470" y2="130"/><line x1="600" y1="96" x2="550" y2="130"/>
+<line x1="470" y1="156" x2="470" y2="200"/><line x1="470" y1="156" x2="550" y2="200"/><line x1="470" y1="156" x2="630" y2="200"/><line x1="550" y1="156" x2="710" y2="200"/>
+<line x1="470" y1="226" x2="630" y2="270"/>
+</g>
+<text x="600" y="326" text-anchor="middle" font-size="13">끝에 상수배·덧셈(깊이 증가 없음)</text>
+<text x="600" y="346" text-anchor="middle" font-size="13" fill="#1e8449">예산 19.3비트 남음 → 정답</text>
+<text x="400" y="388" text-anchor="middle" font-size="12" fill="#555">측정: N=16, q=2^60, t=97, 신선한 암호문 51.4비트 (ch56d-fheapp 예제)</text>
+</svg>
