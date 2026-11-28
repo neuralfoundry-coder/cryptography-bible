@@ -1,0 +1,9 @@
+[package]
+name = "ch67-consttime"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[dependencies]
+subtle = "2.6"

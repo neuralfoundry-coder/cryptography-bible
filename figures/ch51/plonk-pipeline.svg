@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 300" font-family="Pretendard, sans-serif" font-size="13">
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e79"/></marker></defs>
+<rect width="780" height="300" fill="#fff"/>
+<g text-anchor="middle">
+<rect x="10" y="40" width="130" height="70" rx="8" fill="#eef3f8" stroke="#1f4e79"/><text x="75" y="70" font-weight="bold">회로</text><text x="75" y="92">덧셈·곱셈 게이트</text>
+<rect x="165" y="40" width="140" height="70" rx="8" fill="#eef3f8" stroke="#1f4e79"/><text x="235" y="65" font-weight="bold">실행 표</text><text x="235" y="85">열 a, b, c</text><text x="235" y="101">선택자 q, 순열 σ</text>
+<rect x="330" y="40" width="140" height="70" rx="8" fill="#eef3f8" stroke="#1f4e79"/><text x="400" y="65" font-weight="bold">다항식 IOP</text><text x="400" y="85">게이트 식, 대곱 Z(X)</text><text x="400" y="101">몫 t(X)</text>
+<rect x="495" y="40" width="130" height="70" rx="8" fill="#eef3f8" stroke="#6c3483"/><text x="560" y="65" font-weight="bold" fill="#6c3483">다항식 커밋</text><text x="560" y="85">KZG (또는 FRI,</text><text x="560" y="101">IPA)</text>
+<rect x="650" y="40" width="120" height="70" rx="8" fill="#eef3f8" stroke="#1e8449"/><text x="710" y="65" font-weight="bold" fill="#1e8449">피아트–샤미르</text><text x="710" y="88">비대화형 증명</text>
+</g>
+<line x1="140" y1="75" x2="163" y2="75" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<line x1="305" y1="75" x2="328" y2="75" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<line x1="470" y1="75" x2="493" y2="75" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<line x1="625" y1="75" x2="648" y2="75" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="150" width="700" height="130" rx="8" fill="#ffffff" stroke="#9a7d0a"/>
+<text x="60" y="178" font-weight="bold" fill="#9a7d0a">핵심 항등식 (영역 H = {1, ω, ..., ωⁿ⁻¹} 의 모든 점에서 0)</text>
+<text x="60" y="206">게이트: q_L·a + q_R·b + q_O·c + q_M·a·b + q_C + PI = 0</text>
+<text x="60" y="232">순열: Z(ωX)·Π(w + β·σ(X) + γ) = Z(X)·Π(w + β·k·X + γ),  Z(1) = 1</text>
+<text x="60" y="258" fill="#c0392b">전체 = t(X)·Z_H(X),  Z_H(X) = Xⁿ − 1  ⇒ 한 점 ζ 에서만 검사</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" font-family="Pretendard, sans-serif" font-size="13">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker><marker id="r" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#c0392b"/></marker></defs>
+<rect width="720" height="330" fill="#ffffff"/>
+<text x="360" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">알리바바 동굴: 한 라운드의 세 단계</text>
+<g transform="translate(10,40)">
+<text x="110" y="15" text-anchor="middle" font-weight="bold">① 커밋: 몰래 한쪽 길로</text>
+<path d="M110,250 L110,200 M110,200 C30,200 30,60 110,60 C190,60 190,200 110,200" fill="none" stroke="#1f4e79" stroke-width="16" stroke-linecap="round" opacity="0.25"/>
+<line x1="98" y1="60" x2="122" y2="60" stroke="#c0392b" stroke-width="5"/>
+<text x="110" y="48" text-anchor="middle" fill="#c0392b" font-size="11">비밀의 문</text>
+<text x="40" y="135" fill="#1f4e79" font-weight="bold">A</text><text x="172" y="135" fill="#1f4e79" font-weight="bold">B</text>
+<circle cx="58" cy="110" r="8" fill="#9a7d0a"/><text x="58" y="94" text-anchor="middle" font-size="11">P</text>
+<circle cx="110" cy="250" r="8" fill="#1e8449"/><text x="128" y="254" font-size="11">V (입구 밖)</text>
+</g>
+<g transform="translate(250,40)">
+<text x="110" y="15" text-anchor="middle" font-weight="bold">② 도전: "B로 나와라"</text>
+<path d="M110,250 L110,200 M110,200 C30,200 30,60 110,60 C190,60 190,200 110,200" fill="none" stroke="#1f4e79" stroke-width="16" stroke-linecap="round" opacity="0.25"/>
+<line x1="98" y1="60" x2="122" y2="60" stroke="#c0392b" stroke-width="5"/>
+<text x="40" y="135" fill="#1f4e79" font-weight="bold">A</text><text x="172" y="135" fill="#1f4e79" font-weight="bold">B</text>
+<circle cx="58" cy="110" r="8" fill="#9a7d0a"/>
+<circle cx="110" cy="210" r="8" fill="#1e8449"/>
+<rect x="125" y="222" width="90" height="26" rx="4" fill="#fdf2e9" stroke="#9a7d0a"/><text x="170" y="240" text-anchor="middle">동전: B</text>
+</g>
+<g transform="translate(490,40)">
+<text x="110" y="15" text-anchor="middle" font-weight="bold">③ 응답: 문을 열고 B로</text>
+<path d="M110,250 L110,200 M110,200 C30,200 30,60 110,60 C190,60 190,200 110,200" fill="none" stroke="#1f4e79" stroke-width="16" stroke-linecap="round" opacity="0.25"/>
+<line x1="98" y1="60" x2="122" y2="60" stroke="#1e8449" stroke-width="5" stroke-dasharray="4 3"/>
+<text x="40" y="135" fill="#1f4e79" font-weight="bold">A</text><text x="172" y="135" fill="#1f4e79" font-weight="bold">B</text>
+<path d="M62,98 C80,62 140,62 160,98 L160,175" fill="none" stroke="#c0392b" stroke-width="2" marker-end="url(#r)"/>
+<circle cx="160" cy="185" r="8" fill="#9a7d0a"/>
+<circle cx="110" cy="210" r="8" fill="#1e8449"/>
+</g>
+<text x="360" y="312" text-anchor="middle" fill="#6c3483">주문을 모르는 사기꾼은 ①에서 고른 길과 ②의 도전이 일치할 때만(확률 1/2) 통과한다. k 라운드 반복 → 2^-k</text>
+</svg>

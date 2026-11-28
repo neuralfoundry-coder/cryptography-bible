@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 290" font-family="Pretendard, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#333"/></marker></defs>
+<rect width="680" height="290" fill="#fff"/>
+<rect x="15" y="15" width="200" height="260" rx="8" fill="#fdf6e3" stroke="#9a7d0a"/>
+<text x="115" y="40" font-size="14" text-anchor="middle" fill="#9a7d0a" font-weight="bold">오프라인 (입력 무관)</text>
+<text x="115" y="75" font-size="13" text-anchor="middle">무작위 a, b</text>
+<text x="115" y="97" font-size="13" text-anchor="middle">c = a·b</text>
+<text x="115" y="130" font-size="13" text-anchor="middle">[a], [b], [c] 분배</text>
+<text x="115" y="170" font-size="12" text-anchor="middle">신뢰 딜러, OT,</text>
+<text x="115" y="188" font-size="12" text-anchor="middle">또는 동형 암호(SPDZ)</text>
+<text x="115" y="240" font-size="12" text-anchor="middle" fill="#c0392b">삼중쌍은 한 번만 쓴다</text>
+<rect x="245" y="15" width="420" height="260" rx="8" fill="#eef3f8" stroke="#1f4e79"/>
+<text x="455" y="40" font-size="14" text-anchor="middle" fill="#1f4e79" font-weight="bold">온라인: [x]·[y] 계산</text>
+<rect x="265" y="58" width="180" height="40" rx="5" fill="#fff" stroke="#1f4e79"/><text x="355" y="83" font-size="13" text-anchor="middle">[d] = [x] − [a]</text>
+<rect x="465" y="58" width="180" height="40" rx="5" fill="#fff" stroke="#1f4e79"/><text x="555" y="83" font-size="13" text-anchor="middle">[e] = [y] − [b]</text>
+<rect x="330" y="125" width="250" height="40" rx="5" fill="#f4ecf7" stroke="#6c3483"/><text x="455" y="150" font-size="13" text-anchor="middle">d, e 공개 (1라운드 방송)</text>
+<line x1="355" y1="98" x2="420" y2="123" stroke="#333" marker-end="url(#a)"/>
+<line x1="555" y1="98" x2="490" y2="123" stroke="#333" marker-end="url(#a)"/>
+<rect x="265" y="195" width="380" height="45" rx="5" fill="#e8f6ee" stroke="#1e8449"/><text x="455" y="223" font-size="14" text-anchor="middle">[z] = [c] + d[b] + e[a] + de</text>
+<line x1="455" y1="165" x2="455" y2="193" stroke="#333" marker-end="url(#a)"/>
+<text x="455" y="262" font-size="12" text-anchor="middle">d, e 는 일회용 패드로 가려져 x, y 를 드러내지 않는다</text>
+<line x1="215" y1="145" x2="243" y2="145" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+</svg>

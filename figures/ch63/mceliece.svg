@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif" font-size="14">
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#1f4e79"/></marker></defs>
+<rect x="0" y="0" width="760" height="330" fill="#ffffff"/>
+<text x="380" y="26" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">맥엘리스 암호: 구조를 숨긴 부호 + 의도적 오류</text>
+<rect x="20" y="50" width="220" height="110" rx="8" fill="#eef3f8" stroke="#1f4e79"/>
+<text x="130" y="74" text-anchor="middle" font-weight="bold">비밀키</text>
+<text x="130" y="98" text-anchor="middle">S : 가역 k×k 뒤섞기</text>
+<text x="130" y="120" text-anchor="middle">G : 고파(해밍) 생성 행렬</text>
+<text x="130" y="142" text-anchor="middle">P : n×n 순열</text>
+<rect x="290" y="70" width="180" height="70" rx="8" fill="#fff" stroke="#6c3483" stroke-width="2"/>
+<text x="380" y="98" text-anchor="middle" font-weight="bold" fill="#6c3483">공개키</text>
+<text x="380" y="122" text-anchor="middle">G' = S · G · P</text>
+<line x1="240" y1="105" x2="288" y2="105" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<rect x="520" y="50" width="220" height="110" rx="8" fill="#fff" stroke="#1e8449" stroke-width="2"/>
+<text x="630" y="74" text-anchor="middle" font-weight="bold" fill="#1e8449">암호화 (누구나)</text>
+<text x="630" y="100" text-anchor="middle">c = m · G' + e</text>
+<text x="630" y="124" text-anchor="middle">무게 wt(e) = t</text>
+<text x="630" y="146" text-anchor="middle" font-size="12" fill="#555">e 는 무작위 오류 벡터</text>
+<line x1="470" y1="105" x2="518" y2="105" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<rect x="20" y="200" width="720" height="110" rx="8" fill="#eef3f8" stroke="#c0392b"/>
+<text x="380" y="224" text-anchor="middle" font-weight="bold" fill="#c0392b">복호 (비밀키 소유자)</text>
+<rect x="40" y="240" width="150" height="50" rx="6" fill="#fff" stroke="#1f4e79"/>
+<text x="115" y="262" text-anchor="middle">c · P⁻¹</text>
+<text x="115" y="281" text-anchor="middle" font-size="12">= (mS)G + eP⁻¹</text>
+<rect x="230" y="240" width="200" height="50" rx="6" fill="#fff" stroke="#1f4e79"/>
+<text x="330" y="262" text-anchor="middle">효율적 복호기 (패터슨)</text>
+<text x="330" y="281" text-anchor="middle" font-size="12">무게 t 오류 정정 → mS</text>
+<rect x="470" y="240" width="120" height="50" rx="6" fill="#fff" stroke="#1f4e79"/>
+<text x="530" y="270" text-anchor="middle">(mS) · S⁻¹</text>
+<rect x="630" y="240" width="90" height="50" rx="6" fill="#1e8449"/>
+<text x="675" y="270" text-anchor="middle" fill="#fff" font-weight="bold">m</text>
+<line x1="190" y1="265" x2="228" y2="265" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<line x1="430" y1="265" x2="468" y2="265" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<line x1="590" y1="265" x2="628" y2="265" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<line x1="630" y1="160" x2="630" y2="196" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<text x="640" y="185" font-size="12" fill="#555">c 전송</text>
+</svg>

@@ -1,0 +1,9 @@
+[package]
+name = "ch61-mldsa"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[dependencies]
+ml-dsa = "0.1.2"

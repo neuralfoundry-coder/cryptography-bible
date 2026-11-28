@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" font-family="Pretendard, sans-serif" font-size="14">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker><marker id="r" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#c0392b"/></marker></defs>
+<rect width="720" height="340" fill="#ffffff"/>
+<text x="360" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">슈노르 시그마 프로토콜 (커밋 - 도전 - 응답)</text>
+<rect x="40" y="40" width="200" height="40" fill="#1f4e79"/><text x="140" y="65" text-anchor="middle" fill="#fff">증명자 P (비밀 x)</text>
+<rect x="480" y="40" width="200" height="40" fill="#1e8449"/><text x="580" y="65" text-anchor="middle" fill="#fff">검증자 V (공개 y = g^x)</text>
+<line x1="140" y1="80" x2="140" y2="300" stroke="#999" stroke-dasharray="4 4"/>
+<line x1="580" y1="80" x2="580" y2="300" stroke="#999" stroke-dasharray="4 4"/>
+<text x="20" y="112" font-size="13">r 을 Z_q 에서 무작위로</text><text x="20" y="130" font-size="13">t = g^r</text>
+<line x1="145" y1="125" x2="575" y2="125" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<text x="360" y="117" text-anchor="middle" fill="#1f4e79" font-weight="bold">① 커밋 t</text>
+<text x="595" y="175" font-size="13">c 를 Z_q 에서</text><text x="595" y="193" font-size="13">무작위로</text>
+<line x1="575" y1="185" x2="145" y2="185" stroke="#c0392b" stroke-width="2" marker-end="url(#r)"/>
+<text x="360" y="177" text-anchor="middle" fill="#c0392b" font-weight="bold">② 도전 c</text>
+<text x="20" y="240" font-size="13">s = r + c x mod q</text>
+<line x1="145" y1="245" x2="575" y2="245" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<text x="360" y="237" text-anchor="middle" fill="#1f4e79" font-weight="bold">③ 응답 s</text>
+<rect x="480" y="265" width="220" height="36" rx="4" fill="#e9f7ef" stroke="#1e8449"/><text x="590" y="288" text-anchor="middle">g^s = t · y^c 이면 수락</text>
+<text x="360" y="328" text-anchor="middle" fill="#6c3483" font-size="13">r 은 x 를 가리는 일회용 마스크다. 같은 r 을 두 번 쓰면 x 가 드러난다.</text>
+</svg>

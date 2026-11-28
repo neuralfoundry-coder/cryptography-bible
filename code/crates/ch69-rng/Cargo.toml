@@ -1,0 +1,17 @@
+[package]
+name = "ch69-rng"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[dependencies]
+hmac = "0.12"
+sha2 = "0.10"
+getrandom = "0.2"
+rand = "0.8"
+rand_chacha = "0.3"
+zeroize = "1"
+
+[dev-dependencies]
+hex = "0.4"

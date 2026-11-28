@@ -1,0 +1,14 @@
+[package]
+name = "ch71-tpm"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[dependencies]
+sha2 = "0.10"
+hex = "0.4"
+p256 = { version = "0.13", features = ["ecdsa"] }
+rand_core = { version = "0.6", features = ["getrandom"] }
+aes-gcm = "0.10"
+hkdf = "0.12"

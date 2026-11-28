@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="Pretendard, sans-serif" font-size="13">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker></defs>
+<rect width="720" height="400" fill="#ffffff"/>
+<text x="360" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">ML-KEM-768 키 캡슐화 흐름</text>
+<rect x="40" y="40" width="160" height="32" rx="4" fill="#1f4e79"/><text x="120" y="61" text-anchor="middle" fill="#fff" font-weight="bold">앨리스 (수신자)</text>
+<rect x="520" y="40" width="160" height="32" rx="4" fill="#1f4e79"/><text x="600" y="61" text-anchor="middle" fill="#fff" font-weight="bold">밥 (송신자)</text>
+<line x1="120" y1="72" x2="120" y2="385" stroke="#999" stroke-dasharray="4,3"/>
+<line x1="600" y1="72" x2="600" y2="385" stroke="#999" stroke-dasharray="4,3"/>
+<rect x="20" y="88" width="200" height="66" fill="#eef3f8" stroke="#1f4e79"/>
+<text x="30" y="108" font-weight="bold">KeyGen(d, z)</text>
+<text x="30" y="126">A ← SampleNTT(ρ), s, e ← CBD</text>
+<text x="30" y="144">t = A s + e</text>
+<line x1="220" y1="178" x2="595" y2="178" stroke="#1f4e79" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="408" y="170" text-anchor="middle">ek = (t, ρ)   1184 바이트</text>
+<rect x="500" y="195" width="200" height="86" fill="#e9f7ef" stroke="#1e8449"/>
+<text x="510" y="215" font-weight="bold">Encaps(ek)</text>
+<text x="510" y="233">m ← 32 무작위 바이트</text>
+<text x="510" y="251">(K, r) = G(m || H(ek))</text>
+<text x="510" y="269">c = K-PKE.Enc(ek, m; r)</text>
+<line x1="500" y1="300" x2="125" y2="300" stroke="#1f4e79" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="330" y="292" text-anchor="middle">c = (u, v) 압축   1088 바이트</text>
+<rect x="20" y="315" width="250" height="66" fill="#fdecea" stroke="#c0392b"/>
+<text x="30" y="335" font-weight="bold">Decaps(dk, c)</text>
+<text x="30" y="353">m' = Dec(c), (K', r') = G(m' || h)</text>
+<text x="30" y="371">c' = Enc(m'; r') == c ? K' : J(z, c)</text>
+<text x="610" y="360" font-weight="bold" fill="#1e8449">공유 비밀 K</text>
+<text x="610" y="378" fill="#1e8449">32 바이트</text>
+<text x="290" y="370" font-weight="bold" fill="#1e8449">→ 공유 비밀 K</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 419" font-family="Pretendard, sans-serif" font-size="13">
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#1f4e79"/></marker><marker id="r" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#c0392b"/></marker></defs>
+<rect width="760" height="419" fill="white"/>
+<rect x="15.0" y="10" width="150" height="36" rx="6" fill="#1e8449"/><text x="90.0" y="33" text-anchor="middle" fill="white" font-weight="bold">사용자 브라우저</text>
+<line x1="90.0" y1="46" x2="90.0" y2="389" stroke="#999" stroke-dasharray="4 4"/>
+<rect x="305.0" y="10" width="150" height="36" rx="6" fill="#6c3483"/><text x="380.0" y="33" text-anchor="middle" fill="white" font-weight="bold">클라이언트 앱</text>
+<line x1="380.0" y1="46" x2="380.0" y2="389" stroke="#999" stroke-dasharray="4 4"/>
+<rect x="595.0" y="10" width="150" height="36" rx="6" fill="#1f4e79"/><text x="670.0" y="33" text-anchor="middle" fill="white" font-weight="bold">인가 서버</text>
+<line x1="670.0" y1="46" x2="670.0" y2="389" stroke="#999" stroke-dasharray="4 4"/>
+<rect x="260.0" y="61" width="240" height="24" rx="4" fill="#fdf6e3" stroke="#9a7d0a"/><text x="380.0" y="78" text-anchor="middle" font-size="12" fill="#9a7d0a">verifier 생성, S256 해시 = challenge</text>
+<line x1="380.0" y1="111" x2="93.0" y2="111" stroke="#1f4e79" stroke-width="1.8" marker-end="url(#a)"/><text x="235.0" y="105" text-anchor="middle" font-size="12">① 리다이렉트: state, code_challenge</text>
+<line x1="90.0" y1="147" x2="667.0" y2="147" stroke="#1f4e79" stroke-width="1.8" marker-end="url(#a)"/><text x="380.0" y="141" text-anchor="middle" font-size="12">② /authorize ... (로그인·동의)</text>
+<line x1="670.0" y1="183" x2="93.0" y2="183" stroke="#1f4e79" stroke-width="1.8" marker-end="url(#a)"/><text x="380.0" y="177" text-anchor="middle" font-size="12">③ redirect_uri?code=…&amp;state=…</text>
+<line x1="90.0" y1="219" x2="377.0" y2="219" stroke="#1f4e79" stroke-width="1.8" marker-end="url(#a)"/><text x="235.0" y="213" text-anchor="middle" font-size="12">④ code, state 전달</text>
+<rect x="260.0" y="241" width="240" height="24" rx="4" fill="#fdf6e3" stroke="#c0392b"/><text x="380.0" y="258" text-anchor="middle" font-size="12" fill="#c0392b">state 일치 확인 (CSRF 방지)</text>
+<line x1="380.0" y1="291" x2="667.0" y2="291" stroke="#1f4e79" stroke-width="1.8" marker-end="url(#a)"/><text x="525.0" y="285" text-anchor="middle" font-size="12">⑤ /token: code + code_verifier</text>
+<rect x="510" y="313" width="240" height="24" rx="4" fill="#fdf6e3" stroke="#c0392b"/><text x="630" y="330" text-anchor="middle" font-size="12" fill="#c0392b">SHA-256(verifier) = challenge ?</text>
+<line x1="670.0" y1="363" x2="383.0" y2="363" stroke="#1f4e79" stroke-width="1.8" marker-end="url(#a)"/><text x="525.0" y="357" text-anchor="middle" font-size="12">⑥ access_token (+ id_token)</text>
+<text x="380.0" y="411" text-anchor="middle" font-size="12" fill="#555">인가 코드 + PKCE 흐름. 코드를 가로챈 공격자는 verifier 가 없어 토큰으로 바꾸지 못한다.</text></svg>

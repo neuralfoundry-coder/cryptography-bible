@@ -11,3 +11,12 @@
 - ch33/34: 로그잼 수치(8.4/18/66/26%), 이산로그 기록 연표, CVE-2016-0701, GnuPG 2003
 - ch38: EIP-2537 Pectra(2025-05), FROST RFC 9591(2024), PuTTY CVE-2024-31497
 - ch40: ACME ARI RFC 9773, 청화텔레콤·넷록 불신(2025-08), 엔트러스트 불신, MPIC 의무화, clientAuth EKU 제거, EUCLEAK, GoFetch
+- ch41: RFC 8446 발행·초안 수, CECPQ1/2 연도, Kyber→ML-KEM 전환 시점, 러시아 ECH 차단, 각종 RFC 번호(8701·8470·7507·9257·9460·8879·7919)
+- ch42: PQXDH 2023-09·초기 Kyber-1024, TextSecure/Axolotl 연혁, 안전번호 60자리, 2025 GTIG QR 피싱 보고
+- ch43/44: WireGuard 연표·메시지 크기·타이머, psk MixKey 이유 설명, OpenSSH 8.x 연표, xz 백도어·regreSSHion, IPsec/QUIC RFC 번호
+- ch31/32: ROCA 비용, RSA-250 기록, NIST IR 8547 일정, Gidney 2025, 마빈 공격, RUSTSEC-2023-0071 수정판 여부
+- ch45/46: SRP/SPAKE2/CPace 연표·RFC 번호(9382/9383/9497), CFRG 2020 선정, RFC 9750(MLS 아키텍처) 발행 여부, Discord DAVE, iOS 26.5 RCS E2EE
+- ch51/52: EIP-4844 KZG 의식 수치, Zcash 의식, 논문 연도들, Frozen Heart, **2025 FRI 근접성 추측 반례 연구(불확실—검증 또는 삭제)**
+- ch53/54: 샤미르 금고 예시 수치, DNSSEC KSK 복구 7중5, 볼트 기본값, AES 회로 게이트 수, 덴마크 사탕무 경매, GG18/20 취약점
+- ch49/50: GMR 수상 연혁, 지캐시 BCTV14 버그 타임라인, BN254 ~100비트, 이더리움 공개입력 범위검사 사례
+- ch47/48: 캐피털원 경위, LUKS2 세부, SED 취약점·BitLocker, age 형식, CVE-2022-21449, RFC 9700(2025-01), 패스키 30억 '2025년 10월' 월 표기

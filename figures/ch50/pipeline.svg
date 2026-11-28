@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 230" font-family="Pretendard, sans-serif" font-size="13">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker><marker id="r" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#c0392b"/></marker></defs>
+<rect width="720" height="230" fill="#ffffff"/>
+<text x="360" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">계산에서 짧은 증명까지: zk-SNARK 컴파일 파이프라인</text>
+<g text-anchor="middle">
+<rect x="10" y="50" width="120" height="70" fill="#eef3f8" stroke="#1f4e79"/><text x="70" y="78" font-weight="bold">프로그램</text><text x="70" y="98" font-size="12">x^3 + x + 5 = 35</text>
+<rect x="155" y="50" width="120" height="70" fill="#eef3f8" stroke="#1f4e79"/><text x="215" y="78" font-weight="bold">산술 회로</text><text x="215" y="98" font-size="12">+, × 게이트</text>
+<rect x="300" y="50" width="120" height="70" fill="#f4ecf7" stroke="#6c3483"/><text x="360" y="78" font-weight="bold">R1CS</text><text x="360" y="98" font-size="12">m 개의 (a·w)(b·w)=c·w</text>
+<rect x="445" y="50" width="120" height="70" fill="#fdf2e9" stroke="#9a7d0a"/><text x="505" y="78" font-weight="bold">QAP</text><text x="505" y="98" font-size="12">A·B − C = H·Z</text>
+<rect x="590" y="50" width="120" height="70" fill="#1f4e79"/><text x="650" y="78" font-weight="bold" fill="#fff">Groth16</text><text x="650" y="98" font-size="12" fill="#fff">군 원소 3개</text>
+</g>
+<line x1="130" y1="85" x2="153" y2="85" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<line x1="275" y1="85" x2="298" y2="85" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<line x1="420" y1="85" x2="443" y2="85" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<line x1="565" y1="85" x2="588" y2="85" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<g text-anchor="middle" font-size="12" fill="#555">
+<text x="142" y="145">평탄화</text><text x="287" y="145">게이트 → 제약</text><text x="432" y="145">라그랑주 보간</text><text x="577" y="145">τ 에서 평가 + 페어링</text>
+</g>
+<rect x="10" y="165" width="700" height="50" rx="4" fill="#e9f7ef" stroke="#1e8449"/>
+<text x="360" y="186" text-anchor="middle">m 개의 방정식 검사 → 다항식 항등식 하나 → 무작위 점 τ 한 곳에서의 검사</text>
+<text x="360" y="205" text-anchor="middle" font-size="12" fill="#1e8449">슈워츠–지펠 보조정리: 서로 다른 d 차 다항식이 무작위 점에서 같을 확률 ≤ d/|F|</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" font-family="Pretendard, sans-serif" font-size="14">
+<rect width="760" height="320" fill="#fff"/>
+<text x="190" y="26" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">해밍 [7,4] 의 세 검사 원</text>
+<circle cx="150" cy="135" r="80" fill="#1f4e79" fill-opacity="0.12" stroke="#1f4e79" stroke-width="2"/>
+<circle cx="230" cy="135" r="80" fill="#c0392b" fill-opacity="0.12" stroke="#c0392b" stroke-width="2"/>
+<circle cx="190" cy="205" r="80" fill="#1e8449" fill-opacity="0.12" stroke="#1e8449" stroke-width="2"/>
+<text x="190" y="165" text-anchor="middle" font-weight="bold">m4</text>
+<text x="190" y="115" text-anchor="middle">m1</text>
+<text x="148" y="190" text-anchor="middle">m2</text>
+<text x="232" y="190" text-anchor="middle">m3</text>
+<text x="115" y="110" text-anchor="middle" fill="#1f4e79" font-weight="bold">p1</text>
+<text x="265" y="110" text-anchor="middle" fill="#c0392b" font-weight="bold">p2</text>
+<text x="190" y="262" text-anchor="middle" fill="#1e8449" font-weight="bold">p3</text>
+<text x="190" y="305" text-anchor="middle" font-size="12" fill="#555">각 원 안 비트의 XOR = 0 (짝수 패리티)</text>
+<text x="560" y="26" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">신드롬 → 오류 위치</text>
+<g font-size="13">
+<rect x="410" y="45" width="300" height="28" fill="#eef3f8"/>
+<text x="470" y="64" text-anchor="middle" font-weight="bold">신드롬 (s1 s2 s3)</text>
+<text x="640" y="64" text-anchor="middle" font-weight="bold">뒤집을 비트</text>
+<text x="470" y="92" text-anchor="middle">0 0 0</text><text x="640" y="92" text-anchor="middle">없음</text>
+<text x="470" y="116" text-anchor="middle">1 1 0</text><text x="640" y="116" text-anchor="middle">m1</text>
+<text x="470" y="140" text-anchor="middle">1 0 1</text><text x="640" y="140" text-anchor="middle">m2</text>
+<text x="470" y="164" text-anchor="middle">0 1 1</text><text x="640" y="164" text-anchor="middle">m3</text>
+<text x="470" y="188" text-anchor="middle">1 1 1</text><text x="640" y="188" text-anchor="middle">m4</text>
+<text x="470" y="212" text-anchor="middle">1 0 0</text><text x="640" y="212" text-anchor="middle">p1</text>
+<text x="470" y="236" text-anchor="middle">0 1 0</text><text x="640" y="236" text-anchor="middle">p2</text>
+<text x="470" y="260" text-anchor="middle">0 0 1</text><text x="640" y="260" text-anchor="middle">p3</text>
+<line x1="410" y1="270" x2="710" y2="270" stroke="#999"/>
+<text x="560" y="295" text-anchor="middle" fill="#555" font-size="12">0 이 아닌 7 개 신드롬 = H 의 7 개 열</text>
+</g>
+</svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 390" font-family="Pretendard, sans-serif">
+<defs><marker id="mg" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1e8449"/></marker>
+<marker id="mr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#c0392b"/></marker></defs>
+<rect width="720" height="390" fill="#ffffff"/>
+<text x="170" y="28" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e8449">좋은 기저: 짧고 거의 직교</text>
+<polygon points="72.0,318.0 138.0,296.0 116.0,252.0 50.0,274.0" fill="#1e8449" fill-opacity="0.12" stroke="#1e8449" stroke-dasharray="4,3"/>
+<circle cx="50.0" cy="274.0" r="3.2" fill="#1f4e79"/>
+<circle cx="50.0" cy="120.0" r="3.2" fill="#1f4e79"/>
+<circle cx="72.0" cy="318.0" r="3.2" fill="#1f4e79"/>
+<circle cx="72.0" cy="164.0" r="3.2" fill="#1f4e79"/>
+<circle cx="94.0" cy="208.0" r="3.2" fill="#1f4e79"/>
+<circle cx="94.0" cy="54.0" r="3.2" fill="#1f4e79"/>
+<circle cx="116.0" cy="252.0" r="3.2" fill="#1f4e79"/>
+<circle cx="116.0" cy="98.0" r="3.2" fill="#1f4e79"/>
+<circle cx="138.0" cy="296.0" r="3.2" fill="#1f4e79"/>
+<circle cx="138.0" cy="142.0" r="3.2" fill="#1f4e79"/>
+<circle cx="160.0" cy="340.0" r="3.2" fill="#1f4e79"/>
+<circle cx="160.0" cy="186.0" r="3.2" fill="#1f4e79"/>
+<circle cx="182.0" cy="230.0" r="3.2" fill="#1f4e79"/>
+<circle cx="182.0" cy="76.0" r="3.2" fill="#1f4e79"/>
+<circle cx="204.0" cy="274.0" r="3.2" fill="#1f4e79"/>
+<circle cx="204.0" cy="120.0" r="3.2" fill="#1f4e79"/>
+<circle cx="226.0" cy="318.0" r="3.2" fill="#1f4e79"/>
+<circle cx="226.0" cy="164.0" r="3.2" fill="#1f4e79"/>
+<circle cx="248.0" cy="208.0" r="3.2" fill="#1f4e79"/>
+<circle cx="248.0" cy="54.0" r="3.2" fill="#1f4e79"/>
+<circle cx="270.0" cy="252.0" r="3.2" fill="#1f4e79"/>
+<circle cx="270.0" cy="98.0" r="3.2" fill="#1f4e79"/>
+<circle cx="292.0" cy="296.0" r="3.2" fill="#1f4e79"/>
+<circle cx="292.0" cy="142.0" r="3.2" fill="#1f4e79"/>
+<circle cx="314.0" cy="340.0" r="3.2" fill="#1f4e79"/>
+<circle cx="314.0" cy="186.0" r="3.2" fill="#1f4e79"/>
+<circle cx="336.0" cy="230.0" r="3.2" fill="#1f4e79"/>
+<circle cx="336.0" cy="76.0" r="3.2" fill="#1f4e79"/>
+<line x1="72" y1="318" x2="138" y2="296" stroke="#1e8449" stroke-width="2.6" marker-end="url(#mg)"/>
+<text x="143" y="290" font-size="13" fill="#1e8449" font-weight="bold">b1=(3,1)</text>
+<line x1="72" y1="318" x2="50" y2="274" stroke="#1e8449" stroke-width="2.6" marker-end="url(#mg)"/>
+<text x="55" y="268" font-size="13" fill="#1e8449" font-weight="bold">b2=(-1,2)</text>
+<text x="170" y="372" text-anchor="middle" font-size="12" fill="#444">기본 영역 넓이 = |det| = 7 (두 기저 동일)</text>
+<text x="530" y="28" text-anchor="middle" font-size="15" font-weight="bold" fill="#c0392b">나쁜 기저: 길고 거의 평행</text>
+<polygon points="432.0,318.0 542.0,230.0 696.0,76.0 586.0,164.0" fill="#c0392b" fill-opacity="0.12" stroke="#c0392b" stroke-dasharray="4,3"/>
+<circle cx="410.0" cy="274.0" r="3.2" fill="#1f4e79"/>
+<circle cx="410.0" cy="120.0" r="3.2" fill="#1f4e79"/>
+<circle cx="432.0" cy="318.0" r="3.2" fill="#1f4e79"/>
+<circle cx="432.0" cy="164.0" r="3.2" fill="#1f4e79"/>
+<circle cx="454.0" cy="208.0" r="3.2" fill="#1f4e79"/>
+<circle cx="454.0" cy="54.0" r="3.2" fill="#1f4e79"/>
+<circle cx="476.0" cy="252.0" r="3.2" fill="#1f4e79"/>
+<circle cx="476.0" cy="98.0" r="3.2" fill="#1f4e79"/>
+<circle cx="498.0" cy="296.0" r="3.2" fill="#1f4e79"/>
+<circle cx="498.0" cy="142.0" r="3.2" fill="#1f4e79"/>
+<circle cx="520.0" cy="340.0" r="3.2" fill="#1f4e79"/>
+<circle cx="520.0" cy="186.0" r="3.2" fill="#1f4e79"/>
+<circle cx="542.0" cy="230.0" r="3.2" fill="#1f4e79"/>
+<circle cx="542.0" cy="76.0" r="3.2" fill="#1f4e79"/>
+<circle cx="564.0" cy="274.0" r="3.2" fill="#1f4e79"/>
+<circle cx="564.0" cy="120.0" r="3.2" fill="#1f4e79"/>
+<circle cx="586.0" cy="318.0" r="3.2" fill="#1f4e79"/>
+<circle cx="586.0" cy="164.0" r="3.2" fill="#1f4e79"/>
+<circle cx="608.0" cy="208.0" r="3.2" fill="#1f4e79"/>
+<circle cx="608.0" cy="54.0" r="3.2" fill="#1f4e79"/>
+<circle cx="630.0" cy="252.0" r="3.2" fill="#1f4e79"/>
+<circle cx="630.0" cy="98.0" r="3.2" fill="#1f4e79"/>
+<circle cx="652.0" cy="296.0" r="3.2" fill="#1f4e79"/>
+<circle cx="652.0" cy="142.0" r="3.2" fill="#1f4e79"/>
+<circle cx="674.0" cy="340.0" r="3.2" fill="#1f4e79"/>
+<circle cx="674.0" cy="186.0" r="3.2" fill="#1f4e79"/>
+<circle cx="696.0" cy="230.0" r="3.2" fill="#1f4e79"/>
+<circle cx="696.0" cy="76.0" r="3.2" fill="#1f4e79"/>
+<line x1="432" y1="318" x2="542" y2="230" stroke="#c0392b" stroke-width="2.6" marker-end="url(#mr)"/>
+<text x="547" y="224" font-size="13" fill="#c0392b" font-weight="bold">b1=(5,4)</text>
+<line x1="432" y1="318" x2="586" y2="164" stroke="#c0392b" stroke-width="2.6" marker-end="url(#mr)"/>
+<text x="591" y="158" font-size="13" fill="#c0392b" font-weight="bold">b2=(7,7)</text>
+<text x="530" y="372" text-anchor="middle" font-size="12" fill="#444">기본 영역 넓이 = |det| = 7 (두 기저 동일)</text>
+<line x1="360" y1="40" x2="360" y2="360" stroke="#ccc"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Pretendard, sans-serif" font-size="14">
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#1f4e79"/></marker></defs>
+<rect width="760" height="300" fill="#fff"/>
+<text x="380" y="26" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">HQC 공개키 암호화 (순환 환 R = F2[X]/(X^n − 1))</text>
+<rect x="20" y="50" width="200" height="120" rx="8" fill="#eef3f8" stroke="#1f4e79"/>
+<text x="120" y="74" text-anchor="middle" font-weight="bold">키 생성</text>
+<text x="120" y="98" text-anchor="middle">h 무작위, 희소 x, y</text>
+<text x="120" y="122" text-anchor="middle">s = x + h·y</text>
+<text x="120" y="146" text-anchor="middle" font-size="12" fill="#555">pk = (h, s), sk = (x, y)</text>
+<rect x="280" y="50" width="200" height="120" rx="8" fill="#fff" stroke="#1e8449" stroke-width="2"/>
+<text x="380" y="74" text-anchor="middle" font-weight="bold" fill="#1e8449">암호화</text>
+<text x="380" y="98" text-anchor="middle">희소 r1, r2, e</text>
+<text x="380" y="122" text-anchor="middle">u = r1 + h·r2</text>
+<text x="380" y="146" text-anchor="middle">v = mG + s·r2 + e</text>
+<rect x="540" y="50" width="200" height="120" rx="8" fill="#fff" stroke="#c0392b" stroke-width="2"/>
+<text x="640" y="74" text-anchor="middle" font-weight="bold" fill="#c0392b">복호</text>
+<text x="640" y="98" text-anchor="middle">v − u·y</text>
+<text x="640" y="122" text-anchor="middle">= mG + (작은 잡음)</text>
+<text x="640" y="146" text-anchor="middle" font-size="12" fill="#555">공개 부호 G 로 복호 → m</text>
+<line x1="220" y1="110" x2="278" y2="110" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<line x1="480" y1="110" x2="538" y2="110" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<rect x="20" y="200" width="720" height="80" rx="8" fill="#fbf6e6" stroke="#9a7d0a"/>
+<text x="380" y="226" text-anchor="middle" font-weight="bold" fill="#9a7d0a">잡음 전개</text>
+<text x="380" y="252" text-anchor="middle">v − u·y = mG + (x + h·y)·r2 + e − (r1 + h·r2)·y = mG + x·r2 − r1·y + e</text>
+<text x="380" y="272" text-anchor="middle" font-size="12" fill="#555">h 항이 소거된다. 남은 잡음은 희소 벡터 곱이라 무게가 작고, 연접 부호(RM + RS)가 이를 정정한다</text>
+</svg>

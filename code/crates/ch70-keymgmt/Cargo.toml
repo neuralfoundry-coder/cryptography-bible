@@ -1,0 +1,16 @@
+[package]
+name = "ch70-keymgmt"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[dependencies]
+aes-gcm = "0.10"
+hkdf = "0.12"
+sha2 = "0.10"
+getrandom = "0.2"
+zeroize = "1"
+
+[dev-dependencies]
+hex = "0.4"

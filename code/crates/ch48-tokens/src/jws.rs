@@ -74,9 +74,11 @@ mod tests {
         )
         .unwrap();
         let h = b"{\"typ\":\"JWT\",\r\n \"alg\":\"HS256\"}";
-        let p = b"{\"iss\":\"joe\",\r\n \"exp\":1300819380,\r\n \
+        let p = b"{\"iss\":\"joe\",\r\n \
+                  \"exp\":1300819380,\r\n \
                   \"http://example.com/is_root\":true}";
         let t = sign_hs256(&k, h, p);
-        assert!(t.ends_with(".dBjftJeZ4CVP-mB92K27uhbUJU1p1r_wW1gFWFOEjXk"));
+        let sig = "dBjftJeZ4CVP-mB92K27uhbUJU1p1r_wW1gFWFOEjXk";
+        assert_eq!(t.rsplit('.').next().unwrap(), sig);
     }
 }

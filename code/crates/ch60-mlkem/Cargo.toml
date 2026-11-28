@@ -1,0 +1,11 @@
+[package]
+name = "ch60-mlkem"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[dependencies]
+sha3 = "0.10"
+ml-kem = { version = "0.2.3", features = ["deterministic"] }
+rand_core = { version = "0.6", features = ["getrandom"] }

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="Pretendard, sans-serif" font-size="14">
+<rect width="720" height="300" fill="#ffffff"/>
+<text x="360" y="26" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">LWE 표본: b = A s + e (mod q)</text>
+<rect x="40" y="50" width="200" height="200" fill="#eef3f8" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="140" y="155" text-anchor="middle" font-size="22" fill="#1f4e79">A</text>
+<text x="140" y="180" text-anchor="middle" font-size="12" fill="#555">m x n, 균일 무작위, 공개</text>
+<text x="140" y="270" text-anchor="middle" font-size="12" fill="#555">← n →</text>
+<rect x="260" y="50" width="34" height="110" fill="#f4ecf7" stroke="#6c3483" stroke-width="1.5"/>
+<text x="277" y="110" text-anchor="middle" font-size="18" fill="#6c3483">s</text>
+<text x="277" y="180" text-anchor="middle" font-size="12" fill="#6c3483">비밀</text>
+<text x="320" y="158" text-anchor="middle" font-size="24">+</text>
+<rect x="346" y="50" width="34" height="200" fill="#fdecea" stroke="#c0392b" stroke-width="1.5"/>
+<text x="363" y="155" text-anchor="middle" font-size="18" fill="#c0392b">e</text>
+<text x="363" y="270" text-anchor="middle" font-size="12" fill="#c0392b">작은 오차</text>
+<text x="410" y="158" text-anchor="middle" font-size="24">=</text>
+<rect x="440" y="50" width="34" height="200" fill="#e9f7ef" stroke="#1e8449" stroke-width="1.5"/>
+<text x="457" y="155" text-anchor="middle" font-size="18" fill="#1e8449">b</text>
+<text x="457" y="270" text-anchor="middle" font-size="12" fill="#1e8449">공개</text>
+<rect x="505" y="60" width="195" height="80" rx="6" fill="#ffffff" stroke="#1e8449"/>
+<text x="602" y="85" text-anchor="middle" font-weight="bold" fill="#1e8449">e = 0 이면</text>
+<text x="602" y="108" text-anchor="middle" font-size="13">가우스 소거로</text>
+<text x="602" y="126" text-anchor="middle" font-size="13">다항 시간에 s 복구</text>
+<rect x="505" y="160" width="195" height="90" rx="6" fill="#ffffff" stroke="#c0392b"/>
+<text x="602" y="185" text-anchor="middle" font-weight="bold" fill="#c0392b">e 가 작지만 0 아님</text>
+<text x="602" y="208" text-anchor="middle" font-size="13">소거하면 오차가 증폭</text>
+<text x="602" y="226" text-anchor="middle" font-size="13">최선 공격 = 격자 축소</text>
+<text x="602" y="244" text-anchor="middle" font-size="13">(지수 시간)</text>
+</svg>

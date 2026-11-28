@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 360" font-family="Pretendard, sans-serif" font-size="13">
+<rect width="780" height="360" fill="#fff"/>
+<g font-weight="bold" fill="#1f4e79"><text x="20" y="45">층 0 (n=16)</text><text x="20" y="135">층 1 (n=8)</text><text x="20" y="225">층 2 (n=4)</text><text x="20" y="315">층 3 (n=2)</text></g>
+<g fill="#eef3f8" stroke="#1f4e79">
+<rect x="120" y="25" width="38" height="30"/><rect x="158" y="25" width="38" height="30"/><rect x="196" y="25" width="38" height="30"/><rect x="234" y="25" width="38" height="30" fill="#f5d6d2"/><rect x="272" y="25" width="38" height="30"/><rect x="310" y="25" width="38" height="30"/><rect x="348" y="25" width="38" height="30"/><rect x="386" y="25" width="38" height="30"/>
+<rect x="424" y="25" width="38" height="30"/><rect x="462" y="25" width="38" height="30"/><rect x="500" y="25" width="38" height="30"/><rect x="538" y="25" width="38" height="30" fill="#f5d6d2"/><rect x="576" y="25" width="38" height="30"/><rect x="614" y="25" width="38" height="30"/><rect x="652" y="25" width="38" height="30"/><rect x="690" y="25" width="38" height="30"/>
+<rect x="120" y="115" width="76" height="30"/><rect x="196" y="115" width="76" height="30"/><rect x="272" y="115" width="76" height="30"/><rect x="348" y="115" width="76" height="30" fill="#f5d6d2"/><rect x="424" y="115" width="76" height="30"/><rect x="500" y="115" width="76" height="30"/><rect x="576" y="115" width="76" height="30"/><rect x="652" y="115" width="76" height="30" fill="#f5d6d2"/>
+<rect x="120" y="205" width="152" height="30"/><rect x="272" y="205" width="152" height="30"/><rect x="424" y="205" width="152" height="30"/><rect x="576" y="205" width="152" height="30" fill="#f5d6d2"/>
+<rect x="120" y="295" width="304" height="30" fill="#d5ecd9"/><rect x="424" y="295" width="304" height="30" fill="#d5ecd9"/>
+</g>
+<text x="253" y="45" text-anchor="middle">x</text><text x="557" y="45" text-anchor="middle">−x</text>
+<path d="M253,55 L386,115 M557,55 L386,115" stroke="#c0392b" stroke-width="2" fill="none"/>
+<text x="386" y="135" text-anchor="middle">x²</text>
+<text x="560" y="88" fill="#c0392b">f₁(x²) = E(x²) + β₀·O(x²)</text>
+<path d="M386,145 L652,205 M690,145 L652,205" stroke="#c0392b" stroke-width="2" fill="none"/>
+<text x="430" y="200" fill="#c0392b">β₁ 로 접기</text>
+<path d="M652,235 L576,295" stroke="#1e8449" stroke-width="2" fill="none"/>
+<text x="630" y="272" fill="#1e8449">상수가 되어야 함</text>
+<text x="20" y="352" fill="#9a7d0a">각 층은 머클 루트로 커밋. 검증자는 붉은 칸(질의 경로)만 열어 접기 식이 맞는지 확인한다.</text>
+</svg>

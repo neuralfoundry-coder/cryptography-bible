@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" font-family="Pretendard, sans-serif" font-size="13"><defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker><marker id="r" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#c0392b"/></marker></defs><rect width="720" height="330" fill="#fff"/>
+<text x="360" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">ch56-he 측정값: 거듭제곱할 때 잡음 비트 수 (q = 2^50, t = 16)</text>
+<line x1="90" y1="280" x2="680" y2="280" stroke="#333"/><line x1="90" y1="280" x2="90" y2="50" stroke="#333"/>
+<line x1="90" y1="77" x2="680" y2="77" stroke="#c0392b" stroke-dasharray="6 4"/><text x="676" y="70" text-anchor="end" fill="#c0392b">복호 한계 log2(Δ/2) = 45</text>
+<g font-size="11" text-anchor="end"><text x="84" y="284">0</text><text x="84" y="194">20</text><text x="84" y="104">40</text></g>
+<g fill="#1f4e79">
+<rect x="120" y="258.4" width="60" height="21.6"/><rect x="215" y="216.6" width="60" height="63.4"/><rect x="310" y="180.1" width="60" height="99.9"/>
+<rect x="405" y="143.2" width="60" height="136.8"/><rect x="500" y="109" width="60" height="171"/></g>
+<rect x="595" y="69.4" width="60" height="210.6" fill="#c0392b"/>
+<g font-size="12" text-anchor="middle"><text x="150" y="252">4.8</text><text x="245" y="210">14.1</text><text x="340" y="174">22.2</text><text x="435" y="137">30.4</text><text x="530" y="103">38.0</text><text x="625" y="63" fill="#c0392b">46.8</text>
+<text x="150" y="298">새 암호문</text><text x="245" y="298">깊이 1</text><text x="340" y="298">깊이 2</text><text x="435" y="298">깊이 3</text><text x="530" y="298">깊이 4</text><text x="625" y="298" fill="#c0392b">깊이 5 (실패)</text></g>
+<text x="360" y="320" text-anchor="middle" font-size="12" fill="#6c3483">곱셈 한 번마다 약 8비트 = log2(t·N·작은 상수) 씩 잡음이 자란다</text>
+</svg>

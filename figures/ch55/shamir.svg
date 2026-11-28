@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" font-family="Pretendard, sans-serif" font-size="13"><defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker><marker id="r" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#c0392b"/></marker></defs><rect width="720" height="250" fill="#fff"/>
+<text x="360" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">(2, 4) 샤미르 분산: 직선 위의 점 두 개면 y 절편이 정해진다</text>
+<line x1="80" y1="220" x2="680" y2="220" stroke="#333"/><line x1="100" y1="230" x2="100" y2="40" stroke="#333"/>
+<text x="690" y="224">x</text><text x="96" y="38" text-anchor="end">y</text>
+<line x1="100" y1="180" x2="660" y2="60" stroke="#1f4e79" stroke-width="2"/>
+<circle cx="100" cy="180" r="7" fill="#c0392b"/><text x="112" y="200" fill="#c0392b" font-weight="bold">비밀 s = f(0)</text>
+<g fill="#1e8449"><circle cx="220" cy="154.3" r="6"/><circle cx="340" cy="128.6" r="6"/><circle cx="460" cy="102.9" r="6"/><circle cx="580" cy="77.1" r="6"/></g>
+<g font-size="12" text-anchor="middle"><text x="220" y="240">x=1</text><text x="340" y="240">x=2</text><text x="460" y="240">x=3</text><text x="580" y="240">x=4</text>
+<text x="220" y="142">몫 1</text><text x="340" y="116">몫 2</text><text x="460" y="90">몫 3</text><text x="580" y="65">몫 4</text></g>
+<text x="420" y="190" fill="#6c3483">점 하나만으로는 기울기를 몰라 s 에 대한 정보가 0</text>
+</svg>

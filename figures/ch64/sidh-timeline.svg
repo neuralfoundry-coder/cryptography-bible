@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 240" font-family="Pretendard, sans-serif" font-size="13">
+<rect width="760" height="240" fill="#fff"/>
+<text x="380" y="26" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">동종사상 암호의 굴곡</text>
+<line x1="40" y1="130" x2="730" y2="130" stroke="#1f4e79" stroke-width="3"/>
+<g text-anchor="middle">
+<circle cx="70" cy="130" r="7" fill="#1f4e79"/><text x="70" y="110" font-weight="bold">2006</text><text x="70" y="160">CRS / CGL</text><text x="70" y="178" font-size="11">해시·DH 제안</text>
+<circle cx="180" cy="130" r="7" fill="#1f4e79"/><text x="180" y="110" font-weight="bold">2011</text><text x="180" y="160">SIDH</text><text x="180" y="178" font-size="11">야오–데 페오</text>
+<circle cx="290" cy="130" r="7" fill="#1f4e79"/><text x="290" y="110" font-weight="bold">2017</text><text x="290" y="160">SIKE 제출</text><text x="290" y="178" font-size="11">NIST 1라운드</text>
+<circle cx="390" cy="130" r="7" fill="#1e8449"/><text x="390" y="110" font-weight="bold">2018</text><text x="390" y="160">CSIDH</text>
+<circle cx="490" cy="130" r="7" fill="#1e8449"/><text x="490" y="110" font-weight="bold">2020</text><text x="490" y="160">SQIsign</text>
+<circle cx="600" cy="130" r="9" fill="#c0392b"/><text x="600" y="100" font-weight="bold" fill="#c0392b">2022.7</text><text x="600" y="160" fill="#c0392b">SIDH 붕괴</text><text x="600" y="178" font-size="11">Castryck–Decru</text>
+<circle cx="700" cy="130" r="7" fill="#6c3483"/><text x="700" y="110" font-weight="bold">2026.5</text><text x="700" y="160">SQIsign</text><text x="700" y="178" font-size="11">추가 서명 3라운드</text>
+</g>
+<text x="380" y="220" text-anchor="middle" font-size="12" fill="#555">SIDH 가 공개한 보조 점(비틀림 점의 상)이 약점이었고, 이를 쓰지 않는 CSIDH·SQIsign 은 살아남았다</text>
+</svg>

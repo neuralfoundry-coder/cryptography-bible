@@ -15,8 +15,8 @@
 <line x1="20" y1="312" x2="740" y2="312" stroke="#ccc"/>
 <text x="380" y="334" text-anchor="middle" font-weight="bold" fill="#1e8449">로그인 (메시지 3개, AKE 와 OPRF 가 한 번에)</text>
 <line x1="135" y1="360" x2="625" y2="360" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/><text x="380" y="354" text-anchor="middle">KE1: 블라인드 M', 임시 공개키 epkC, 논스</text>
-<line x1="625" y1="400" x2="135" y2="400" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/><text x="380" y="385" text-anchor="middle">KE2: Z', 마스킹된 (pkS, envelope),</text><text x="380" y="398" text-anchor="middle">epkS, 서버 MAC</text>
-<rect x="10" y="410" width="320" height="48" rx="4" fill="#eef3f8"/><text x="170" y="429" text-anchor="middle">rw 재계산 → envelope 열어 skC 복구</text><text x="170" y="449" text-anchor="middle">3DH 로 세션 키, 서버 MAC 검증</text>
+<line x1="625" y1="407" x2="135" y2="407" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/><text x="380" y="383" text-anchor="middle">KE2: Z', 마스킹된 (pkS, envelope),</text><text x="380" y="398" text-anchor="middle">epkS, 서버 MAC</text>
+<rect x="10" y="414" width="320" height="48" rx="4" fill="#eef3f8"/><text x="170" y="433" text-anchor="middle">rw 재계산 → envelope 열어 skC 복구</text><text x="170" y="452" text-anchor="middle">3DH 로 세션 키, 서버 MAC 검증</text>
 <line x1="135" y1="475" x2="625" y2="475" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/><text x="380" y="469" text-anchor="middle">KE3: 클라이언트 MAC</text>
 <text x="380" y="500" text-anchor="middle" font-size="12" fill="#6c3483">서버는 pw 도, H(pw) 도, 솔트도 보지 못한다</text>
 </svg>

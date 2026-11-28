@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 455" font-family="Pretendard, sans-serif" font-size="13">
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#1f4e79"/></marker><marker id="r" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#c0392b"/></marker></defs>
+<rect width="760" height="455" fill="white"/>
+<rect x="15.0" y="10" width="150" height="36" rx="6" fill="#6c3483"/><text x="90.0" y="33" text-anchor="middle" fill="white" font-weight="bold">인증기(패스키)</text>
+<line x1="90.0" y1="46" x2="90.0" y2="425" stroke="#999" stroke-dasharray="4 4"/>
+<rect x="305.0" y="10" width="150" height="36" rx="6" fill="#1e8449"/><text x="380.0" y="33" text-anchor="middle" fill="white" font-weight="bold">브라우저/OS</text>
+<line x1="380.0" y1="46" x2="380.0" y2="425" stroke="#999" stroke-dasharray="4 4"/>
+<rect x="595.0" y="10" width="150" height="36" rx="6" fill="#1f4e79"/><text x="670.0" y="33" text-anchor="middle" fill="white" font-weight="bold">RP 서버</text>
+<line x1="670.0" y1="46" x2="670.0" y2="425" stroke="#999" stroke-dasharray="4 4"/>
+<line x1="380.0" y1="75" x2="667.0" y2="75" stroke="#1f4e79" stroke-width="1.8" marker-end="url(#a)"/><text x="525.0" y="69" text-anchor="middle" font-size="12">① 로그인 시작</text>
+<line x1="670.0" y1="111" x2="383.0" y2="111" stroke="#1f4e79" stroke-width="1.8" marker-end="url(#a)"/><text x="525.0" y="105" text-anchor="middle" font-size="12">② challenge, rpId, allowCredentials</text>
+<rect x="260.0" y="133" width="240" height="24" rx="4" fill="#fdf6e3" stroke="#c0392b"/><text x="380.0" y="150" text-anchor="middle" font-size="12" fill="#c0392b">origin 이 rpId 에 속하는지 확인</text>
+<line x1="380.0" y1="183" x2="93.0" y2="183" stroke="#1f4e79" stroke-width="1.8" marker-end="url(#a)"/><text x="235.0" y="177" text-anchor="middle" font-size="12">③ rpIdHash, clientDataHash</text>
+<rect x="10" y="205" width="240" height="24" rx="4" fill="#fdf6e3" stroke="#9a7d0a"/><text x="130" y="222" text-anchor="middle" font-size="12" fill="#9a7d0a">사용자 확인(지문·PIN) → UV</text>
+<rect x="10" y="241" width="240" height="24" rx="4" fill="#fdf6e3" stroke="#6c3483"/><text x="130" y="258" text-anchor="middle" font-size="12" fill="#6c3483">rpId 별 개인키로 서명</text>
+<line x1="90.0" y1="291" x2="377.0" y2="291" stroke="#1f4e79" stroke-width="1.8" marker-end="url(#a)"/><text x="235.0" y="285" text-anchor="middle" font-size="12">④ authenticatorData, signature</text>
+<line x1="380.0" y1="327" x2="667.0" y2="327" stroke="#1f4e79" stroke-width="1.8" marker-end="url(#a)"/><text x="525.0" y="321" text-anchor="middle" font-size="12">⑤ clientDataJSON(origin 포함) + ④</text>
+<rect x="510" y="349" width="240" height="24" rx="4" fill="#fdf6e3" stroke="#1f4e79"/><text x="630" y="366" text-anchor="middle" font-size="12" fill="#1f4e79">challenge·origin·rpIdHash·플래그</text>
+<rect x="510" y="385" width="240" height="24" rx="4" fill="#fdf6e3" stroke="#1f4e79"/><text x="630" y="402" text-anchor="middle" font-size="12" fill="#1f4e79">카운터·공개키 서명 검증</text>
+<text x="380.0" y="447" text-anchor="middle" font-size="12" fill="#555">WebAuthn 인증(assertion) 흐름. 비밀번호도, 공유 비밀도 서버로 가지 않는다.</text></svg>

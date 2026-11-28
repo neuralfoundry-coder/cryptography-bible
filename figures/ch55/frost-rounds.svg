@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="Pretendard, sans-serif" font-size="13"><defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker><marker id="r" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#c0392b"/></marker></defs><rect width="720" height="400" fill="#fff"/>
+<text x="360" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">FROST 2라운드 서명 (서명자 집합 S, t 명)</text>
+<g text-anchor="middle" font-weight="bold">
+<rect x="40" y="40" width="130" height="30" fill="#eef3f8" stroke="#1f4e79"/><text x="105" y="60">서명자 i (S 소속)</text>
+<rect x="295" y="40" width="130" height="30" fill="#f4ecf7" stroke="#6c3483"/><text x="360" y="60">집계자(코디네이터)</text>
+<rect x="550" y="40" width="130" height="30" fill="#e9f7ef" stroke="#1e8449"/><text x="615" y="60">검증자</text></g>
+<line x1="105" y1="70" x2="105" y2="390" stroke="#999" stroke-dasharray="4 3"/>
+<line x1="360" y1="70" x2="360" y2="390" stroke="#999" stroke-dasharray="4 3"/>
+<line x1="615" y1="70" x2="615" y2="390" stroke="#999" stroke-dasharray="4 3"/>
+<rect x="10" y="85" width="700" height="24" fill="#fdf2e9"/><text x="20" y="102" font-weight="bold" fill="#9a7d0a">1라운드 (전처리 가능: 메시지를 몰라도 된다)</text>
+<rect x="20" y="115" width="170" height="40" fill="#fff" stroke="#1f4e79"/><text x="105" y="132" text-anchor="middle">논스 d_i, e_i 무작위</text><text x="105" y="149" text-anchor="middle">D_i = d_i G, E_i = e_i G</text>
+<line x1="190" y1="170" x2="356" y2="170" stroke="#1f4e79" marker-end="url(#a)"/><text x="273" y="164" text-anchor="middle">(i, D_i, E_i)</text>
+<rect x="10" y="190" width="700" height="24" fill="#fdf2e9"/><text x="20" y="207" font-weight="bold" fill="#9a7d0a">2라운드 (메시지 m 확정 후)</text>
+<line x1="356" y1="232" x2="110" y2="232" stroke="#1f4e79" marker-end="url(#a)"/><text x="233" y="226" text-anchor="middle">m, 커밋 목록 B = {(j, D_j, E_j)}</text>
+<rect x="15" y="242" width="250" height="62" fill="#fff" stroke="#1f4e79"/>
+<text x="25" y="260">ρ_j = H1(PK, H4(m), H5(B), j)</text>
+<text x="25" y="277">R = Σ (D_j + ρ_j E_j),  c = H2(R, PK, m)</text>
+<text x="25" y="295" fill="#c0392b">z_i = d_i + ρ_i e_i + λ_i s_i c</text>
+<line x1="265" y1="315" x2="356" y2="315" stroke="#c0392b" marker-end="url(#r)"/><text x="310" y="309" text-anchor="middle" fill="#c0392b">z_i</text>
+<rect x="370" y="300" width="175" height="46" fill="#fff" stroke="#6c3483"/><text x="457" y="318" text-anchor="middle">z_i G =? R_i + cλ_i PK_i</text><text x="457" y="337" text-anchor="middle">z = Σ z_i</text>
+<line x1="545" y1="360" x2="611" y2="360" stroke="#1e8449" marker-end="url(#a)"/><text x="578" y="354" text-anchor="middle">(R, z)</text>
+<text x="615" y="382" text-anchor="middle" fill="#1e8449">zG = R + cPK</text>
+</svg>

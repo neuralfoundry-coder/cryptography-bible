@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" font-family="Pretendard, sans-serif" font-size="14">
+<rect width="720" height="320" fill="#ffffff"/>
+<text x="360" y="26" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">레게브 복호: d = v - &lt;u, s&gt; 를 Z_q 원 위에서 읽는다</text>
+<path d="M90,160 A110,110 0 0,1 310,160 Z" fill="#1e8449" fill-opacity="0.18"/>
+<path d="M310,160 A110,110 0 0,1 90,160 Z" fill="#c0392b" fill-opacity="0.18"/>
+<circle cx="200" cy="160" r="110" fill="none" stroke="#1f4e79" stroke-width="2"/>
+<circle cx="200" cy="50" r="5" fill="#1e8449"/><text x="214" y="46" fill="#1e8449" font-weight="bold">0</text>
+<circle cx="200" cy="270" r="5" fill="#c0392b"/><text x="200" y="292" text-anchor="middle" fill="#c0392b" font-weight="bold">q/2</text>
+<text x="322" y="165">q/4</text><text x="52" y="165">3q/4</text>
+<text x="200" y="110" text-anchor="middle" fill="#1e8449" font-size="13">비트 0 영역</text>
+<text x="200" y="225" text-anchor="middle" fill="#c0392b" font-size="13">비트 1 영역</text>
+<text x="420" y="70" font-weight="bold" fill="#1f4e79">비트 0:</text><text x="490" y="70">d = (오차 합) ≈ 0</text>
+<text x="420" y="100" font-weight="bold" fill="#1f4e79">비트 1:</text><text x="490" y="100">d = q/2 + (오차 합)</text>
+<text x="420" y="140" fill="#555">오차 합의 절댓값이 q/4 미만이면</text>
+<text x="420" y="160" fill="#555">가장 가까운 점(0 또는 q/2)으로</text>
+<text x="420" y="180" fill="#555">반올림해 항상 올바르게 복호된다.</text>
+<text x="420" y="220" fill="#9a7d0a">장난감 매개변수: q = 12289, m = 128,</text>
+<text x="420" y="240" fill="#9a7d0a">|e_i| ≤ 2 → 오차 합 ≤ 256 &lt; q/4 = 3072</text>
+</svg>

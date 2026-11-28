@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="Pretendard, sans-serif" font-size="13">
+<rect width="760" height="340" fill="#fff"/>
+<g text-anchor="middle">
+<rect x="20" y="20" width="720" height="46" rx="6" fill="#eef3f8" stroke="#1f4e79"/><text x="380" y="49" font-weight="bold">Rust 프로그램 (게스트) → RISC-V ELF</text>
+<rect x="20" y="80" width="720" height="46" rx="6" fill="#eef3f8" stroke="#1f4e79"/><text x="380" y="109">실행 추적(trace): 행 = 클록 사이클, 열 = 레지스터·메모리·명령</text>
+<rect x="20" y="140" width="720" height="46" rx="6" fill="#eef3f8" stroke="#6c3483"/><text x="380" y="169" fill="#6c3483" font-weight="bold">AIR 제약: 전이 다항식 + 경계 조건 + 룩업/메모리 인수</text>
+<rect x="20" y="200" width="350" height="46" rx="6" fill="#eef3f8" stroke="#c0392b"/><text x="195" y="229">저차 확장(LDE) + 머클 커밋</text>
+<rect x="390" y="200" width="350" height="46" rx="6" fill="#eef3f8" stroke="#c0392b"/><text x="565" y="229">합성 다항식 → FRI 저차 검사</text>
+<rect x="20" y="260" width="720" height="60" rx="6" fill="#d5ecd9" stroke="#1e8449"/><text x="380" y="284" font-weight="bold" fill="#1e8449">STARK 증명 (수백 KB) → 재귀로 압축 → Groth16/PLONK 래핑</text><text x="380" y="306">온체인 검증용 수백 바이트 SNARK</text>
+</g>
+</svg>

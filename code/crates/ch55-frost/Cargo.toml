@@ -1,0 +1,11 @@
+[package]
+name = "ch55-frost"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[dependencies]
+curve25519-dalek = { version = "4.1", features = ["rand_core"] }
+sha2 = "0.10"
+rand = "0.8"

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="Pretendard, sans-serif" font-size="13"><defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker><marker id="r" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#c0392b"/></marker></defs><rect width="720" height="300" fill="#fff"/>
+<text x="360" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">TFHE 프로그래머블 부트스트래핑 (PBS)</text>
+<g text-anchor="middle">
+<rect x="20" y="60" width="140" height="60" fill="#fdedec" stroke="#c0392b"/><text x="90" y="84">LWE 암호문</text><text x="90" y="104" fill="#c0392b">잡음 큼</text>
+<rect x="200" y="60" width="140" height="60" fill="#eef3f8" stroke="#1f4e79"/><text x="270" y="84">법 전환</text><text x="270" y="104">q → 2N</text>
+<rect x="380" y="45" width="160" height="90" fill="#1f4e79"/><text x="460" y="72" fill="#fff" font-weight="bold">블라인드 회전</text><text x="460" y="94" fill="#fff">CMux n 번 (GGSW × GLWE)</text><text x="460" y="114" fill="#fff">X^(-phase) · 테스트 다항식</text>
+<rect x="580" y="60" width="120" height="60" fill="#eef3f8" stroke="#1f4e79"/><text x="640" y="84">표본 추출</text><text x="640" y="104">+ 키 전환</text>
+<rect x="380" y="185" width="160" height="50" fill="#fdf2e9" stroke="#9a7d0a"/><text x="460" y="206">테스트 다항식</text><text x="460" y="224">= 함수 f 의 표(LUT)</text>
+<rect x="40" y="185" width="200" height="50" fill="#f4ecf7" stroke="#6c3483"/><text x="140" y="206">부트스트래핑 키</text><text x="140" y="224">비밀키 비트의 GGSW 암호문</text>
+<rect x="560" y="185" width="150" height="60" fill="#e9f7ef" stroke="#1e8449"/><text x="635" y="208">LWE 암호문 of f(m)</text><text x="635" y="228" fill="#1e8449">잡음 작음(초기화)</text>
+</g>
+<line x1="160" y1="90" x2="196" y2="90" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="340" y1="90" x2="376" y2="90" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="540" y1="90" x2="576" y2="90" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="460" y1="185" x2="460" y2="139" stroke="#9a7d0a" marker-end="url(#a)"/>
+<line x1="240" y1="200" x2="378" y2="120" stroke="#6c3483" marker-end="url(#a)"/>
+<line x1="640" y1="120" x2="640" y2="181" stroke="#1e8449" marker-end="url(#a)"/>
+<text x="360" y="280" text-anchor="middle" fill="#c0392b">잡음 초기화와 임의의 함수 계산(룩업 테이블)이 한 번에 일어난다</text>
+</svg>

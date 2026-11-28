@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif" font-size="14">
+<rect width="760" height="330" fill="white"/>
+<text x="20" y="25" font-weight="bold" fill="#1f4e79">계층</text><text x="300" y="25" font-weight="bold" fill="#1f4e79">막아 주는 위협</text><text x="560" y="25" font-weight="bold" fill="#c0392b">못 막는 위협</text>
+<rect x="20" y="45" width="260" height="56" rx="6" fill="#6c3483"/><text x="150" y="78" text-anchor="middle" fill="white" font-weight="bold" font-size="13">애플리케이션(필드) 암호화</text>
+<rect x="295" y="45" width="245" height="56" rx="6" fill="#eef3f8"/><text x="417" y="78" text-anchor="middle" font-size="13">DB 관리자, 백업 유출, SQL 덤프</text>
+<rect x="555" y="45" width="190" height="56" rx="6" fill="#fbeaea"/><text x="650" y="78" text-anchor="middle" font-size="13" fill="#c0392b">앱 서버 침해, 키 오용</text>
+<rect x="20" y="113" width="260" height="56" rx="6" fill="#1f4e79"/><text x="150" y="146" text-anchor="middle" fill="white" font-weight="bold" font-size="13">데이터베이스 TDE</text>
+<rect x="295" y="113" width="245" height="56" rx="6" fill="#eef3f8"/><text x="417" y="146" text-anchor="middle" font-size="13">DB 파일·백업 도난</text>
+<rect x="555" y="113" width="190" height="56" rx="6" fill="#fbeaea"/><text x="650" y="146" text-anchor="middle" font-size="13" fill="#c0392b">DB 계정 탈취, SQL 주입</text>
+<rect x="20" y="181" width="260" height="56" rx="6" fill="#1e8449"/><text x="150" y="214" text-anchor="middle" fill="white" font-weight="bold" font-size="13">파일 시스템 / 객체 저장소 SSE</text>
+<rect x="295" y="181" width="245" height="56" rx="6" fill="#eef3f8"/><text x="417" y="214" text-anchor="middle" font-size="13">스토리지 매체·백업 도난</text>
+<rect x="555" y="181" width="190" height="56" rx="6" fill="#fbeaea"/><text x="650" y="214" text-anchor="middle" font-size="13" fill="#c0392b">OS 권한 상승, API 키 유출</text>
+<rect x="20" y="249" width="260" height="56" rx="6" fill="#9a7d0a"/><text x="150" y="282" text-anchor="middle" fill="white" font-weight="bold" font-size="13">전체 디스크 암호화(FDE)</text>
+<rect x="295" y="249" width="245" height="56" rx="6" fill="#eef3f8"/><text x="417" y="282" text-anchor="middle" font-size="13">노트북·디스크 분실, 폐기 매체</text>
+<rect x="555" y="249" width="190" height="56" rx="6" fill="#fbeaea"/><text x="650" y="282" text-anchor="middle" font-size="13" fill="#c0392b">켜진 기기 공격, 악성코드</text>
+<text x="20" y="322" font-size="12" fill="#555">위로 갈수록 평문이 존재하는 곳이 좁아지고(보호 범위 증가), 적용 비용과 기능 제약(검색·정렬)이 커진다.</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" font-family="Pretendard, sans-serif" font-size="13"><defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker><marker id="r" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#c0392b"/></marker></defs><rect width="720" height="360" fill="#fff"/>
+<text x="360" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">Pedersen DKG: n 명이 각자 딜러가 되는 Feldman VSS</text>
+<g text-anchor="middle">
+<rect x="20" y="50" width="200" height="80" fill="#eef3f8" stroke="#1f4e79"/><text x="120" y="72" font-weight="bold">참가자 i (i = 1..n)</text><text x="120" y="92">f_i(x) = a_i0 + a_i1 x + …</text><text x="120" y="112">(차수 t-1, a_i0 는 비밀 기여)</text>
+<rect x="260" y="50" width="200" height="80" fill="#fdf2e9" stroke="#9a7d0a"/><text x="360" y="72" font-weight="bold">1라운드: 방송</text><text x="360" y="92">C_ik = a_ik G</text><text x="360" y="112">a_i0 지식 증명 (R_i, μ_i)</text>
+<rect x="500" y="50" width="200" height="80" fill="#f4ecf7" stroke="#6c3483"/><text x="600" y="72" font-weight="bold">2라운드: 1:1 비밀 채널</text><text x="600" y="92">f_i(j) 를 참가자 j 에게</text><text x="600" y="112">(암호화·인증 필수)</text>
+<rect x="140" y="180" width="440" height="60" fill="#fff" stroke="#1e8449" stroke-width="2"/><text x="360" y="203" font-weight="bold" fill="#1e8449">검증 (참가자 j 가 각 i 에 대해)</text><text x="360" y="226">f_i(j) G =? Σ_k j^k C_ik    실패하면 i 를 고발</text>
+<rect x="20" y="280" width="220" height="60" fill="#e9f7ef" stroke="#1e8449"/><text x="130" y="303">비밀 몫 s_j = Σ_i f_i(j)</text><text x="130" y="325">(= F(j), F = Σ f_i)</text>
+<rect x="260" y="280" width="200" height="60" fill="#e9f7ef" stroke="#1e8449"/><text x="360" y="303">그룹 키 PK = Σ_i C_i0</text><text x="360" y="325">= F(0) G</text>
+<rect x="480" y="280" width="220" height="60" fill="#fdedec" stroke="#c0392b"/><text x="590" y="303" fill="#c0392b">F(0) 는 누구도 모른다</text><text x="590" y="325">t 명이 모여야 서명 가능</text>
+</g>
+<line x1="220" y1="90" x2="256" y2="90" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="460" y1="90" x2="496" y2="90" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="360" y1="130" x2="360" y2="176" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="300" y1="240" x2="130" y2="276" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="360" y1="240" x2="360" y2="276" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="420" y1="240" x2="590" y2="276" stroke="#1f4e79" marker-end="url(#a)"/>
+</svg>

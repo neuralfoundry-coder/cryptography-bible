@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" font-family="Pretendard, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#1f4e79"/></marker></defs>
+<rect width="680" height="300" fill="#fff"/>
+<rect x="20" y="110" width="140" height="80" rx="8" fill="#1f4e79"/>
+<text x="90" y="140" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">딜러</text>
+<text x="90" y="162" font-size="12" fill="#fff" text-anchor="middle">f(x)=s+a1x+a2x²</text>
+<text x="90" y="180" font-size="12" fill="#fff" text-anchor="middle">(t=3, n=5)</text>
+<g font-size="13" text-anchor="middle">
+<rect x="250" y="20" width="110" height="38" rx="6" fill="#eef3f8" stroke="#1f4e79"/><text x="305" y="44">P1: f(1)</text>
+<rect x="250" y="75" width="110" height="38" rx="6" fill="#eef3f8" stroke="#1f4e79"/><text x="305" y="99">P2: f(2)</text>
+<rect x="250" y="130" width="110" height="38" rx="6" fill="#eef3f8" stroke="#1f4e79"/><text x="305" y="154">P3: f(3)</text>
+<rect x="250" y="185" width="110" height="38" rx="6" fill="#eef3f8" stroke="#1f4e79"/><text x="305" y="209">P4: f(4)</text>
+<rect x="250" y="240" width="110" height="38" rx="6" fill="#eef3f8" stroke="#1f4e79"/><text x="305" y="264">P5: f(5)</text>
+</g>
+<g stroke="#1f4e79" stroke-width="1.5" marker-end="url(#a)">
+<line x1="160" y1="150" x2="248" y2="39"/><line x1="160" y1="150" x2="248" y2="94"/><line x1="160" y1="150" x2="248" y2="149"/><line x1="160" y1="150" x2="248" y2="204"/><line x1="160" y1="150" x2="248" y2="259"/>
+</g>
+<g stroke="#1e8449" stroke-width="2" fill="none">
+<path d="M360,94 C430,94 440,150 500,150"/><path d="M360,204 C430,204 440,150 500,150"/><path d="M360,259 C430,259 440,150 500,150"/>
+</g>
+<rect x="500" y="110" width="160" height="80" rx="8" fill="#1e8449"/>
+<text x="580" y="140" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">라그랑주 보간</text>
+<text x="580" y="164" font-size="12" fill="#fff" text-anchor="middle">P2, P4, P5 의 몫</text>
+<text x="580" y="181" font-size="12" fill="#fff" text-anchor="middle">→ f(0) = s</text>
+<text x="420" y="30" font-size="12" fill="#c0392b">몫 2개 이하: s 에 대한</text>
+<text x="420" y="46" font-size="12" fill="#c0392b">정보 0 (완전 비밀성)</text>
+</svg>

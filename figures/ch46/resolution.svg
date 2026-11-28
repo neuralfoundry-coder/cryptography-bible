@@ -26,7 +26,7 @@
 <rect x="405" y="278" width="40" height="26" rx="3" fill="#1f4e79"/><text x="425" y="296" fill="#fff">E</text>
 <rect x="495" y="278" width="40" height="26" rx="3" fill="#1f4e79"/><text x="515" y="296" fill="#fff">F</text>
 <rect x="585" y="278" width="40" height="26" rx="3" fill="#1e8449"/><text x="605" y="296" fill="#fff" font-weight="bold">G</text>
-<rect x="675" y="278" width="40" height="26" rx="3" fill="#fff" stroke="#999" stroke-dasharray="4 3"/><text x="695" y="296" fill="#999">(H 제거)</text>
+<rect x="675" y="278" width="40" height="26" rx="3" fill="#fff" stroke="#999" stroke-dasharray="4 3"/><text x="695" y="296" fill="#999" font-size="10">H 제거</text>
 </g>
 <text x="590" y="70" font-size="12" fill="#555">점선 = 공백(blank) 노드</text>
 <rect x="20" y="314" width="720" height="0" />

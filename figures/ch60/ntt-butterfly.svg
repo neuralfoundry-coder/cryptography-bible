@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" font-family="Pretendard, sans-serif" font-size="14">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker></defs>
+<rect width="720" height="330" fill="#ffffff"/>
+<text x="360" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">NTT 나비 연산과 7층 분할</text>
+<text x="30" y="80" font-weight="bold">f[j]</text>
+<text x="30" y="200" font-weight="bold">f[j+len]</text>
+<line x1="100" y1="75" x2="300" y2="75" stroke="#1f4e79" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="100" y1="195" x2="160" y2="195" stroke="#1f4e79" stroke-width="1.6"/>
+<circle cx="180" cy="195" r="18" fill="#fff" stroke="#6c3483" stroke-width="2"/>
+<text x="180" y="200" text-anchor="middle" fill="#6c3483" font-weight="bold">x ζ</text>
+<line x1="198" y1="195" x2="300" y2="195" stroke="#1f4e79" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="210" y1="195" x2="300" y2="82" stroke="#1f4e79" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="210" y1="75" x2="300" y2="188" stroke="#1f4e79" stroke-width="1.2" marker-end="url(#a)"/>
+<circle cx="316" cy="75" r="14" fill="#fff" stroke="#1e8449" stroke-width="2"/>
+<line x1="308" y1="75" x2="324" y2="75" stroke="#1e8449" stroke-width="2"/><line x1="316" y1="67" x2="316" y2="83" stroke="#1e8449" stroke-width="2"/>
+<circle cx="316" cy="195" r="14" fill="#fff" stroke="#c0392b" stroke-width="2"/>
+<line x1="308" y1="195" x2="324" y2="195" stroke="#c0392b" stroke-width="2"/>
+<text x="340" y="80">f[j] + ζ f[j+len]</text>
+<text x="340" y="200">f[j] − ζ f[j+len]</text>
+<text x="40" y="260" fill="#555">쿨리–터키 나비 하나: 곱셈 1회, 덧셈·뺄셈 각 1회 (mod 3329)</text>
+<rect x="500" y="50" width="200" height="200" fill="#eef3f8" stroke="#1f4e79"/>
+<text x="600" y="72" text-anchor="middle" font-weight="bold" fill="#1f4e79">X^256 + 1 의 분해</text>
+<text x="600" y="98" text-anchor="middle">X^256 + 1</text>
+<text x="600" y="120" text-anchor="middle">= (X^128 − ζ^64)(X^128 + ζ^64)</text>
+<text x="600" y="146" text-anchor="middle">→ 2, 4, 8, … , 128 개</text>
+<text x="600" y="172" text-anchor="middle">7층 후 128개의</text>
+<text x="600" y="194" text-anchor="middle" font-weight="bold" fill="#c0392b">X^2 − γ_i</text>
+<text x="600" y="220" text-anchor="middle" font-size="12">(q − 1 = 3328 = 2^8 · 13 이라</text>
+<text x="600" y="238" text-anchor="middle" font-size="12">512차 단위근이 없다)</text>
+<text x="40" y="300" fill="#555">len = 128, 64, 32, 16, 8, 4, 2 의 7층 × 층마다 나비 128개 = 896번 곱셈 (교과서 곱셈은 65,536번)</text>
+</svg>

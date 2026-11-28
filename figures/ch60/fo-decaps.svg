@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="Pretendard, sans-serif" font-size="14">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker></defs>
+<rect width="720" height="300" fill="#ffffff"/>
+<text x="360" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">FO 변환의 캡슐 해제: 재암호화 검사와 암묵적 거부</text>
+<rect x="20" y="110" width="70" height="36" fill="#fdf2e9" stroke="#9a7d0a"/><text x="55" y="133" text-anchor="middle">c</text>
+<line x1="90" y1="128" x2="128" y2="128" stroke="#1f4e79" marker-end="url(#a)"/>
+<rect x="130" y="108" width="100" height="40" fill="#1f4e79"/><text x="180" y="133" text-anchor="middle" fill="#fff">K-PKE.Dec</text>
+<line x1="230" y1="128" x2="268" y2="128" stroke="#1f4e79" marker-end="url(#a)"/><text x="249" y="120" text-anchor="middle">m'</text>
+<rect x="270" y="108" width="110" height="40" fill="#6c3483"/><text x="325" y="133" text-anchor="middle" fill="#fff">G(m' || h)</text>
+<line x1="380" y1="120" x2="420" y2="80" stroke="#1f4e79" marker-end="url(#a)"/><text x="392" y="90">K'</text>
+<line x1="380" y1="136" x2="418" y2="136" stroke="#1f4e79" marker-end="url(#a)"/><text x="398" y="152">r'</text>
+<rect x="420" y="116" width="110" height="40" fill="#1f4e79"/><text x="475" y="141" text-anchor="middle" fill="#fff">K-PKE.Enc</text>
+<line x1="530" y1="136" x2="568" y2="136" stroke="#1f4e79" marker-end="url(#a)"/><text x="549" y="128" text-anchor="middle">c'</text>
+<polygon points="610,106 650,136 610,166 570,136" fill="#fff" stroke="#c0392b" stroke-width="2"/>
+<text x="610" y="141" text-anchor="middle" font-size="12" fill="#c0392b">c'=c?</text>
+<path d="M55,146 L55,250 L605,250" fill="none" stroke="#9a7d0a" marker-end="url(#a)"/>
+<text x="250" y="243" fill="#9a7d0a">c 를 비교에 사용</text>
+<line x1="610" y1="166" x2="610" y2="245" stroke="#9a7d0a"/>
+<rect x="420" y="60" width="110" height="34" fill="#e9f7ef" stroke="#1e8449"/><text x="475" y="82" text-anchor="middle">K'</text>
+<rect x="420" y="180" width="110" height="34" fill="#fdecea" stroke="#c0392b"/><text x="475" y="202" text-anchor="middle">K̄ = J(z || c)</text>
+<line x1="650" y1="136" x2="690" y2="136" stroke="#1f4e79" marker-end="url(#a)"/>
+<text x="660" y="90" fill="#1e8449" font-size="12">같으면 K'</text>
+<text x="660" y="185" fill="#c0392b" font-size="12">다르면 K̄</text>
+<text x="360" y="285" text-anchor="middle" font-size="12" fill="#555">선택은 분기 없이 상수 시간으로. 오류를 알리지 않으므로 공격자는 "거부되었는지"조차 알 수 없다.</text>
+</svg>
