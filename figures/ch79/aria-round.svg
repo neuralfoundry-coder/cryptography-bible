@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Pretendard, sans-serif" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#555"/></marker></defs>
+<rect width="760" height="400" fill="#fff"/>
+<text x="190" y="25" text-anchor="middle" font-weight="bold" fill="#1f4e79">홀수 라운드 F_o</text>
+<text x="570" y="25" text-anchor="middle" font-weight="bold" fill="#1f4e79">짝수 라운드 F_e</text>
+<g id="col">
+<rect x="40" y="40" width="300" height="30" rx="4" fill="#eef3f8" stroke="#1f4e79"/>
+<text x="190" y="60" text-anchor="middle">128비트 상태 x (16바이트)</text>
+<circle cx="190" cy="100" r="11" fill="#fff" stroke="#c0392b" stroke-width="1.5"/><line x1="179" y1="100" x2="201" y2="100" stroke="#c0392b" stroke-width="1.5"/><line x1="190" y1="89" x2="190" y2="111" stroke="#c0392b" stroke-width="1.5"/>
+<text x="215" y="105" fill="#c0392b">라운드 키 ek_i</text>
+<line x1="190" y1="70" x2="190" y2="87" stroke="#555" marker-end="url(#a)"/>
+<line x1="190" y1="111" x2="190" y2="138" stroke="#555" marker-end="url(#a)"/>
+</g>
+<use href="#col" x="380"/>
+<g font-size="12" text-anchor="middle">
+<g fill="#fdf2e9" stroke="#9a7d0a">
+<rect x="40" y="140" width="72" height="34"/><rect x="116" y="140" width="72" height="34"/><rect x="192" y="140" width="72" height="34"/><rect x="268" y="140" width="72" height="34"/>
+<rect x="420" y="140" width="72" height="34"/><rect x="496" y="140" width="72" height="34"/><rect x="572" y="140" width="72" height="34"/><rect x="648" y="140" width="72" height="34"/></g>
+<text x="76" y="162">SB1</text><text x="152" y="162">SB2</text><text x="228" y="162">SB3</text><text x="304" y="162">SB4</text>
+<text x="456" y="162">SB3</text><text x="532" y="162">SB4</text><text x="608" y="162">SB1</text><text x="684" y="162">SB2</text>
+</g>
+<text x="190" y="194" text-anchor="middle" font-size="11" fill="#555">4바이트 묶음을 4번 반복 (치환층 SL1)</text>
+<text x="570" y="194" text-anchor="middle" font-size="11" fill="#555">순서가 바뀐 치환층 SL2</text>
+<line x1="190" y1="200" x2="190" y2="223" stroke="#555" marker-end="url(#a)"/><line x1="570" y1="200" x2="570" y2="223" stroke="#555" marker-end="url(#a)"/>
+<rect x="40" y="225" width="300" height="40" rx="4" fill="#eaf5ee" stroke="#1e8449"/><rect x="420" y="225" width="300" height="40" rx="4" fill="#eaf5ee" stroke="#1e8449"/>
+<text x="190" y="250" text-anchor="middle">확산층 A: 16x16 이진 행렬 (A = A^-1)</text><text x="570" y="250" text-anchor="middle">확산층 A (같은 행렬)</text>
+<line x1="190" y1="265" x2="190" y2="290" stroke="#555" marker-end="url(#a)"/><line x1="570" y1="265" x2="570" y2="290" stroke="#555" marker-end="url(#a)"/>
+<text x="190" y="306" text-anchor="middle">다음 라운드로</text><text x="570" y="306" text-anchor="middle">다음 라운드로</text>
+<rect x="40" y="325" width="680" height="60" rx="6" fill="#f3ecf7" stroke="#6c3483"/>
+<text x="380" y="348" text-anchor="middle">SB1 = AES S-상자,  SB2 = B·x^247 + 0xE2,  SB3 = SB1^-1,  SB4 = SB2^-1</text>
+<text x="380" y="370" text-anchor="middle">라운드 수 12 / 14 / 16 (128 / 192 / 256비트 키). 마지막 라운드는 A 대신 키를 한 번 더 더한다.</text>
+</svg>

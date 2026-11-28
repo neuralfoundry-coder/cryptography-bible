@@ -25,3 +25,10 @@
 - ch63/64: 맥엘리스 파라미터·크기표, BIKE/HQC 크기, SIDH 붕괴 시간표, Rainbow 53시간, HAWK 3라운드 상태(엇갈림), FIPS 207 초안 공개 여부
 - ch59/60: Kyber Core-SVP 수치, 복호실패 확률, Ueno 외 '재암호화의 저주' 연도 불일치(2021 vs TCHES 2022) 맞출 것, BSI 권고
 - ch61/62: ML-DSA/SLH-DSA 매개변수표 전체(스펙 대조), LMS 1995 특허 기원, FIPS 206 상태
+- ch65/66: KpqC 4종 선정 시기, 2023 마스터플랜 주체, CNSA 2.0 연도(자료마다 상이), NIST IR 8547 최종판 원문 대조
+- ch67/68: Clangover 세부(clang 버전·옵션), Storm-0558 경위, GoFetch 대상 목록, black_box 안정화 버전
+- ch73/74: Lazar 2014 269건/83%, ROCA 에스토니아 75만, Mt.Gox 가변성, 퓨사카/PeerDAS 2025-12 활성화, KZG 14만
+- ch75/76: BB84 일화, 베이징–상하이 간선 노드 수, 마카로프 2010, 웰드 87%, 애플 DP 예산 논란, RFC 9576–9578
+- ch71/72: TPM PCR 배정, SGX 클라이언트 제거 경위, TEE 공격 연도 목록, 와이체프루프 산 높이, fiat-crypto 사용처
+- ch79/80: SEED/ARIA/HIGHT/LEA 연도·국제표준, KCMVP 범주 목록, 바세나르 기준·2024–25 변경, 애플 영국 ADP 철회 2025-02
+- ch69/70: Dual_EC 연표, Heninger 0.5%/0.03%, vDSO getrandom 연도, FIPS 140-2 역사목록 2026-09, Clulow 2003

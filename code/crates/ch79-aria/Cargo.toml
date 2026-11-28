@@ -1,0 +1,11 @@
+[package]
+name = "ch79-aria"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[dependencies]
+
+[dev-dependencies]
+hex-literal = "0.4"

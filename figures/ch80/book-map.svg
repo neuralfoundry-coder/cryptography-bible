@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 480" font-family="Pretendard, sans-serif" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#777"/></marker></defs>
+<rect width="760" height="480" fill="#fff"/>
+<g text-anchor="middle">
+<rect x="280" y="15" width="200" height="54" rx="8" fill="#1f4e79"/><text x="380" y="38" fill="#fff" font-weight="bold">1부 기초</text><text x="380" y="57" fill="#fff" font-size="11">정수론 · 대수 · 확률 · 복잡도</text>
+<rect x="30" y="110" width="170" height="54" rx="8" fill="#eef3f8" stroke="#1f4e79"/><text x="115" y="133" font-weight="bold">2부 고전 암호</text><text x="115" y="152" font-size="11">빈도 분석 · 에니그마</text>
+<rect x="225" y="110" width="150" height="54" rx="8" fill="#eef3f8" stroke="#1f4e79"/><text x="300" y="133" font-weight="bold">3부 대칭 암호</text><text x="300" y="152" font-size="11">AES · ChaCha · AEAD</text>
+<rect x="395" y="110" width="150" height="54" rx="8" fill="#eef3f8" stroke="#1f4e79"/><text x="470" y="133" font-weight="bold">4부 해시·MAC·KDF</text><text x="470" y="152" font-size="11">SHA-2/3 · HMAC · HKDF</text>
+<rect x="565" y="110" width="170" height="54" rx="8" fill="#eef3f8" stroke="#1f4e79"/><text x="650" y="133" font-weight="bold">5부 공개키 암호</text><text x="650" y="152" font-size="11">RSA · DH · ECC · 서명</text>
+<rect x="160" y="215" width="200" height="54" rx="8" fill="#eaf5ee" stroke="#1e8449"/><text x="260" y="238" font-weight="bold">6부 프로토콜</text><text x="260" y="257" font-size="11">TLS 1.3 · Signal · Noise · MLS</text>
+<rect x="400" y="215" width="200" height="54" rx="8" fill="#f3ecf7" stroke="#6c3483"/><text x="500" y="238" font-weight="bold">7부 고급 암호</text><text x="500" y="257" font-size="11">ZKP · MPC · 동형 · FE</text>
+<rect x="560" y="300" width="180" height="54" rx="8" fill="#fdf2e9" stroke="#9a7d0a"/><text x="650" y="323" font-weight="bold">8부 양자 이후 암호</text><text x="650" y="342" font-size="11">ML-KEM · ML-DSA · SLH-DSA</text>
+<rect x="20" y="300" width="200" height="54" rx="8" fill="#fbeaea" stroke="#c0392b"/><text x="120" y="323" font-weight="bold">9부 실전 엔지니어링</text><text x="120" y="342" font-size="11">상수 시간 · 키 관리 · 검증</text>
+<rect x="230" y="395" width="300" height="60" rx="8" fill="#1f4e79"/><text x="380" y="420" fill="#fff" font-weight="bold">10부 미래와 응용</text><text x="380" y="440" fill="#fff" font-size="11">블록체인 · QKD · 프라이버시 · 표준과 규제</text>
+</g>
+<g stroke="#777" fill="none" marker-end="url(#a)">
+<line x1="330" y1="69" x2="125" y2="108"/><line x1="360" y1="69" x2="305" y2="108"/><line x1="400" y1="69" x2="465" y2="108"/><line x1="430" y1="69" x2="640" y2="108"/>
+<line x1="300" y1="164" x2="275" y2="213"/><line x1="470" y1="164" x2="290" y2="213"/><line x1="630" y1="164" x2="330" y2="213"/>
+<line x1="470" y1="164" x2="490" y2="213"/><line x1="650" y1="164" x2="540" y2="213"/>
+<line x1="680" y1="164" x2="660" y2="298"/>
+<line x1="220" y1="269" x2="150" y2="298"/>
+<line x1="600" y1="355" x2="480" y2="393"/><line x1="120" y1="354" x2="280" y2="393"/><line x1="260" y1="269" x2="350" y2="393"/><line x1="500" y1="269" x2="410" y2="393"/>
+</g>
+<path d="M115,164 C40,250 40,260 70,298" fill="none" stroke="#c0392b" stroke-dasharray="4 3" marker-end="url(#a)"/>
+<text x="90" y="188" font-size="11" fill="#c0392b">교훈: 사람이</text><text x="90" y="202" font-size="11" fill="#c0392b">구현을 깬다</text>
+<text x="660" y="400" font-size="11" fill="#9a7d0a" text-anchor="middle">격자 · 해시 · 부호</text>
+</svg>

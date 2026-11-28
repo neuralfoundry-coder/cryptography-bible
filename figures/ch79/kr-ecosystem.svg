@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#555"/></marker></defs>
+<rect width="760" height="330" fill="#fff"/>
+<g text-anchor="middle">
+<rect x="20" y="30" width="160" height="110" rx="8" fill="#eef3f8" stroke="#1f4e79"/>
+<text x="100" y="55" font-weight="bold" fill="#1f4e79">알고리즘 개발</text>
+<text x="100" y="78" font-size="12">KISA: SEED, HIGHT, LEA</text><text x="100" y="96" font-size="12">국보연·학계: ARIA</text><text x="100" y="114" font-size="12">KpqC 공모(2022~2025)</text>
+<rect x="210" y="30" width="160" height="110" rx="8" fill="#eaf5ee" stroke="#1e8449"/>
+<text x="290" y="55" font-weight="bold" fill="#1e8449">표준화</text>
+<text x="290" y="78" font-size="12">TTA 단체표준</text><text x="290" y="96" font-size="12">KS X (국가표준)</text><text x="290" y="114" font-size="12">ISO/IEC · RFC 제안</text>
+<rect x="400" y="30" width="160" height="110" rx="8" fill="#fdf2e9" stroke="#9a7d0a"/>
+<text x="480" y="55" font-weight="bold" fill="#9a7d0a">검증 (KCMVP)</text>
+<text x="480" y="78" font-size="12">국정원 · 국보연</text><text x="480" y="96" font-size="12">검증대상 알고리즘</text><text x="480" y="114" font-size="12">모듈 시험·검증필</text>
+<rect x="590" y="30" width="150" height="110" rx="8" fill="#f3ecf7" stroke="#6c3483"/>
+<text x="665" y="55" font-weight="bold" fill="#6c3483">도입</text>
+<text x="665" y="78" font-size="12">공공기관 조달</text><text x="665" y="96" font-size="12">CC 인증 제품</text><text x="665" y="114" font-size="12">금융·국방·통신</text>
+</g>
+<g stroke="#555" marker-end="url(#a)"><line x1="180" y1="85" x2="208" y2="85"/><line x1="370" y1="85" x2="398" y2="85"/><line x1="560" y1="85" x2="588" y2="85"/></g>
+<rect x="20" y="180" width="720" height="130" rx="8" fill="#fff" stroke="#999" stroke-dasharray="5 4"/>
+<text x="380" y="205" text-anchor="middle" font-weight="bold">국내 대표 알고리즘 한눈에</text>
+<g font-size="12">
+<text x="40" y="232">SEED (1999): 128비트 블록, 16라운드 Feistel, RFC 4269. 인터넷 뱅킹 ActiveX 시대의 주역.</text>
+<text x="40" y="254">ARIA (2004): 128비트 블록, 12/14/16라운드 SPN, KS X 1213, RFC 5794. 정부 기관의 기본 블록 암호.</text>
+<text x="40" y="276">HIGHT (2005): 64비트 블록, 32라운드 ARX, 저전력 RFID·센서용. ISO/IEC 18033-3.</text>
+<text x="40" y="298">LEA (2013): 128비트 블록, 24/28/32라운드 ARX, 소프트웨어에서 AES보다 빠른 경량 암호. ISO/IEC 29192-2.</text>
+</g>
+</svg>

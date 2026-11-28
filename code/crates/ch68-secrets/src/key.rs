@@ -27,7 +27,7 @@ impl KeyMaterial<Fresh> {
     }
     /// 도출을 거쳐야만 Derived 상태가 된다. self 를 소비한다.
     pub fn derive(self, label: &[u8]) -> KeyMaterial<Derived> {
-        // 데모용 혼합 함수(실전: HKDF, 22장 참고)
+        // 데모용 혼합 함수(실전: HKDF, 28장 참고)
         let mut out = [0u8; 32];
         for i in 0..32 {
             let l = label.get(i % label.len().max(1)).copied();

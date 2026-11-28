@@ -7,7 +7,7 @@
 <rect x="530" y="120" width="130" height="60" rx="5" fill="#1e8449"/><text x="595" y="146" fill="white" text-anchor="middle" font-weight="bold">출처(Origin)</text><text x="595" y="164" fill="white" text-anchor="middle" font-size="10">웹사이트</text>
 <line x1="150" y1="130" x2="270" y2="60" stroke="#333" marker-end="url(#a)"/><text x="150" y="85">1. 사람/정상 기기 증명</text>
 <line x1="150" y1="170" x2="270" y2="240" stroke="#333" marker-end="url(#a)"/><text x="120" y="225">2. 블라인드된 토큰 요청</text>
-<line x1="280" y1="225" x2="160" y2="180" stroke="#c0392b" marker-end="url(#a)"/><text x="190" y="200" fill="#c0392b" font-size="11">3. 서명</text>
+<line x1="280" y1="225" x2="160" y2="180" stroke="#c0392b" marker-end="url(#a)"/><text x="230" y="188" fill="#c0392b" font-size="11">3. 서명</text>
 <line x1="150" y1="150" x2="530" y2="150" stroke="#1e8449" stroke-width="2.5" marker-end="url(#a)"/><text x="340" y="143" text-anchor="middle" fill="#1e8449">4. 언블라인드한 토큰 제시 (발급과 연결 불가)</text>
 <line x1="595" y1="180" x2="410" y2="250" stroke="#333" stroke-dasharray="4 3" marker-end="url(#a)"/><text x="470" y="225" font-size="11">5. 검증 (공개 검증 또는 발급자 질의)</text>
 </svg>

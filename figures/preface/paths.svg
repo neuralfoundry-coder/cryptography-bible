@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" font-family="Pretendard, sans-serif">
+  <rect x="0" y="0" width="760" height="430" fill="#ffffff"/>
+  <defs>
+    <marker id="a1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1f4e79"/></marker>
+    <marker id="a2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1e8449"/></marker>
+    <marker id="a3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#6c3483"/></marker>
+  </defs>
+  <text x="380" y="28" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f4e79">이 책을 읽는 세 가지 경로</text>
+  <!-- lane labels -->
+  <g font-size="14" font-weight="bold">
+    <rect x="12" y="60" width="110" height="90" rx="8" fill="#1f4e79"/>
+    <text x="67" y="100" text-anchor="middle" fill="#fff">입문자</text>
+    <text x="67" y="120" text-anchor="middle" fill="#fff" font-size="11" font-weight="normal">원리와 역사</text>
+    <rect x="12" y="180" width="110" height="90" rx="8" fill="#1e8449"/>
+    <text x="67" y="220" text-anchor="middle" fill="#fff">개발자</text>
+    <text x="67" y="240" text-anchor="middle" fill="#fff" font-size="11" font-weight="normal">올바르게 쓰기</text>
+    <rect x="12" y="300" width="110" height="90" rx="8" fill="#6c3483"/>
+    <text x="67" y="340" text-anchor="middle" fill="#fff">연구자</text>
+    <text x="67" y="360" text-anchor="middle" fill="#fff" font-size="11" font-weight="normal">증명과 최전선</text>
+  </g>
+  <!-- beginner lane -->
+  <g font-size="12" fill="#1f4e79">
+    <rect x="145" y="80" width="105" height="50" rx="6" fill="#eef3f8" stroke="#1f4e79"/>
+    <text x="197" y="101" text-anchor="middle">1부 1–5장</text><text x="197" y="118" text-anchor="middle" font-size="10.5">기초 언어</text>
+    <rect x="270" y="80" width="105" height="50" rx="6" fill="#eef3f8" stroke="#1f4e79"/>
+    <text x="322" y="101" text-anchor="middle">2부</text><text x="322" y="118" text-anchor="middle" font-size="10.5">고전 암호</text>
+    <rect x="395" y="80" width="105" height="50" rx="6" fill="#eef3f8" stroke="#1f4e79"/>
+    <text x="447" y="101" text-anchor="middle">3·4부 핵심</text><text x="447" y="118" text-anchor="middle" font-size="10.5">15·18·20·24·27장</text>
+    <rect x="520" y="80" width="105" height="50" rx="6" fill="#eef3f8" stroke="#1f4e79"/>
+    <text x="572" y="101" text-anchor="middle">5부 앞부분</text><text x="572" y="118" text-anchor="middle" font-size="10.5">30·31·35·37장</text>
+    <rect x="645" y="80" width="105" height="50" rx="6" fill="#eef3f8" stroke="#1f4e79"/>
+    <text x="697" y="101" text-anchor="middle">41·58·80장</text><text x="697" y="118" text-anchor="middle" font-size="10.5">TLS·양자·미래</text>
+    <line x1="250" y1="105" x2="268" y2="105" stroke="#1f4e79" stroke-width="2" marker-end="url(#a1)"/>
+    <line x1="375" y1="105" x2="393" y2="105" stroke="#1f4e79" stroke-width="2" marker-end="url(#a1)"/>
+    <line x1="500" y1="105" x2="518" y2="105" stroke="#1f4e79" stroke-width="2" marker-end="url(#a1)"/>
+    <line x1="625" y1="105" x2="643" y2="105" stroke="#1f4e79" stroke-width="2" marker-end="url(#a1)"/>
+  </g>
+  <!-- developer lane -->
+  <g font-size="12" fill="#1e8449">
+    <rect x="145" y="200" width="105" height="50" rx="6" fill="#eaf6ee" stroke="#1e8449"/>
+    <text x="197" y="221" text-anchor="middle">1장 + 부록 A</text><text x="197" y="238" text-anchor="middle" font-size="10.5">필요할 때 수학</text>
+    <rect x="270" y="200" width="105" height="50" rx="6" fill="#eaf6ee" stroke="#1e8449"/>
+    <text x="322" y="221" text-anchor="middle">3·4부</text><text x="322" y="238" text-anchor="middle" font-size="10.5">AEAD·해시·KDF</text>
+    <rect x="395" y="200" width="105" height="50" rx="6" fill="#eaf6ee" stroke="#1e8449"/>
+    <text x="447" y="221" text-anchor="middle">5부 실전</text><text x="447" y="238" text-anchor="middle" font-size="10.5">36·37·39장</text>
+    <rect x="520" y="200" width="105" height="50" rx="6" fill="#eaf6ee" stroke="#1e8449"/>
+    <text x="572" y="221" text-anchor="middle">6부</text><text x="572" y="238" text-anchor="middle" font-size="10.5">프로토콜</text>
+    <rect x="645" y="200" width="105" height="50" rx="6" fill="#eaf6ee" stroke="#1e8449"/>
+    <text x="697" y="221" text-anchor="middle">9부 + 65장</text><text x="697" y="238" text-anchor="middle" font-size="10.5">엔지니어링·PQ 이행</text>
+    <line x1="250" y1="225" x2="268" y2="225" stroke="#1e8449" stroke-width="2" marker-end="url(#a2)"/>
+    <line x1="375" y1="225" x2="393" y2="225" stroke="#1e8449" stroke-width="2" marker-end="url(#a2)"/>
+    <line x1="500" y1="225" x2="518" y2="225" stroke="#1e8449" stroke-width="2" marker-end="url(#a2)"/>
+    <line x1="625" y1="225" x2="643" y2="225" stroke="#1e8449" stroke-width="2" marker-end="url(#a2)"/>
+  </g>
+  <!-- researcher lane -->
+  <g font-size="12" fill="#6c3483">
+    <rect x="145" y="320" width="105" height="50" rx="6" fill="#f3ecf7" stroke="#6c3483"/>
+    <text x="197" y="341" text-anchor="middle">1부 전체</text><text x="197" y="358" text-anchor="middle" font-size="10.5">6장 증명 기법</text>
+    <rect x="270" y="320" width="105" height="50" rx="6" fill="#f3ecf7" stroke="#6c3483"/>
+    <text x="322" y="341" text-anchor="middle">12·22장</text><text x="322" y="358" text-anchor="middle" font-size="10.5">섀넌·암호 분석</text>
+    <rect x="395" y="320" width="105" height="50" rx="6" fill="#f3ecf7" stroke="#6c3483"/>
+    <text x="447" y="341" text-anchor="middle">5부 33–38장</text><text x="447" y="358" text-anchor="middle" font-size="10.5">이산로그·페어링</text>
+    <rect x="520" y="320" width="105" height="50" rx="6" fill="#f3ecf7" stroke="#6c3483"/>
+    <text x="572" y="341" text-anchor="middle">7부</text><text x="572" y="358" text-anchor="middle" font-size="10.5">ZK·MPC·FHE</text>
+    <rect x="645" y="320" width="105" height="50" rx="6" fill="#f3ecf7" stroke="#6c3483"/>
+    <text x="697" y="341" text-anchor="middle">8·10부</text><text x="697" y="358" text-anchor="middle" font-size="10.5">PQC·응용</text>
+    <line x1="250" y1="345" x2="268" y2="345" stroke="#6c3483" stroke-width="2" marker-end="url(#a3)"/>
+    <line x1="375" y1="345" x2="393" y2="345" stroke="#6c3483" stroke-width="2" marker-end="url(#a3)"/>
+    <line x1="500" y1="345" x2="518" y2="345" stroke="#6c3483" stroke-width="2" marker-end="url(#a3)"/>
+    <line x1="625" y1="345" x2="643" y2="345" stroke="#6c3483" stroke-width="2" marker-end="url(#a3)"/>
+  </g>
+  <text x="380" y="412" text-anchor="middle" font-size="11.5" fill="#9a7d0a">어느 경로든 부록 A–D(공식·테스트 벡터·용어·권장 매개변수)를 곁에 두고 읽는다</text>
+</svg>

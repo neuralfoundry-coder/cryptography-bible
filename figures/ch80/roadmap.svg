@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif" font-size="12.5">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#555"/></marker></defs>
+<rect width="760" height="360" fill="#fff"/>
+<rect x="20" y="150" width="130" height="60" rx="8" fill="#1f4e79"/><text x="85" y="176" fill="#fff" text-anchor="middle" font-weight="bold">공통 출발점</text><text x="85" y="195" fill="#fff" text-anchor="middle" font-size="11">1·3·4·5부 + 9부</text>
+<g text-anchor="middle">
+<rect x="200" y="25" width="160" height="56" rx="8" fill="#eaf5ee" stroke="#1e8449"/><text x="280" y="48" font-weight="bold" fill="#1e8449">보안 엔지니어</text><text x="280" y="67" font-size="11">6부 TLS·Signal → 9부 전체</text>
+<rect x="200" y="125" width="160" height="56" rx="8" fill="#f3ecf7" stroke="#6c3483"/><text x="280" y="148" font-weight="bold" fill="#6c3483">연구자(이론)</text><text x="280" y="167" font-size="11">1부 심화 → 7부 → 8부</text>
+<rect x="200" y="225" width="160" height="56" rx="8" fill="#fdf2e9" stroke="#9a7d0a"/><text x="280" y="248" font-weight="bold" fill="#9a7d0a">PQC 전환 담당</text><text x="280" y="267" font-size="11">8부 → 65장 → 79장</text>
+<rect x="200" y="300" width="160" height="50" rx="8" fill="#fbeaea" stroke="#c0392b"/><text x="280" y="322" font-weight="bold" fill="#c0392b">블록체인·프라이버시</text><text x="280" y="339" font-size="11">7부 ZKP → 74·76장</text>
+<rect x="410" y="25" width="150" height="56" rx="8" fill="#eef3f8" stroke="#1f4e79"/><text x="485" y="48">실습</text><text x="485" y="67" font-size="11">cryptopals · 프로토콜 리뷰</text>
+<rect x="410" y="125" width="150" height="56" rx="8" fill="#eef3f8" stroke="#1f4e79"/><text x="485" y="148">실습</text><text x="485" y="167" font-size="11">Boneh–Shoup · 논문 재현</text>
+<rect x="410" y="225" width="150" height="56" rx="8" fill="#eef3f8" stroke="#1f4e79"/><text x="485" y="248">실습</text><text x="485" y="267" font-size="11">인벤토리 · 하이브리드 TLS</text>
+<rect x="410" y="300" width="150" height="50" rx="8" fill="#eef3f8" stroke="#1f4e79"/><text x="485" y="322">실습</text><text x="485" y="339" font-size="11">작은 회로 증명 작성</text>
+<rect x="610" y="110" width="130" height="140" rx="8" fill="#1f4e79"/><text x="675" y="160" fill="#fff" font-weight="bold">기여</text><text x="675" y="182" fill="#fff" font-size="11">오픈소스 패치</text><text x="675" y="200" fill="#fff" font-size="11">IETF 초안 검토</text><text x="675" y="218" fill="#fff" font-size="11">논문·CTF</text>
+</g>
+<g stroke="#555" fill="none" marker-end="url(#a)">
+<line x1="150" y1="170" x2="198" y2="55"/><line x1="150" y1="175" x2="198" y2="153"/><line x1="150" y1="185" x2="198" y2="253"/><line x1="150" y1="200" x2="198" y2="322"/>
+<line x1="360" y1="53" x2="408" y2="53"/><line x1="360" y1="153" x2="408" y2="153"/><line x1="360" y1="253" x2="408" y2="253"/><line x1="360" y1="325" x2="408" y2="325"/>
+<line x1="560" y1="53" x2="608" y2="130"/><line x1="560" y1="153" x2="608" y2="165"/><line x1="560" y1="253" x2="608" y2="215"/><line x1="560" y1="325" x2="608" y2="240"/>
+</g>
+</svg>
