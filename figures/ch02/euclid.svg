@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" font-family="Pretendard, sans-serif">
+  <rect width="680" height="300" fill="#fff"/>
+  <text x="340" y="24" text-anchor="middle" font-size="14" font-weight="700" fill="#1f4e79">gcd(240, 46): 직사각형을 정사각형으로 채우기</text>
+  <!-- 240x46 scaled by 2.6 -> 624 x 119.6 -->
+  <g transform="translate(28,40)" font-size="11" text-anchor="middle">
+    <rect x="0" y="0" width="624" height="119.6" fill="#fff" stroke="#1f4e79" stroke-width="2"/>
+    <!-- 5 squares 46 -->
+    <g fill="#eef3f8" stroke="#1f4e79">
+      <rect x="0" y="0" width="119.6" height="119.6"/><rect x="119.6" y="0" width="119.6" height="119.6"/>
+      <rect x="239.2" y="0" width="119.6" height="119.6"/><rect x="358.8" y="0" width="119.6" height="119.6"/>
+      <rect x="478.4" y="0" width="119.6" height="119.6"/>
+    </g>
+    <text x="60" y="64" font-weight="700" fill="#1f4e79">46×46</text><text x="300" y="64" fill="#1f4e79">× 5개</text>
+    <!-- remainder 10 wide = 26 px: 4 squares of 10 (26) and remainder 6 tall -->
+    <g fill="#fbeee6" stroke="#c0392b">
+      <rect x="598" y="0" width="26" height="26"/><rect x="598" y="26" width="26" height="26"/>
+      <rect x="598" y="52" width="26" height="26"/><rect x="598" y="78" width="26" height="26"/>
+    </g>
+    <rect x="598" y="104" width="26" height="15.6" fill="#e9f5ec" stroke="#1e8449"/>
+  </g>
+  <g font-size="13" font-family="Menlo, monospace">
+    <text x="40" y="200">240 = 5 · 46 + 10</text>
+    <text x="40" y="222">46  = 4 · 10 + 6</text>
+    <text x="40" y="244">10  = 1 · 6  + 4</text>
+    <text x="40" y="266">6   = 1 · 4  + 2</text>
+    <text x="40" y="288" fill="#c0392b" font-weight="700">4   = 2 · 2  + 0   → gcd = 2</text>
+  </g>
+  <g font-size="12">
+    <text x="360" y="200" fill="#1f4e79" font-weight="700">거꾸로 대입(확장 유클리드)</text>
+    <text x="360" y="224" font-family="Menlo, monospace">2 = 6 − 4</text>
+    <text x="360" y="244" font-family="Menlo, monospace">  = 2·6 − 10</text>
+    <text x="360" y="264" font-family="Menlo, monospace">  = 2·46 − 9·10</text>
+    <text x="360" y="284" font-family="Menlo, monospace" fill="#1e8449" font-weight="700">  = 47·46 − 9·240</text>
+  </g>
+</svg>

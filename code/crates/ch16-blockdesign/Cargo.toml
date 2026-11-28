@@ -1,0 +1,11 @@
+[package]
+name = "ch16-blockdesign"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[dependencies]
+
+[dev-dependencies]
+aes = "0.8"

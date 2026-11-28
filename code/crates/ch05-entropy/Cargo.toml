@@ -1,0 +1,9 @@
+[package]
+name = "ch05-entropy"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[dependencies]
+getrandom = "0.3"

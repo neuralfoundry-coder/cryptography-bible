@@ -1,0 +1,12 @@
+[package]
+name = "ch19-modes"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[dependencies]
+aes = "0.8"
+
+[dev-dependencies]
+hex-literal = "0.4"

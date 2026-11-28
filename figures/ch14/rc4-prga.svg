@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="Pretendard, sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e79"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker></defs>
+<rect width="640" height="300" fill="#fff"/>
+<text x="320" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="#1f4e79">RC4 PRGA 한 단계</text>
+<rect x="40" y="100" width="35" height="40" fill="#eef3f8" stroke="#1f4e79"/>
+<rect x="75" y="100" width="35" height="40" fill="#eef3f8" stroke="#1f4e79"/>
+<rect x="110" y="100" width="35" height="40" fill="#eef3f8" stroke="#1f4e79"/>
+<rect x="145" y="100" width="35" height="40" fill="#f6d5d1" stroke="#1f4e79"/>
+<rect x="180" y="100" width="35" height="40" fill="#eef3f8" stroke="#1f4e79"/>
+<rect x="215" y="100" width="35" height="40" fill="#eef3f8" stroke="#1f4e79"/>
+<rect x="250" y="100" width="35" height="40" fill="#eef3f8" stroke="#1f4e79"/>
+<rect x="285" y="100" width="35" height="40" fill="#f3e6b3" stroke="#1f4e79"/>
+<rect x="320" y="100" width="35" height="40" fill="#eef3f8" stroke="#1f4e79"/>
+<rect x="355" y="100" width="35" height="40" fill="#eef3f8" stroke="#1f4e79"/>
+<rect x="390" y="100" width="35" height="40" fill="#eef3f8" stroke="#1f4e79"/>
+<rect x="425" y="100" width="35" height="40" fill="#d4efdf" stroke="#1f4e79"/>
+<rect x="460" y="100" width="35" height="40" fill="#eef3f8" stroke="#1f4e79"/>
+<rect x="495" y="100" width="35" height="40" fill="#eef3f8" stroke="#1f4e79"/>
+<rect x="530" y="100" width="35" height="40" fill="#eef3f8" stroke="#1f4e79"/>
+<rect x="565" y="100" width="35" height="40" fill="#eef3f8" stroke="#1f4e79"/>
+<text x="40" y="90" font-size="12" fill="#555">S[0..255] (순열)</text>
+<text x="162" y="170" text-anchor="middle" font-size="13" fill="#c0392b">i</text><line x1="162" y1="158" x2="162" y2="142" stroke="#c0392b" stroke-width="2" marker-end="url(#r)"/>
+<text x="442" y="170" text-anchor="middle" font-size="13" fill="#1e8449">j</text><line x1="442" y1="158" x2="442" y2="142" stroke="#1e8449" stroke-width="2" marker-end="url(#a)"/>
+<path d="M 162 98 Q 302 40 442 98" stroke="#6c3483" fill="none" stroke-width="2" marker-end="url(#a)"/><text x="302" y="58" text-anchor="middle" font-size="12" fill="#6c3483">교환 swap</text>
+<text x="302" y="170" text-anchor="middle" font-size="13" fill="#9a7d0a">t = S[i] + S[j]</text><line x1="302" y1="158" x2="302" y2="142" stroke="#9a7d0a" stroke-width="2"/>
+<rect x="90" y="200" width="460" height="80" rx="6" fill="#eef3f8" stroke="#1f4e79"/>
+<text x="110" y="225" font-size="13" font-family="Menlo, monospace">1. i = i + 1</text>
+<text x="110" y="245" font-size="13" font-family="Menlo, monospace">2. j = j + S[i]       3. swap(S[i], S[j])</text>
+<text x="110" y="265" font-size="13" font-family="Menlo, monospace">4. z = S[S[i] + S[j]]  (모두 mod 256)</text></svg>

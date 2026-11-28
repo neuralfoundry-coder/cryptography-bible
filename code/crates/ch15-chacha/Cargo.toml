@@ -1,0 +1,12 @@
+[package]
+name = "ch15-chacha"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[dependencies]
+
+[dev-dependencies]
+chacha20 = "0.9"
+salsa20 = "0.10"
