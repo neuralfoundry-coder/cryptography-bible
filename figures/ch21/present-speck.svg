@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Pretendard, sans-serif" font-size="13"><defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker></defs>
+<rect width="760" height="300" fill="#fff"/>
+<text x="190" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f4e79">PRESENT 한 라운드 (SPN)</text>
+<rect x="20" y="45" width="340" height="28" fill="#fdf2e9" stroke="#9a7d0a"/><text x="190" y="64" text-anchor="middle">상태 64비트 ⊕ 라운드 키 K_i</text>
+<g fill="#1f4e79">
+<rect x="20" y="95" width="17" height="30"/><rect x="41" y="95" width="17" height="30"/><rect x="62" y="95" width="17" height="30"/><rect x="83" y="95" width="17" height="30"/><rect x="104" y="95" width="17" height="30"/><rect x="125" y="95" width="17" height="30"/><rect x="146" y="95" width="17" height="30"/><rect x="167" y="95" width="17" height="30"/><rect x="188" y="95" width="17" height="30"/><rect x="209" y="95" width="17" height="30"/><rect x="230" y="95" width="17" height="30"/><rect x="251" y="95" width="17" height="30"/><rect x="272" y="95" width="17" height="30"/><rect x="293" y="95" width="17" height="30"/><rect x="314" y="95" width="17" height="30"/><rect x="335" y="95" width="17" height="30"/></g>
+<text x="190" y="145" text-anchor="middle" font-size="12">같은 4비트 S-상자 16개</text>
+<g stroke="#6c3483" stroke-width="1">
+<line x1="25" y1="155" x2="25" y2="215"/><line x1="29" y1="155" x2="110" y2="215"/><line x1="33" y1="155" x2="195" y2="215"/><line x1="37" y1="155" x2="280" y2="215"/>
+<line x1="46" y1="155" x2="31" y2="215"/><line x1="50" y1="155" x2="116" y2="215"/><line x1="54" y1="155" x2="201" y2="215"/><line x1="58" y1="155" x2="286" y2="215"/>
+</g>
+<text x="190" y="235" text-anchor="middle" font-size="12" fill="#6c3483">비트 순열 P(i) = 16i mod 63 (배선만, 게이트 0개)</text>
+<text x="190" y="260" text-anchor="middle" font-size="12">31라운드 + 마지막 키 덧셈, 약 1570 GE</text>
+<line x1="380" y1="35" x2="380" y2="285" stroke="#ccc"/>
+<text x="570" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f4e79">SPECK 한 라운드 (ARX)</text>
+<rect x="430" y="45" width="100" height="28" fill="#eef3f8" stroke="#1f4e79"/><text x="480" y="64" text-anchor="middle">x</text>
+<rect x="620" y="45" width="100" height="28" fill="#eef3f8" stroke="#1f4e79"/><text x="670" y="64" text-anchor="middle">y</text>
+<rect x="445" y="90" width="70" height="24" fill="#fff" stroke="#1f4e79"/><text x="480" y="107" text-anchor="middle">&gt;&gt;&gt;8</text>
+<circle cx="480" cy="140" r="12" fill="#fff" stroke="#c0392b" stroke-width="2"/><text x="480" y="145" text-anchor="middle" fill="#c0392b">⊞</text>
+<circle cx="480" cy="180" r="12" fill="#fff" stroke="#1e8449" stroke-width="2"/><text x="480" y="185" text-anchor="middle" fill="#1e8449">⊕</text>
+<text x="420" y="185" text-anchor="middle">k_i</text><line x1="432" y1="180" x2="466" y2="180" stroke="#1f4e79" marker-end="url(#a)"/>
+<rect x="635" y="125" width="70" height="24" fill="#fff" stroke="#1f4e79"/><text x="670" y="142" text-anchor="middle">&lt;&lt;&lt;3</text>
+<circle cx="670" cy="215" r="12" fill="#fff" stroke="#1e8449" stroke-width="2"/><text x="670" y="220" text-anchor="middle" fill="#1e8449">⊕</text>
+<line x1="480" y1="73" x2="480" y2="88" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="480" y1="114" x2="480" y2="126" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="480" y1="152" x2="480" y2="166" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="480" y1="192" x2="480" y2="255" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="670" y1="73" x2="670" y2="123" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="670" y1="149" x2="670" y2="201" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="670" y1="100" x2="494" y2="140" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="480" y1="215" x2="656" y2="215" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="670" y1="227" x2="670" y2="255" stroke="#1f4e79" marker-end="url(#a)"/>
+<text x="480" y="272" text-anchor="middle">x'</text><text x="670" y="272" text-anchor="middle">y'</text>
+<text x="575" y="292" text-anchor="middle" font-size="12">모듈러 덧셈 ⊞이 유일한 비선형 연산</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif" font-size="14">
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#1f4e79"/></marker></defs>
+<rect width="760" height="360" fill="#fff"/>
+<text x="380" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f4e79">블라이헨바허 공격: 오라클 응답 하나가 구간을 좁힌다</text>
+<rect x="30" y="50" width="130" height="110" rx="6" fill="#fbeceb" stroke="#c0392b"/><text x="95" y="80" text-anchor="middle" font-weight="bold" fill="#c0392b">공격자</text><text x="95" y="104" text-anchor="middle" font-size="12">가로챈 c</text><text x="95" y="124" text-anchor="middle" font-size="12">s 를 바꿔 가며</text><text x="95" y="142" text-anchor="middle" font-size="12">c·sᵉ 전송</text>
+<rect x="600" y="50" width="130" height="110" rx="6" fill="#eef3f8" stroke="#1f4e79"/><text x="665" y="80" text-anchor="middle" font-weight="bold" fill="#1f4e79">서버(오라클)</text><text x="665" y="104" text-anchor="middle" font-size="12">복호 후 검사</text><text x="665" y="124" text-anchor="middle" font-size="12">00 02 로 시작?</text>
+<line x1="160" y1="80" x2="598" y2="80" stroke="#1f4e79" stroke-width="1.6" marker-end="url(#a)"/><text x="380" y="72" text-anchor="middle" font-size="13">c′ = c · sᵉ mod n   (복호하면 m·s mod n)</text>
+<line x1="598" y1="130" x2="162" y2="130" stroke="#c0392b" stroke-width="1.6" marker-end="url(#a)"/><text x="380" y="122" text-anchor="middle" font-size="13" fill="#c0392b">"패딩 오류" / "정상" — 1비트 누출</text>
+<text x="380" y="152" text-anchor="middle" font-size="12" fill="#555">"정상"이면 2B ≤ m·s − r·n &lt; 3B 인 정수 r 이 존재 (B = 2^(8(k−2)))</text>
+<line x1="60" y1="200" x2="700" y2="200" stroke="#888"/><text x="40" y="205" text-anchor="end" font-size="12">0</text><text x="720" y="205" font-size="12">n</text>
+<rect x="160" y="190" width="40" height="20" fill="#9a7d0a" opacity="0.6"/><text x="180" y="226" text-anchor="middle" font-size="12">[2B, 3B)</text>
+<text x="380" y="250" text-anchor="middle" font-size="13" font-weight="bold">평문 m 이 들어 있을 수 있는 구간 M 의 변화</text>
+<rect x="160" y="262" width="40" height="14" fill="#1f4e79"/><text x="215" y="274" font-size="12">시작: 폭 B</text>
+<rect x="172" y="286" width="10" height="14" fill="#1f4e79"/><text x="215" y="298" font-size="12">s₁ 이후: 폭 ≈ B / s₁</text>
+<rect x="176" y="310" width="3" height="14" fill="#1f4e79"/><text x="215" y="322" font-size="12">매 단계 s 가 약 두 배 → 폭 절반 (이진 탐색과 비슷)</text>
+<rect x="177" y="334" width="1" height="14" fill="#c0392b"/><text x="215" y="346" font-size="12" fill="#c0392b">구간이 한 점이 되면 m 확정 — 512비트 시연에서 약 7천 번 질의</text>
+</svg>

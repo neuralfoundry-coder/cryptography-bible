@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 230" font-family="Pretendard, sans-serif" font-size="12">
+<rect width="820" height="230" fill="#fff"/>
+<text x="410" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f4e79">BLAKE3 의 세 모드: 같은 트리, 다른 키와 플래그</text>
+<rect x="20" y="45" width="250" height="160" rx="6" fill="#eef3f8" stroke="#1f4e79"/>
+<text x="145" y="70" text-anchor="middle" font-weight="bold" fill="#1f4e79">hash</text>
+<text x="35" y="100">키 = IV (상수)</text><text x="35" y="122">플래그 = 0</text><text x="35" y="144">용도: 일반 해시, 무결성</text><text x="35" y="166">blake3::hash(m)</text>
+<rect x="285" y="45" width="250" height="160" rx="6" fill="#fdecea" stroke="#c0392b"/>
+<text x="410" y="70" text-anchor="middle" font-weight="bold" fill="#c0392b">keyed_hash</text>
+<text x="300" y="100">키 = 비밀 32바이트</text><text x="300" y="122">플래그 = KEYED_HASH (16)</text><text x="300" y="144">용도: MAC, PRF</text><text x="300" y="166">blake3::keyed_hash(&amp;k, m)</text>
+<rect x="550" y="45" width="250" height="160" rx="6" fill="#e9f5ee" stroke="#1e8449"/>
+<text x="675" y="70" text-anchor="middle" font-weight="bold" fill="#1e8449">derive_key</text>
+<text x="565" y="100">1단계: 문맥 문자열 해시</text><text x="565" y="122">  (DERIVE_KEY_CONTEXT, 32)</text><text x="565" y="144">2단계: 그 결과를 키로 재료 해시</text><text x="565" y="166">  (DERIVE_KEY_MATERIAL, 64)</text><text x="565" y="188">용도: KDF (도메인 분리)</text>
+</svg>

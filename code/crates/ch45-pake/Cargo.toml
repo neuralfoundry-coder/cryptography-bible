@@ -1,0 +1,13 @@
+[package]
+name = "ch45-pake"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[dependencies]
+opaque-ke = { version = "4", features = ["argon2"] }
+curve25519-dalek = { version = "4", features = ["rand_core", "digest"] }
+sha2 = "0.10"
+rand = "0.8"
+argon2 = "0.5"

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Pretendard, sans-serif" font-size="13" viewBox="0 0 720 274">
+<rect width="720" height="274" fill="#fff"/>
+<text x="360.0" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">Noise 내부 상태 객체의 계층</text>
+<rect x="22" y="40" width="676" height="46" rx="4" fill="#eef3f8" stroke="#1f4e79"/>
+<text x="360.0" y="60" text-anchor="middle">HandshakeState</text>
+<text x="360.0" y="77" text-anchor="middle">s, e, rs, re, 메시지 패턴 진행 위치</text>
+<rect x="22" y="96" width="404.0" height="46" rx="4" fill="#dbe7f3" stroke="#1f4e79"/>
+<text x="224.0" y="116" text-anchor="middle">SymmetricState</text>
+<text x="224.0" y="133" text-anchor="middle">체이닝 키 ck, 해시 h (전사 기록)</text>
+<rect x="430.0" y="96" width="268.0" height="46" rx="4" fill="#fcf3cf" stroke="#1f4e79"/>
+<text x="564.0" y="116" text-anchor="middle">MixHash(data)</text>
+<text x="564.0" y="133" text-anchor="middle">h = H(h || data)</text>
+<rect x="22" y="152" width="404.0" height="46" rx="4" fill="#e9f7ef" stroke="#1f4e79"/>
+<text x="224.0" y="172" text-anchor="middle">CipherState</text>
+<text x="224.0" y="189" text-anchor="middle">키 k, 64비트 논스 n</text>
+<rect x="430.0" y="152" width="268.0" height="46" rx="4" fill="#fcf3cf" stroke="#1f4e79"/>
+<text x="564.0" y="172" text-anchor="middle">MixKey(dh)</text>
+<text x="564.0" y="189" text-anchor="middle">ck, k = HKDF(ck, dh)</text>
+<rect x="22" y="208" width="404.0" height="46" rx="4" fill="#f4ecf7" stroke="#1f4e79"/>
+<text x="224.0" y="228" text-anchor="middle">EncryptAndHash(p)</text>
+<text x="224.0" y="245" text-anchor="middle">c = AEAD(k, n, h, p); MixHash(c)</text>
+<rect x="430.0" y="208" width="268.0" height="46" rx="4" fill="#fdedec" stroke="#1f4e79"/>
+<text x="564.0" y="228" text-anchor="middle">Split()</text>
+<text x="564.0" y="245" text-anchor="middle">두 방향 CipherState</text>
+</svg>

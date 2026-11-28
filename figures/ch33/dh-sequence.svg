@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" font-family="Pretendard, sans-serif" font-size="14">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker><marker id="r" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#c0392b"/></marker></defs>
+<rect width="720" height="360" fill="#fff"/>
+<text x="360" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">디피–헬먼 키 교환: 공개 채널 위에서 같은 비밀 만들기</text>
+<rect x="20" y="40" width="680" height="34" fill="#eef3f8" stroke="#1f4e79"/>
+<text x="360" y="62" text-anchor="middle">공개 매개변수: 소수 p, 위수 q 인 생성원 g (모두가 안다)</text>
+<g text-anchor="middle" font-weight="bold"><text x="110" y="100" fill="#1e8449">앨리스</text><text x="360" y="100" fill="#9a7d0a">공개 채널 (이브가 엿봄)</text><text x="610" y="100" fill="#6c3483">밥</text></g>
+<line x1="110" y1="108" x2="110" y2="340" stroke="#1e8449" stroke-dasharray="4 3"/>
+<line x1="610" y1="108" x2="610" y2="340" stroke="#6c3483" stroke-dasharray="4 3"/>
+<rect x="30" y="120" width="160" height="44" fill="#e9f7ef" stroke="#1e8449"/><text x="110" y="138" text-anchor="middle" font-size="13">비밀 a 를 고른다</text><text x="110" y="156" text-anchor="middle" font-size="13">A = g^a mod p</text>
+<rect x="530" y="120" width="160" height="44" fill="#f4ecf7" stroke="#6c3483"/><text x="610" y="138" text-anchor="middle" font-size="13">비밀 b 를 고른다</text><text x="610" y="156" text-anchor="middle" font-size="13">B = g^b mod p</text>
+<line x1="112" y1="190" x2="606" y2="190" stroke="#1f4e79" stroke-width="1.6" marker-end="url(#a)"/><text x="360" y="183" text-anchor="middle">A</text>
+<line x1="608" y1="225" x2="114" y2="225" stroke="#1f4e79" stroke-width="1.6" marker-end="url(#a)"/><text x="360" y="218" text-anchor="middle">B</text>
+<rect x="30" y="250" width="160" height="44" fill="#e9f7ef" stroke="#1e8449"/><text x="110" y="268" text-anchor="middle" font-size="13">K = B^a</text><text x="110" y="286" text-anchor="middle" font-size="13">= g^(ab)</text>
+<rect x="530" y="250" width="160" height="44" fill="#f4ecf7" stroke="#6c3483"/><text x="610" y="268" text-anchor="middle" font-size="13">K = A^b</text><text x="610" y="286" text-anchor="middle" font-size="13">= g^(ab)</text>
+<rect x="250" y="250" width="220" height="60" fill="#fdedec" stroke="#c0392b"/><text x="360" y="272" text-anchor="middle" font-size="13" fill="#c0392b">이브가 아는 것: p, g, A, B</text><text x="360" y="294" text-anchor="middle" font-size="13" fill="#c0392b">g^(ab) 를 구하는 것이 CDH</text>
+<text x="360" y="335" text-anchor="middle" font-size="12" fill="#555">K 는 그대로 쓰지 않고 KDF(HKDF 등)를 거쳐 세션 키가 된다</text>
+</svg>

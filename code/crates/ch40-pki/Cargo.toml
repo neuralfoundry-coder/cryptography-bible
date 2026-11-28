@@ -1,0 +1,11 @@
+[package]
+name = "ch40-pki"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[dependencies]
+rcgen = "0.13"
+x509-parser = { version = "0.16", features = ["verify"] }
+time = "0.3"

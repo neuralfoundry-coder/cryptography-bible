@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 290" font-family="Pretendard, sans-serif" font-size="14">
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#1f4e79"/></marker></defs>
+<rect width="760" height="290" fill="#fff"/>
+<text x="380" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f4e79">CRT 복호: 큰 지수 하나 대신 절반 크기 지수 둘</text>
+<rect x="300" y="45" width="160" height="40" rx="6" fill="#eef3f8" stroke="#1f4e79"/><text x="380" y="70" text-anchor="middle">암호문 c (2048비트)</text>
+<rect x="60" y="120" width="250" height="56" rx="6" fill="#e9f5ee" stroke="#1e8449"/>
+<text x="185" y="143" text-anchor="middle">m₁ = c^dp mod p</text><text x="185" y="164" text-anchor="middle" font-size="12" fill="#555">1024비트 법, 1024비트 지수</text>
+<rect x="450" y="120" width="250" height="56" rx="6" fill="#e9f5ee" stroke="#1e8449"/>
+<text x="575" y="143" text-anchor="middle">m₂ = c^dq mod q</text><text x="575" y="164" text-anchor="middle" font-size="12" fill="#555">1024비트 법, 1024비트 지수</text>
+<line x1="340" y1="85" x2="200" y2="118" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<line x1="420" y1="85" x2="560" y2="118" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<rect x="210" y="210" width="340" height="56" rx="6" fill="#f7f1dc" stroke="#9a7d0a"/>
+<text x="380" y="233" text-anchor="middle">가너 결합: h = qinv·(m₁ − m₂) mod p</text><text x="380" y="254" text-anchor="middle">m = m₂ + h·q</text>
+<line x1="185" y1="176" x2="300" y2="208" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<line x1="575" y1="176" x2="460" y2="208" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<text x="30" y="250" font-size="12" fill="#c0392b">곱셈 비용 ∝ (비트)²,</text><text x="30" y="266" font-size="12" fill="#c0392b">지수 길이도 절반</text>
+<text x="600" y="250" font-size="12" fill="#c0392b">→ 약 4배 빠름</text>
+</svg>

@@ -65,29 +65,3 @@ pub fn gen_prime<R: Rng>(bits: u64, rng: &mut R) -> BigUint {
         }
     }
 }
-
-#[cfg(test)]
-mod tests {
-    use super::*;
-    use rand::{rngs::StdRng, SeedableRng};
-
-    #[test]
-    fn known_primes_and_carmichael() {
-        let mut rng = StdRng::seed_from_u64(1);
-        // 2^127 - 1 은 메르센 소수
-        let m127 = (BigUint::one() << 127u32) - 1u32;
-        assert!(is_probable_prime(&m127, 20, &mut rng));
-        // 561 = 3*11*17 카마이클 수, 페르마 판정은 속는다
-        let c = BigUint::from(561u32);
-        assert!(!is_probable_prime(&c, 20, &mut rng));
-        let big_c = BigUint::from(3_215_031_751u64); // 강한 유사소수
-        assert!(!is_probable_prime(&big_c, 20, &mut rng));
-    }
-
-    #[test]
-    fn generated_prime_has_exact_bits() {
-        let mut rng = StdRng::seed_from_u64(2);
-        let p = gen_prime(256, &mut rng);
-        assert_eq!(p.bits(), 256);
-    }
-}

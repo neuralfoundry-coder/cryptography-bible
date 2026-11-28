@@ -1,0 +1,13 @@
+# 출판 전 사실 확인 목록 (에이전트가 기억에 의존해 쓴 항목)
+- ch13/14: Trivium 공격 라운드 수(840대), 커버로스 RC4 퇴출 경과, KSA 순열 분포 공식
+- ch05/06: Debian OpenSSL, Sweet32, Dual_EC 연도·수치
+- ch20: Ascon SP 800-232(2025), 2016 논스 재사용 조사 수치(184대/7만 대)
+- ch25: TurboSHAKE·KangarooTwelve = RFC 9861(2025)
+- ch26: 리눅스 5.17 RNG BLAKE2s 교체(2022)
+- ch02: 공유 인수 gcd 사건, ROCA 서술
+- ch27/28: Xbox 360·Keyczar 타이밍 공격, 플리커 길이 확장, 3중 핸드셰이크(2014)
+- ch24: 2024 31스텝 SHA-256 충돌(Li·Liu·Wang), 2015 SHA-1 자유시작 충돌 GPU 64개 10일, Shambles 4.5만 달러, GnuPG SHA-1 기준일 2019-01-19
+- ch21: Ascon 리틀엔디언 바이트 순서 변경
+- ch33/34: 로그잼 수치(8.4/18/66/26%), 이산로그 기록 연표, CVE-2016-0701, GnuPG 2003
+- ch38: EIP-2537 Pectra(2025-05), FROST RFC 9591(2024), PuTTY CVE-2024-31497
+- ch40: ACME ARI RFC 9773, 청화텔레콤·넷록 불신(2025-08), 엔트러스트 불신, MPIC 의무화, clientAuth EKU 제거, EUCLEAK, GoFetch

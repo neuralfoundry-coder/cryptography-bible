@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Pretendard, sans-serif" font-size="14" viewBox="0 0 720 290"><defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker></defs>
+<rect width="720" height="290" fill="#fff"/>
+<text x="360" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">Argon2 의 메모리 행렬: p 개 레인 x 4 슬라이스, 1 KiB 블록</text>
+<g font-size="12">
+<text x="20" y="71">레인 0</text>
+<rect x="80" y="50" width="28" height="28" fill="#fdf2e9" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="110" y="50" width="28" height="28" fill="#fdf2e9" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="140" y="50" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="170" y="50" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="200" y="50" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="230" y="50" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="260" y="50" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="290" y="50" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="320" y="50" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="350" y="50" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="380" y="50" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="410" y="50" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="440" y="50" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="470" y="50" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="500" y="50" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="530" y="50" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="560" y="50" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="590" y="50" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<text x="20" y="103">레인 1</text>
+<rect x="80" y="82" width="28" height="28" fill="#fdf2e9" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="110" y="82" width="28" height="28" fill="#fdf2e9" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="140" y="82" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="170" y="82" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="200" y="82" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="230" y="82" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="260" y="82" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="290" y="82" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="320" y="82" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="350" y="82" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="380" y="82" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="410" y="82" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="440" y="82" width="28" height="28" fill="#c0392b" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="470" y="82" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="500" y="82" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="530" y="82" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="560" y="82" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="590" y="82" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<text x="20" y="135">레인 2</text>
+<rect x="80" y="114" width="28" height="28" fill="#fdf2e9" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="110" y="114" width="28" height="28" fill="#fdf2e9" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="140" y="114" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="170" y="114" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="200" y="114" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="230" y="114" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="260" y="114" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="290" y="114" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="320" y="114" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="350" y="114" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="380" y="114" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="410" y="114" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="440" y="114" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="470" y="114" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="500" y="114" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="530" y="114" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="560" y="114" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="590" y="114" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<text x="20" y="167">레인 3</text>
+<rect x="80" y="146" width="28" height="28" fill="#fdf2e9" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="110" y="146" width="28" height="28" fill="#fdf2e9" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="140" y="146" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="170" y="146" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="200" y="146" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="230" y="146" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="260" y="146" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="290" y="146" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="320" y="146" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="350" y="146" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="380" y="146" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="410" y="146" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="440" y="146" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="470" y="146" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="500" y="146" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="530" y="146" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="560" y="146" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<rect x="590" y="146" width="28" height="28" fill="#eef3f8" stroke="#1f4e79" stroke-width="0.6"/>
+<line x1="215.0" y1="45" x2="215.0" y2="178" stroke="#6c3483" stroke-width="2" stroke-dasharray="5 3"/>
+<line x1="350.0" y1="45" x2="350.0" y2="178" stroke="#6c3483" stroke-width="2" stroke-dasharray="5 3"/>
+<line x1="485.0" y1="45" x2="485.0" y2="178" stroke="#6c3483" stroke-width="2" stroke-dasharray="5 3"/>
+<path d="M424,96 L440,96" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<path d="M214,160 Q320,210 454,110" fill="none" stroke="#c0392b" stroke-width="2" marker-end="url(#a)"/>
+<text x="360" y="215" text-anchor="middle" font-size="13">새 블록 B[i][j] = G( B[i][j-1], B[l][z] ) : 바로 앞 블록과 "참조 블록"을 압축</text>
+<text x="360" y="238" text-anchor="middle" font-size="13" fill="#c0392b">참조 위치 (l, z) 는 Argon2d 는 데이터에 따라, Argon2i 는 데이터와 무관하게 정한다</text>
+<text x="360" y="261" text-anchor="middle" font-size="13" fill="#1e8449">Argon2id: 첫 패스의 앞 두 슬라이스만 i 방식, 나머지는 d 방식</text>
+<text x="360" y="282" text-anchor="middle" font-size="12" fill="#9a7d0a">황색 = H0 에서 직접 만든 첫 두 블록,  점선 = 슬라이스 경계(동기화 지점)</text>
+</g></svg>

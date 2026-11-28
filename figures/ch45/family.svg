@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="Pretendard, sans-serif" font-size="13">
+<rect width="720" height="300" fill="#fff"/>
+<rect x="280" y="12" width="160" height="40" rx="6" fill="#1f4e79"/><text x="360" y="37" fill="#fff" text-anchor="middle" font-weight="bold">PAKE</text>
+<line x1="360" y1="52" x2="180" y2="90" stroke="#1f4e79" stroke-width="1.5"/><line x1="360" y1="52" x2="540" y2="90" stroke="#1f4e79" stroke-width="1.5"/>
+<rect x="60" y="90" width="240" height="56" rx="6" fill="#eef3f8" stroke="#1e8449"/><text x="180" y="112" text-anchor="middle" font-weight="bold" fill="#1e8449">균형형(balanced)</text><text x="180" y="132" text-anchor="middle">양쪽이 같은 비밀번호(또는 그 해시)</text>
+<rect x="420" y="90" width="240" height="56" rx="6" fill="#eef3f8" stroke="#6c3483"/><text x="540" y="112" text-anchor="middle" font-weight="bold" fill="#6c3483">증강형(augmented, aPAKE)</text><text x="540" y="132" text-anchor="middle">서버는 검증자만 보관</text>
+<g font-size="12">
+<rect x="20" y="170" width="100" height="110" rx="4" fill="#fff" stroke="#999"/><text x="70" y="192" text-anchor="middle" font-weight="bold">EKE</text><text x="70" y="212" text-anchor="middle">1992</text><text x="70" y="232" text-anchor="middle">역사적</text>
+<rect x="130" y="170" width="100" height="110" rx="4" fill="#fff" stroke="#999"/><text x="180" y="192" text-anchor="middle" font-weight="bold">SPAKE2</text><text x="180" y="212" text-anchor="middle">RFC 9382</text><text x="180" y="232" text-anchor="middle">고정 M, N</text>
+<rect x="240" y="170" width="100" height="110" rx="4" fill="#fff" stroke="#999"/><text x="290" y="192" text-anchor="middle" font-weight="bold">CPace</text><text x="290" y="212" text-anchor="middle">CFRG 초안</text><text x="290" y="232" text-anchor="middle">비번→생성원</text>
+<rect x="380" y="170" width="100" height="110" rx="4" fill="#fff" stroke="#999"/><text x="430" y="192" text-anchor="middle" font-weight="bold">SRP-6a</text><text x="430" y="212" text-anchor="middle">RFC 2945/5054</text><text x="430" y="232" text-anchor="middle">솔트 공개</text><text x="430" y="252" text-anchor="middle" fill="#c0392b">사전계산 가능</text>
+<rect x="490" y="170" width="100" height="110" rx="4" fill="#fff" stroke="#999"/><text x="540" y="192" text-anchor="middle" font-weight="bold">AuCPace</text><text x="540" y="212" text-anchor="middle">CPace 확장</text>
+<rect x="600" y="170" width="100" height="110" rx="4" fill="#fff" stroke="#1e8449" stroke-width="2"/><text x="650" y="192" text-anchor="middle" font-weight="bold">OPAQUE</text><text x="650" y="212" text-anchor="middle">RFC 9807</text><text x="650" y="232" text-anchor="middle">OPRF 기반</text><text x="650" y="252" text-anchor="middle" fill="#1e8449">사전계산 저항</text>
+</g>
+<line x1="180" y1="146" x2="70" y2="170" stroke="#999"/><line x1="180" y1="146" x2="180" y2="170" stroke="#999"/><line x1="180" y1="146" x2="290" y2="170" stroke="#999"/>
+<line x1="540" y1="146" x2="430" y2="170" stroke="#999"/><line x1="540" y1="146" x2="540" y2="170" stroke="#999"/><line x1="540" y1="146" x2="650" y2="170" stroke="#999"/>
+</svg>

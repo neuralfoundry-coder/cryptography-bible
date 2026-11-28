@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 620" font-family="Pretendard, sans-serif" font-size="13">
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#1f4e79"/></marker></defs>
+<g text-anchor="middle">
+<text x="90" y="40" fill="#9a7d0a" font-weight="bold">PSK 또는 0</text>
+<line x1="150" y1="35" x2="245" y2="62" stroke="#1f4e79" marker-end="url(#a)"/>
+<text x="300" y="20" font-size="11.5">salt = 0</text><line x1="300" y1="25" x2="300" y2="50" stroke="#1f4e79" marker-end="url(#a)"/>
+<rect x="240" y="52" width="120" height="30" rx="4" fill="#1f4e79"/><text x="300" y="72" fill="#fff">HKDF-Extract</text>
+<line x1="300" y1="82" x2="300" y2="104" stroke="#1f4e79" marker-end="url(#a)"/>
+<rect x="225" y="105" width="150" height="30" rx="15" fill="#eef3f8" stroke="#1f4e79"/><text x="300" y="125" font-weight="bold">Early Secret</text>
+<line x1="375" y1="120" x2="455" y2="120" stroke="#6c3483" marker-end="url(#a)"/>
+<text x="590" y="112" font-size="12" fill="#6c3483">binder_key, c e traffic (0-RTT),</text><text x="590" y="128" font-size="12" fill="#6c3483">e exp master</text>
+<line x1="300" y1="135" x2="300" y2="160" stroke="#1f4e79" marker-end="url(#a)"/>
+<rect x="215" y="160" width="170" height="26" rx="4" fill="#fff" stroke="#888"/><text x="300" y="178" font-size="12">Derive-Secret(., "derived", "")</text>
+<line x1="300" y1="186" x2="300" y2="210" stroke="#1f4e79" marker-end="url(#a)"/>
+<text x="90" y="226" fill="#c0392b" font-weight="bold">(EC)DHE / ML-KEM</text>
+<line x1="160" y1="222" x2="238" y2="222" stroke="#1f4e79" marker-end="url(#a)"/>
+<rect x="240" y="210" width="120" height="30" rx="4" fill="#1f4e79"/><text x="300" y="230" fill="#fff">HKDF-Extract</text>
+<line x1="300" y1="240" x2="300" y2="262" stroke="#1f4e79" marker-end="url(#a)"/>
+<rect x="210" y="263" width="180" height="30" rx="15" fill="#eef3f8" stroke="#1f4e79"/><text x="300" y="283" font-weight="bold">Handshake Secret</text>
+<line x1="390" y1="270" x2="455" y2="262" stroke="#c0392b" marker-end="url(#a)"/>
+<line x1="390" y1="285" x2="455" y2="296" stroke="#c0392b" marker-end="url(#a)"/>
+<text x="590" y="262" font-size="12" fill="#c0392b">c hs traffic (CH..SH)</text>
+<text x="590" y="300" font-size="12" fill="#c0392b">s hs traffic (CH..SH)</text>
+<line x1="300" y1="293" x2="300" y2="318" stroke="#1f4e79" marker-end="url(#a)"/>
+<rect x="215" y="318" width="170" height="26" rx="4" fill="#fff" stroke="#888"/><text x="300" y="336" font-size="12">Derive-Secret(., "derived", "")</text>
+<line x1="300" y1="344" x2="300" y2="368" stroke="#1f4e79" marker-end="url(#a)"/>
+<text x="120" y="384" fill="#888" font-weight="bold">0</text>
+<line x1="135" y1="380" x2="238" y2="380" stroke="#1f4e79" marker-end="url(#a)"/>
+<rect x="240" y="368" width="120" height="30" rx="4" fill="#1f4e79"/><text x="300" y="388" fill="#fff">HKDF-Extract</text>
+<line x1="300" y1="398" x2="300" y2="420" stroke="#1f4e79" marker-end="url(#a)"/>
+<rect x="220" y="421" width="160" height="30" rx="15" fill="#eef3f8" stroke="#1f4e79"/><text x="300" y="441" font-weight="bold">Master Secret</text>
+<line x1="380" y1="428" x2="455" y2="410" stroke="#1e8449" marker-end="url(#a)"/>
+<line x1="380" y1="436" x2="455" y2="440" stroke="#1e8449" marker-end="url(#a)"/>
+<line x1="380" y1="444" x2="455" y2="470" stroke="#1e8449" marker-end="url(#a)"/>
+<line x1="370" y1="450" x2="455" y2="500" stroke="#1e8449" marker-end="url(#a)"/>
+<text x="590" y="412" font-size="12" fill="#1e8449">c ap traffic (CH..SF)</text>
+<text x="590" y="444" font-size="12" fill="#1e8449">s ap traffic (CH..SF)</text>
+<text x="590" y="474" font-size="12" fill="#1e8449">exp master (CH..SF)</text>
+<text x="590" y="504" font-size="12" fill="#1e8449">res master (CH..CF)</text>
+<rect x="40" y="535" width="680" height="70" rx="5" fill="#eef3f8"/>
+<text x="380" y="558" font-size="12.5">트래픽 비밀 → Expand-Label(., "key", "", 16) / Expand-Label(., "iv", "", 12)</text>
+<text x="380" y="578" font-size="12.5">Finished 키 = Expand-Label(base, "finished", "", 32),  KeyUpdate = Expand-Label(., "traffic upd", "", 32)</text>
+<text x="380" y="597" font-size="12" fill="#555">괄호 안: Derive-Secret 에 들어가는 전사 해시의 범위 (SF = 서버 Finished, CF = 클라이언트 Finished)</text>
+</g></svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" font-family="Pretendard, sans-serif" font-size="13">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker><marker id="r" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#c0392b"/></marker></defs>
+<rect width="720" height="320" fill="#fff"/>
+<text x="360" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">폴라드 로: 꼬리와 순환이 그리스 문자 ρ 모양을 만든다</text>
+<g fill="#1f4e79">
+<circle cx="120" cy="290" r="5"/><circle cx="150" cy="250" r="5"/><circle cx="180" cy="212" r="5"/><circle cx="210" cy="176" r="5"/>
+</g>
+<path d="M120 290 L150 250 L180 212 L210 176" stroke="#1f4e79" stroke-width="1.6" fill="none"/>
+<circle cx="290" cy="130" r="80" fill="none" stroke="#c0392b" stroke-width="1.6" stroke-dasharray="2 0"/>
+<g fill="#c0392b"><circle cx="210" cy="130" r="5"/><circle cx="233" cy="73" r="5"/><circle cx="290" cy="50" r="5"/><circle cx="347" cy="73" r="5"/><circle cx="370" cy="130" r="5"/><circle cx="347" cy="187" r="5"/><circle cx="290" cy="210" r="5"/><circle cx="233" cy="187" r="5"/></g>
+<line x1="210" y1="176" x2="211" y2="137" stroke="#1f4e79" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="105" y="310" font-size="12">x_0 = g^(a0) h^(b0)</text>
+<text x="70" y="205" fill="#1f4e79">꼬리 (길이 약 √(πn/8))</text>
+<text x="300" y="135" text-anchor="middle" fill="#c0392b">순환</text>
+<text x="200" y="125" text-anchor="end" font-size="12" fill="#c0392b">x_i = x_j</text>
+<rect x="420" y="50" width="285" height="210" fill="#eef3f8" stroke="#1f4e79"/>
+<text x="562" y="74" text-anchor="middle" font-weight="bold">걸음 함수 f (세 갈래)</text>
+<text x="435" y="100">S0: x → x^2, (a,b) → (2a, 2b)</text>
+<text x="435" y="122">S1: x → x·h, (a,b) → (a, b+1)</text>
+<text x="435" y="144">S2: x → x·g, (a,b) → (a+1, b)</text>
+<text x="435" y="176">충돌 g^a h^b = g^a' h^b' 이면</text>
+<text x="435" y="198">log h = (a' - a)/(b - b') mod n</text>
+<text x="435" y="228" fill="#1e8449">플로이드: 거북이 1걸음, 토끼 2걸음</text>
+<text x="435" y="248" fill="#1e8449">메모리 O(1), 시간 O(√n)</text>
+</svg>

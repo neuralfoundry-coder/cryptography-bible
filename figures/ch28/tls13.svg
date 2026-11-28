@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" font-family="Pretendard, sans-serif" font-size="13">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker></defs>
+<rect width="720" height="380" fill="#ffffff"/>
+<text x="360" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">TLS 1.3 키 스케줄 (RFC 8446 7.1, 단순화)</text>
+<g text-anchor="middle">
+<rect x="20" y="50" width="110" height="28" fill="#fdf2e9" stroke="#9a7d0a"/><text x="75" y="69">PSK 또는 0</text>
+<rect x="20" y="165" width="110" height="28" fill="#fdf2e9" stroke="#9a7d0a"/><text x="75" y="184">(EC)DHE 비밀</text>
+<rect x="20" y="280" width="110" height="28" fill="#fdf2e9" stroke="#9a7d0a"/><text x="75" y="299">0</text>
+<rect x="200" y="45" width="100" height="38" fill="#1f4e79"/><text x="250" y="69" fill="#fff">Extract</text>
+<rect x="200" y="160" width="100" height="38" fill="#1f4e79"/><text x="250" y="184" fill="#fff">Extract</text>
+<rect x="200" y="275" width="100" height="38" fill="#1f4e79"/><text x="250" y="299" fill="#fff">Extract</text>
+<rect x="340" y="50" width="130" height="28" fill="#e9f7ef" stroke="#1e8449"/><text x="405" y="69">Early Secret</text>
+<rect x="340" y="165" width="130" height="28" fill="#e9f7ef" stroke="#1e8449"/><text x="405" y="184">Handshake Secret</text>
+<rect x="340" y="280" width="130" height="28" fill="#e9f7ef" stroke="#1e8449"/><text x="405" y="299">Master Secret</text>
+<rect x="235" y="112" width="150" height="24" fill="#eef3f8" stroke="#1f4e79"/><text x="310" y="129" font-size="12">Derive-Secret "derived"</text>
+<rect x="235" y="227" width="150" height="24" fill="#eef3f8" stroke="#1f4e79"/><text x="310" y="244" font-size="12">Derive-Secret "derived"</text>
+<rect x="520" y="40" width="190" height="48" fill="#f4ecf7" stroke="#6c3483"/><text x="615" y="60" font-size="12">binder_key</text><text x="615" y="78" font-size="12">c e traffic (0-RTT)</text>
+<rect x="520" y="155" width="190" height="48" fill="#f4ecf7" stroke="#6c3483"/><text x="615" y="175" font-size="12">c hs traffic / s hs traffic</text><text x="615" y="193" font-size="12">(핸드셰이크 키)</text>
+<rect x="520" y="270" width="190" height="48" fill="#f4ecf7" stroke="#6c3483"/><text x="615" y="290" font-size="12">c ap / s ap traffic, exp master</text><text x="615" y="308" font-size="12">res master (재개용)</text>
+</g>
+<line x1="130" y1="64" x2="198" y2="64" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="130" y1="179" x2="198" y2="179" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="130" y1="294" x2="198" y2="294" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="300" y1="64" x2="338" y2="64" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="300" y1="179" x2="338" y2="179" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="300" y1="294" x2="338" y2="294" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="405" y1="78" x2="340" y2="110" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="280" y1="136" x2="250" y2="158" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="405" y1="193" x2="340" y2="225" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="280" y1="251" x2="250" y2="273" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="470" y1="64" x2="518" y2="64" stroke="#6c3483" marker-end="url(#a)"/>
+<line x1="470" y1="179" x2="518" y2="179" stroke="#6c3483" marker-end="url(#a)"/>
+<line x1="470" y1="294" x2="518" y2="294" stroke="#6c3483" marker-end="url(#a)"/>
+<text x="110" y="125" fill="#9a7d0a" font-size="12">salt 로 이전 단계</text><text x="110" y="140" fill="#9a7d0a" font-size="12">비밀이 들어간다</text>
+<text x="360" y="350" text-anchor="middle" fill="#1e8449">오른쪽 화살표는 모두 HKDF-Expand-Label(비밀, 레이블, 트랜스크립트 해시, 길이)</text>
+<text x="360" y="370" text-anchor="middle" fill="#c0392b">레이블이 다르면 키가 독립 — 한 비밀에서 수십 개의 용도별 키를 안전하게 뽑는다</text>
+</svg>

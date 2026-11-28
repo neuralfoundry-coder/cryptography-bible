@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Pretendard, sans-serif" font-size="14" viewBox="0 0 720 260"><defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker></defs>
+<rect width="720" height="260" fill="#fff"/>
+<text x="360" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">레인보우 테이블의 체인: 해시 H 와 축약 R_i 를 번갈아 적용</text>
+<g text-anchor="middle" font-size="13">
+<rect x="15" y="60" width="80" height="30" fill="#e9f7ef" stroke="#1e8449"/><text x="55" y="80">시작 P0</text>
+<rect x="140" y="60" width="70" height="30" fill="#eef3f8" stroke="#1f4e79"/><text x="175" y="80">h0</text>
+<rect x="255" y="60" width="70" height="30" fill="#e9f7ef" stroke="#1e8449"/><text x="290" y="80">P1</text>
+<rect x="370" y="60" width="70" height="30" fill="#eef3f8" stroke="#1f4e79"/><text x="405" y="80">h1</text>
+<text x="490" y="80">. . .</text>
+<rect x="540" y="60" width="70" height="30" fill="#eef3f8" stroke="#1f4e79"/><text x="575" y="80">h(t-1)</text>
+<rect x="635" y="60" width="75" height="30" fill="#fdedec" stroke="#c0392b"/><text x="672" y="80">끝 Pt</text>
+<text x="117" y="54" fill="#1f4e79">H</text><text x="232" y="54" fill="#9a7d0a">R0</text><text x="347" y="54" fill="#1f4e79">H</text><text x="622" y="54" fill="#9a7d0a">R</text>
+</g>
+<line x1="95" y1="75" x2="138" y2="75" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="210" y1="75" x2="253" y2="75" stroke="#9a7d0a" marker-end="url(#a)"/>
+<line x1="325" y1="75" x2="368" y2="75" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="440" y1="75" x2="470" y2="75" stroke="#9a7d0a" marker-end="url(#a)"/>
+<line x1="610" y1="75" x2="633" y2="75" stroke="#9a7d0a" marker-end="url(#a)"/>
+<rect x="160" y="120" width="400" height="60" fill="#f4ecf7" stroke="#6c3483"/>
+<text x="360" y="145" text-anchor="middle" fill="#6c3483">저장하는 것: (P0, Pt) 한 쌍뿐</text>
+<text x="360" y="167" text-anchor="middle" fill="#6c3483" font-size="12">체인 하나가 t 개의 암호를 대표한다 → 저장 공간 1/t</text>
+<text x="360" y="215" text-anchor="middle" font-size="13">탐색: 표적 해시에 R_j, H, ... 를 적용해 끝점이 표에 있는지 보고,</text>
+<text x="360" y="237" text-anchor="middle" font-size="13">있으면 해당 시작점에서 체인을 다시 걸어 원상을 꺼낸다 (시간-메모리 절충)</text>
+</svg>

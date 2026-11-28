@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Pretendard, sans-serif" font-size="13" viewBox="0 0 720 274">
+<rect width="720" height="274" fill="#fff"/>
+<text x="360.0" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">TCP+TLS 와 QUIC 의 계층 비교</text>
+<rect x="22" y="40" width="336.0" height="46" rx="4" fill="#e9f7ef" stroke="#1f4e79"/>
+<text x="190.0" y="68" text-anchor="middle">HTTP/2</text>
+<rect x="362.0" y="40" width="336.0" height="46" rx="4" fill="#e9f7ef" stroke="#1f4e79"/>
+<text x="530.0" y="68" text-anchor="middle">HTTP/3</text>
+<rect x="22" y="96" width="336.0" height="46" rx="4" fill="#dbe7f3" stroke="#1f4e79"/>
+<text x="190.0" y="124" text-anchor="middle">TLS 1.3 레코드</text>
+<rect x="362.0" y="96" width="336.0" height="46" rx="4" fill="#dbe7f3" stroke="#1f4e79"/>
+<text x="530.0" y="124" text-anchor="middle">QUIC (스트림·혼잡제어·신뢰성) + TLS 1.3 핸드셰이크</text>
+<rect x="22" y="152" width="336.0" height="46" rx="4" fill="#fcf3cf" stroke="#1f4e79"/>
+<text x="190.0" y="180" text-anchor="middle">TCP (커널, 평문 헤더)</text>
+<rect x="362.0" y="152" width="336.0" height="46" rx="4" fill="#f4ecf7" stroke="#1f4e79"/>
+<text x="530.0" y="180" text-anchor="middle">패킷 보호: AEAD + 헤더 보호</text>
+<rect x="22" y="208" width="336.0" height="46" rx="4" fill="#ffffff" stroke="#1f4e79"/>
+<text x="190.0" y="236" text-anchor="middle">IP</text>
+<rect x="362.0" y="208" width="336.0" height="46" rx="4" fill="#ffffff" stroke="#1f4e79"/>
+<text x="530.0" y="236" text-anchor="middle">UDP / IP</text>
+</svg>

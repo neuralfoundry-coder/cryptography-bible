@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" font-family="Pretendard, sans-serif" font-size="14">
+<rect width="720" height="330" fill="#ffffff"/>
+<text x="20" y="28" font-size="16" font-weight="bold" fill="#1f4e79">비밀 MAC과 추측값을 바이트 단위로 비교</text>
+<text x="20" y="70" fill="#333">비밀</text>
+<g font-family="Menlo, monospace" font-size="14">
+<rect x="90" y="50" width="50" height="32" fill="#eef3f8" stroke="#1f4e79"/><text x="103" y="72">7a</text>
+<rect x="140" y="50" width="50" height="32" fill="#eef3f8" stroke="#1f4e79"/><text x="153" y="72">3f</text>
+<rect x="190" y="50" width="50" height="32" fill="#eef3f8" stroke="#1f4e79"/><text x="203" y="72">c1</text>
+<rect x="240" y="50" width="50" height="32" fill="#eef3f8" stroke="#1f4e79"/><text x="253" y="72">08</text>
+<rect x="290" y="50" width="50" height="32" fill="#eef3f8" stroke="#1f4e79"/><text x="303" y="72">..</text>
+</g>
+<text x="20" y="122" fill="#333">추측 1</text>
+<g font-family="Menlo, monospace"><rect x="90" y="102" width="50" height="32" fill="#fdecea" stroke="#c0392b"/><text x="103" y="124">00</text></g>
+<rect x="400" y="108" width="20" height="20" fill="#c0392b"/><text x="430" y="123">1회 비교 후 반환 → 짧은 시간</text>
+<text x="20" y="174" fill="#333">추측 2</text>
+<g font-family="Menlo, monospace"><rect x="90" y="154" width="50" height="32" fill="#e8f6ee" stroke="#1e8449"/><text x="103" y="176">7a</text>
+<rect x="140" y="154" width="50" height="32" fill="#fdecea" stroke="#c0392b"/><text x="153" y="176">00</text></g>
+<rect x="400" y="160" width="40" height="20" fill="#c0392b"/><text x="450" y="175">2회 비교</text>
+<text x="20" y="226" fill="#333">추측 3</text>
+<g font-family="Menlo, monospace"><rect x="90" y="206" width="50" height="32" fill="#e8f6ee" stroke="#1e8449"/><text x="103" y="228">7a</text>
+<rect x="140" y="206" width="50" height="32" fill="#e8f6ee" stroke="#1e8449"/><text x="153" y="228">3f</text>
+<rect x="190" y="206" width="50" height="32" fill="#fdecea" stroke="#c0392b"/><text x="203" y="228">00</text></g>
+<rect x="400" y="212" width="60" height="20" fill="#c0392b"/><text x="470" y="227">3회 비교</text>
+<line x1="20" y1="262" x2="700" y2="262" stroke="#999"/>
+<text x="20" y="292" fill="#1f4e79" font-weight="bold">결과:</text>
+<text x="70" y="292" fill="#333">응답 시간이 "맞춘 접두사 길이"에 비례한다. 바이트마다 256번만 시도하면 된다.</text>
+<text x="70" y="316" fill="#333">전수 조사 256^n 이 256·n 으로 무너진다 (16바이트 태그: 2^128 → 4096).</text>
+</svg>

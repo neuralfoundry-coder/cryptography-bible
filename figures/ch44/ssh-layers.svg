@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Pretendard, sans-serif" font-size="13" viewBox="0 0 720 330">
+<rect width="720" height="330" fill="#fff"/>
+<text x="360.0" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">SSH 프로토콜의 세 계층 (RFC 4251–4254)</text>
+<rect x="22" y="40" width="676" height="46" rx="4" fill="#e9f7ef" stroke="#1f4e79"/>
+<text x="360.0" y="60" text-anchor="middle">연결 프로토콜 (RFC 4254)</text>
+<text x="360.0" y="77" text-anchor="middle">채널: 셸, exec, 포트 포워딩, 에이전트</text>
+<rect x="22" y="96" width="676" height="46" rx="4" fill="#fcf3cf" stroke="#1f4e79"/>
+<text x="360.0" y="116" text-anchor="middle">사용자 인증 (RFC 4252)</text>
+<text x="360.0" y="133" text-anchor="middle">publickey, password, keyboard-interactive</text>
+<rect x="22" y="152" width="676" height="46" rx="4" fill="#dbe7f3" stroke="#1f4e79"/>
+<text x="360.0" y="172" text-anchor="middle">전송 계층 (RFC 4253)</text>
+<text x="360.0" y="189" text-anchor="middle">버전 교환, KEXINIT 협상, 키 교환, 호스트 키 서명</text>
+<rect x="22" y="208" width="471.99999999999994" height="46" rx="4" fill="#eef3f8" stroke="#1f4e79"/>
+<text x="258.0" y="228" text-anchor="middle">이진 패킷: 길이 </text>
+<text x="258.0" y="245" text-anchor="middle"> 패딩 길이 </text>
+<text x="258.0" y="262" text-anchor="middle"> 페이로드 </text>
+<text x="258.0" y="279" text-anchor="middle"> 패딩 </text>
+<text x="258.0" y="296" text-anchor="middle"> MAC</text>
+<rect x="497.99999999999994" y="208" width="200.0" height="46" rx="4" fill="#fdedec" stroke="#1f4e79"/>
+<text x="598.0" y="228" text-anchor="middle">암묵적 32비트</text>
+<text x="598.0" y="245" text-anchor="middle">순서 번호</text>
+<rect x="22" y="264" width="676" height="46" rx="4" fill="#ffffff" stroke="#1f4e79"/>
+<text x="360.0" y="292" text-anchor="middle">TCP</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="Pretendard, sans-serif" font-size="14">
+<rect width="720" height="300" fill="#fff"/>
+<text x="20" y="26" font-size="16" font-weight="bold" fill="#1f4e79">Flush+Reload: 공유 메모리의 캐시 상태로 피해자의 접근을 엿본다</text>
+<g text-anchor="middle">
+<rect x="30" y="60" width="150" height="70" rx="6" fill="#eef3f8" stroke="#1f4e79"/><text x="105" y="90" font-weight="bold">1. Flush</text><text x="105" y="112" font-size="12">clflush(라인)</text>
+<rect x="210" y="60" width="150" height="70" rx="6" fill="#f4ecf7" stroke="#6c3483"/><text x="285" y="90" font-weight="bold">2. 대기</text><text x="285" y="112" font-size="12">피해자 실행</text>
+<rect x="390" y="60" width="150" height="70" rx="6" fill="#eef3f8" stroke="#1f4e79"/><text x="465" y="90" font-weight="bold">3. Reload</text><text x="465" y="112" font-size="12">접근 시간 측정</text>
+<rect x="570" y="60" width="130" height="70" rx="6" fill="#fef9e7" stroke="#9a7d0a"/><text x="635" y="90" font-weight="bold">4. 판정</text><text x="635" y="112" font-size="12">빠름=피해자 사용</text>
+</g>
+<path d="M180 95 H205 M360 95 H385 M540 95 H565" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#333"/></marker></defs>
+<text x="30" y="175" font-weight="bold" fill="#1f4e79">접근 시간 분포</text>
+<line x1="30" y1="270" x2="690" y2="270" stroke="#333"/>
+<rect x="90" y="200" width="30" height="70" fill="#1e8449"/><rect x="120" y="185" width="30" height="85" fill="#1e8449"/><rect x="150" y="215" width="30" height="55" fill="#1e8449"/>
+<text x="80" y="290" fill="#1e8449">캐시 적중 (약 수십 사이클)</text>
+<rect x="470" y="225" width="30" height="45" fill="#c0392b"/><rect x="500" y="205" width="30" height="65" fill="#c0392b"/><rect x="530" y="230" width="30" height="40" fill="#c0392b"/>
+<text x="450" y="290" fill="#c0392b">캐시 미스 (DRAM, 수백 사이클)</text>
+<line x1="320" y1="180" x2="320" y2="270" stroke="#9a7d0a" stroke-dasharray="5 4"/><text x="290" y="176" fill="#9a7d0a">임계값</text>
+</svg>

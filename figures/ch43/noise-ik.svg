@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Pretendard, sans-serif" font-size="13" viewBox="0 0 720 358">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker><marker id="r" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#c0392b"/></marker></defs>
+<rect width="720" height="358" fill="#fff"/>
+<text x="360.0" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">Noise_IK: 응답자 정적 키를 미리 알 때 (1-RTT, 0-RTT 데이터)</text>
+<rect x="50" y="36" width="160" height="30" rx="4" fill="#1f4e79"/><text x="130" y="56" text-anchor="middle" fill="#fff" font-weight="bold">개시자 I</text>
+<line x1="130" y1="66" x2="130" y2="348" stroke="#999" stroke-dasharray="4,3"/>
+<rect x="510" y="36" width="160" height="30" rx="4" fill="#1f4e79"/><text x="590" y="56" text-anchor="middle" fill="#fff" font-weight="bold">응답자 R</text>
+<line x1="590" y1="66" x2="590" y2="348" stroke="#999" stroke-dasharray="4,3"/>
+<line x1="590" y1="100" x2="134" y2="100" stroke="#6c3483" stroke-width="2" marker-end="url(#a)"/>
+<text x="360.0" y="92" text-anchor="middle" fill="#6c3483" font-weight="bold">← s   (사전 지식: 설정 파일, 공개키 고정)</text>
+<text x="360.0" y="118" text-anchor="middle" font-size="11.5" fill="#444">핸드셰이크 전에 h 에 s_r 을 섞어 둔다</text>
+<line x1="130" y1="162" x2="586" y2="162" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<text x="360.0" y="154" text-anchor="middle" fill="#1f4e79" font-weight="bold">→ e, es, s, ss  + 페이로드</text>
+<text x="360.0" y="180" text-anchor="middle" font-size="11.5" fill="#444">DH(e_i,s_r), DH(s_i,s_r): 첫 메시지부터 암호화</text>
+<line x1="590" y1="224" x2="134" y2="224" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<text x="360.0" y="216" text-anchor="middle" fill="#1f4e79" font-weight="bold">← e, ee, se  + 페이로드</text>
+<text x="360.0" y="242" text-anchor="middle" font-size="11.5" fill="#444">DH(e_r,e_i), DH(s_i,e_r): 전방 안전성 확보</text>
+<line x1="130" y1="286" x2="586" y2="286" stroke="#1e8449" stroke-width="2" marker-end="url(#a)"/>
+<text x="360.0" y="278" text-anchor="middle" fill="#1e8449" font-weight="bold">전송 데이터</text>
+<text x="360.0" y="304" text-anchor="middle" font-size="11.5" fill="#444">첫 페이로드는 재전송·KCI 측면에서 약한 보장</text>
+</svg>

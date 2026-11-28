@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" font-family="Pretendard, sans-serif" font-size="13">
+<rect width="720" height="280" fill="#fff"/>
+<text x="20" y="26" font-size="16" font-weight="bold" fill="#1f4e79">공개 TLS 인증서 최대 유효기간 변화 (CA/B 포럼)</text>
+<g>
+<text x="20" y="64">~2015</text><rect x="120" y="50" width="580" height="20" fill="#1f4e79" opacity="0.35"/><text x="600" y="65" fill="#fff">5년(약 60개월)</text>
+<text x="20" y="99">2015.4</text><rect x="120" y="85" width="380" height="20" fill="#1f4e79" opacity="0.5"/><text x="420" y="100" fill="#fff">39개월</text>
+<text x="20" y="134">2018.3</text><rect x="120" y="120" width="267" height="20" fill="#1f4e79" opacity="0.65"/><text x="310" y="135" fill="#fff">825일</text>
+<text x="20" y="169">2020.9</text><rect x="120" y="155" width="128" height="20" fill="#1f4e79" opacity="0.8"/><text x="175" y="170" fill="#fff">398일</text>
+<text x="20" y="204">2026.3.15</text><rect x="120" y="190" width="65" height="20" fill="#c0392b"/><text x="195" y="205">200일</text>
+<text x="20" y="234">2027.3.15</text><rect x="120" y="220" width="32" height="20" fill="#c0392b"/><text x="160" y="235">100일</text>
+<text x="20" y="264">2029.3.15</text><rect x="120" y="250" width="15" height="20" fill="#c0392b"/><text x="145" y="265">47일 (도메인 검증 재사용 10일)</text>
+</g>
+</svg>

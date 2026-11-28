@@ -4,3 +4,6 @@ pub mod prime;
 pub mod pss;
 pub mod real;
 pub mod textbook;
+
+#[cfg(test)]
+mod tests;

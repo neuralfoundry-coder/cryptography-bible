@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="Pretendard, sans-serif" font-size="14">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker></defs>
+<rect width="720" height="300" fill="#ffffff"/>
+<text x="360" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">CMAC: CBC-MAC 의 마지막 블록에 부분키 K1 또는 K2 를 섞는다</text>
+<g text-anchor="middle">
+<rect x="70" y="50" width="90" height="28" fill="#e9f7ef" stroke="#1e8449"/><text x="115" y="69">M1</text>
+<rect x="250" y="50" width="90" height="28" fill="#e9f7ef" stroke="#1e8449"/><text x="295" y="69">M2</text>
+<rect x="480" y="50" width="120" height="28" fill="#e9f7ef" stroke="#1e8449"/><text x="540" y="69">Mn (마지막)</text>
+<text x="420" y="135" font-size="20" fill="#1f4e79">. . .</text>
+<rect x="70" y="150" width="90" height="36" fill="#1f4e79"/><text x="115" y="173" fill="#fff">E_K</text>
+<rect x="250" y="150" width="90" height="36" fill="#1f4e79"/><text x="295" y="173" fill="#fff">E_K</text>
+<rect x="495" y="150" width="90" height="36" fill="#1f4e79"/><text x="540" y="173" fill="#fff">E_K</text>
+<rect x="620" y="150" width="80" height="36" fill="#fdedec" stroke="#c0392b"/><text x="660" y="173">태그 T</text>
+<rect x="600" y="95" width="110" height="28" fill="#fdf2e9" stroke="#9a7d0a"/><text x="655" y="114" font-size="12">K1 또는 K2</text>
+</g>
+<line x1="115" y1="78" x2="115" y2="148" stroke="#1f4e79" marker-end="url(#a)"/>
+<circle cx="295" cy="110" r="11" fill="#fff" stroke="#c0392b" stroke-width="2"/><line x1="288" y1="110" x2="302" y2="110" stroke="#c0392b" stroke-width="2"/><line x1="295" y1="103" x2="295" y2="117" stroke="#c0392b" stroke-width="2"/>
+<line x1="295" y1="78" x2="295" y2="97" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="295" y1="121" x2="295" y2="148" stroke="#1f4e79" marker-end="url(#a)"/>
+<path d="M160,168 L200,168 L200,110 L282,110" fill="none" stroke="#1f4e79" marker-end="url(#a)"/>
+<circle cx="540" cy="110" r="11" fill="#fff" stroke="#c0392b" stroke-width="2"/><line x1="533" y1="110" x2="547" y2="110" stroke="#c0392b" stroke-width="2"/><line x1="540" y1="103" x2="540" y2="117" stroke="#c0392b" stroke-width="2"/>
+<line x1="540" y1="78" x2="540" y2="97" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="540" y1="121" x2="540" y2="148" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="600" y1="109" x2="553" y2="110" stroke="#9a7d0a" marker-end="url(#a)"/>
+<path d="M340,168 L380,168 L380,110 L400,110" fill="none" stroke="#1f4e79"/>
+<path d="M450,110 L527,110" fill="none" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="585" y1="168" x2="618" y2="168" stroke="#1f4e79" marker-end="url(#a)"/>
+<rect x="20" y="215" width="680" height="72" fill="#eef3f8" stroke="#1f4e79"/>
+<text x="35" y="238" font-size="13">L = E_K(0^128),  K1 = L·x,  K2 = L·x² (GF(2^128), 넘치면 0x87 을 XOR)</text>
+<text x="35" y="258" font-size="13">Mn 이 꽉 찬 블록이면 K1 을, 모자라면 10...0 패딩 후 K2 를 XOR 한다</text>
+<text x="35" y="278" font-size="13" fill="#c0392b">두 경우를 다른 부분키로 구분해 패딩 모호성과 길이 확장 위조를 함께 막는다</text>
+</svg>

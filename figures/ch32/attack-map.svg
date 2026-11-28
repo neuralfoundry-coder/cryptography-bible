@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif" font-size="13">
+<rect width="760" height="330" fill="#fff"/>
+<text x="380" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f4e79">RSA 공격 지도: 무엇이 잘못되면 무엇이 깨지는가</text>
+<rect x="290" y="140" width="180" height="50" rx="25" fill="#1f4e79"/><text x="380" y="170" text-anchor="middle" fill="#fff" font-size="15" font-weight="bold">RSA</text>
+<g stroke="#888" stroke-width="1.2"><line x1="380" y1="140" x2="130" y2="75"/><line x1="380" y1="140" x2="380" y2="75"/><line x1="380" y1="140" x2="630" y2="75"/><line x1="380" y1="190" x2="130" y2="255"/><line x1="380" y1="190" x2="380" y2="255"/><line x1="380" y1="190" x2="630" y2="255"/></g>
+<rect x="30" y="45" width="200" height="60" rx="6" fill="#f7f1dc" stroke="#9a7d0a"/><text x="130" y="68" text-anchor="middle" font-weight="bold" fill="#9a7d0a">수학 매개변수</text><text x="130" y="88" text-anchor="middle">작은 e(하스타드), 작은 d(위너)</text>
+<rect x="280" y="45" width="200" height="60" rx="6" fill="#fbeceb" stroke="#c0392b"/><text x="380" y="68" text-anchor="middle" font-weight="bold" fill="#c0392b">패딩</text><text x="380" y="88" text-anchor="middle">무패딩, v1.5 오라클(블라이헨바허)</text>
+<rect x="530" y="45" width="200" height="60" rx="6" fill="#efe6f4" stroke="#6c3483"/><text x="630" y="68" text-anchor="middle" font-weight="bold" fill="#6c3483">키 운영</text><text x="630" y="88" text-anchor="middle">공통 모듈, 키 재사용</text>
+<rect x="30" y="225" width="200" height="60" rx="6" fill="#eef3f8" stroke="#1f4e79"/><text x="130" y="248" text-anchor="middle" font-weight="bold" fill="#1f4e79">소수 생성</text><text x="130" y="268" text-anchor="middle">가까운 p,q · 공유 소수 · ROCA</text>
+<rect x="280" y="225" width="200" height="60" rx="6" fill="#e9f5ee" stroke="#1e8449"/><text x="380" y="248" text-anchor="middle" font-weight="bold" fill="#1e8449">구현·물리</text><text x="380" y="268" text-anchor="middle">CRT 결함, 타이밍, 캐시</text>
+<rect x="530" y="225" width="200" height="60" rx="6" fill="#f4f4f4" stroke="#555"/><text x="630" y="248" text-anchor="middle" font-weight="bold" fill="#555">순수 계산</text><text x="630" y="268" text-anchor="middle">GNFS, (미래) 쇼어</text>
+<text x="380" y="316" text-anchor="middle" font-size="12" fill="#555">실전에서 깨진 RSA 대부분은 아래 줄 오른쪽(GNFS)이 아니라 나머지 다섯 칸에서 나왔다</text>
+</svg>

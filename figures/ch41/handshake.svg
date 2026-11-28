@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" font-family="Pretendard, sans-serif" font-size="13">
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#1f4e79"/></marker>
+<marker id="r" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#c0392b"/></marker>
+<marker id="g" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#1e8449"/></marker></defs>
+<rect x="40" y="15" width="160" height="34" rx="5" fill="#1f4e79"/><text x="120" y="37" fill="#fff" text-anchor="middle" font-weight="bold">클라이언트</text>
+<rect x="560" y="15" width="160" height="34" rx="5" fill="#1f4e79"/><text x="640" y="37" fill="#fff" text-anchor="middle" font-weight="bold">서버</text>
+<line x1="120" y1="50" x2="120" y2="545" stroke="#888" stroke-dasharray="4 4"/><line x1="640" y1="50" x2="640" y2="545" stroke="#888" stroke-dasharray="4 4"/>
+<rect x="210" y="62" width="340" height="62" rx="4" fill="#eef3f8"/>
+<text x="380" y="80" text-anchor="middle" font-weight="bold">ClientHello</text>
+<text x="380" y="98" text-anchor="middle" font-size="11.5">+ key_share, supported_versions, signature_algorithms</text>
+<text x="380" y="114" text-anchor="middle" font-size="11.5">+ (psk_key_exchange_modes, pre_shared_key)</text>
+<line x1="122" y1="132" x2="636" y2="132" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<rect x="210" y="148" width="340" height="44" rx="4" fill="#eef3f8"/>
+<text x="380" y="166" text-anchor="middle" font-weight="bold">ServerHello</text>
+<text x="380" y="183" text-anchor="middle" font-size="11.5">+ key_share (평문 마지막 메시지)</text>
+<line x1="638" y1="200" x2="124" y2="200" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<rect x="650" y="205" width="100" height="40" rx="4" fill="#fff" stroke="#9a7d0a"/><text x="700" y="222" text-anchor="middle" font-size="11" fill="#9a7d0a">ECDHE 완료</text><text x="700" y="238" text-anchor="middle" font-size="11" fill="#9a7d0a">hs 키 유도</text>
+<rect x="210" y="214" width="340" height="104" rx="4" fill="#fdf2f0" stroke="#c0392b"/>
+<text x="380" y="234" text-anchor="middle" font-weight="bold" fill="#c0392b">{EncryptedExtensions}</text>
+<text x="380" y="254" text-anchor="middle" fill="#c0392b">{CertificateRequest*}</text>
+<text x="380" y="272" text-anchor="middle" fill="#c0392b">{Certificate}</text>
+<text x="380" y="290" text-anchor="middle" fill="#c0392b">{CertificateVerify}</text>
+<text x="380" y="308" text-anchor="middle" fill="#c0392b">{Finished}</text>
+<line x1="638" y1="326" x2="124" y2="326" stroke="#c0392b" stroke-width="2" marker-end="url(#r)"/>
+<rect x="210" y="338" width="340" height="26" rx="4" fill="#eaf6ee"/><text x="380" y="356" text-anchor="middle" fill="#1e8449">[응용 데이터] (0.5-RTT)</text>
+<line x1="638" y1="372" x2="124" y2="372" stroke="#1e8449" stroke-width="2" marker-end="url(#g)"/>
+<rect x="210" y="384" width="340" height="44" rx="4" fill="#fdf2f0" stroke="#c0392b"/>
+<text x="380" y="402" text-anchor="middle" fill="#c0392b">{Certificate*}  {CertificateVerify*}</text>
+<text x="380" y="420" text-anchor="middle" font-weight="bold" fill="#c0392b">{Finished}</text>
+<line x1="122" y1="436" x2="636" y2="436" stroke="#c0392b" stroke-width="2" marker-end="url(#r)"/>
+<rect x="210" y="452" width="340" height="26" rx="4" fill="#eaf6ee"/><text x="380" y="470" text-anchor="middle" fill="#1e8449">[응용 데이터]  &lt;-&gt;  [응용 데이터]</text>
+<line x1="122" y1="486" x2="636" y2="486" stroke="#1e8449" stroke-width="2" marker-end="url(#g)"/>
+<line x1="638" y1="494" x2="124" y2="494" stroke="#1e8449" stroke-width="2" marker-end="url(#g)"/>
+<text x="20" y="168" font-size="11" fill="#1f4e79">1-RTT</text><line x1="20" y1="132" x2="20" y2="436" stroke="#1f4e79" stroke-width="3"/>
+<text x="40" y="528" font-size="11.5" fill="#333">파란색: 평문   빨간색 { }: 핸드셰이크 트래픽 키로 보호   녹색 [ ]: 응용 트래픽 키로 보호   *: 선택</text>
+</svg>

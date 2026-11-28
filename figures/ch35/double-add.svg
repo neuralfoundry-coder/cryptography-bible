@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 230">
+<rect width="800" height="230" fill="white"/>
+<text x="20" y="30" font-family="Pretendard, sans-serif" font-size="15" font-weight="bold" fill="#1f4e79">k = 13 = 1101₂ 의 두 배-덧셈 (왼쪽 비트부터)</text>
+<rect x="40" y="55" width="150" height="40" rx="6" fill="#eef3f8" stroke="#c0392b" stroke-width="2"/>
+<text x="115" y="81" text-anchor="middle" font-family="Pretendard, sans-serif" font-size="16" font-weight="bold" fill="#c0392b">비트 1</text>
+<text x="115" y="125" text-anchor="middle" font-family="Pretendard, sans-serif" font-size="13" fill="#333">두 배 + 덧셈</text>
+<text x="115" y="148" text-anchor="middle" font-family="Pretendard, sans-serif" font-size="12" fill="#666">O → 2O = O, +G</text>
+<rect x="65" y="165" width="100" height="36" rx="18" fill="#1f4e79"/>
+<text x="115" y="189" text-anchor="middle" font-family="Pretendard, sans-serif" font-size="15" font-weight="bold" fill="white">G</text>
+<line x1="168" y1="183" x2="250" y2="183" stroke="#1e8449" stroke-width="2"/>
+<path d="M250,183 l-9,-5 v10 z" fill="#1e8449"/>
+<rect x="230" y="55" width="150" height="40" rx="6" fill="#eef3f8" stroke="#c0392b" stroke-width="2"/>
+<text x="305" y="81" text-anchor="middle" font-family="Pretendard, sans-serif" font-size="16" font-weight="bold" fill="#c0392b">비트 1</text>
+<text x="305" y="125" text-anchor="middle" font-family="Pretendard, sans-serif" font-size="13" fill="#333">두 배 + 덧셈</text>
+<text x="305" y="148" text-anchor="middle" font-family="Pretendard, sans-serif" font-size="12" fill="#666">2G, +G</text>
+<rect x="255" y="165" width="100" height="36" rx="18" fill="#1f4e79"/>
+<text x="305" y="189" text-anchor="middle" font-family="Pretendard, sans-serif" font-size="15" font-weight="bold" fill="white">3G</text>
+<line x1="358" y1="183" x2="440" y2="183" stroke="#1e8449" stroke-width="2"/>
+<path d="M440,183 l-9,-5 v10 z" fill="#1e8449"/>
+<rect x="420" y="55" width="150" height="40" rx="6" fill="#eef3f8" stroke="#9a7d0a" stroke-width="2"/>
+<text x="495" y="81" text-anchor="middle" font-family="Pretendard, sans-serif" font-size="16" font-weight="bold" fill="#9a7d0a">비트 0</text>
+<text x="495" y="125" text-anchor="middle" font-family="Pretendard, sans-serif" font-size="13" fill="#333">두 배만</text>
+<text x="495" y="148" text-anchor="middle" font-family="Pretendard, sans-serif" font-size="12" fill="#666">6G</text>
+<rect x="445" y="165" width="100" height="36" rx="18" fill="#1f4e79"/>
+<text x="495" y="189" text-anchor="middle" font-family="Pretendard, sans-serif" font-size="15" font-weight="bold" fill="white">6G</text>
+<line x1="548" y1="183" x2="630" y2="183" stroke="#1e8449" stroke-width="2"/>
+<path d="M630,183 l-9,-5 v10 z" fill="#1e8449"/>
+<rect x="610" y="55" width="150" height="40" rx="6" fill="#eef3f8" stroke="#c0392b" stroke-width="2"/>
+<text x="685" y="81" text-anchor="middle" font-family="Pretendard, sans-serif" font-size="16" font-weight="bold" fill="#c0392b">비트 1</text>
+<text x="685" y="125" text-anchor="middle" font-family="Pretendard, sans-serif" font-size="13" fill="#333">두 배 + 덧셈</text>
+<text x="685" y="148" text-anchor="middle" font-family="Pretendard, sans-serif" font-size="12" fill="#666">12G, +G</text>
+<rect x="635" y="165" width="100" height="36" rx="18" fill="#1f4e79"/>
+<text x="685" y="189" text-anchor="middle" font-family="Pretendard, sans-serif" font-size="15" font-weight="bold" fill="white">13G</text>
+<text x="400" y="222" text-anchor="middle" font-family="Pretendard, sans-serif" font-size="12" fill="#c0392b">비트에 따라 연산 수가 달라진다 → 타이밍 부채널의 원인</text>
+</svg>

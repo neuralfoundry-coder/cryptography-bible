@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 270" font-family="Pretendard, sans-serif" font-size="13">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker><marker id="r" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#c0392b"/></marker></defs>
+<rect width="720" height="270" fill="#fff"/>
+<text x="360" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">아기걸음-거인걸음: x = i·m + j</text>
+<line x1="40" y1="120" x2="690" y2="120" stroke="#1f4e79" stroke-width="2"/>
+<text x="40" y="145" text-anchor="middle">0</text><text x="690" y="145" text-anchor="middle">n</text>
+<g fill="#1e8449"><circle cx="40" cy="120" r="4"/><circle cx="56" cy="120" r="4"/><circle cx="72" cy="120" r="4"/><circle cx="88" cy="120" r="4"/><circle cx="104" cy="120" r="4"/><circle cx="120" cy="120" r="4"/><circle cx="136" cy="120" r="4"/><circle cx="152" cy="120" r="4"/></g>
+<text x="96" y="95" text-anchor="middle" fill="#1e8449" font-weight="bold">아기걸음 g^j (j &lt; m)</text>
+<text x="96" y="78" text-anchor="middle" fill="#1e8449">해시 표에 저장</text>
+<g stroke="#c0392b" fill="none" stroke-width="1.5">
+<path d="M560 120 Q 500 170 440 120" marker-end="url(#r)"/><path d="M440 120 Q 380 170 320 120" marker-end="url(#r)"/><path d="M320 120 Q 240 170 150 120" marker-end="url(#r)"/></g>
+<circle cx="560" cy="120" r="6" fill="#c0392b"/><text x="560" y="105" text-anchor="middle" fill="#c0392b" font-weight="bold">h = g^x</text>
+<text x="380" y="190" text-anchor="middle" fill="#c0392b">거인걸음: h·g^(-m) 을 반복 (한 걸음에 m 칸 왼쪽)</text>
+<circle cx="150" cy="120" r="6" fill="#9a7d0a"/>
+<rect x="150" y="205" width="420" height="50" fill="#eef3f8" stroke="#1f4e79"/>
+<text x="360" y="226" text-anchor="middle">i 번째 거인걸음이 [0, m) 구간에 떨어지면 표에서 j 를 찾는다</text>
+<text x="360" y="245" text-anchor="middle">시간·메모리 모두 O(√n), m = √n 을 올림</text>
+<line x1="40" y1="60" x2="168" y2="60" stroke="#1e8449"/><line x1="40" y1="55" x2="40" y2="65" stroke="#1e8449"/><line x1="168" y1="55" x2="168" y2="65" stroke="#1e8449"/>
+<text x="104" y="52" text-anchor="middle" font-size="12">m</text>
+</svg>

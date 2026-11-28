@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" font-family="Pretendard, sans-serif" font-size="13"><defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker></defs>
+<rect width="720" height="260" fill="#fff"/>
+<text x="360" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">Ascon 순열의 한 라운드 p = pL ∘ pS ∘ pC</text>
+<g font-size="13">
+<text x="20" y="70">x0</text><text x="20" y="100">x1</text><text x="20" y="130">x2</text><text x="20" y="160">x3</text><text x="20" y="190">x4</text>
+<rect x="50" y="55" width="620" height="25" fill="#eef3f8" stroke="#1f4e79"/>
+<rect x="50" y="85" width="620" height="25" fill="#eef3f8" stroke="#1f4e79"/>
+<rect x="50" y="115" width="620" height="25" fill="#eef3f8" stroke="#1f4e79"/>
+<rect x="50" y="145" width="620" height="25" fill="#eef3f8" stroke="#1f4e79"/>
+<rect x="50" y="175" width="620" height="25" fill="#eef3f8" stroke="#1f4e79"/>
+<rect x="60" y="115" width="80" height="25" fill="#9a7d0a"/><text x="100" y="132" text-anchor="middle" fill="#fff">⊕ c_r</text>
+<rect x="250" y="52" width="22" height="151" fill="#c0392b" opacity="0.85"/>
+<text x="261" y="222" text-anchor="middle" fill="#c0392b">5비트 S-상자 ×64 (열 방향)</text>
+<text x="560" y="70" text-anchor="middle">⊕ &gt;&gt;&gt;19 ⊕ &gt;&gt;&gt;28</text>
+<text x="560" y="100" text-anchor="middle">⊕ &gt;&gt;&gt;61 ⊕ &gt;&gt;&gt;39</text>
+<text x="560" y="130" text-anchor="middle">⊕ &gt;&gt;&gt;1 ⊕ &gt;&gt;&gt;6</text>
+<text x="560" y="160" text-anchor="middle">⊕ &gt;&gt;&gt;10 ⊕ &gt;&gt;&gt;17</text>
+<text x="560" y="190" text-anchor="middle">⊕ &gt;&gt;&gt;7 ⊕ &gt;&gt;&gt;41</text>
+<text x="560" y="222" text-anchor="middle" fill="#1e8449">pL: 워드별 선형 확산 (행 방향)</text>
+<text x="100" y="222" text-anchor="middle" fill="#9a7d0a">pC: 상수 덧셈</text>
+</g>
+<text x="360" y="250" text-anchor="middle" font-size="12">S-상자는 Keccak의 χ를 변형한 대수 차수 2 함수로, 비트 슬라이스로 AND·NOT·XOR 20여 개 명령으로 64열을 한꺼번에 처리한다.</text>
+</svg>

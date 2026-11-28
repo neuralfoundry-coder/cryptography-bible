@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" font-family="Pretendard, sans-serif" font-size="14">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker></defs>
+<rect width="720" height="250" fill="#ffffff"/>
+<text x="360" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">세 가지 안전성 개념과 일반 공격 비용 (n비트 출력)</text>
+<g text-anchor="middle">
+<rect x="30" y="50" width="200" height="110" rx="6" fill="#fdedec" stroke="#c0392b"/>
+<text x="130" y="78" font-weight="bold" fill="#c0392b">충돌 저항</text>
+<text x="130" y="102" font-size="12">H(x) = H(x'), x ≠ x' 인</text><text x="130" y="118" font-size="12">아무 쌍이나 찾기 어렵다</text>
+<text x="130" y="145" font-weight="bold">2^(n/2)</text>
+<rect x="260" y="50" width="200" height="110" rx="6" fill="#f4ecf7" stroke="#6c3483"/>
+<text x="360" y="78" font-weight="bold" fill="#6c3483">제2 역상 저항</text>
+<text x="360" y="102" font-size="12">주어진 x 에 대해 H(x') = H(x)</text><text x="360" y="118" font-size="12">인 x' ≠ x 찾기 어렵다</text>
+<text x="360" y="145" font-weight="bold">2^n</text>
+<rect x="490" y="50" width="200" height="110" rx="6" fill="#eef3f8" stroke="#1f4e79"/>
+<text x="590" y="78" font-weight="bold" fill="#1f4e79">역상 저항</text>
+<text x="590" y="102" font-size="12">주어진 y 에 대해 H(x) = y</text><text x="590" y="118" font-size="12">인 x 찾기 어렵다</text>
+<text x="590" y="145" font-weight="bold">2^n</text>
+<text x="245" y="200" fill="#1e8449" font-size="13">함의(⇒)</text>
+<text x="475" y="200" fill="#9a7d0a" font-size="13">조건부 함의(압축이 충분할 때)</text>
+<text x="360" y="235" font-size="12" fill="#555">가장 강한 요구(왼쪽)가 가장 싸게 깨진다: 생일 한계</text>
+</g>
+<g stroke="#1e8449" stroke-width="2" marker-end="url(#a)"><line x1="230" y1="105" x2="258" y2="105"/></g>
+<path d="M130,160 Q360,230 590,160" fill="none" stroke="#9a7d0a" stroke-dasharray="5" marker-end="url(#a)"/>
+<path d="M360,160 Q475,195 590,162" fill="none" stroke="#9a7d0a" stroke-dasharray="5" marker-end="url(#a)"/>
+</svg>

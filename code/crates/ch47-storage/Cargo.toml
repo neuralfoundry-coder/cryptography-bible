@@ -1,0 +1,19 @@
+[package]
+name = "ch47-storage"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[dependencies]
+aes = "0.8"
+aes-gcm = "0.10"
+xts-mode = "0.5"
+hkdf = "0.12"
+hmac = "0.12"
+sha2 = "0.10"
+age = "0.11"
+rand = "0.8"
+
+[dev-dependencies]
+hex-literal = "0.4"

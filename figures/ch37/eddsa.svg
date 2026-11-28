@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" font-family="Pretendard, sans-serif" font-size="13">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker><marker id="r" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#c0392b"/></marker></defs>
+<rect width="720" height="250" fill="#fff"/>
+<text x="360" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">Ed25519 서명 (RFC 8032): 결정적 논스</text>
+<g text-anchor="middle">
+<rect x="20" y="95" width="110" height="34" fill="#fef9e7" stroke="#9a7d0a"/><text x="75" y="117">시드 32B</text>
+<rect x="160" y="95" width="100" height="34" fill="#1f4e79"/><text x="210" y="117" fill="#fff">SHA-512</text>
+<rect x="300" y="50" width="150" height="34" fill="#eef3f8" stroke="#1f4e79"/><text x="375" y="72">하위 32B → 클램핑 a</text>
+<rect x="300" y="140" width="150" height="34" fill="#f4ecf7" stroke="#6c3483"/><text x="375" y="162">상위 32B prefix</text>
+<rect x="490" y="50" width="210" height="34" fill="#e9f7ef" stroke="#1e8449"/><text x="595" y="72">공개키 A = aB</text>
+<rect x="490" y="140" width="210" height="34" fill="#fdedec" stroke="#c0392b"/><text x="595" y="162">r = H(prefix || M), R = rB</text>
+<rect x="490" y="195" width="210" height="40" fill="#eef3f8" stroke="#1f4e79"/><text x="595" y="212">k = H(R || A || M)</text><text x="595" y="229">S = r + k·a mod L</text>
+<text x="200" y="220" fill="#9a7d0a">서명 = R(32B) || S(32B)</text>
+</g>
+<line x1="130" y1="112" x2="158" y2="112" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="260" y1="105" x2="298" y2="72" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="260" y1="120" x2="298" y2="155" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="450" y1="67" x2="488" y2="67" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="450" y1="157" x2="488" y2="157" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="595" y1="174" x2="595" y2="193" stroke="#1f4e79" marker-end="url(#a)"/>
+</svg>

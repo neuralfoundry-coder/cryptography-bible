@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="Pretendard, sans-serif" font-size="14">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker></defs>
+<rect width="720" height="300" fill="#ffffff"/>
+<text x="360" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">HMAC(K, m) = H( (K' xor opad) || H( (K' xor ipad) || m ) )</text>
+<rect x="20" y="50" width="120" height="30" fill="#fdf2e9" stroke="#9a7d0a"/><text x="80" y="70" text-anchor="middle">키 K</text>
+<line x1="80" y1="80" x2="80" y2="103" stroke="#1f4e79" marker-end="url(#a)"/>
+<rect x="15" y="105" width="130" height="40" fill="#eef3f8" stroke="#1f4e79"/><text x="80" y="122" text-anchor="middle" font-size="12">길면 H(K), 짧으면</text><text x="80" y="138" text-anchor="middle" font-size="12">0 을 채워 K' (B 바이트)</text>
+<line x1="145" y1="125" x2="200" y2="95" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="145" y1="125" x2="200" y2="215" stroke="#1f4e79" marker-end="url(#a)"/>
+<circle cx="215" cy="90" r="11" fill="#fff" stroke="#c0392b" stroke-width="2"/><line x1="208" y1="90" x2="222" y2="90" stroke="#c0392b" stroke-width="2"/><line x1="215" y1="83" x2="215" y2="97" stroke="#c0392b" stroke-width="2"/><text x="215" y="65" text-anchor="middle" fill="#6c3483" font-size="12">ipad = 0x36...</text>
+<circle cx="215" cy="220" r="11" fill="#fff" stroke="#c0392b" stroke-width="2"/><line x1="208" y1="220" x2="222" y2="220" stroke="#c0392b" stroke-width="2"/><line x1="215" y1="213" x2="215" y2="227" stroke="#c0392b" stroke-width="2"/><text x="215" y="255" text-anchor="middle" fill="#6c3483" font-size="12">opad = 0x5c...</text>
+<line x1="226" y1="90" x2="268" y2="90" stroke="#1f4e79" marker-end="url(#a)"/>
+<rect x="270" y="75" width="110" height="30" fill="#f4ecf7" stroke="#6c3483"/><text x="325" y="95" text-anchor="middle">K' xor ipad</text>
+<rect x="380" y="75" width="110" height="30" fill="#e9f7ef" stroke="#1e8449"/><text x="435" y="95" text-anchor="middle">메시지 m</text>
+<line x1="490" y1="90" x2="528" y2="90" stroke="#1f4e79" marker-end="url(#a)"/>
+<rect x="530" y="70" width="90" height="40" fill="#1f4e79"/><text x="575" y="95" text-anchor="middle" fill="#fff">H (안쪽)</text>
+<line x1="575" y1="110" x2="575" y2="150" stroke="#1f4e79"/><line x1="575" y1="150" x2="435" y2="150" stroke="#1f4e79"/><line x1="435" y1="150" x2="435" y2="203" stroke="#1f4e79" marker-end="url(#a)"/>
+<text x="585" y="140" font-size="12" fill="#1f4e79">안쪽 다이제스트 (L 바이트)</text>
+<line x1="226" y1="220" x2="268" y2="220" stroke="#1f4e79" marker-end="url(#a)"/>
+<rect x="270" y="205" width="110" height="30" fill="#f4ecf7" stroke="#6c3483"/><text x="325" y="225" text-anchor="middle">K' xor opad</text>
+<rect x="380" y="205" width="110" height="30" fill="#eef3f8" stroke="#1f4e79"/><text x="435" y="225" text-anchor="middle">H(...)</text>
+<line x1="490" y1="220" x2="528" y2="220" stroke="#1f4e79" marker-end="url(#a)"/>
+<rect x="530" y="200" width="90" height="40" fill="#1f4e79"/><text x="575" y="225" text-anchor="middle" fill="#fff">H (바깥쪽)</text>
+<line x1="620" y1="220" x2="648" y2="220" stroke="#1f4e79" marker-end="url(#a)"/>
+<rect x="650" y="205" width="60" height="30" fill="#fdedec" stroke="#c0392b"/><text x="680" y="225" text-anchor="middle">태그</text>
+<text x="360" y="288" text-anchor="middle" fill="#1e8449" font-size="13">바깥쪽 해시가 길이 확장 공격을 막는다: 공격자는 바깥 키 없이 이어 붙일 수 없다</text>
+</svg>

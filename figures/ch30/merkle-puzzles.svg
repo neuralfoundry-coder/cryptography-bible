@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Pretendard, sans-serif" font-size="14" viewBox="0 0 720 260"><defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker><marker id="r" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#c0392b"/></marker></defs>
+<rect width="720" height="260" fill="#fff"/>
+<text x="360" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">머클 퍼즐: 정직한 쪽 O(n), 도청자 O(n^2)</text>
+<text x="20" y="55" font-weight="bold">앨리스: 퍼즐 n 개 전송</text>
+<rect x="20" y="65" width="48" height="34" fill="#fdf2e9" stroke="#9a7d0a" stroke-width="1"/><text x="44" y="87" text-anchor="middle" font-size="12">P1</text>
+<rect x="75" y="65" width="48" height="34" fill="#fdf2e9" stroke="#9a7d0a" stroke-width="1"/><text x="99" y="87" text-anchor="middle" font-size="12">P2</text>
+<rect x="130" y="65" width="48" height="34" fill="#fdf2e9" stroke="#9a7d0a" stroke-width="1"/><text x="154" y="87" text-anchor="middle" font-size="12">P3</text>
+<rect x="185" y="65" width="48" height="34" fill="#fdf2e9" stroke="#9a7d0a" stroke-width="1"/><text x="209" y="87" text-anchor="middle" font-size="12">P4</text>
+<rect x="240" y="65" width="48" height="34" fill="#fdf2e9" stroke="#9a7d0a" stroke-width="1"/><text x="264" y="87" text-anchor="middle" font-size="12">P5</text>
+<rect x="295" y="65" width="48" height="34" fill="#fdf2e9" stroke="#9a7d0a" stroke-width="1"/><text x="319" y="87" text-anchor="middle" font-size="12">P6</text>
+<rect x="350" y="65" width="48" height="34" fill="#fdf2e9" stroke="#9a7d0a" stroke-width="1"/><text x="374" y="87" text-anchor="middle" font-size="12">P7</text>
+<rect x="405" y="65" width="48" height="34" fill="#fdf2e9" stroke="#c0392b" stroke-width="2"/><text x="429" y="87" text-anchor="middle" font-size="12">P8</text>
+<rect x="460" y="65" width="48" height="34" fill="#fdf2e9" stroke="#9a7d0a" stroke-width="1"/><text x="484" y="87" text-anchor="middle" font-size="12">P9</text>
+<rect x="515" y="65" width="48" height="34" fill="#fdf2e9" stroke="#9a7d0a" stroke-width="1"/><text x="539" y="87" text-anchor="middle" font-size="12">P10</text>
+<rect x="570" y="65" width="48" height="34" fill="#fdf2e9" stroke="#9a7d0a" stroke-width="1"/><text x="594" y="87" text-anchor="middle" font-size="12">P11</text>
+<rect x="625" y="65" width="48" height="34" fill="#fdf2e9" stroke="#9a7d0a" stroke-width="1"/><text x="649" y="87" text-anchor="middle" font-size="12">P12</text>
+<line x1="429" y1="99" x2="429" y2="140" stroke="#1f4e79" marker-end="url(#a)"/>
+<rect x="300" y="142" width="260" height="44" fill="#e9f7ef" stroke="#1e8449"/>
+<text x="430" y="160" text-anchor="middle" font-size="12">밥: 하나를 골라 약 m 번 전수 조사</text>
+<text x="430" y="178" text-anchor="middle" font-size="12">→ (id, 세션키) 를 얻고 id 만 공개</text>
+<rect x="20" y="142" width="250" height="44" fill="#fdedec" stroke="#c0392b"/>
+<text x="145" y="160" text-anchor="middle" font-size="12" fill="#c0392b">이브: id 가 어느 퍼즐인지 모른다</text>
+<text x="145" y="178" text-anchor="middle" font-size="12" fill="#c0392b">평균 n/2 개 x m 번 = O(n m)</text>
+<text x="360" y="222" text-anchor="middle">n ≈ m 이면 정직한 비용 O(n), 공격 비용 O(n^2): 2차 격차뿐</text>
+<text x="360" y="244" text-anchor="middle" font-size="12" fill="#6c3483">Barak–Mahmoody (2009): 랜덤 오라클만으로는 2차보다 큰 격차를 얻을 수 없다</text>
+</svg>

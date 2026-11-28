@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380">
+<rect width="800" height="380" fill="white"/>
+<text x="20" y="28" font-family="Pretendard, sans-serif" font-size="15" font-weight="bold" fill="#c0392b">무효 곡선·꼬임 공격: 검증하지 않은 점이 비밀 스칼라를 조각내 흘린다</text>
+<rect x="30" y="70" width="170" height="70" rx="7" fill="#fbeeee" stroke="#c0392b" stroke-width="2"/>
+<text x="115.0" y="102.0" text-anchor="middle" font-family="Pretendard, sans-serif" font-size="13" font-weight="bold" fill="#c0392b">공격자 맬러리</text>
+<text x="115.0" y="120.0" text-anchor="middle" font-family="Pretendard, sans-serif" font-size="11" fill="#444">작은 위수 점 Q 를 고름</text>
+<rect x="600" y="70" width="170" height="70" rx="7" fill="#eef3f8" stroke="#1f4e79" stroke-width="2"/>
+<text x="685.0" y="102.0" text-anchor="middle" font-family="Pretendard, sans-serif" font-size="13" font-weight="bold" fill="#1f4e79">서버 (비밀 d)</text>
+<text x="685.0" y="120.0" text-anchor="middle" font-family="Pretendard, sans-serif" font-size="11" fill="#444">점 검증 없음</text>
+<line x1="200" y1="90" x2="600" y2="90" stroke="#c0392b" stroke-width="2"/>
+<path d="M600,90 L590.0,85.0 L590.0,95.0 z" fill="#c0392b"/>
+<text x="406.0" y="84.0" font-family="Pretendard, sans-serif" font-size="11" fill="#c0392b">Q: 곡선 E 밖의 점 (위수 r 은 작다, 예 r = 13)</text>
+<line x1="600" y1="125" x2="200" y2="125" stroke="#1f4e79" stroke-width="2"/>
+<path d="M200,125 L210.0,130.0 L210.0,120.0 z" fill="#1f4e79"/>
+<text x="406.0" y="119.0" font-family="Pretendard, sans-serif" font-size="11" fill="#1f4e79">K = KDF([d]Q) 로 암호화한 응답</text>
+<rect x="30" y="180" width="350" height="70" rx="7" fill="#fdf2e9" stroke="#9a7d0a" stroke-width="2"/>
+<text x="205.0" y="212.0" text-anchor="middle" font-family="Pretendard, sans-serif" font-size="13" font-weight="bold" fill="#9a7d0a">[d]Q 는 위수 13 인 부분군 안에만 있다</text>
+<text x="205.0" y="230.0" text-anchor="middle" font-family="Pretendard, sans-serif" font-size="11" fill="#444">13 가지를 시도하면 d mod 13 을 안다</text>
+<line x1="115" y1="140" x2="115" y2="180" stroke="#9a7d0a" stroke-width="2"/>
+<path d="M115,180 L120.0,170.0 L110.0,170.0 z" fill="#9a7d0a"/>
+<rect x="420" y="180" width="350" height="70" rx="7" fill="#f4ecf7" stroke="#6c3483" stroke-width="2"/>
+<text x="595.0" y="212.0" text-anchor="middle" font-family="Pretendard, sans-serif" font-size="13" font-weight="bold" fill="#6c3483">여러 작은 소수 r_i 로 반복</text>
+<text x="595.0" y="230.0" text-anchor="middle" font-family="Pretendard, sans-serif" font-size="11" fill="#444">d mod r_1, d mod r_2, ... 를 모은다</text>
+<line x1="380" y1="215" x2="420" y2="215" stroke="#6c3483" stroke-width="2"/>
+<path d="M420,215 L410.0,210.0 L410.0,220.0 z" fill="#6c3483"/>
+<rect x="200" y="290" width="400" height="60" rx="7" fill="#1f4e79" stroke="#1f4e79" stroke-width="2"/>
+<text x="400.0" y="324.3333333333333" text-anchor="middle" font-family="Pretendard, sans-serif" font-size="13" font-weight="bold" fill="white">중국인의 나머지 정리(CRT) → d 전체 복구</text>
+<line x1="595" y1="250" x2="450" y2="290" stroke="#6c3483" stroke-width="2"/>
+<path d="M450,290 L461.0,292.2 L458.3,282.5 z" fill="#6c3483"/>
+<text x="400" y="372" text-anchor="middle" font-family="Pretendard, sans-serif" font-size="12" fill="#1e8449">방어: 곡선 위 검사 + 보조인자 처리, 또는 꼬임 안전 곡선(X25519)과 x 좌표 전용 래더</text>
+</svg>

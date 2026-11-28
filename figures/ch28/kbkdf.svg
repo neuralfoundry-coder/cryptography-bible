@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" font-family="Pretendard, sans-serif" font-size="13">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker></defs>
+<rect width="720" height="260" fill="#ffffff"/>
+<text x="360" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">SP 800-108 의 세 모드: 카운터, 피드백, 이중 파이프라인</text>
+<g text-anchor="middle">
+<text x="120" y="55" font-weight="bold" fill="#1f4e79">카운터 모드</text>
+<rect x="20" y="70" width="200" height="26" fill="#eef3f8" stroke="#1f4e79"/><text x="120" y="88" font-size="12">[i] || Label || 00 || Ctx || [L]</text>
+<rect x="70" y="115" width="100" height="32" fill="#1f4e79"/><text x="120" y="136" fill="#fff">PRF(K_in, ·)</text>
+<rect x="85" y="165" width="70" height="26" fill="#e9f7ef" stroke="#1e8449"/><text x="120" y="183">K(i)</text>
+<text x="120" y="220" font-size="12" fill="#1e8449">블록끼리 독립 → 병렬 계산 가능</text>
+<text x="360" y="55" font-weight="bold" fill="#1f4e79">피드백 모드</text>
+<rect x="255" y="70" width="210" height="26" fill="#eef3f8" stroke="#1f4e79"/><text x="360" y="88" font-size="12">K(i-1) || [i] || Label || 00 || Ctx || [L]</text>
+<rect x="310" y="115" width="100" height="32" fill="#1f4e79"/><text x="360" y="136" fill="#fff">PRF(K_in, ·)</text>
+<rect x="325" y="165" width="70" height="26" fill="#e9f7ef" stroke="#1e8449"/><text x="360" y="183">K(i)</text>
+<text x="360" y="220" font-size="12" fill="#9a7d0a">HKDF-Expand 와 같은 계열 (순차)</text>
+<text x="600" y="55" font-weight="bold" fill="#1f4e79">이중 파이프라인</text>
+<rect x="500" y="70" width="200" height="26" fill="#eef3f8" stroke="#1f4e79"/><text x="600" y="88" font-size="12">A(i) = PRF(K_in, A(i-1))</text>
+<rect x="550" y="115" width="100" height="32" fill="#1f4e79"/><text x="600" y="136" fill="#fff">PRF(K_in, ·)</text>
+<rect x="565" y="165" width="70" height="26" fill="#e9f7ef" stroke="#1e8449"/><text x="600" y="183">K(i)</text>
+<text x="600" y="220" font-size="12" fill="#6c3483">비밀 체인 A 와 출력 분리</text>
+</g>
+<line x1="120" y1="96" x2="120" y2="113" stroke="#1f4e79" marker-end="url(#a)"/><line x1="120" y1="147" x2="120" y2="163" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="360" y1="96" x2="360" y2="113" stroke="#1f4e79" marker-end="url(#a)"/><line x1="360" y1="147" x2="360" y2="163" stroke="#1f4e79" marker-end="url(#a)"/>
+<path d="M395,178 L440,178 L440,105 L410,105 L410,98" fill="none" stroke="#c0392b" marker-end="url(#a)"/>
+<line x1="600" y1="96" x2="600" y2="113" stroke="#1f4e79" marker-end="url(#a)"/><line x1="600" y1="147" x2="600" y2="163" stroke="#1f4e79" marker-end="url(#a)"/>
+<text x="360" y="250" text-anchor="middle" fill="#c0392b">[L] 을 입력에 넣어 출력 길이가 다르면 결과도 완전히 달라지게 한다</text>
+</svg>

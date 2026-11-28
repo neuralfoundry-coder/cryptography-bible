@@ -16,3 +16,6 @@ subtle = "2"
 
 [dev-dependencies]
 hex-literal = "0.4"
+
+[profile.test]
+opt-level = 3

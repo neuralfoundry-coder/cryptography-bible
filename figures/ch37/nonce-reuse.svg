@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="Pretendard, sans-serif" font-size="13">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker><marker id="r" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#c0392b"/></marker></defs>
+<rect width="720" height="300" fill="#fff"/>
+<text x="360" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">ECDSA 논스 재사용: 두 서명에서 개인키로</text>
+<g text-anchor="middle">
+<rect x="20" y="45" width="210" height="70" fill="#eef3f8" stroke="#1f4e79"/>
+<text x="125" y="68" font-weight="bold">서명 1: 메시지 m1</text><text x="125" y="88">r = x(kG) mod n</text><text x="125" y="106">s1 = k^-1(z1 + r·d)</text>
+<rect x="20" y="135" width="210" height="70" fill="#eef3f8" stroke="#1f4e79"/>
+<text x="125" y="158" font-weight="bold">서명 2: 메시지 m2</text><text x="125" y="178">r = x(kG) mod n  (같다!)</text><text x="125" y="196">s2 = k^-1(z2 + r·d)</text>
+<rect x="280" y="80" width="190" height="90" fill="#fdedec" stroke="#c0392b"/>
+<text x="375" y="104" font-weight="bold" fill="#c0392b">1단계: 빼기</text><text x="375" y="126">s1 − s2 = k^-1(z1 − z2)</text><text x="375" y="150">k = (z1 − z2)/(s1 − s2)</text>
+<rect x="510" y="80" width="190" height="90" fill="#e9f7ef" stroke="#1e8449"/>
+<text x="605" y="104" font-weight="bold" fill="#1e8449">2단계: 풀기</text><text x="605" y="126">s1·k = z1 + r·d</text><text x="605" y="150">d = (s1·k − z1)/r</text>
+<rect x="160" y="235" width="400" height="44" fill="#fef9e7" stroke="#9a7d0a"/>
+<text x="360" y="255">공격자가 아는 것: (r, s1, s2), 공개된 m1, m2 → z1, z2</text><text x="360" y="272" fill="#c0392b">필요한 것은 mod n 나눗셈 두 번뿐</text>
+</g>
+<line x1="230" y1="80" x2="278" y2="110" stroke="#c0392b" marker-end="url(#r)"/>
+<line x1="230" y1="170" x2="278" y2="140" stroke="#c0392b" marker-end="url(#r)"/>
+<line x1="470" y1="125" x2="508" y2="125" stroke="#1f4e79" marker-end="url(#a)"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 230" font-family="Pretendard, sans-serif" font-size="13">
+<rect width="720" height="230" fill="#ffffff"/>
+<text x="360" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">MD 계열의 계보와 충돌 공격 연표</text>
+<line x1="40" y1="120" x2="690" y2="120" stroke="#1f4e79" stroke-width="2"/>
+<g text-anchor="middle">
+<circle cx="60" cy="120" r="6" fill="#1f4e79"/><text x="60" y="100">1990 MD4</text>
+<circle cx="120" cy="120" r="6" fill="#1f4e79"/><text x="120" y="80">1992 MD5</text>
+<circle cx="165" cy="120" r="6" fill="#1f4e79"/><text x="165" y="100">1993 SHA-0</text>
+<circle cx="200" cy="120" r="6" fill="#1f4e79"/><text x="210" y="60">1995 SHA-1</text>
+<circle cx="295" cy="120" r="6" fill="#1e8449"/><text x="295" y="100" fill="#1e8449">2001 SHA-2</text>
+<circle cx="350" cy="120" r="6" fill="#c0392b"/><text x="350" y="150" fill="#c0392b">2004 MD5 충돌</text>
+<circle cx="370" cy="120" r="6" fill="#c0392b"/><text x="380" y="170" fill="#c0392b">2005 SHA-1 이론 공격</text>
+<circle cx="440" cy="120" r="6" fill="#c0392b"/><text x="440" y="190" fill="#c0392b">2008 위조 CA 인증서(MD5)</text>
+<circle cx="470" cy="120" r="6" fill="#9a7d0a"/><text x="470" y="100" fill="#9a7d0a">2012 Flame</text>
+<circle cx="490" cy="120" r="6" fill="#6c3483"/><text x="505" y="80" fill="#6c3483">2015 SHA-3</text>
+<circle cx="560" cy="120" r="6" fill="#c0392b"/><text x="560" y="150" fill="#c0392b">2017 SHAttered</text>
+<circle cx="600" cy="120" r="6" fill="#c0392b"/><text x="610" y="170" fill="#c0392b">2020 선택 접두사(Shambles)</text>
+<circle cx="665" cy="120" r="6" fill="#9a7d0a"/><text x="660" y="100" fill="#9a7d0a">2030 SHA-1 퇴역</text>
+</g>
+</svg>

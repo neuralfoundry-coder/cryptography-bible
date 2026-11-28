@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" font-family="Pretendard, sans-serif" font-size="13"><defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker></defs>
+<rect width="720" height="380" fill="#fff"/>
+<text x="360" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">장난감 SPN의 차분 특성: ΔP = 0B00 → ΔU4 = 0606, 확률 27/1024</text>
+<text x="40" y="55">ΔP</text><text x="200" y="55" font-weight="bold" fill="#c0392b">0000 1011 0000 0000</text>
+<rect x="140" y="70" width="80" height="26" fill="#eef3f8" stroke="#1f4e79"/><rect x="240" y="70" width="80" height="26" fill="#c0392b"/><rect x="340" y="70" width="80" height="26" fill="#eef3f8" stroke="#1f4e79"/><rect x="440" y="70" width="80" height="26" fill="#eef3f8" stroke="#1f4e79"/>
+<text x="280" y="88" text-anchor="middle" fill="#fff">S12: B→2</text><text x="560" y="88">p = 8/16</text>
+<text x="200" y="125" font-weight="bold" fill="#c0392b">0000 0000 0100 0000</text><text x="40" y="125">ΔU2</text>
+<rect x="140" y="140" width="80" height="26" fill="#eef3f8" stroke="#1f4e79"/><rect x="240" y="140" width="80" height="26" fill="#eef3f8" stroke="#1f4e79"/><rect x="340" y="140" width="80" height="26" fill="#c0392b"/><rect x="440" y="140" width="80" height="26" fill="#eef3f8" stroke="#1f4e79"/>
+<text x="380" y="158" text-anchor="middle" fill="#fff">S23: 4→6</text><text x="560" y="158">p = 6/16</text>
+<text x="200" y="195" font-weight="bold" fill="#c0392b">0000 0010 0010 0000</text><text x="40" y="195">ΔU3</text>
+<rect x="140" y="210" width="80" height="26" fill="#eef3f8" stroke="#1f4e79"/><rect x="240" y="210" width="80" height="26" fill="#c0392b"/><rect x="340" y="210" width="80" height="26" fill="#c0392b"/><rect x="440" y="210" width="80" height="26" fill="#eef3f8" stroke="#1f4e79"/>
+<text x="280" y="228" text-anchor="middle" fill="#fff">2→5</text><text x="380" y="228" text-anchor="middle" fill="#fff">2→5</text><text x="560" y="228">p = (6/16)²</text>
+<text x="200" y="265" font-weight="bold" fill="#c0392b">0000 0110 0000 0110</text><text x="40" y="265">ΔU4</text>
+<rect x="140" y="280" width="80" height="26" fill="#eef3f8" stroke="#1f4e79"/><rect x="240" y="280" width="80" height="26" fill="#1e8449"/><rect x="340" y="280" width="80" height="26" fill="#eef3f8" stroke="#1f4e79"/><rect x="440" y="280" width="80" height="26" fill="#1e8449"/>
+<text x="280" y="298" text-anchor="middle" fill="#fff">K5 추측</text><text x="480" y="298" text-anchor="middle" fill="#fff">K5 추측</text><text x="560" y="298" dx="0"> </text>
+<text x="40" y="330">ΔC</text><text x="200" y="330">0000 ???? 0000 ????</text>
+<text x="360" y="362" text-anchor="middle" font-size="12">빨간 S-상자 = 활성 S-상자. 마지막 라운드의 두 니블(녹색)만 부분 복호화해 8비트 부분키를 센다.</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" font-family="Pretendard, sans-serif" font-size="14">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker></defs>
+<rect width="720" height="260" fill="#ffffff"/>
+<text x="360" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">길이 확장 공격: 출력 = 내부 상태</text>
+<g text-anchor="middle">
+<text x="20" y="62" text-anchor="start" font-size="13" fill="#1f4e79">서버</text>
+<rect x="60" y="45" width="110" height="28" fill="#fdedec" stroke="#c0392b"/><text x="115" y="64">비밀 키 K</text>
+<rect x="170" y="45" width="160" height="28" fill="#eef3f8" stroke="#1f4e79"/><text x="250" y="64">메시지 M</text>
+<rect x="330" y="45" width="130" height="28" fill="#fdf2e9" stroke="#9a7d0a"/><text x="395" y="64">패딩 P(|K|+|M|)</text>
+<rect x="560" y="45" width="140" height="28" fill="#1f4e79"/><text x="630" y="64" fill="#fff">태그 T = 상태 h</text>
+<text x="20" y="152" text-anchor="start" font-size="13" fill="#c0392b">공격자</text>
+<rect x="60" y="135" width="400" height="28" fill="#f2f3f4" stroke="#999" stroke-dasharray="4"/><text x="260" y="154" fill="#777">키 없이도 길이만 알면 이 부분은 재현 가능</text>
+<rect x="460" y="135" width="110" height="28" fill="#f4ecf7" stroke="#6c3483"/><text x="515" y="154">확장 X</text>
+<rect x="570" y="135" width="130" height="28" fill="#fdf2e9" stroke="#9a7d0a"/><text x="635" y="154">새 패딩</text>
+<rect x="460" y="195" width="240" height="30" fill="#c0392b"/><text x="580" y="215" fill="#fff">T' = f(…f(T, X)…) 위조 태그</text>
+<text x="230" y="215" font-size="12" fill="#555">위조 메시지 M' = M ‖ P ‖ X</text>
+<text x="230" y="245" font-size="12" fill="#1e8449">대책: HMAC, SHA-512/256 같은 절단, SHA-3/BLAKE3</text>
+</g>
+<g stroke="#c0392b" stroke-width="2" fill="none" marker-end="url(#a)">
+<path d="M460,59 L558,59"/>
+<path d="M630,73 Q600,105 520,133"/>
+<line x1="580" y1="163" x2="580" y2="193"/>
+</g>
+</svg>

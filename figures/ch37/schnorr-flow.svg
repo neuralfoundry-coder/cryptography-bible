@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" font-family="Pretendard, sans-serif" font-size="13">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker><marker id="r" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#c0392b"/></marker></defs>
+<rect width="720" height="280" fill="#fff"/>
+<text x="360" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">식별 프로토콜에서 서명으로: 피아트–샤미르 변환</text>
+<g text-anchor="middle">
+<rect x="20" y="40" width="130" height="30" fill="#1f4e79"/><text x="85" y="60" fill="#fff">증명자 P (d)</text>
+<rect x="250" y="40" width="130" height="30" fill="#6c3483"/><text x="315" y="60" fill="#fff">검증자 V (Q)</text>
+<text x="200" y="100">R = kG (커밋)</text><text x="200" y="145">e (무작위 도전)</text><text x="200" y="190">s = k + e·d (응답)</text>
+<text x="200" y="250" fill="#1e8449">검증: sG = R + eQ</text>
+<rect x="430" y="40" width="270" height="200" fill="#eef3f8" stroke="#1f4e79"/>
+<text x="565" y="64" font-weight="bold" fill="#1f4e79">비대화형 서명</text>
+<text x="565" y="92">V 의 동전 던지기를 해시로 대체</text>
+<rect x="455" y="110" width="220" height="34" fill="#fdedec" stroke="#c0392b"/><text x="565" y="132">e = H(R || Q || m)</text>
+<text x="565" y="170">서명 = (R, s) 또는 (e, s)</text>
+<text x="565" y="196">랜덤 오라클 모형에서 EUF-CMA</text>
+<text x="565" y="222" fill="#9a7d0a">→ EdDSA, BIP-340 의 뼈대</text>
+</g>
+<line x1="85" y1="70" x2="85" y2="235" stroke="#999"/><line x1="315" y1="70" x2="315" y2="235" stroke="#999"/>
+<line x1="85" y1="110" x2="313" y2="110" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="315" y1="155" x2="87" y2="155" stroke="#6c3483" marker-end="url(#a)"/>
+<line x1="85" y1="200" x2="313" y2="200" stroke="#1f4e79" marker-end="url(#a)"/>
+</svg>

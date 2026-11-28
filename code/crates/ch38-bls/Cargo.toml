@@ -1,0 +1,12 @@
+[package]
+name = "ch38-bls"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[dependencies]
+bls12_381 = { version = "0.8", features = ["experimental"] }
+sha2 = "0.9"
+ff = "0.13"
+group = "0.13"

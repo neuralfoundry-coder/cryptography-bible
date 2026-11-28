@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 340" font-family="Pretendard, sans-serif" font-size="13">
+<rect width="820" height="340" fill="#fff"/>
+<text x="410" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f4e79">Keccak-f[1600] 상태: 5 × 5 레인 × 64비트 = 1600비트</text>
+<!-- 5x5 grid as slice -->
+<g stroke="#1f4e79" stroke-width="1">
+<rect x="60" y="236" width="52" height="44" fill="#c0392b"/>
+<text x="86" y="263" text-anchor="middle" stroke="none" fill="#fff" font-size="11">a[0]</text>
+<rect x="112" y="236" width="52" height="44" fill="#eef3f8"/>
+<text x="138" y="263" text-anchor="middle" stroke="none" fill="#222" font-size="11">a[1]</text>
+<rect x="164" y="236" width="52" height="44" fill="#eef3f8"/>
+<text x="190" y="263" text-anchor="middle" stroke="none" fill="#222" font-size="11">a[2]</text>
+<rect x="216" y="236" width="52" height="44" fill="#eef3f8"/>
+<text x="242" y="263" text-anchor="middle" stroke="none" fill="#222" font-size="11">a[3]</text>
+<rect x="268" y="236" width="52" height="44" fill="#eef3f8"/>
+<text x="294" y="263" text-anchor="middle" stroke="none" fill="#222" font-size="11">a[4]</text>
+<rect x="60" y="192" width="52" height="44" fill="#eef3f8"/>
+<text x="86" y="219" text-anchor="middle" stroke="none" fill="#222" font-size="11">a[5]</text>
+<rect x="112" y="192" width="52" height="44" fill="#eef3f8"/>
+<text x="138" y="219" text-anchor="middle" stroke="none" fill="#222" font-size="11">a[6]</text>
+<rect x="164" y="192" width="52" height="44" fill="#eef3f8"/>
+<text x="190" y="219" text-anchor="middle" stroke="none" fill="#222" font-size="11">a[7]</text>
+<rect x="216" y="192" width="52" height="44" fill="#eef3f8"/>
+<text x="242" y="219" text-anchor="middle" stroke="none" fill="#222" font-size="11">a[8]</text>
+<rect x="268" y="192" width="52" height="44" fill="#eef3f8"/>
+<text x="294" y="219" text-anchor="middle" stroke="none" fill="#222" font-size="11">a[9]</text>
+<rect x="60" y="148" width="52" height="44" fill="#eef3f8"/>
+<text x="86" y="175" text-anchor="middle" stroke="none" fill="#222" font-size="11">a[10]</text>
+<rect x="112" y="148" width="52" height="44" fill="#eef3f8"/>
+<text x="138" y="175" text-anchor="middle" stroke="none" fill="#222" font-size="11">a[11]</text>
+<rect x="164" y="148" width="52" height="44" fill="#eef3f8"/>
+<text x="190" y="175" text-anchor="middle" stroke="none" fill="#222" font-size="11">a[12]</text>
+<rect x="216" y="148" width="52" height="44" fill="#eef3f8"/>
+<text x="242" y="175" text-anchor="middle" stroke="none" fill="#222" font-size="11">a[13]</text>
+<rect x="268" y="148" width="52" height="44" fill="#eef3f8"/>
+<text x="294" y="175" text-anchor="middle" stroke="none" fill="#222" font-size="11">a[14]</text>
+<rect x="60" y="104" width="52" height="44" fill="#eef3f8"/>
+<text x="86" y="131" text-anchor="middle" stroke="none" fill="#222" font-size="11">a[15]</text>
+<rect x="112" y="104" width="52" height="44" fill="#eef3f8"/>
+<text x="138" y="131" text-anchor="middle" stroke="none" fill="#222" font-size="11">a[16]</text>
+<rect x="164" y="104" width="52" height="44" fill="#f3eef8"/>
+<text x="190" y="131" text-anchor="middle" stroke="none" fill="#222" font-size="11">a[17]</text>
+<rect x="216" y="104" width="52" height="44" fill="#f3eef8"/>
+<text x="242" y="131" text-anchor="middle" stroke="none" fill="#222" font-size="11">a[18]</text>
+<rect x="268" y="104" width="52" height="44" fill="#f3eef8"/>
+<text x="294" y="131" text-anchor="middle" stroke="none" fill="#222" font-size="11">a[19]</text>
+<rect x="60" y="60" width="52" height="44" fill="#f3eef8"/>
+<text x="86" y="87" text-anchor="middle" stroke="none" fill="#222" font-size="11">a[20]</text>
+<rect x="112" y="60" width="52" height="44" fill="#f3eef8"/>
+<text x="138" y="87" text-anchor="middle" stroke="none" fill="#222" font-size="11">a[21]</text>
+<rect x="164" y="60" width="52" height="44" fill="#f3eef8"/>
+<text x="190" y="87" text-anchor="middle" stroke="none" fill="#222" font-size="11">a[22]</text>
+<rect x="216" y="60" width="52" height="44" fill="#f3eef8"/>
+<text x="242" y="87" text-anchor="middle" stroke="none" fill="#222" font-size="11">a[23]</text>
+<rect x="268" y="60" width="52" height="44" fill="#f3eef8"/>
+<text x="294" y="87" text-anchor="middle" stroke="none" fill="#222" font-size="11">a[24]</text>
+</g>
+<text x="190" y="300" text-anchor="middle">x →  (0..4)</text>
+<text x="36" y="175" text-anchor="middle" transform="rotate(-90 36 175)">y →  (0..4)</text>
+<text x="190" y="325" text-anchor="middle" font-size="11" fill="#555">색: 파랑 = SHA3-256 레이트(17레인), 보라 = 용량(8레인)</text>
+<text x="560" y="62" text-anchor="middle" font-weight="bold" fill="#1f4e79">레인(lane) 하나 = u64</text>
+<rect x="410" y="75" width="19" height="26" fill="#c0392b" stroke="#c0392b"/>
+<rect x="429" y="75" width="19" height="26" fill="#fdecea" stroke="#c0392b"/>
+<rect x="448" y="75" width="19" height="26" fill="#fdecea" stroke="#c0392b"/>
+<rect x="467" y="75" width="19" height="26" fill="#fdecea" stroke="#c0392b"/>
+<rect x="486" y="75" width="19" height="26" fill="#fdecea" stroke="#c0392b"/>
+<rect x="505" y="75" width="19" height="26" fill="#fdecea" stroke="#c0392b"/>
+<rect x="524" y="75" width="19" height="26" fill="#fdecea" stroke="#c0392b"/>
+<rect x="543" y="75" width="19" height="26" fill="#fdecea" stroke="#c0392b"/>
+<rect x="562" y="75" width="19" height="26" fill="#fdecea" stroke="#c0392b"/>
+<rect x="581" y="75" width="19" height="26" fill="#fdecea" stroke="#c0392b"/>
+<rect x="600" y="75" width="19" height="26" fill="#fdecea" stroke="#c0392b"/>
+<rect x="619" y="75" width="19" height="26" fill="#fdecea" stroke="#c0392b"/>
+<rect x="638" y="75" width="19" height="26" fill="#fdecea" stroke="#c0392b"/>
+<rect x="657" y="75" width="19" height="26" fill="#fdecea" stroke="#c0392b"/>
+<rect x="676" y="75" width="19" height="26" fill="#fdecea" stroke="#c0392b"/>
+<rect x="695" y="75" width="19" height="26" fill="#fdecea" stroke="#c0392b"/>
+<text x="420" y="118" font-size="11">z=0</text><text x="700" y="118" font-size="11">… z=63</text>
+<line x1="112" y1="236" x2="410" y2="88" stroke="#c0392b" stroke-dasharray="4,3"/>
+<text x="410" y="160" font-weight="bold" fill="#1e8449">열(column)</text><text x="530" y="160" font-size="12">같은 x, z 의 5비트 — θ 가 패리티 계산</text>
+<text x="410" y="190" font-weight="bold" fill="#9a7d0a">행(row)</text><text x="530" y="190" font-size="12">같은 y, z 의 5비트 — χ 가 비선형 변환</text>
+<text x="410" y="220" font-weight="bold" fill="#c0392b">레인(lane)</text><text x="530" y="220" font-size="12">같은 x, y 의 64비트 — ρ 가 회전</text>
+<text x="410" y="250" font-weight="bold" fill="#6c3483">평면(plane)</text><text x="530" y="250" font-size="12">같은 y 의 5레인 — π 가 재배치</text>
+<text x="410" y="280" font-weight="bold" fill="#1f4e79">슬라이스(slice)</text><text x="530" y="280" font-size="12">같은 z 의 25비트</text>
+</svg>

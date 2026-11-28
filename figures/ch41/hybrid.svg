@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Pretendard, sans-serif" font-size="13">
+<text x="20" y="30" font-weight="bold" fill="#1f4e79">ClientHello key_share (그룹 X25519MLKEM768), 1216바이트</text>
+<rect x="20" y="42" width="600" height="40" fill="#6c3483"/><text x="320" y="67" fill="#fff" text-anchor="middle">ML-KEM-768 캡슐화 키 (1184)</text>
+<rect x="620" y="42" width="120" height="40" fill="#1f4e79"/><text x="680" y="67" fill="#fff" text-anchor="middle">X25519 (32)</text>
+<text x="20" y="118" font-weight="bold" fill="#1f4e79">ServerHello key_share, 1120바이트</text>
+<rect x="20" y="130" width="551" height="40" fill="#6c3483"/><text x="296" y="155" fill="#fff" text-anchor="middle">ML-KEM-768 암호문 (1088)</text>
+<rect x="571" y="130" width="120" height="40" fill="#1f4e79"/><text x="631" y="155" fill="#fff" text-anchor="middle">X25519 (32)</text>
+<text x="20" y="206" font-weight="bold" fill="#1f4e79">공유 비밀 (HKDF-Extract 의 IKM), 64바이트</text>
+<rect x="20" y="218" width="200" height="40" fill="#9a7d0a"/><text x="120" y="243" fill="#fff" text-anchor="middle">ML-KEM 비밀 (32)</text>
+<rect x="220" y="218" width="200" height="40" fill="#1e8449"/><text x="320" y="243" fill="#fff" text-anchor="middle">X25519 비밀 (32)</text>
+<text x="440" y="236" font-size="12" fill="#333">한쪽만 안전해도 전체가 안전하다:</text>
+<text x="440" y="254" font-size="12" fill="#333">키 스케줄의 HKDF 가 두 비밀을 섞는다</text>
+<text x="20" y="288" font-size="11.5" fill="#555">비교: X25519 단독은 클라이언트·서버 각 32바이트. 하이브리드는 왕복 약 2.3 kB 가 늘어난다.</text>
+</svg>

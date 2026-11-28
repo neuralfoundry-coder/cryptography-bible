@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="Pretendard, sans-serif" font-size="13"><defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker></defs>
+<rect width="720" height="300" fill="#fff"/>
+<text x="360" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">적분 성질의 전파 (16개 평문, 니블 하나만 전부 변화)</text>
+<g font-size="15" text-anchor="middle">
+<text x="60" y="65" font-size="13">P</text>
+<rect x="120" y="45" width="60" height="30" fill="#c0392b"/><text x="150" y="66" fill="#fff">A</text>
+<rect x="190" y="45" width="60" height="30" fill="#eef3f8" stroke="#1f4e79"/><text x="220" y="66">C</text>
+<rect x="260" y="45" width="60" height="30" fill="#eef3f8" stroke="#1f4e79"/><text x="290" y="66">C</text>
+<rect x="330" y="45" width="60" height="30" fill="#eef3f8" stroke="#1f4e79"/><text x="360" y="66">C</text>
+<text x="60" y="125" font-size="13">U2</text>
+<rect x="120" y="105" width="60" height="30" fill="#9a7d0a"/><text x="150" y="126" fill="#fff">1비트</text>
+<rect x="190" y="105" width="60" height="30" fill="#9a7d0a"/><text x="220" y="126" fill="#fff">1비트</text>
+<rect x="260" y="105" width="60" height="30" fill="#9a7d0a"/><text x="290" y="126" fill="#fff">1비트</text>
+<rect x="330" y="105" width="60" height="30" fill="#9a7d0a"/><text x="360" y="126" fill="#fff">1비트</text>
+<text x="60" y="185" font-size="13">U3</text>
+<rect x="120" y="165" width="60" height="30" fill="#c0392b"/><text x="150" y="186" fill="#fff">A</text>
+<rect x="190" y="165" width="60" height="30" fill="#c0392b"/><text x="220" y="186" fill="#fff">A</text>
+<rect x="260" y="165" width="60" height="30" fill="#c0392b"/><text x="290" y="186" fill="#fff">A</text>
+<rect x="330" y="165" width="60" height="30" fill="#c0392b"/><text x="360" y="186" fill="#fff">A</text>
+<text x="60" y="245" font-size="13">U4</text>
+<rect x="120" y="225" width="60" height="30" fill="#1e8449"/><text x="150" y="246" fill="#fff">B</text>
+<rect x="190" y="225" width="60" height="30" fill="#1e8449"/><text x="220" y="246" fill="#fff">B</text>
+<rect x="260" y="225" width="60" height="30" fill="#1e8449"/><text x="290" y="246" fill="#fff">B</text>
+<rect x="330" y="225" width="60" height="30" fill="#1e8449"/><text x="360" y="246" fill="#fff">B</text>
+</g>
+<g font-size="12">
+<text x="420" y="65">A = 16값이 모두 한 번씩 (All)</text>
+<text x="420" y="85">C = 상수 (Constant)</text>
+<text x="420" y="125">라운드 1 뒤: 각 니블에 균형 비트 하나씩</text>
+<text x="420" y="185">라운드 2 뒤: 네 비트가 S(x)의 비트들 →</text>
+<text x="420" y="202">  각 니블이 다시 16값 전부</text>
+<text x="420" y="245">라운드 3 뒤: XOR 합 = 0 (Balanced)</text>
+<text x="420" y="270" fill="#c0392b">→ 라운드 4 키를 니블별로 추측해 검사</text>
+</g>
+</svg>

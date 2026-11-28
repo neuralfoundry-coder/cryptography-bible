@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 360" font-family="Pretendard, sans-serif" font-size="12">
+<rect width="680" height="360" fill="#fff"/>
+<text x="20" y="25" font-weight="bold" fill="#1f4e79" font-size="14">루트 체인 (DH 래칫)</text>
+<text x="420" y="25" font-weight="bold" fill="#1e8449" font-size="14">대칭 체인 (KDF 래칫)</text>
+<g>
+<rect x="40" y="40" width="80" height="30" rx="4" fill="#1f4e79"/><text x="80" y="60" text-anchor="middle" fill="#fff">RK0</text>
+<rect x="40" y="150" width="80" height="30" rx="4" fill="#1f4e79"/><text x="80" y="170" text-anchor="middle" fill="#fff">RK1</text>
+<rect x="40" y="260" width="80" height="30" rx="4" fill="#1f4e79"/><text x="80" y="280" text-anchor="middle" fill="#fff">RK2</text>
+<line x1="80" y1="70" x2="80" y2="150" stroke="#1f4e79" stroke-width="2"/>
+<line x1="80" y1="180" x2="80" y2="260" stroke="#1f4e79" stroke-width="2"/>
+<rect x="150" y="95" width="120" height="28" rx="4" fill="#eef3f8" stroke="#c0392b"/><text x="210" y="114" text-anchor="middle" fill="#c0392b">DH(a1, B0)</text>
+<rect x="150" y="205" width="120" height="28" rx="4" fill="#eef3f8" stroke="#c0392b"/><text x="210" y="224" text-anchor="middle" fill="#c0392b">DH(b1, A1)</text>
+<line x1="150" y1="109" x2="82" y2="109" stroke="#c0392b" stroke-width="2"/>
+<line x1="150" y1="219" x2="82" y2="219" stroke="#c0392b" stroke-width="2"/>
+<text x="20" y="140" fill="#333">KDF_RK</text><text x="20" y="250" fill="#333">KDF_RK</text>
+<line x1="82" y1="140" x2="300" y2="140" stroke="#1e8449" stroke-width="2"/>
+<line x1="82" y1="250" x2="300" y2="250" stroke="#1e8449" stroke-width="2"/>
+<text x="150" y="155" fill="#1e8449">앨리스 송신 체인</text>
+<text x="150" y="265" fill="#1e8449">밥 송신 체인</text>
+</g>
+<g>
+<rect x="300" y="125" width="60" height="30" rx="4" fill="#1e8449"/><text x="330" y="145" text-anchor="middle" fill="#fff">CK0</text>
+<rect x="400" y="125" width="60" height="30" rx="4" fill="#1e8449"/><text x="430" y="145" text-anchor="middle" fill="#fff">CK1</text>
+<rect x="500" y="125" width="60" height="30" rx="4" fill="#1e8449"/><text x="530" y="145" text-anchor="middle" fill="#fff">CK2</text>
+<line x1="360" y1="140" x2="400" y2="140" stroke="#1e8449" stroke-width="2"/>
+<line x1="460" y1="140" x2="500" y2="140" stroke="#1e8449" stroke-width="2"/>
+<line x1="560" y1="140" x2="600" y2="140" stroke="#1e8449" stroke-width="2" stroke-dasharray="4 3"/>
+<rect x="305" y="75" width="50" height="26" rx="4" fill="#fff" stroke="#9a7d0a"/><text x="330" y="93" text-anchor="middle" fill="#9a7d0a">MK0</text>
+<rect x="405" y="75" width="50" height="26" rx="4" fill="#fff" stroke="#9a7d0a"/><text x="430" y="93" text-anchor="middle" fill="#9a7d0a">MK1</text>
+<rect x="505" y="75" width="50" height="26" rx="4" fill="#fff" stroke="#9a7d0a"/><text x="530" y="93" text-anchor="middle" fill="#9a7d0a">MK2</text>
+<line x1="330" y1="125" x2="330" y2="101" stroke="#9a7d0a"/><line x1="430" y1="125" x2="430" y2="101" stroke="#9a7d0a"/><line x1="530" y1="125" x2="530" y2="101" stroke="#9a7d0a"/>
+<rect x="300" y="235" width="60" height="30" rx="4" fill="#1e8449"/><text x="330" y="255" text-anchor="middle" fill="#fff">CK0'</text>
+<rect x="400" y="235" width="60" height="30" rx="4" fill="#1e8449"/><text x="430" y="255" text-anchor="middle" fill="#fff">CK1'</text>
+<line x1="360" y1="250" x2="400" y2="250" stroke="#1e8449" stroke-width="2"/>
+<rect x="305" y="290" width="50" height="26" rx="4" fill="#fff" stroke="#9a7d0a"/><text x="330" y="308" text-anchor="middle" fill="#9a7d0a">MK0'</text>
+<line x1="330" y1="265" x2="330" y2="290" stroke="#9a7d0a"/>
+</g>
+<text x="400" y="200" fill="#333">CK(i+1) = HMAC(CK(i), 0x02)</text>
+<text x="400" y="218" fill="#333">MK(i)   = HMAC(CK(i), 0x01)</text>
+<text x="20" y="345" fill="#666">DH 래칫은 새 비밀을 주입해 탈취 후 회복을, KDF 래칫은 단방향성으로 순방향 비밀성을 준다.</text>
+</svg>

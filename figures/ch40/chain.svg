@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" font-family="Pretendard, sans-serif" font-size="13">
+<rect width="720" height="360" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#c0392b"/></marker></defs>
+<text x="20" y="26" font-size="16" font-weight="bold" fill="#1f4e79">인증서 체인: 아래에서 위로 서명을 따라 신뢰 앵커까지</text>
+<g>
+<rect x="40" y="50" width="300" height="80" rx="6" fill="#eef3f8" stroke="#1f4e79" stroke-width="2"/>
+<text x="55" y="72" font-weight="bold">루트 CA (자기 서명, 신뢰 저장소)</text>
+<text x="55" y="92">Subject = Issuer = CN=Book Root CA</text>
+<text x="55" y="112">basicConstraints: CA, pathLen=1</text>
+<rect x="40" y="160" width="300" height="80" rx="6" fill="#f4ecf7" stroke="#6c3483" stroke-width="2"/>
+<text x="55" y="182" font-weight="bold">중간 CA (발급용)</text>
+<text x="55" y="202">Issuer = CN=Book Root CA</text>
+<text x="55" y="222">basicConstraints: CA, pathLen=0</text>
+<rect x="40" y="270" width="300" height="80" rx="6" fill="#e8f6ee" stroke="#1e8449" stroke-width="2"/>
+<text x="55" y="292" font-weight="bold">말단(엔드엔티티) 인증서</text>
+<text x="55" y="312">SAN: DNS:shop.example, EKU: serverAuth</text>
+<text x="55" y="332">유효기간 ≤ 200일 (2026.3.15~)</text>
+</g>
+<path d="M360 300 C420 290 420 210 360 205" fill="none" stroke="#c0392b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M360 195 C420 185 420 100 360 95" fill="none" stroke="#c0392b" stroke-width="2" marker-end="url(#a)"/>
+<text x="425" y="255" fill="#c0392b">중간 CA 공개키로 서명 검증</text>
+<text x="425" y="150" fill="#c0392b">루트 공개키로 서명 검증</text>
+<rect x="470" y="40" width="230" height="60" rx="6" fill="#fef9e7" stroke="#9a7d0a"/>
+<text x="482" y="64">브라우저·OS 루트 저장소</text><text x="482" y="84" font-size="12">(Chrome, Mozilla, Apple, MS)</text>
+<line x1="470" y1="70" x2="342" y2="85" stroke="#9a7d0a" stroke-dasharray="4 3"/>
+<text x="425" y="320" fill="#333">검사: 이름 연결·서명·기간·CA 플래그·</text>
+<text x="425" y="338" fill="#333">pathLen·키 용도·호스트 이름·폐지</text>
+</svg>

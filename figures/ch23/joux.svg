@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 200" font-family="Pretendard, sans-serif" font-size="14">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker></defs>
+<rect width="720" height="200" fill="#ffffff"/>
+<text x="360" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">주(Joux)의 다중 충돌: k번의 충돌 → 2^k개 메시지</text>
+<g text-anchor="middle">
+<circle cx="60" cy="110" r="22" fill="#e9f7ef" stroke="#1e8449"/><text x="60" y="115">IV</text>
+<circle cx="220" cy="110" r="22" fill="#eef3f8" stroke="#1f4e79"/><text x="220" y="115">h1</text>
+<circle cx="380" cy="110" r="22" fill="#eef3f8" stroke="#1f4e79"/><text x="380" y="115">h2</text>
+<circle cx="540" cy="110" r="22" fill="#eef3f8" stroke="#1f4e79"/><text x="540" y="115">h3</text>
+<text x="620" y="115">...</text>
+<circle cx="680" cy="110" r="22" fill="#fdedec" stroke="#c0392b"/><text x="680" y="115">hk</text>
+<text x="140" y="68" fill="#c0392b">M1</text><text x="140" y="162" fill="#6c3483">M1'</text>
+<text x="300" y="68" fill="#c0392b">M2</text><text x="300" y="162" fill="#6c3483">M2'</text>
+<text x="460" y="68" fill="#c0392b">M3</text><text x="460" y="162" fill="#6c3483">M3'</text>
+<text x="360" y="192" font-size="12" fill="#555">각 단계 비용 2^(n/2), 전체 k·2^(n/2) — 이상적 해시라면 2^(n(K-1)/K) 이 필요하다</text>
+</g>
+<g fill="none" stroke-width="1.5" marker-end="url(#a)">
+<path d="M82,104 Q140,60 198,104" stroke="#c0392b"/><path d="M82,116 Q140,160 198,116" stroke="#6c3483"/>
+<path d="M242,104 Q300,60 358,104" stroke="#c0392b"/><path d="M242,116 Q300,160 358,116" stroke="#6c3483"/>
+<path d="M402,104 Q460,60 518,104" stroke="#c0392b"/><path d="M402,116 Q460,160 518,116" stroke="#6c3483"/>
+</g>
+</svg>

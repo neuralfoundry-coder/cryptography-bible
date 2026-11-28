@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 300" font-family="Pretendard, sans-serif" font-size="13">
+<rect width="840" height="300" fill="#fff"/>
+<text x="420" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f4e79">한 라운드 R = ι ∘ χ ∘ π ∘ ρ ∘ θ (24라운드 반복)</text>
+<g>
+<rect x="20" y="50" width="150" height="70" rx="6" fill="#1e8449"/><text x="95" y="80" text-anchor="middle" fill="#fff" font-weight="bold" font-size="16">θ 세타</text><text x="95" y="102" text-anchor="middle" fill="#fff" font-size="11">열 패리티 확산</text>
+<rect x="185" y="50" width="150" height="70" rx="6" fill="#c0392b"/><text x="260" y="80" text-anchor="middle" fill="#fff" font-weight="bold" font-size="16">ρ 로</text><text x="260" y="102" text-anchor="middle" fill="#fff" font-size="11">레인 내부 회전</text>
+<rect x="350" y="50" width="150" height="70" rx="6" fill="#6c3483"/><text x="425" y="80" text-anchor="middle" fill="#fff" font-weight="bold" font-size="16">π 파이</text><text x="425" y="102" text-anchor="middle" fill="#fff" font-size="11">레인 위치 치환</text>
+<rect x="515" y="50" width="150" height="70" rx="6" fill="#9a7d0a"/><text x="590" y="80" text-anchor="middle" fill="#fff" font-weight="bold" font-size="16">χ 카이</text><text x="590" y="102" text-anchor="middle" fill="#fff" font-size="11">유일한 비선형 (차수 2)</text>
+<rect x="680" y="50" width="140" height="70" rx="6" fill="#1f4e79"/><text x="750" y="80" text-anchor="middle" fill="#fff" font-weight="bold" font-size="16">ι 이오타</text><text x="750" y="102" text-anchor="middle" fill="#fff" font-size="11">라운드 상수 XOR</text>
+</g>
+<g stroke="#333" stroke-width="1.5"><line x1="170" y1="85" x2="185" y2="85"/><line x1="335" y1="85" x2="350" y2="85"/><line x1="500" y1="85" x2="515" y2="85"/><line x1="665" y1="85" x2="680" y2="85"/></g>
+<g font-size="12" fill="#222">
+<text x="20" y="160">C[x] = ⊕ᵧ A[x,y]</text>
+<text x="20" y="180">D[x] = C[x−1] ⊕ rot(C[x+1],1)</text>
+<text x="20" y="200">A[x,y] ⊕= D[x]</text>
+<text x="185" y="160">A[x,y] ← rot(A[x,y], r[x,y])</text>
+<text x="185" y="180">r = (t+1)(t+2)/2 mod 64</text>
+<text x="185" y="200">25개 레인, 서로 다른 회전량</text>
+<text x="350" y="160">B[y, 2x+3y] ← A[x,y]</text>
+<text x="350" y="180">(0,0) 만 고정점</text>
+<text x="350" y="200">열의 비트가 서로 흩어짐</text>
+<text x="515" y="160">a ← a ⊕ (¬b ∧ c)</text>
+<text x="515" y="180">각 행 5비트 S-box</text>
+<text x="515" y="200">역함수 존재(차수 3)</text>
+<text x="680" y="160">A[0,0] ⊕= RC[i]</text>
+<text x="680" y="180">LFSR 로 생성한</text>
+<text x="680" y="200">7비트 위치만 사용</text>
+</g>
+<rect x="20" y="225" width="800" height="55" rx="5" fill="#eef3f8" stroke="#1f4e79"/>
+<text x="420" y="248" text-anchor="middle" fill="#1f4e79" font-size="12">θ 없이는 확산이 열 하나에 갇히고, χ 없이는 전체가 GF(2) 위의 선형 사상이 된다.</text>
+<text x="420" y="268" text-anchor="middle" fill="#1f4e79" font-size="12">ι 가 없으면 모든 라운드가 같아져 슬라이드 공격과 z축 회전 대칭이 생긴다.</text>
+</svg>

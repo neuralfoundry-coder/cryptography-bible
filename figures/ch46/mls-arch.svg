@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="Pretendard, sans-serif" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e79"/></marker></defs>
+<rect width="720" height="300" fill="#fff"/>
+<rect x="250" y="20" width="220" height="60" rx="6" fill="#eef3f8" stroke="#1f4e79"/><text x="360" y="45" text-anchor="middle" font-weight="bold" fill="#1f4e79">전달 서비스(DS)</text><text x="360" y="66" text-anchor="middle" font-size="12">KeyPackage 보관 · 메시지 순서화·팬아웃</text>
+<rect x="520" y="20" width="180" height="60" rx="6" fill="#f4ecf7" stroke="#6c3483"/><text x="610" y="45" text-anchor="middle" font-weight="bold" fill="#6c3483">인증 서비스(AS)</text><text x="610" y="66" text-anchor="middle" font-size="12">신원 ↔ 서명키 보증</text>
+<g text-anchor="middle">
+<rect x="40" y="200" width="120" height="50" rx="6" fill="#1f4e79"/><text x="100" y="230" fill="#fff">앨리스</text>
+<rect x="220" y="200" width="120" height="50" rx="6" fill="#1f4e79"/><text x="280" y="230" fill="#fff">밥</text>
+<rect x="400" y="200" width="120" height="50" rx="6" fill="#1f4e79"/><text x="460" y="230" fill="#fff">캐럴</text>
+<rect x="580" y="200" width="120" height="50" rx="6" fill="#1f4e79"/><text x="640" y="230" fill="#fff">데이브</text>
+</g>
+<line x1="110" y1="198" x2="300" y2="84" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<text x="150" y="130" font-size="12" fill="#c0392b">Commit + Welcome</text>
+<line x1="350" y1="84" x2="285" y2="196" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<line x1="380" y1="84" x2="455" y2="196" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<line x1="420" y1="84" x2="630" y2="196" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<line x1="610" y1="82" x2="640" y2="196" stroke="#6c3483" stroke-dasharray="5 4"/>
+<text x="360" y="285" text-anchor="middle" font-size="12">DS 는 암호문만 본다. 종단 간 보안은 클라이언트끼리, 신원의 신뢰는 AS 에 기댄다(RFC 9750)</text>
+</svg>

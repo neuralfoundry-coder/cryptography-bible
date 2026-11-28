@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Pretendard, sans-serif" font-size="13" viewBox="0 0 720 420">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker><marker id="r" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#c0392b"/></marker></defs>
+<rect width="720" height="420" fill="#fff"/>
+<text x="360.0" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">Terrapin: 접두부 잘라내기 (서버 → 클라이언트 방향)</text>
+<rect x="50" y="36" width="160" height="30" rx="4" fill="#1f4e79"/><text x="130" y="56" text-anchor="middle" fill="#fff" font-weight="bold">클라이언트</text>
+<line x1="130" y1="66" x2="130" y2="410" stroke="#999" stroke-dasharray="4,3"/>
+<rect x="510" y="36" width="160" height="30" rx="4" fill="#1f4e79"/><text x="590" y="56" text-anchor="middle" fill="#fff" font-weight="bold">서버</text>
+<line x1="590" y1="66" x2="590" y2="410" stroke="#999" stroke-dasharray="4,3"/>
+<line x1="590" y1="100" x2="134" y2="100" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<text x="360.0" y="92" text-anchor="middle" fill="#1f4e79" font-weight="bold">KEXINIT, KEX_ECDH_REPLY</text>
+<text x="360.0" y="118" text-anchor="middle" font-size="11.5" fill="#444">평문 구간, 순서 번호 0, 1 ... 은 MAC 대상 아님</text>
+<line x1="590" y1="162" x2="134" y2="162" stroke="#c0392b" stroke-width="2" marker-end="url(#r)"/>
+<text x="360.0" y="154" text-anchor="middle" fill="#c0392b" font-weight="bold">IGNORE  (공격자가 삽입)</text>
+<text x="360.0" y="180" text-anchor="middle" font-size="11.5" fill="#444">클라이언트 수신 번호만 1 증가</text>
+<line x1="590" y1="224" x2="134" y2="224" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<text x="360.0" y="216" text-anchor="middle" fill="#1f4e79" font-weight="bold">NEWKEYS</text>
+<text x="360.0" y="242" text-anchor="middle" font-size="11.5" fill="#444">이후 암호화. 서버 송신 번호 n, 클라이언트 기대 번호 n+1</text>
+<line x1="590" y1="286" x2="134" y2="286" stroke="#c0392b" stroke-width="2" marker-end="url(#r)"/>
+<text x="360.0" y="278" text-anchor="middle" fill="#c0392b" font-weight="bold">EXT_INFO (seq n)  — 공격자가 삭제</text>
+<text x="360.0" y="304" text-anchor="middle" font-size="11.5" fill="#444">클라이언트는 다음 패킷을 seq n+1 로 기대</text>
+<line x1="590" y1="348" x2="134" y2="348" stroke="#1e8449" stroke-width="2" marker-end="url(#a)"/>
+<text x="360.0" y="340" text-anchor="middle" fill="#1e8449" font-weight="bold">다음 패킷 (seq n+1)  → MAC 통과</text>
+<text x="360.0" y="366" text-anchor="middle" font-size="11.5" fill="#444">번호가 다시 맞아 떨어져 아무도 눈치채지 못함</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Pretendard, sans-serif" font-size="13" viewBox="0 0 720 358">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker><marker id="r" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#c0392b"/></marker></defs>
+<rect width="720" height="358" fill="#fff"/>
+<text x="360.0" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">Noise_XX: 정적 키를 서로 모를 때 (1.5-RTT)</text>
+<rect x="50" y="36" width="160" height="30" rx="4" fill="#1f4e79"/><text x="130" y="56" text-anchor="middle" fill="#fff" font-weight="bold">개시자 I (s_i)</text>
+<line x1="130" y1="66" x2="130" y2="348" stroke="#999" stroke-dasharray="4,3"/>
+<rect x="510" y="36" width="160" height="30" rx="4" fill="#1f4e79"/><text x="590" y="56" text-anchor="middle" fill="#fff" font-weight="bold">응답자 R (s_r)</text>
+<line x1="590" y1="66" x2="590" y2="348" stroke="#999" stroke-dasharray="4,3"/>
+<line x1="130" y1="100" x2="586" y2="100" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<text x="360.0" y="92" text-anchor="middle" fill="#1f4e79" font-weight="bold">→ e</text>
+<text x="360.0" y="118" text-anchor="middle" font-size="11.5" fill="#444">I 의 임시 공개키 평문 전송, h 에 섞음</text>
+<line x1="590" y1="162" x2="134" y2="162" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<text x="360.0" y="154" text-anchor="middle" fill="#1f4e79" font-weight="bold">← e, ee, s, es</text>
+<text x="360.0" y="180" text-anchor="middle" font-size="11.5" fill="#444">DH(e_i,e_r) 후 R 의 정적키를 암호화해 전송, DH(e_i,s_r)</text>
+<line x1="130" y1="224" x2="586" y2="224" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+<text x="360.0" y="216" text-anchor="middle" fill="#1f4e79" font-weight="bold">→ s, se</text>
+<text x="360.0" y="242" text-anchor="middle" font-size="11.5" fill="#444">I 의 정적키 암호화 전송, DH(s_i,e_r) — 상호 인증 완료</text>
+<line x1="130" y1="286" x2="586" y2="286" stroke="#1e8449" stroke-width="2" marker-end="url(#a)"/>
+<text x="360.0" y="278" text-anchor="middle" fill="#1e8449" font-weight="bold">전송 단계: Split() → (k_i→r, k_r→i)</text>
+<text x="360.0" y="304" text-anchor="middle" font-size="11.5" fill="#444">ChaCha20-Poly1305, 64비트 카운터 논스</text>
+</svg>

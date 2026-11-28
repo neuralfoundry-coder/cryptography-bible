@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="Pretendard, sans-serif" font-size="14">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f4e79"/></marker></defs>
+<rect width="720" height="300" fill="#ffffff"/>
+<text x="360" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">HKDF = 추출(Extract) + 확장(Expand)</text>
+<g text-anchor="middle">
+<rect x="20" y="55" width="140" height="30" fill="#fdf2e9" stroke="#9a7d0a"/><text x="90" y="75">IKM (치우친 비밀)</text>
+<rect x="20" y="100" width="140" height="30" fill="#f4ecf7" stroke="#6c3483"/><text x="90" y="120">salt (공개, 선택)</text>
+<rect x="200" y="70" width="140" height="44" fill="#1f4e79"/><text x="270" y="90" fill="#fff">Extract</text><text x="270" y="106" fill="#fff" font-size="12">HMAC(salt, IKM)</text>
+<rect x="380" y="77" width="80" height="30" fill="#e9f7ef" stroke="#1e8449"/><text x="420" y="97">PRK</text>
+<rect x="500" y="40" width="200" height="104" fill="#eef3f8" stroke="#1f4e79"/>
+<text x="600" y="62" font-weight="bold" fill="#1f4e79">Expand(PRK, info, L)</text>
+<text x="600" y="86" font-size="12">T(1) = HMAC(PRK, info || 01)</text>
+<text x="600" y="106" font-size="12">T(2) = HMAC(PRK, T(1) || info || 02)</text>
+<text x="600" y="126" font-size="12">T(3) = HMAC(PRK, T(2) || info || 03)</text>
+<rect x="500" y="180" width="200" height="30" fill="#fdedec" stroke="#c0392b"/><text x="600" y="200">OKM = T(1)||T(2)||... 의 앞 L 바이트</text>
+</g>
+<line x1="160" y1="70" x2="198" y2="85" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="160" y1="115" x2="198" y2="100" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="340" y1="92" x2="378" y2="92" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="460" y1="92" x2="498" y2="92" stroke="#1f4e79" marker-end="url(#a)"/>
+<line x1="600" y1="144" x2="600" y2="178" stroke="#1f4e79" marker-end="url(#a)"/>
+<rect x="380" y="150" width="90" height="30" fill="#f4ecf7" stroke="#6c3483"/><text x="425" y="170" text-anchor="middle">info (용도)</text>
+<line x1="470" y1="160" x2="498" y2="130" stroke="#6c3483" marker-end="url(#a)"/>
+<text x="185" y="160" text-anchor="middle" fill="#1e8449" font-size="13">1단계: 엔트로피를 모아</text>
+<text x="185" y="178" text-anchor="middle" fill="#1e8449" font-size="13">균일한 키 하나로 압축</text>
+<text x="360" y="245" text-anchor="middle" fill="#1f4e79" font-size="13">2단계: 균일한 PRK 를 PRF 키로 써서 필요한 만큼, 용도별로 늘린다 (최대 255 블록)</text>
+<text x="360" y="275" text-anchor="middle" fill="#c0392b" font-size="13">IKM 이 이미 균일한 키라면 Extract 를 건너뛰고 Expand 만 써도 된다</text>
+</svg>
